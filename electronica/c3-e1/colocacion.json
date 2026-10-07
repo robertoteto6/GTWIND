@@ -1,0 +1,1141 @@
+{
+  "tamano_mm": [
+    85,
+    30
+  ],
+  "componentes": [
+    {
+      "kind": "TSR-1",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3"
+      },
+      "at": [
+        11,
+        16
+      ],
+      "value": "TRACO POWER TSR 1-2450",
+      "id": "DCDC",
+      "ref": "U1",
+      "courtyard": [
+        7.45,
+        10.15,
+        19.65,
+        18.25
+      ]
+    },
+    {
+      "kind": "TO-220",
+      "pinmap": {
+        "1": "G",
+        "2": "D",
+        "3": "S"
+      },
+      "at": [
+        10,
+        6
+      ],
+      "value": "Infineon IRLZ44NPBF",
+      "id": "QLED",
+      "ref": "Q1",
+      "courtyard": [
+        7.29,
+        2.6,
+        17.79,
+        7.51
+      ]
+    },
+    {
+      "kind": "SOIC-8",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8"
+      },
+      "at": [
+        29,
+        11
+      ],
+      "value": "TI ISO7710D",
+      "id": "ISOPWM",
+      "ref": "U2",
+      "courtyard": [
+        25.3,
+        8.3,
+        32.7,
+        13.7
+      ]
+    },
+    {
+      "kind": "SOT-23-5",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "at": [
+        29,
+        21
+      ],
+      "value": "SN74AHCT1G125DBVR",
+      "id": "BUFMIST",
+      "ref": "U3",
+      "courtyard": [
+        26.95,
+        19.3,
+        31.05,
+        22.7
+      ]
+    },
+    {
+      "kind": "SOT-23-6",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6"
+      },
+      "at": [
+        23,
+        21
+      ],
+      "value": "TI TPS2553DBVR-1",
+      "id": "UMIST",
+      "ref": "U4",
+      "courtyard": [
+        20.95,
+        19.3,
+        25.05,
+        22.7
+      ]
+    },
+    {
+      "kind": "SOT-23-6",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6"
+      },
+      "at": [
+        39,
+        8
+      ],
+      "value": "TI TPS3808G01DBVR",
+      "id": "USUP",
+      "ref": "U5",
+      "courtyard": [
+        36.95,
+        6.3,
+        41.05,
+        9.7
+      ]
+    },
+    {
+      "kind": "SOT-23-6",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6"
+      },
+      "at": [
+        47,
+        8
+      ],
+      "value": "TPS3808G01DBVR",
+      "id": "USUP3V3",
+      "ref": "U6",
+      "courtyard": [
+        44.95,
+        6.3,
+        49.05,
+        9.7
+      ]
+    },
+    {
+      "kind": "SOT-23-6",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6"
+      },
+      "at": [
+        56,
+        8
+      ],
+      "value": "TI SN74LVC2G17DBVR",
+      "id": "UBUF",
+      "ref": "U7",
+      "courtyard": [
+        53.95,
+        6.3,
+        58.05,
+        9.7
+      ]
+    },
+    {
+      "kind": "SOT-23-5",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "at": [
+        65,
+        8
+      ],
+      "value": "TI SN74LVC1G08DBVR",
+      "id": "UAND",
+      "ref": "U8",
+      "courtyard": [
+        62.95,
+        6.3,
+        67.05,
+        9.7
+      ]
+    },
+    {
+      "kind": "SOT-23",
+      "pinmap": {
+        "1": "G",
+        "2": "S",
+        "3": "D"
+      },
+      "at": [
+        44,
+        21
+      ],
+      "value": "Alpha & Omega AO3400A",
+      "id": "QPWM",
+      "ref": "Q2",
+      "courtyard": [
+        42.3,
+        19.25,
+        45.7,
+        22.75
+      ]
+    },
+    {
+      "kind": "SOT-23",
+      "pinmap": {
+        "1": "G",
+        "2": "S",
+        "3": "D"
+      },
+      "at": [
+        58,
+        21
+      ],
+      "value": "AOS AO3401A",
+      "id": "QFAN",
+      "ref": "Q3",
+      "courtyard": [
+        56.3,
+        19.25,
+        59.7,
+        22.75
+      ]
+    },
+    {
+      "kind": "SOT-23",
+      "pinmap": {
+        "1": "G",
+        "2": "S",
+        "3": "D"
+      },
+      "at": [
+        68,
+        21
+      ],
+      "value": "AOS AO3400A",
+      "id": "QEN",
+      "ref": "Q4",
+      "courtyard": [
+        66.3,
+        19.25,
+        69.7,
+        22.75
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        29.0,
+        18.0
+      ],
+      "value": "100n",
+      "anchor": "BUFMIST",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CBUF",
+      "ref": "C1",
+      "courtyard": [
+        27.3,
+        17.02,
+        30.7,
+        18.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        23.0,
+        18.0
+      ],
+      "value": "100n",
+      "anchor": "UMIST",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CINM",
+      "ref": "C2",
+      "courtyard": [
+        21.3,
+        17.02,
+        24.7,
+        18.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        23.0,
+        24.0
+      ],
+      "value": "1u",
+      "anchor": "UMIST",
+      "distance_to_anchor_mm": 3.0,
+      "id": "COUTM",
+      "ref": "C3",
+      "courtyard": [
+        21.3,
+        23.02,
+        24.7,
+        24.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        29.0,
+        7.0
+      ],
+      "value": "100n",
+      "anchor": "ISOPWM",
+      "distance_to_anchor_mm": 4.0,
+      "id": "CPWM1",
+      "ref": "C4",
+      "courtyard": [
+        27.3,
+        6.02,
+        30.7,
+        7.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        29.0,
+        15.0
+      ],
+      "value": "100n",
+      "anchor": "ISOPWM",
+      "distance_to_anchor_mm": 4.0,
+      "id": "CPWM2",
+      "ref": "C5",
+      "courtyard": [
+        27.3,
+        14.02,
+        30.7,
+        15.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        56.0,
+        5.0
+      ],
+      "value": "1n",
+      "anchor": "UBUF",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CTACH",
+      "ref": "C6",
+      "courtyard": [
+        54.3,
+        4.02,
+        57.7,
+        5.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        39.0,
+        5.0
+      ],
+      "value": "100n",
+      "anchor": "USUP",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CSUP",
+      "ref": "C7",
+      "courtyard": [
+        37.3,
+        4.02,
+        40.7,
+        5.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        56.0,
+        11.0
+      ],
+      "value": "100n",
+      "anchor": "UBUF",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CBUF2",
+      "ref": "C8",
+      "courtyard": [
+        54.3,
+        10.02,
+        57.7,
+        11.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        65.0,
+        5.0
+      ],
+      "value": "100n",
+      "anchor": "UAND",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CAND",
+      "ref": "C9",
+      "courtyard": [
+        63.3,
+        4.02,
+        66.7,
+        5.98
+      ]
+    },
+    {
+      "kind": "C-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        47.0,
+        5.0
+      ],
+      "value": "100n",
+      "anchor": "USUPUSB",
+      "distance_to_anchor_mm": 3.0,
+      "id": "CUSB",
+      "ref": "C10",
+      "courtyard": [
+        45.3,
+        4.02,
+        48.7,
+        5.98
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        10.0,
+        9.0
+      ],
+      "value": "330R",
+      "anchor": "QLED",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RG",
+      "ref": "R1",
+      "courtyard": [
+        8.32,
+        8.05,
+        11.68,
+        9.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        44.0,
+        18.0
+      ],
+      "value": "1k5",
+      "anchor": "QPWM",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RGPWM",
+      "ref": "R2",
+      "courtyard": [
+        42.32,
+        17.05,
+        45.68,
+        18.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        29.0,
+        24.0
+      ],
+      "value": "10k",
+      "anchor": "BUFMIST",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RSIG",
+      "ref": "R3",
+      "courtyard": [
+        27.32,
+        23.05,
+        30.68,
+        24.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        5.5,
+        7.1
+      ],
+      "value": "10k",
+      "anchor": "QLED",
+      "distance_to_anchor_mm": 4.527692569068709,
+      "id": "RGATE",
+      "ref": "R4",
+      "courtyard": [
+        3.8200000000000003,
+        6.1499999999999995,
+        7.18,
+        8.049999999999999
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        44.0,
+        24.0
+      ],
+      "value": "10k",
+      "anchor": "QPWM",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RPWMGATE",
+      "ref": "R5",
+      "courtyard": [
+        42.32,
+        23.05,
+        45.68,
+        24.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        33.0,
+        21.0
+      ],
+      "value": "10k",
+      "anchor": "BUFMIST",
+      "distance_to_anchor_mm": 4.0,
+      "id": "RIN",
+      "ref": "R6",
+      "courtyard": [
+        31.32,
+        20.05,
+        34.68,
+        21.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        19.0,
+        21.0
+      ],
+      "value": "49k9",
+      "anchor": "UMIST",
+      "distance_to_anchor_mm": 4.0,
+      "id": "RILIM",
+      "ref": "R7",
+      "courtyard": [
+        17.32,
+        20.05,
+        20.68,
+        21.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        25.5,
+        7.0
+      ],
+      "value": "10k",
+      "anchor": "ISOPWM",
+      "distance_to_anchor_mm": 5.315072906367325,
+      "id": "RPWMIN",
+      "ref": "R8",
+      "courtyard": [
+        23.82,
+        6.05,
+        27.18,
+        7.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        39.0,
+        11.0
+      ],
+      "value": "100k 0.1%",
+      "anchor": "USUP",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RSUPH",
+      "ref": "R9",
+      "courtyard": [
+        37.32,
+        10.05,
+        40.68,
+        11.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        35.0,
+        8.0
+      ],
+      "value": "10k 0.1%",
+      "anchor": "USUP",
+      "distance_to_anchor_mm": 4.0,
+      "id": "RSUPL",
+      "ref": "R10",
+      "courtyard": [
+        33.32,
+        7.05,
+        36.68,
+        8.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        43.0,
+        8.0
+      ],
+      "value": "10k",
+      "anchor": "USUP",
+      "distance_to_anchor_mm": 4.0,
+      "id": "RPG",
+      "ref": "R11",
+      "courtyard": [
+        41.32,
+        7.05,
+        44.68,
+        8.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        65.0,
+        11.0
+      ],
+      "value": "10k",
+      "anchor": "UAND",
+      "distance_to_anchor_mm": 3.0,
+      "id": "REN",
+      "ref": "R12",
+      "courtyard": [
+        63.32,
+        10.05,
+        66.68,
+        11.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        68.0,
+        18.0
+      ],
+      "value": "330R",
+      "anchor": "QEN",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RGEN",
+      "ref": "R13",
+      "courtyard": [
+        66.32,
+        17.05,
+        69.68,
+        18.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        68.0,
+        24.0
+      ],
+      "value": "10k",
+      "anchor": "QEN",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RGPEN",
+      "ref": "R14",
+      "courtyard": [
+        66.32,
+        23.05,
+        69.68,
+        24.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        58.0,
+        18.0
+      ],
+      "value": "47k",
+      "anchor": "QFAN",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RFANH",
+      "ref": "R15",
+      "courtyard": [
+        56.32,
+        17.05,
+        59.68,
+        18.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        58.0,
+        24.0
+      ],
+      "value": "47k",
+      "anchor": "QFAN",
+      "distance_to_anchor_mm": 3.0,
+      "id": "RFANL",
+      "ref": "R16",
+      "courtyard": [
+        56.32,
+        23.05,
+        59.68,
+        24.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        54.5,
+        21.0
+      ],
+      "value": "100k",
+      "anchor": "QFAN",
+      "distance_to_anchor_mm": 3.5,
+      "id": "RDIS",
+      "ref": "R17",
+      "courtyard": [
+        52.82,
+        20.05,
+        56.18,
+        21.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        52.0,
+        8.0
+      ],
+      "value": "33k",
+      "anchor": "UBUF",
+      "distance_to_anchor_mm": 4.0,
+      "id": "RTACH",
+      "ref": "R18",
+      "courtyard": [
+        50.32,
+        7.05,
+        53.68,
+        8.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        60.0,
+        8.0
+      ],
+      "value": "18k",
+      "anchor": "UBUF",
+      "distance_to_anchor_mm": 4.0,
+      "id": "RTACHL",
+      "ref": "R19",
+      "courtyard": [
+        58.32,
+        7.05,
+        61.68,
+        8.95
+      ]
+    },
+    {
+      "kind": "R-0805",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        52.0,
+        6.0
+      ],
+      "value": "1k",
+      "anchor": "UBUF",
+      "distance_to_anchor_mm": 4.47213595499958,
+      "id": "RTACHS",
+      "ref": "R20",
+      "courtyard": [
+        50.32,
+        5.05,
+        53.68,
+        6.95
+      ]
+    },
+    {
+      "id": "BUFLED",
+      "kind": "SOT-23-5",
+      "value": "SN74AHCT1G125DBVR",
+      "pinmap": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5"
+      },
+      "at": [
+        21,
+        5
+      ],
+      "ref": "U9",
+      "courtyard": [
+        18.95,
+        3.3,
+        23.05,
+        6.7
+      ]
+    },
+    {
+      "id": "CLED",
+      "kind": "C-0805",
+      "value": "100n",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        21,
+        8
+      ],
+      "ref": "C11",
+      "courtyard": [
+        19.3,
+        7.02,
+        22.7,
+        8.98
+      ]
+    },
+    {
+      "id": "RLEDIN",
+      "kind": "R-0805",
+      "value": "10k",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        21,
+        2
+      ],
+      "ref": "R21",
+      "courtyard": [
+        19.32,
+        1.05,
+        22.68,
+        2.95
+      ]
+    },
+    {
+      "id": "R3H",
+      "kind": "R-0805",
+      "value": "64k9 0.1%",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        47,
+        11
+      ],
+      "ref": "R22",
+      "courtyard": [
+        45.32,
+        10.05,
+        48.68,
+        11.95
+      ]
+    },
+    {
+      "id": "R3L",
+      "kind": "R-0805",
+      "value": "10k 0.1%",
+      "pinmap": {
+        "1": "1",
+        "2": "2"
+      },
+      "at": [
+        47,
+        14
+      ],
+      "ref": "R23",
+      "courtyard": [
+        45.32,
+        13.05,
+        48.68,
+        14.95
+      ]
+    }
+  ],
+  "puertos": {
+    "JMCU": {
+      "at": [
+        82,
+        4
+      ],
+      "vertical": true,
+      "nets": [
+        "GND",
+        "+3V3_LOGICA",
+        "MIST_MANDO",
+        "LED_MANDO",
+        "FAN_PERMISO",
+        "TACH_LOGICA",
+        "PG_LOGICA",
+        "PWM_MANDO_INVERTIDO"
+      ],
+      "id": "JMCU",
+      "ref": "J1"
+    },
+    "JFAN": {
+      "at": [
+        52,
+        27
+      ],
+      "vertical": false,
+      "nets": [
+        "GND",
+        "+12V_FAN",
+        "TACH_RAW",
+        "PWM_FAN"
+      ],
+      "id": "JFAN",
+      "ref": "J2"
+    },
+    "JMIST": {
+      "at": [
+        24,
+        27
+      ],
+      "vertical": false,
+      "nets": [
+        "GND",
+        "+5V_MIST",
+        "MIST_SIG"
+      ],
+      "id": "JMIST",
+      "ref": "J3"
+    },
+    "JPOWER": {
+      "at": [
+        3,
+        15
+      ],
+      "vertical": true,
+      "nets": [
+        "GND",
+        "+12V_FAN_PRE_CORTE",
+        "+12V_BUCK",
+        "+12V_LED"
+      ],
+      "id": "JPOWER",
+      "ref": "J4"
+    },
+    "JLEDPCB": {
+      "at": [
+        9,
+        27
+      ],
+      "vertical": false,
+      "nets": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "id": "JLEDPCB",
+      "ref": "J5"
+    }
+  },
+  "agujeros_montaje_mm": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      27
+    ],
+    [
+      77,
+      3
+    ],
+    [
+      77,
+      27
+    ]
+  ],
+  "ruteada": true
+}

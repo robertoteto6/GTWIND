@@ -1,0 +1,1132 @@
+{
+  "revision": "C3-M9",
+  "fecha": "2026-10-06",
+  "estado": "Distribuidor y alimentación nominal de cinco boquillas, geometría revisada sobre M8",
+  "salida": "outputs/c3-distribucion-20261006",
+  "exterior_mm": [
+    400,
+    240,
+    210
+  ],
+  "camara_nominal_mm": [
+    350,
+    208,
+    110
+  ],
+  "origen_camara_mm": [
+    25,
+    16,
+    90
+  ],
+  "envolvente_coche_reservada_mm": [
+    280,
+    145,
+    90
+  ],
+  "origen_envolvente_coche_mm": [
+    55,
+    47.5,
+    94
+  ],
+  "dimensiones_coche_medidas_mm": null,
+  "dimensiones_coche_estimadas_mm": [
+    250.3333333333,
+    124.2222222222,
+    64.7222222222
+  ],
+  "impresion": {
+    "envolvente_maxima_mm": 180,
+    "material_candidato": "PETG",
+    "holgura_juntas_mm": 0.4,
+    "capa_candidata_mm": 0.2
+  },
+  "paneles_transparentes": {
+    "espesor_mm": 3,
+    "laterales_mm": [
+      349,
+      120
+    ],
+    "cantidad_laterales": 2,
+    "techo_mm": [
+      349,
+      231
+    ],
+    "cantidad_techo": 1,
+    "ranura_mm": 3.8,
+    "z_lateral_inferior_mm": 87,
+    "z_techo_inferior_mm": 207,
+    "z_techo_superior_mm": 210,
+    "material_candidato": "Vidrio transparente nominal 3 mm, tipo y canto por confirmar",
+    "nota": "Tres paneles unidos como cubierta en U. No usar cortes D1/M1/M2. Adhesivo y espesor final pendientes."
+  },
+  "ventilador": {
+    "modelo": "ARCTIC P12 Pro PST",
+    "cuerpo_mm": [
+      120,
+      120,
+      25
+    ],
+    "centro_xy_mm": [
+      320,
+      120
+    ],
+    "z_inferior_mm": 30,
+    "entre_centros_fijacion_mm": 105,
+    "diametro_paso_impreso_mm": 112,
+    "caudal_libre_m3_h": 131,
+    "presion_estatica_maxima_mm_h2o": 6.9,
+    "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf"
+  },
+  "boquillas": {
+    "y_mm": [
+      50,
+      120,
+      190
+    ],
+    "alturas_centrales_desde_suelo_mm": [
+      25,
+      55,
+      80
+    ],
+    "altura_laterales_desde_suelo_mm": 45,
+    "tubo_exterior_mm": 4,
+    "tubo_interior_mm": 2,
+    "punta_x_mm": 53,
+    "estado": "Cinco guías nuevas; puntas centrales Y=114/120/126, verticales X=36. R=8 objetivo de diseño, no dato de fabricante",
+    "y_puntas_centrales_mm": [
+      114,
+      120,
+      126
+    ],
+    "paso_vertical_x_mm": 36
+  },
+  "deposito": {
+    "candidato": "Vaso comercial de 100 mL, referencia dimensional DURAN 211062402",
+    "diametro_nominal_mm": 50,
+    "altura_nominal_mm": 70,
+    "reserva_con_pico_mm": [
+      64,
+      64,
+      75
+    ],
+    "estado": "Módulo anclado con campana atornillada; referencia nominal Ø50×70 guiada con holgura. Vaso real/pico/borde, apoyos blandos, transductor y sellado pendientes",
+    "fuente": "https://wetenschapsshop.be/_clientfiles/PDF/PDF/DWK/Katalog%20DWK-Duran%202018.pdf"
+  },
+  "pulsador": {
+    "candidato": "Adafruit 1445, momentáneo, montaje de panel 16 mm",
+    "taladro_mm": 16.2,
+    "fuente": "https://www.adafruit.com/product/1445"
+  },
+  "velocidades_objetivo_m_s": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "ensayos_fisicos_realizados": 0,
+  "iluminacion": {
+    "candidato": "Adafruit 5864, blanca fría 6000 K, analógica de 12 V",
+    "cantidad_tramos": 4,
+    "longitud_tramo_mm": 87.5,
+    "seccion_mm": [
+      6,
+      1.8
+    ],
+    "corriente_tira_1m_max_a": 0.95,
+    "estado": "Retenedores de bordes atornillados para referencia nominal; emisores, espesor/altura y temperatura reales pendientes",
+    "fuente": "https://www.adafruit.com/product/5864"
+  },
+  "compactacion": {
+    "anterior_exterior_mm": [
+      660,
+      432,
+      260
+    ],
+    "alto_base_mm": 90,
+    "retencion_estructural": "Cubierta en U sin postes ni bridas, apoyada por peso en seis zócalos enterrados; unión transparente, transporte, juntas y ensayos pendientes",
+    "entrada": "Toma lateral X=0 bajo el suelo; subida por plenum delantero y enderezador corto de 12 mm.",
+    "salida_aire": "Rejilla vertical posterior central; descenso al ventilador horizontal y descarga exterior X=400 por base. Sin recirculación.",
+    "caja_m1_origen_mm": [
+      118,
+      3.2,
+      4
+    ],
+    "traslacion_m1_mm": [
+      -87,
+      0,
+      0
+    ],
+    "arnes_anterior_reutilizable": false,
+    "enderezador_longitud_mm": 12,
+    "flujo_real_validado": false
+  },
+  "fuentes_compactacion": [
+    {
+      "url": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf",
+      "consulta": "2026-10-04",
+      "uso": "Envolvente 120×120×25 mm y centros 105 mm; no punto de trabajo instalado"
+    },
+    {
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html",
+      "consulta": "2026-10-04",
+      "uso": "Inyección del trazador y observación del flujo; exige ensayo de la nueva entrada"
+    }
+  ],
+  "montaje": {
+    "fuente_geometria": "outputs/c3-organizacion-20261005",
+    "retencion_cerrada_digital": [
+      "mecanismos inferiores M1 conservados",
+      "seis zócalos enterrados sujetos al suelo",
+      "apoyo inferior y guiado lateral nominal de cubierta",
+      "plenums superiores sujetos por el reverso del suelo",
+      "enderezadores integrados en dos plenums delanteros",
+      "ocho tornillos de tapas superiores",
+      "cuatro tornillos de rejilla posterior",
+      "cuatro canales LED con dos fijaciones cada uno",
+      "tres mástiles con dos fijaciones cada uno",
+      "cinco guías de tubo fijadas a los mástiles",
+      "caja seca con cuatro anclajes externos a base",
+      "tapa de caja seca con cuatro tornillos",
+      "bandeja y cuna de depósito unidas, anclaje fuera del fondo colector",
+      "cuatro columnas sostienen la campana del depósito atornillada",
+      "cuatro retenedores de borde para tiras nominales",
+      "cinco guías partidas con tapa atornillada y llave de posición",
+      "dos peines partidos de cuatro mazos sujetos al suelo extraíble",
+      "distribuidor húmedo sujeto al suelo y puente, con tapa atornillada y junta nominal"
+    ],
+    "pendiente": [
+      "uniones transparentes de vidrio y rigidez de cubierta",
+      "selección de junta, adhesivo, compresión real y prueba de fugas",
+      "cierre positivo para transporte, no modelado",
+      "arnés compacto",
+      "ensayos físicos",
+      "dimensiones/emisores reales de tiras LED, temperatura, alivio de tracción y sellado de pasos",
+      "Conexiones desmontables, material y retención axial de cinco tubos nominales y alimentación común",
+      "vaso real, pico/borde, interfaz del transductor, apoyos blandos y holgura de depósito",
+      "estanqueidad y aislamiento de caja seca; las fijaciones no certifican protección",
+      "retención axial real de tubos y compatibilidad de material; guías M9 Ø4,6 para tubo nominal Ø4 sin apriete"
+    ],
+    "tornillos_nuevos": {
+      "M3x10_avellanado": 28,
+      "M3x12_avellanado": 49,
+      "M3x16_avellanado": 17,
+      "M3x35_cilindrico": 4,
+      "M3x8_avellanado": 20,
+      "M3x20_avellanado": 10,
+      "M3x6_avellanado": 8,
+      "M3x25_avellanado": 2
+    },
+    "tuercas_m3_nuevas": 138,
+    "arandelas_m3_nuevas": 4,
+    "taladro_m3_mm": 3.6,
+    "cabeza_avellanada_nominal_mm": [
+      6,
+      1.7
+    ],
+    "cabeza_cilindrica_nominal_mm": [
+      5.5,
+      3
+    ],
+    "tuerca_nominal_af_altura_mm": [
+      5.5,
+      2.4
+    ],
+    "cavidad_tuerca_af_altura_mm": [
+      5.9,
+      2.6
+    ],
+    "roscas_modeladas": false,
+    "par_apriete_definido": false,
+    "ensayos_fisicos": 0,
+    "boca_avellanado_impresa_mm": 6.5,
+    "cupon_calibracion": "Tres estaciones de cavidad AF 5,7/5,9/6,1 mm y boca 6,3/6,5/6,7 mm; pendiente de probar en impresora",
+    "alcance_catalogo": "Distribuidor con tapa y junta nominal, salida lateral y cinco tubos con curvas; aislamiento, conectores, alivio axial, mantenimiento completo y ensayos pendientes",
+    "minimalista": {
+      "tornillos_zocalos": 12,
+      "cierre_vertical_positivo": false,
+      "labio_tuerca_mm": 0.5,
+      "profundidad_panel_en_base_mm": 3,
+      "altura_luz_sobre_suelo_mm": 5,
+      "union_cristales_validada": false,
+      "separacion_zocalos_mm": 6
+    },
+    "extremos": {
+      "anclajes_desde_reverso_suelo": 8,
+      "tornillos_tapas": 8,
+      "tornillos_rejilla": 4,
+      "enderezador_integrado": true,
+      "suelo_se_extrae_con_extremos": true,
+      "rejilla_ranuras": {
+        "cantidad": 11,
+        "ancho_mm": 112,
+        "alto_mm": 6,
+        "area_abierta_nominal_mm2": 7392,
+        "perdida_carga_validada": false
+      },
+      "bocas_tuercas_tapas_cubiertas": 8,
+      "holgura_prolongacion_tapa_mm": 0.2
+    },
+    "servicios": {
+      "tornillos_canales": 8,
+      "tornillos_mastiles": 6,
+      "tornillos_guias": 5,
+      "altura_pies_mastil_mm": 6,
+      "retirada_suelo_con_luces_y_mastiles": true,
+      "fijacion_tira_led_validada": false,
+      "tubos_completos_modelados": true,
+      "arnes_completo_modelado": false,
+      "retirada_suelo_con_enlaces_validada": false
+    },
+    "modulos": {
+      "anclajes_caja_a_base": 4,
+      "tornillos_tapa_caja": 4,
+      "anclajes_deposito_a_base": 4,
+      "tornillos_campana": 4,
+      "bandeja_cuna_unidas": true,
+      "columnas_deposito": 4,
+      "caja_con_apoyos_envolvente_mm": [
+        130,
+        122,
+        64
+      ],
+      "campana_deposito_envolvente_mm": [
+        80,
+        80,
+        10
+      ],
+      "fondo_bandeja_sin_taladros": true,
+      "sujecion_ajustada_del_vaso_validada": false,
+      "presion_sobre_vidrio_validada": false,
+      "desplazamiento_deposito_y_desde_M5_mm": -14,
+      "deslizamiento_caja_y_tapa_mm": 15,
+      "holgura_radial_vaso_nominal_mm": 2,
+      "holgura_superior_vaso_nominal_mm": 3
+    },
+    "retencion": {
+      "retenedores_led": 4,
+      "tornillos_retenedores_led": 8,
+      "tapas_guias": 5,
+      "tornillos_tapas_guias": 5,
+      "altura_maxima_canales_mm": 95,
+      "apertura_optica_nominal_mm": [
+        86.5,
+        5.2
+      ],
+      "sujecion_led_nominal": true,
+      "emisores_led_reales_validados": false,
+      "retencion_axial_tubos_validada": false,
+      "diametro_guia_nominal_mm": 4.6
+    },
+    "organizacion": {
+      "peines_cables": 2,
+      "canales_por_peine_cables": 4,
+      "peines_tubos": 0,
+      "canales_tubos": 0,
+      "tapas": 2,
+      "tornillos_anclaje": 4,
+      "tornillos_tapas": 4,
+      "referencias_locales": 8,
+      "arnes_completo_modelado": false,
+      "alimentacion_tubos_completa_modelada": true,
+      "alivio_traccion_validado": false,
+      "sellado_validado": false
+    },
+    "distribucion": {
+      "cuerpos": 1,
+      "tapas": 1,
+      "tornillos_anclaje": 2,
+      "tornillos_tapa": 2,
+      "socket_ramales_mm": 4.6,
+      "socket_comun_mm": 6.8,
+      "chimenea_t5_mm": 5,
+      "conexiones_reales_confirmadas": false
+    }
+  },
+  "estetica": {
+    "sin_marcos_en_cristal": true,
+    "postes_laterales": 0,
+    "bridas_visibles_techo": 0,
+    "z_maximo_zocalo_mm": 90,
+    "acabado": "Negro mate y superficies transparentes continuas",
+    "iluminacion": "Cuatro canales trasladados al borde del suelo, Z=90–95",
+    "cubierta": "Laterales y techo unidos; retirar como una pieza",
+    "extremos": "Se conservan los plenums de entrada y salida de 25 mm por función del aire",
+    "acabado_tornilleria": "Negro como candidato visual; referencia comercial por confirmar"
+  },
+  "colores_cad": {
+    "base": [
+      25,
+      27,
+      29,
+      255
+    ],
+    "estructura": [
+      25,
+      27,
+      29,
+      255
+    ],
+    "aire": [
+      30,
+      33,
+      36,
+      255
+    ],
+    "coche": [
+      38,
+      40,
+      43,
+      255
+    ]
+  },
+  "fuentes_union_transparente": [
+    {
+      "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-aa-349/BP000000153570.html",
+      "consulta": "2026-10-04",
+      "uso": "Existencia de adhesivo transparente para unión vidrio-vidrio; no valida una capota de estas dimensiones ni su resistencia."
+    },
+    {
+      "url": "https://www.delo-adhesives.com/products/adhesives/detail/delo-photobond",
+      "consulta": "2026-10-04",
+      "uso": "Familia de adhesivos ópticamente transparentes para vidrio; elección y proceso por contrastar."
+    }
+  ],
+  "camara_libre_entre_cristales_mm": [
+    349,
+    225,
+    117
+  ],
+  "camara_nominal_nota": "350×208×110 conserva el paso nominal de entrada y la reserva conservadora. La sección entre cristales ahora mide 225×117; recalcular velocidad media usando esa sección.",
+  "color_herrajes_cad": [
+    45,
+    47,
+    49,
+    255
+  ],
+  "juntas_extremos": {
+    "cantidad": 2,
+    "geometria": "U en extremos X=25 y X=375; dos tiras laterales desde Z=90 y tira de techo",
+    "material_confirmado": false,
+    "material": "Junta flexible; material y adhesivo por elegir",
+    "ancho_tira_mm": 3,
+    "profundidad_alojamiento_mm": 0.5,
+    "holgura_cristal_extremo_mm": 0.5,
+    "espesor_instalado_mm": 1,
+    "espesor_libre_supuesto_mm": 1.2,
+    "compresion_supuesta_pct": 16.667,
+    "estado_modelo": "Volumen nominal ya comprimido, no simulación del material",
+    "sellado_validado": false,
+    "esquinas_y_juntas_base_pendientes": true
+  },
+  "servicios": {
+    "paso_cables_diametro_mm": 4.5,
+    "reserva_cables_diametro_mm": 2.4,
+    "paso_tubos_diametro_mm": 5,
+    "tubo_reservado_od_id_mm": [
+      4,
+      2
+    ],
+    "sellado_validado": false,
+    "alivio_traccion_validado": false,
+    "nota": "Cuatro referencias de paso LED y cinco pasos de tubo; diez recorridos curvos entre puntos de servicio. Arnés eléctrico completo y conexiones reales pendientes"
+  },
+  "rutas": [
+    {
+      "id": "LED-1-1",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_1_1; pad real pendiente",
+      "peine": "C-F1",
+      "paso": "ref_paso_cable_1_1",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          76
+        ],
+        [
+          246,
+          40,
+          76
+        ],
+        [
+          147,
+          40,
+          76
+        ],
+        [
+          147,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes."
+    },
+    {
+      "id": "LED-1-2",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_1_2; pad real pendiente",
+      "peine": "C-F2",
+      "paso": "ref_paso_cable_1_2",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          76
+        ],
+        [
+          242,
+          44,
+          76
+        ],
+        [
+          130,
+          44,
+          76
+        ],
+        [
+          130,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          56
+        ],
+        [
+          255,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false
+    },
+    {
+      "id": "LED-2-1",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_2_1; pad real pendiente",
+      "peine": "C-R1",
+      "paso": "ref_paso_cable_2_1",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          150,
+          43.25
+        ],
+        [
+          246,
+          150,
+          76
+        ],
+        [
+          246,
+          200,
+          76
+        ],
+        [
+          147,
+          200,
+          76
+        ],
+        [
+          147,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes."
+    },
+    {
+      "id": "LED-2-2",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_2_2; pad real pendiente",
+      "peine": "C-R2",
+      "paso": "ref_paso_cable_2_2",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          154,
+          46.75
+        ],
+        [
+          242,
+          154,
+          76
+        ],
+        [
+          242,
+          196,
+          76
+        ],
+        [
+          130,
+          196,
+          76
+        ],
+        [
+          130,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          56
+        ],
+        [
+          255,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false
+    },
+    {
+      "id": "T1",
+      "tipo": "tubo",
+      "nombre": "Boquilla 1_45",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        10
+      ],
+      "puntos_mm": [
+        [
+          66,
+          101,
+          66
+        ],
+        [
+          66,
+          74,
+          66
+        ],
+        [
+          36,
+          74,
+          66
+        ],
+        [
+          36,
+          50,
+          66
+        ],
+        [
+          36,
+          50,
+          135
+        ],
+        [
+          53,
+          50,
+          135
+        ]
+      ],
+      "peine": "Distribuidor",
+      "paso": "ref_paso_tubo_1_45",
+      "origen": "Socket nominal del distribuidor, sin sellado o retención axial validados",
+      "destino": "Punta nominal actualizada 1_45",
+      "interfaz_confirmada": false
+    },
+    {
+      "id": "T2",
+      "tipo": "tubo",
+      "nombre": "Boquilla 2_25",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        10
+      ],
+      "puntos_mm": [
+        [
+          58,
+          114,
+          66
+        ],
+        [
+          36,
+          114,
+          66
+        ],
+        [
+          36,
+          114,
+          115
+        ],
+        [
+          53,
+          114,
+          115
+        ]
+      ],
+      "peine": "Distribuidor",
+      "paso": "ref_paso_tubo_2_25",
+      "origen": "Socket nominal del distribuidor, sin sellado o retención axial validados",
+      "destino": "Punta nominal actualizada 2_25",
+      "interfaz_confirmada": false
+    },
+    {
+      "id": "T3",
+      "tipo": "tubo",
+      "nombre": "Boquilla 2_55",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        10
+      ],
+      "puntos_mm": [
+        [
+          58,
+          120,
+          66
+        ],
+        [
+          36,
+          120,
+          66
+        ],
+        [
+          36,
+          120,
+          145
+        ],
+        [
+          53,
+          120,
+          145
+        ]
+      ],
+      "peine": "Distribuidor",
+      "paso": "ref_paso_tubo_2_55",
+      "origen": "Socket nominal del distribuidor, sin sellado o retención axial validados",
+      "destino": "Punta nominal actualizada 2_55",
+      "interfaz_confirmada": false
+    },
+    {
+      "id": "T4",
+      "tipo": "tubo",
+      "nombre": "Boquilla 2_80",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        10
+      ],
+      "puntos_mm": [
+        [
+          58,
+          126,
+          66
+        ],
+        [
+          36,
+          126,
+          66
+        ],
+        [
+          36,
+          126,
+          170
+        ],
+        [
+          53,
+          126,
+          170
+        ]
+      ],
+      "peine": "Distribuidor",
+      "paso": "ref_paso_tubo_2_80",
+      "origen": "Socket nominal del distribuidor, sin sellado o retención axial validados",
+      "destino": "Punta nominal actualizada 2_80",
+      "interfaz_confirmada": false
+    },
+    {
+      "id": "T5",
+      "tipo": "tubo",
+      "nombre": "Boquilla 3_45",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        10
+      ],
+      "puntos_mm": [
+        [
+          94,
+          100,
+          66
+        ],
+        [
+          114,
+          100,
+          66
+        ],
+        [
+          114,
+          224,
+          66
+        ],
+        [
+          44,
+          224,
+          66
+        ],
+        [
+          44,
+          198,
+          66
+        ],
+        [
+          36,
+          190,
+          66
+        ],
+        [
+          36,
+          190,
+          135
+        ],
+        [
+          53,
+          190,
+          135
+        ]
+      ],
+      "peine": "Distribuidor",
+      "paso": "ref_paso_tubo_3_45",
+      "origen": "Socket nominal del distribuidor, sin sellado o retención axial validados",
+      "destino": "Punta nominal actualizada 3_45",
+      "interfaz_confirmada": false
+    },
+    {
+      "id": "COMUN",
+      "tipo": "tubo",
+      "nombre": "Depósito al distribuidor",
+      "diametro_mm": 6,
+      "interior_mm": 4,
+      "radio_objetivo_mm": 10,
+      "radios_estudio_mm": [
+        8,
+        10,
+        12
+      ],
+      "puntos_mm": [
+        [
+          104,
+          173,
+          77
+        ],
+        [
+          150,
+          173,
+          77
+        ],
+        [
+          150,
+          173,
+          45
+        ],
+        [
+          114,
+          173,
+          45
+        ],
+        [
+          114,
+          85,
+          45
+        ],
+        [
+          80,
+          85,
+          45
+        ],
+        [
+          80,
+          85,
+          66
+        ],
+        [
+          80,
+          101,
+          66
+        ]
+      ],
+      "peine": "Sin peine",
+      "paso": "Salida lateral y entrada del distribuidor",
+      "origen": "Socket lateral nominal de campana, X=104",
+      "destino": "Socket frontal nominal del distribuidor, Y=101",
+      "interfaz_confirmada": false
+    }
+  ],
+  "fuentes": [
+    {
+      "ruta": "data/c3-organizacion.json",
+      "sha256": "b28f26b36af816a29331d593cae15e2006d35f9315cf8f05239148db3bd8b4f7"
+    },
+    {
+      "ruta": "outputs/c3-organizacion-20261005/catalogo.json",
+      "sha256": "c1b81ff5300ab6bc648c238d73b98742466df9e9546cd2f0eb45cd12ea86ebe8"
+    },
+    {
+      "ruta": "outputs/c3-organizacion-20261005/3d/vitrina-ensamblada.glb",
+      "sha256": "302dad9331d11fa07c53457d11ed4a480452e2c5f06a616f9768dbd2ec31db0c"
+    },
+    {
+      "ruta": "data/c3-recorridos.json",
+      "sha256": "a21629df40e17c99927b544ee1029d238469167fdb349b56980f607c46f6df94"
+    }
+  ],
+  "distribucion": {
+    "cuerpo_mm": [
+      48,
+      36,
+      10
+    ],
+    "origen_mm": [
+      52,
+      95,
+      61
+    ],
+    "tapa_z_mm": [
+      71,
+      74
+    ],
+    "camara_mm": [
+      10,
+      22,
+      7
+    ],
+    "origen_camara_mm": [
+      74,
+      104,
+      64
+    ],
+    "socket_ramales_diametro_mm": 4.6,
+    "profundidad_socket_mm": 6,
+    "socket_comun_diametro_mm": 6.8,
+    "interior_comun_mm": 4.4,
+    "interior_ramales_mm": 2.4,
+    "junta_nominal_instalada_mm": 1,
+    "material_junta": null,
+    "radios_certificados": false,
+    "conexiones_reales_confirmadas": false,
+    "caudal_igual_por_ramal_validado": false,
+    "desconexion_completa_validada": false,
+    "entrada_comun_mm": [
+      80,
+      95,
+      66
+    ],
+    "salida_lateral_deposito_mm": [
+      114,
+      173,
+      77
+    ],
+    "chimenea_seca_t5": {
+      "centro_xy_mm": [
+        36,
+        190
+      ],
+      "interior_mm": 5,
+      "exterior_mm": 10,
+      "z_mm": [
+        72,
+        82
+      ],
+      "nota": "Paso aislado de la cámara húmeda por pared nominal; sin ensayo de estanqueidad"
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "revision": "C2-M1",
+  "fecha": "2026-10-04",
+  "base_mecanica": "C2-D2/C2-E6",
+  "caja_origen_mm": [
+    205,
+    3.2,
+    4
+  ],
+  "placa_origen_mm": [
+    211,
+    10,
+    13
+  ],
+  "pcb_centros_montaje_mm": [
+    [
+      214,
+      13
+    ],
+    [
+      214,
+      37
+    ],
+    [
+      288,
+      13
+    ],
+    [
+      288,
+      37
+    ]
+  ],
+  "bandeja_origen_mm": [
+    208.5,
+    42,
+    40
+  ],
+  "bandeja_tamano_mm": [
+    94.5,
+    68,
+    3
+  ],
+  "bandeja_tornillos_xy_mm": [
+    [
+      211.5,
+      49
+    ],
+    [
+      211.5,
+      105
+    ]
+  ],
+  "apoyos_bandeja": [
+    {
+      "origen": [
+        207,
+        42,
+        34
+      ],
+      "tamano": [
+        14,
+        68,
+        6
+      ]
+    },
+    {
+      "origen": [
+        297,
+        42,
+        34
+      ],
+      "tamano": [
+        19,
+        68,
+        6
+      ]
+    }
+  ],
+  "ranura_correa_mm": [
+    6,
+    1.8
+  ],
+  "correas_fusible": 8,
+  "correas_guia_salida": 1,
+  "correas_especificacion": "Reutilizables, ancho <=5 mm y espesor <=1 mm; referencia/fuerza pendientes",
+  "herrajes": {
+    "tornillo": "M3x8, cabeza cilíndrica nominal Ø5,5×3 mm",
+    "cantidad_tornillos": 6,
+    "tuerca": "M3 DIN 934, nominal 5,5 mm entre caras y 2,4 mm altura",
+    "cantidad_tuercas": 6,
+    "taladro_impreso_mm": 3.4,
+    "cavidad_tuerca_entre_caras_mm": 5.7,
+    "cavidad_altura_mm": 2.6,
+    "roscas_modeladas": false,
+    "referencias_comerciales_confirmadas": false
+  },
+  "extraccion": {
+    "direccion": "+Z",
+    "desplazamiento_mm": 75,
+    "paso_muestreo_mm": 1,
+    "requiere": [
+      "Retirar suelo_camara_2_1 y tapa_control",
+      "Desconectar/soltar cableado de fusibles y correa de guía",
+      "Retirar los dos tornillos de bandeja; retirar placa después si hace falta"
+    ],
+    "accesibilidad_conductor_individual_verificada": false
+  },
+  "cantidad_conjunto_impresa": 112,
+  "cupon_fuera_de_conjunto": true,
+  "impresora_material_laminado_definidos": false,
+  "pruebas_fisicas": 0,
+  "firmware": "C2-E6 seco sin cambios",
+  "placa_sin_pistas": true,
+  "fuentes": [
+    {
+      "url": "https://nederland.bossard.com/en-us/standard-fastening-elements/screws/screws-and-bolts-with-internal-drive/912000a20030030",
+      "consulta": "2026-10-04",
+      "uso": "Sólo geometría de cabeza M3 ISO 4762; no referencia de compra ni largo 30"
+    },
+    {
+      "url": "https://bossard.partcommunity.com/3d-cad-models/?info=bossard%2F01%2F01_100%2F01_100_200%2F01_100_200_10%2Fbn_115_116_117_20237_20539_20540_118_82415_119%2Fbn_116.prj",
+      "consulta": "2026-10-04",
+      "uso": "Dimensiones nominales M3 DIN 934: 5,5 entre caras / 2,4 altura"
+    }
+  ],
+  "ranuras_fusibles_xy_mm": [
+    [
+      232,
+      44,
+      6,
+      1.8
+    ],
+    [
+      232,
+      57.2,
+      6,
+      1.8
+    ],
+    [
+      258,
+      44,
+      6,
+      1.8
+    ],
+    [
+      258,
+      57.2,
+      6,
+      1.8
+    ],
+    [
+      232,
+      60,
+      6,
+      1.8
+    ],
+    [
+      232,
+      73.2,
+      6,
+      1.8
+    ],
+    [
+      258,
+      60,
+      6,
+      1.8
+    ],
+    [
+      258,
+      73.2,
+      6,
+      1.8
+    ],
+    [
+      232,
+      76,
+      6,
+      1.8
+    ],
+    [
+      232,
+      89.2,
+      6,
+      1.8
+    ],
+    [
+      258,
+      76,
+      6,
+      1.8
+    ],
+    [
+      258,
+      89.2,
+      6,
+      1.8
+    ],
+    [
+      232,
+      92,
+      6,
+      1.8
+    ],
+    [
+      232,
+      105.2,
+      6,
+      1.8
+    ],
+    [
+      258,
+      92,
+      6,
+      1.8
+    ],
+    [
+      258,
+      105.2,
+      6,
+      1.8
+    ]
+  ]
+}

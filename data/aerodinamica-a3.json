@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "revision": "A3-C3",
+    "fecha": "2026-10-04",
+    "proyecto": "GTWIND",
+    "salida": "outputs/aerodinamica-a3-20261004",
+    "estado": "Orientación geométrica de boquilla y comparación de configuraciones; sin CFD ni validación física",
+    "datos_ausentes": "null significa pendiente, no cero",
+    "referencia_vitrina": "data/c3-vitrina-compacta.json, C3-D1",
+    "referencia_catalogo": "data/coches-1-18.json, GT18-006"
+  },
+  "camara": {
+    "dimensiones_mm": [
+      350,
+      208,
+      110
+    ],
+    "origen_cad_mm": [
+      25,
+      16,
+      90
+    ],
+    "reserva_coche_cad_mm": [
+      280,
+      145,
+      90
+    ],
+    "ejes": "x de 0 a 350 aguas abajo, y de 0 a 208 entre lados, z desde el suelo; guiñada positiva +x hacia +y.",
+    "flujo": "La miniatura tiene el morro hacia -x; el flujo nominal avanza hacia +x."
+  },
+  "fluido": {
+    "velocidad_camara_m_s": 0.3,
+    "densidad_kg_m3": 1.2,
+    "viscosidad_pa_s": 1.81e-05,
+    "estado": "Propiedades de aire y velocidad supuestas; medir perfil de velocidad en cámara antes de validar."
+  },
+  "posicion": {
+    "frente_referencia_x_mm": 30,
+    "centro_y_mm": 104,
+    "base_z_mm": 4,
+    "yaw_grados": 0,
+    "offset_x_mm": 0,
+    "offset_y_mm": 0,
+    "regla": "x del centro = frente de referencia a guiñada cero + L/2 + desplazamiento x. El giro conserva el centro, no el frente de la envolvente."
+  },
+  "chorro": {
+    "diametro_interior_mm": 2,
+    "velocidad_salida_m_s": 0.3,
+    "x_mm": 20,
+    "y_rel_mm": 0,
+    "z_mm": 25,
+    "direccion": "Ángulos desde +x: yaw hacia +y, pitch hacia +z; eje geométrico, no trayectoria",
+    "estado": "Una salida activa cada vez; velocidad y caudal no medidos. No presupone reparto uniforme entre cinco salidas.",
+    "yaw_grados": 0,
+    "pitch_grados": 0
+  },
+  "boquillas_c2": [
+    {
+      "id": "centro-25",
+      "posicion_local_mm": [
+        20,
+        104,
+        25
+      ],
+      "posicion_cad_mm": [
+        45,
+        120,
+        115
+      ]
+    },
+    {
+      "id": "centro-55",
+      "posicion_local_mm": [
+        20,
+        104,
+        55
+      ],
+      "posicion_cad_mm": [
+        45,
+        120,
+        145
+      ]
+    },
+    {
+      "id": "centro-80",
+      "posicion_local_mm": [
+        20,
+        104,
+        80
+      ],
+      "posicion_cad_mm": [
+        45,
+        120,
+        170
+      ]
+    },
+    {
+      "id": "lateral-menos",
+      "posicion_local_mm": [
+        20,
+        34,
+        45
+      ],
+      "posicion_cad_mm": [
+        45,
+        50,
+        135
+      ]
+    },
+    {
+      "id": "lateral-mas",
+      "posicion_local_mm": [
+        20,
+        174,
+        45
+      ],
+      "posicion_cad_mm": [
+        45,
+        190,
+        135
+      ]
+    }
+  ],
+  "aerosol": {
+    "diametro_gota_medido_um": null,
+    "diametro_gota_hipotesis_um": 10,
+    "densidad_gota_kg_m3": 1000,
+    "diametros_sensibilidad_um": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "estado": "Niebla acuosa usada como trazador visual; distribución de gotas, evaporación, humedad, deposición y compatibilidad con la miniatura sin medir."
+  },
+  "coches": [
+    {
+      "id": "GT18-006",
+      "nombre": "Lamborghini Huracán Performante",
+      "fabricante_miniatura": "Maisto",
+      "referencia": "31391",
+      "escala": 18,
+      "dimensiones_medidas_mm": null,
+      "fuente_dimensiones_medidas": null,
+      "dimensiones_estimadas_mm": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "origen_estimacion": "Dimensiones del coche real 4506 × 2236 (con espejos) × 1165 mm divididas entre 18; no son medidas de la miniatura ni superficie de carrocería.",
+      "geometria_local_medida_mm": {
+        "parabrisas": null,
+        "techo": null,
+        "ala": null,
+        "bajos": null
+      },
+      "masa_medida_g": null,
+      "ensayo_aerodinamico": {
+        "cd_medido": null,
+        "area_frontal_medida_mm2": null,
+        "fuente": null,
+        "configuracion": null,
+        "estado": "Pendiente de medición en esta miniatura y configuración. No transferir Cd ni carga del coche real."
+      },
+      "sistema_real": "ALA y ala fija del vehículo real. Funcionamiento interno, conductos y fidelidad de bajos en la miniatura no verificados.",
+      "url_dimensiones": "https://www.lamborghini.com/en-en/history/huracan-performante?mode=list",
+      "url_miniatura": "https://maistolatam.com/wp-content/uploads/2025/03/2025_Maisto.pdf",
+      "estado": "Miniatura sin medir ni ensayar"
+    }
+  ],
+  "preajustes": [
+    {
+      "id": "perfil-bajo",
+      "nombre": "Perfil bajo",
+      "ajustes": {
+        "boquilla_y_rel_mm": 0,
+        "boquilla_z_mm": 25,
+        "yaw_grados": 0
+      },
+      "objetivo": "Explorar el encuentro de la traza con la zona frontal baja; observar desvío y acumulación.",
+      "estado": "Hipótesis sin validar"
+    },
+    {
+      "id": "parabrisas",
+      "nombre": "Parabrisas",
+      "ajustes": {
+        "boquilla_y_rel_mm": 0,
+        "boquilla_z_mm": 55,
+        "yaw_grados": 0
+      },
+      "objetivo": "Buscar una traza frente al parabrisas. Su altura local debe medirse: 55 mm es la guía disponible.",
+      "estado": "Hipótesis sin validar"
+    },
+    {
+      "id": "techo",
+      "nombre": "Techo",
+      "ajustes": {
+        "boquilla_y_rel_mm": 0,
+        "boquilla_z_mm": 80,
+        "yaw_grados": 0
+      },
+      "objetivo": "Explorar una traza por encima de la envolvente y después acercarla al techo tras medir su perfil.",
+      "estado": "Hipótesis sin validar"
+    },
+    {
+      "id": "flanco-menos",
+      "nombre": "Flanco y negativo",
+      "ajustes": {
+        "boquilla_y_rel_mm": -70,
+        "boquilla_z_mm": 45,
+        "yaw_grados": 0
+      },
+      "objetivo": "Buscar recorrido junto al lateral y comparar con el otro flanco; espejos y rueda requieren inspección.",
+      "estado": "Hipótesis sin validar"
+    },
+    {
+      "id": "flanco-mas",
+      "nombre": "Flanco y positivo",
+      "ajustes": {
+        "boquilla_y_rel_mm": 70,
+        "boquilla_z_mm": 45,
+        "yaw_grados": 0
+      },
+      "objetivo": "Comparar el otro lateral en las mismas condiciones. Guía fija respecto a la cámara.",
+      "estado": "Hipótesis sin validar"
+    },
+    {
+      "id": "ala",
+      "nombre": "Ala y estela",
+      "ajustes": {
+        "boquilla_y_rel_mm": 0,
+        "boquilla_z_mm": 55,
+        "yaw_grados": 0
+      },
+      "barrido_altura_mm": [
+        55,
+        80
+      ],
+      "objetivo": "Comparar las guías de 55 y 80 mm alrededor de la altura del ala una vez medida; la altura global del coche no localiza el ala.",
+      "estado": "Hipótesis sin validar"
+    },
+    {
+      "id": "guinada",
+      "nombre": "Guiñada de 10°",
+      "ajustes": {
+        "boquilla_y_rel_mm": 0,
+        "boquilla_z_mm": 55,
+        "yaw_grados": 10
+      },
+      "objetivo": "Explorar asimetría del recorrido al girar el coche alrededor de su centro; contrastar con -10°.",
+      "estado": "Hipótesis sin validar"
+    }
+  ],
+  "barrido": {
+    "velocidades_camara_m_s": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "yaw_grados": [
+      -10,
+      0,
+      10
+    ],
+    "velocidades_salida_m_s": [
+      0.15,
+      0.3,
+      0.6
+    ],
+    "estado": "27 condiciones candidatas con boquilla central baja. Comparar preajustes de posición por separado, una variable cada vez."
+  },
+  "fuentes": [
+    {
+      "id": "THUR",
+      "url": "https://www.lamborghini.com/en-en/history/huracan-performante?mode=list",
+      "alcance": "Dimensiones y sistema del coche real; no valida la réplica"
+    },
+    {
+      "id": "MMAISTO",
+      "url": "https://maistolatam.com/wp-content/uploads/2025/03/2025_Maisto.pdf",
+      "alcance": "Identidad de miniatura"
+    },
+    {
+      "id": "NASA-RE",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/reynolds.html",
+      "alcance": "Definición de Reynolds y similitud; no modelo de flujo resuelto"
+    },
+    {
+      "id": "NASA-HUMO",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html",
+      "alcance": "Introducir trazador sin alterar el flujo; no valida ejes rectos como trayectorias"
+    },
+    {
+      "id": "NASA-CAUDAL",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-flow-rate/",
+      "alcance": "Caudal volumétrico por sección y velocidad"
+    }
+  ],
+  "limitaciones": [
+    "La envolvente rectangular sirve para comprobar espacio, no reproduce carrocería ni predice recorridos de humo.",
+    "No se calcula CFD, separación, vórtices, estela, carga ni resistencia sin datos de ensayo.",
+    "La ocupación proyectada de envolvente incluye el espacio desde el suelo a la base; no equivale al bloqueo frontal real, ni añade un soporte no medido.",
+    "Reynolds basado en largo no clasifica por sí solo el flujo alrededor de la miniatura como laminar o turbulento.",
+    "El tiempo de aire ideal supone velocidad uniforme; las gotas pueden evaporarse o depositarse y no siguen necesariamente ese tiempo.",
+    "La guía de boquilla está fija en la cámara; desplazar o girar el coche modifica la zona a la que se apunta.",
+    "C3: enderezador de 12 mm y dos cambios de dirección; uniformidad y pérdidas sin validar. Mayor ocupación de sección que C2. Las posiciones nominales sí están representadas en el CAD compacto.",
+    "El eje de boquilla intersecta una caja orientada con la guiñada del coche. El punto de entrada no localiza la carrocería. La diferencia vectorial V-U compara condiciones de salida, sin resolver mezcla ni fuerzas."
+  ],
+  "barrido_boquilla": {
+    "yaw_grados": [
+      -15,
+      0,
+      15
+    ],
+    "pitch_grados": [
+      -15,
+      0,
+      15
+    ],
+    "estado": "Nueve configuraciones propuestas, sin ensayo. Resto de ajustes del caso base."
+  }
+}

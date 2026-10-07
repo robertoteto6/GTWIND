@@ -1,0 +1,4223 @@
+{
+  "revision": "C3-M11",
+  "fecha": "2026-10-07",
+  "estado": "Electrónica compacta C3-E1, Nano desmontable, registros y doce rutas eléctricas sobre M10; envolventes nominales sin ensayos físicos",
+  "salida": "outputs/c3-electromontaje-20261006",
+  "exterior_mm": [
+    400,
+    240,
+    210
+  ],
+  "camara_nominal_mm": [
+    349,
+    225,
+    117
+  ],
+  "origen_camara_mm": [
+    25.5,
+    7.5,
+    90
+  ],
+  "envolvente_coche_reservada_mm": [
+    280,
+    145,
+    90
+  ],
+  "origen_envolvente_coche_mm": [
+    55,
+    47.5,
+    94
+  ],
+  "dimensiones_coche_medidas_mm": null,
+  "dimensiones_coche_estimadas_mm": [
+    250.3333333333,
+    124.2222222222,
+    64.7222222222
+  ],
+  "impresion": {
+    "envolvente_maxima_mm": 180,
+    "material_candidato": "PETG",
+    "holgura_juntas_mm": 0.4,
+    "capa_candidata_mm": 0.2
+  },
+  "paneles_transparentes": {
+    "espesor_mm": 3,
+    "laterales_mm": [
+      349,
+      120
+    ],
+    "cantidad_laterales": 2,
+    "techo_mm": [
+      349,
+      231
+    ],
+    "cantidad_techo": 1,
+    "ranura_mm": 3.8,
+    "z_lateral_inferior_mm": 87,
+    "z_techo_inferior_mm": 207,
+    "z_techo_superior_mm": 210,
+    "material_candidato": "Vidrio transparente nominal 3 mm, tipo y canto por confirmar",
+    "nota": "Tres paneles unidos como cubierta en U. No usar cortes D1/M1/M2. Adhesivo y espesor final pendientes."
+  },
+  "ventilador": {
+    "modelo": "ARCTIC P12 Pro PST",
+    "cuerpo_mm": [
+      120,
+      120,
+      25
+    ],
+    "centro_xy_mm": [
+      320,
+      120
+    ],
+    "z_inferior_mm": 30,
+    "entre_centros_fijacion_mm": 105,
+    "diametro_paso_impreso_mm": 112,
+    "caudal_libre_m3_h": 131,
+    "presion_estatica_maxima_mm_h2o": 6.9,
+    "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf"
+  },
+  "boquillas": {
+    "y_mm": [
+      50,
+      120,
+      190
+    ],
+    "alturas_centrales_desde_suelo_mm": [
+      25,
+      55,
+      80
+    ],
+    "altura_laterales_desde_suelo_mm": 45,
+    "tubo_exterior_mm": 6,
+    "tubo_interior_mm": 4,
+    "punta_x_mm": 53,
+    "estado": "Cinco boquillas impresas candidatas Ø2 interior y R8; colas Ø3,2 y alimentación nominal Ø6/4. Sellado, rigidez, impresora y adhesión pendientes",
+    "y_puntas_centrales_mm": [
+      110,
+      120,
+      129.5
+    ],
+    "paso_vertical_x_mm": 38
+  },
+  "deposito": {
+    "candidato": "Vaso comercial de 100 mL, referencia dimensional DURAN 211062402",
+    "diametro_nominal_mm": 50,
+    "altura_nominal_mm": 70,
+    "reserva_con_pico_mm": [
+      64,
+      64,
+      75
+    ],
+    "estado": "Módulo anclado con campana atornillada; referencia nominal Ø50×70 guiada con holgura. Vaso real/pico/borde, apoyos blandos, transductor y sellado pendientes",
+    "fuente": "https://wetenschapsshop.be/_clientfiles/PDF/PDF/DWK/Katalog%20DWK-Duran%202018.pdf"
+  },
+  "pulsador": {
+    "candidato": "Adafruit 1445, momentáneo, montaje de panel 16 mm",
+    "taladro_mm": 16.2,
+    "fuente": "https://www.adafruit.com/product/1445"
+  },
+  "velocidades_objetivo_m_s": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "ensayos_fisicos_realizados": 0,
+  "iluminacion": {
+    "candidato": "Adafruit 5864, blanca fría 6000 K, analógica de 12 V",
+    "cantidad_tramos": 4,
+    "longitud_tramo_mm": 87.5,
+    "seccion_mm": [
+      6,
+      1.8
+    ],
+    "corriente_tira_1m_max_a": 0.95,
+    "estado": "Retenedores de bordes atornillados para referencia nominal; emisores, espesor/altura y temperatura reales pendientes",
+    "fuente": "https://www.adafruit.com/product/5864"
+  },
+  "compactacion": {
+    "anterior_exterior_mm": [
+      660,
+      432,
+      260
+    ],
+    "alto_base_mm": 90,
+    "retencion_estructural": "Cubierta en U sin postes ni bridas, apoyada por peso en seis zócalos enterrados; unión transparente, transporte, juntas y ensayos pendientes",
+    "entrada": "Toma lateral X=0 bajo el suelo; subida por plenum delantero y enderezador corto de 12 mm.",
+    "salida_aire": "Rejilla vertical posterior central; descenso al ventilador horizontal y descarga exterior X=400 por base. Sin recirculación.",
+    "caja_m1_origen_mm": [
+      118,
+      3.2,
+      4
+    ],
+    "traslacion_m1_mm": [
+      -87,
+      0,
+      0
+    ],
+    "arnes_anterior_reutilizable": false,
+    "enderezador_longitud_mm": 12,
+    "flujo_real_validado": false
+  },
+  "fuentes_compactacion": [
+    {
+      "url": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf",
+      "consulta": "2026-10-04",
+      "uso": "Envolvente 120×120×25 mm y centros 105 mm; no punto de trabajo instalado"
+    },
+    {
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html",
+      "consulta": "2026-10-04",
+      "uso": "Inyección del trazador y observación del flujo; exige ensayo de la nueva entrada"
+    }
+  ],
+  "montaje": {
+    "fuente_geometria": "outputs/c3-integracion-20261006",
+    "alcance_catalogo": "Acceso al arnés, Nano desmontable, cinco fusibles y rutas eléctricas; digital sin liberación de fabricación",
+    "tornillos": {
+      "M3x10_avellanado": 28,
+      "M3x12_avellanado": 49,
+      "M3x16_avellanado": 20,
+      "M3x35_cilindrico": 4,
+      "M3x8_avellanado": 20,
+      "M3x20_avellanado": 10,
+      "M3x6_avellanado": 8,
+      "M3x30_avellanado": 2,
+      "M3x35_avellanado": 2
+    }
+  },
+  "estetica": {
+    "sin_marcos_en_cristal": true,
+    "postes_laterales": 0,
+    "bridas_visibles_techo": 0,
+    "z_maximo_zocalo_mm": 90,
+    "acabado": "Negro mate y superficies transparentes continuas",
+    "iluminacion": "Cuatro canales trasladados al borde del suelo, Z=90–95",
+    "cubierta": "Laterales y techo unidos; retirar como una pieza",
+    "extremos": "Se conservan los plenums de entrada y salida de 25 mm por función del aire",
+    "acabado_tornilleria": "Negro como candidato visual; referencia comercial por confirmar"
+  },
+  "colores_cad": {
+    "base": [
+      25,
+      27,
+      29,
+      255
+    ],
+    "estructura": [
+      25,
+      27,
+      29,
+      255
+    ],
+    "aire": [
+      30,
+      33,
+      36,
+      255
+    ],
+    "coche": [
+      38,
+      40,
+      43,
+      255
+    ]
+  },
+  "fuentes_union_transparente": [
+    {
+      "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-aa-349/BP000000153570.html",
+      "consulta": "2026-10-04",
+      "uso": "Existencia de adhesivo transparente para unión vidrio-vidrio; no valida una capota de estas dimensiones ni su resistencia."
+    },
+    {
+      "url": "https://www.delo-adhesives.com/products/adhesives/detail/delo-photobond",
+      "consulta": "2026-10-04",
+      "uso": "Familia de adhesivos ópticamente transparentes para vidrio; elección y proceso por contrastar."
+    }
+  ],
+  "camara_libre_entre_cristales_mm": [
+    349,
+    225,
+    117
+  ],
+  "camara_nominal_nota": "La cámara entre cristales mide 349×225×117 mm; el paso nominal de entrada conserva sección 208×110 mm. La reserva de la miniatura sigue sin medir.",
+  "color_herrajes_cad": [
+    45,
+    47,
+    49,
+    255
+  ],
+  "juntas_extremos": {
+    "cantidad": 2,
+    "geometria": "U en extremos X=25 y X=375; dos tiras laterales desde Z=90 y tira de techo",
+    "material_confirmado": false,
+    "material": "Junta flexible; material y adhesivo por elegir",
+    "ancho_tira_mm": 3,
+    "profundidad_alojamiento_mm": 0.5,
+    "holgura_cristal_extremo_mm": 0.5,
+    "espesor_instalado_mm": 1,
+    "espesor_libre_supuesto_mm": 1.2,
+    "compresion_supuesta_pct": 16.667,
+    "estado_modelo": "Volumen nominal ya comprimido, no simulación del material",
+    "sellado_validado": false,
+    "esquinas_y_juntas_base_pendientes": true
+  },
+  "servicios": {
+    "paso_cables_diametro_mm": 4.5,
+    "reserva_cables_diametro_mm": 2.4,
+    "paso_tubos_diametro_mm": 6.8,
+    "tubo_reservado_od_id_mm": [
+      6,
+      4
+    ],
+    "sellado_validado": false,
+    "alivio_traccion_validado": false,
+    "nota": "Cuatro pasos LED y cinco pasos de tubo ampliados; diez recorridos. Conexiones flexibles, arnés eléctrico completo y retirada inicial pendientes.",
+    "tramo_recto_minimo_conexion_mm": 8
+  },
+  "rutas": [
+    {
+      "id": "LED-1-1",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_1_1; pad real pendiente",
+      "peine": "C-F1",
+      "paso": "ref_paso_cable_1_1",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          76
+        ],
+        [
+          246,
+          40,
+          76
+        ],
+        [
+          147,
+          40,
+          76
+        ],
+        [
+          147,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes.",
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              55,
+              32
+            ],
+            [
+              230.6,
+              55,
+              32
+            ],
+            [
+              230.6,
+              62.45,
+              32
+            ],
+            [
+              230.6,
+              62.45,
+              43.25
+            ],
+            [
+              234,
+              62.45,
+              43.25
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              62.45,
+              43.25
+            ],
+            [
+              246,
+              62.45,
+              43.25
+            ],
+            [
+              246,
+              62.45,
+              76
+            ],
+            [
+              246,
+              40,
+              76
+            ],
+            [
+              147,
+              40,
+              76
+            ],
+            [
+              147,
+              19.75,
+              76
+            ],
+            [
+              100,
+              19.75,
+              76
+            ],
+            [
+              100,
+              19.75,
+              56
+            ],
+            [
+              37.6,
+              19.75,
+              56
+            ],
+            [
+              37.6,
+              19.75,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_1",
+        "ref_led_1_1"
+      ],
+      "longitud_centrolinea_mm": 355.9906984677966
+    },
+    {
+      "id": "LED-1-2",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_1_2; pad real pendiente",
+      "peine": "C-F2",
+      "paso": "ref_paso_cable_1_2",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          76
+        ],
+        [
+          242,
+          44,
+          76
+        ],
+        [
+          130,
+          44,
+          76
+        ],
+        [
+          130,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          56
+        ],
+        [
+          255,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              71,
+              35.2
+            ],
+            [
+              227.4,
+              71,
+              35.2
+            ],
+            [
+              227.4,
+              62.45,
+              35.2
+            ],
+            [
+              227.4,
+              62.45,
+              46.75
+            ],
+            [
+              234,
+              62.45,
+              46.75
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              62.45,
+              46.75
+            ],
+            [
+              242,
+              62.45,
+              46.75
+            ],
+            [
+              242,
+              62.45,
+              76
+            ],
+            [
+              242,
+              44,
+              76
+            ],
+            [
+              130,
+              44,
+              76
+            ],
+            [
+              130,
+              15.75,
+              72
+            ],
+            [
+              237,
+              15.75,
+              72
+            ],
+            [
+              237,
+              15.75,
+              56
+            ],
+            [
+              255,
+              19.75,
+              56
+            ],
+            [
+              271,
+              19.75,
+              56
+            ],
+            [
+              271,
+              19.75,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_2",
+        "ref_led_1_2"
+      ],
+      "longitud_centrolinea_mm": 395.2045638173142
+    },
+    {
+      "id": "LED-2-1",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_2_1; pad real pendiente",
+      "peine": "C-R1",
+      "paso": "ref_paso_cable_2_1",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          150,
+          43.25
+        ],
+        [
+          246,
+          150,
+          76
+        ],
+        [
+          246,
+          200,
+          76
+        ],
+        [
+          147,
+          200,
+          76
+        ],
+        [
+          147,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes.",
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              87,
+              38.4
+            ],
+            [
+              224.2,
+              87,
+              38.4
+            ],
+            [
+              224.2,
+              65.95,
+              38.4
+            ],
+            [
+              224.2,
+              65.95,
+              43.25
+            ],
+            [
+              234,
+              65.95,
+              43.25
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              65.95,
+              43.25
+            ],
+            [
+              246,
+              65.95,
+              43.25
+            ],
+            [
+              246,
+              150,
+              43.25
+            ],
+            [
+              246,
+              150,
+              76
+            ],
+            [
+              246,
+              200,
+              76
+            ],
+            [
+              147,
+              200,
+              76
+            ],
+            [
+              147,
+              220.25,
+              76
+            ],
+            [
+              100,
+              220.25,
+              76
+            ],
+            [
+              100,
+              220.25,
+              56
+            ],
+            [
+              37.6,
+              220.25,
+              56
+            ],
+            [
+              37.6,
+              220.25,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_3",
+        "ref_led_2_1"
+      ],
+      "longitud_centrolinea_mm": 471.3570690821559
+    },
+    {
+      "id": "LED-2-2",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_2_2; pad real pendiente",
+      "peine": "C-R2",
+      "paso": "ref_paso_cable_2_2",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          154,
+          46.75
+        ],
+        [
+          242,
+          154,
+          76
+        ],
+        [
+          242,
+          196,
+          76
+        ],
+        [
+          130,
+          196,
+          76
+        ],
+        [
+          130,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          56
+        ],
+        [
+          255,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              103,
+              41.6
+            ],
+            [
+              221,
+              103,
+              41.6
+            ],
+            [
+              221,
+              65.95,
+              41.6
+            ],
+            [
+              221,
+              65.95,
+              46.75
+            ],
+            [
+              234,
+              65.95,
+              46.75
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              65.95,
+              46.75
+            ],
+            [
+              242,
+              65.95,
+              46.75
+            ],
+            [
+              242,
+              154,
+              46.75
+            ],
+            [
+              242,
+              154,
+              76
+            ],
+            [
+              242,
+              196,
+              76
+            ],
+            [
+              130,
+              196,
+              76
+            ],
+            [
+              130,
+              224.25,
+              72
+            ],
+            [
+              237,
+              224.25,
+              72
+            ],
+            [
+              237,
+              224.25,
+              56
+            ],
+            [
+              255,
+              220.25,
+              56
+            ],
+            [
+              271,
+              220.25,
+              56
+            ],
+            [
+              271,
+              220.25,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_4",
+        "ref_led_2_2"
+      ],
+      "longitud_centrolinea_mm": 525.4709344316734
+    },
+    {
+      "id": "FAN",
+      "tipo": "cable",
+      "nombre": "FAN",
+      "diametro_mm": 4,
+      "conductores": 4,
+      "redes": [
+        "GND",
+        "+12V_FAN",
+        "TACH_RAW",
+        "PWM_FAN"
+      ],
+      "radio_objetivo_mm": 2.5,
+      "tramos": [
+        {
+          "radio_mm": 2.5,
+          "puntos_mm": [
+            [
+              178,
+              37,
+              26.5
+            ],
+            [
+              223,
+              37,
+              26.5
+            ],
+            [
+              223,
+              45,
+              26.5
+            ],
+            [
+              223,
+              45,
+              18.5
+            ],
+            [
+              223,
+              84,
+              18.5
+            ],
+            [
+              245,
+              84,
+              18.5
+            ],
+            [
+              245,
+              195,
+              18.5
+            ],
+            [
+              276,
+              195,
+              18.5
+            ],
+            [
+              276,
+              195,
+              30
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          178,
+          37,
+          26.5
+        ],
+        [
+          223,
+          37,
+          26.5
+        ],
+        [
+          223,
+          45,
+          26.5
+        ],
+        [
+          223,
+          45,
+          18.5
+        ],
+        [
+          223,
+          84,
+          18.5
+        ],
+        [
+          245,
+          84,
+          18.5
+        ],
+        [
+          245,
+          195,
+          18.5
+        ],
+        [
+          276,
+          195,
+          18.5
+        ],
+        [
+          276,
+          195,
+          30
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_conector_FAN"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 267.9889357189107
+    },
+    {
+      "id": "GROVE_ORIGINAL",
+      "tipo": "cable",
+      "nombre": "GROVE_ORIGINAL",
+      "diametro_mm": 3,
+      "conductores": null,
+      "redes": [
+        "Cable original de excitación; no cortar ni extender"
+      ],
+      "radio_objetivo_mm": 2,
+      "tramos": [
+        {
+          "radio_mm": 2,
+          "puntos_mm": [
+            [
+              168,
+              109,
+              25
+            ],
+            [
+              144,
+              109,
+              25
+            ],
+            [
+              144,
+              145,
+              25
+            ],
+            [
+              112,
+              145,
+              25
+            ],
+            [
+              112,
+              145,
+              84
+            ],
+            [
+              70,
+              145,
+              84
+            ],
+            [
+              70,
+              156,
+              84
+            ],
+            [
+              70,
+              156,
+              80
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          168,
+          109,
+          25
+        ],
+        [
+          144,
+          109,
+          25
+        ],
+        [
+          144,
+          145,
+          25
+        ],
+        [
+          112,
+          145,
+          25
+        ],
+        [
+          112,
+          145,
+          84
+        ],
+        [
+          70,
+          145,
+          84
+        ],
+        [
+          70,
+          156,
+          84
+        ],
+        [
+          70,
+          156,
+          80
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_GROVE_RESERVA"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 202.84955592153875
+    },
+    {
+      "id": "MCU",
+      "tipo": "cable",
+      "nombre": "MCU",
+      "diametro_mm": 5.6,
+      "conductores": 8,
+      "redes": [
+        "GND",
+        "+3V3_LOGICA",
+        "MIST_MANDO",
+        "LED_MANDO",
+        "FAN_PERMISO",
+        "TACH_LOGICA",
+        "PG_LOGICA",
+        "PWM_MANDO_INVERTIDO"
+      ],
+      "radio_objetivo_mm": 3.5,
+      "tramos": [
+        {
+          "radio_mm": 3.5,
+          "puntos_mm": [
+            [
+              206,
+              32,
+              21
+            ],
+            [
+              220,
+              32,
+              21
+            ],
+            [
+              220,
+              41,
+              21
+            ],
+            [
+              190,
+              41,
+              21
+            ],
+            [
+              190,
+              72,
+              21
+            ],
+            [
+              154,
+              72,
+              21
+            ],
+            [
+              154,
+              64,
+              21
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          206,
+          32,
+          21
+        ],
+        [
+          220,
+          32,
+          21
+        ],
+        [
+          220,
+          41,
+          21
+        ],
+        [
+          190,
+          41,
+          21
+        ],
+        [
+          190,
+          72,
+          21
+        ],
+        [
+          154,
+          72,
+          21
+        ],
+        [
+          154,
+          64,
+          21
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_control_SOCKET_2"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 120.48893571891068
+    },
+    {
+      "id": "GROVE_DRIVER",
+      "tipo": "cable",
+      "nombre": "GROVE_DRIVER",
+      "diametro_mm": 3.6,
+      "conductores": 3,
+      "redes": [
+        "GND",
+        "+5V_MIST",
+        "MIST_SIG"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              151,
+              37,
+              19
+            ],
+            [
+              151,
+              37,
+              35
+            ],
+            [
+              162,
+              37,
+              35
+            ],
+            [
+              162,
+              95,
+              35
+            ],
+            [
+              178,
+              95,
+              35
+            ],
+            [
+              178,
+              99,
+              25
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          151,
+          37,
+          19
+        ],
+        [
+          151,
+          37,
+          35
+        ],
+        [
+          162,
+          37,
+          35
+        ],
+        [
+          162,
+          95,
+          35
+        ],
+        [
+          178,
+          95,
+          35
+        ],
+        [
+          178,
+          99,
+          25
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_control_GROVE_RESERVA"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 106.61988553580775
+    },
+    {
+      "id": "BUTTON",
+      "tipo": "cable",
+      "nombre": "BUTTON",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "BUTTON_SIGNAL",
+        "GND"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              168.12,
+              46.38,
+              18.3
+            ],
+            [
+              168.12,
+              42,
+              18.3
+            ],
+            [
+              175,
+              42,
+              18.3
+            ],
+            [
+              175,
+              10,
+              18.3
+            ],
+            [
+              163,
+              10,
+              18.3
+            ],
+            [
+              163,
+              10,
+              50
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          168.12,
+          46.38,
+          18.3
+        ],
+        [
+          168.12,
+          42,
+          18.3
+        ],
+        [
+          175,
+          42,
+          18.3
+        ],
+        [
+          175,
+          10,
+          18.3
+        ],
+        [
+          163,
+          10,
+          18.3
+        ],
+        [
+          163,
+          10,
+          50
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_SOCKET_1",
+        "ref_control_BUTTON"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 81.80955592153876
+    },
+    {
+      "id": "POT",
+      "tipo": "cable",
+      "nombre": "POT",
+      "diametro_mm": 2.8,
+      "conductores": 3,
+      "redes": [
+        "GND",
+        "+3V3_LOGICA",
+        "AJUSTE"
+      ],
+      "radio_objetivo_mm": 2,
+      "tramos": [
+        {
+          "radio_mm": 2,
+          "puntos_mm": [
+            [
+              150.34,
+              61.62,
+              17.7
+            ],
+            [
+              148,
+              61.62,
+              17.7
+            ],
+            [
+              148,
+              68.5,
+              17.7
+            ],
+            [
+              148,
+              68.5,
+              37
+            ],
+            [
+              136,
+              68.5,
+              37
+            ],
+            [
+              136,
+              20,
+              37
+            ],
+            [
+              197,
+              20,
+              37
+            ],
+            [
+              197,
+              14,
+              37
+            ],
+            [
+              197,
+              14,
+              55
+            ],
+            [
+              211,
+              14,
+              55
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          150.34,
+          61.62,
+          17.7
+        ],
+        [
+          148,
+          61.62,
+          17.7
+        ],
+        [
+          148,
+          68.5,
+          17.7
+        ],
+        [
+          148,
+          68.5,
+          37
+        ],
+        [
+          136,
+          68.5,
+          37
+        ],
+        [
+          136,
+          20,
+          37
+        ],
+        [
+          197,
+          20,
+          37
+        ],
+        [
+          197,
+          14,
+          37
+        ],
+        [
+          197,
+          14,
+          55
+        ],
+        [
+          211,
+          14,
+          55
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_SOCKET_2",
+        "ref_control_NANO_PCB",
+        "ref_control_POT"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 181.15274122871836
+    },
+    {
+      "id": "ALIMENTACION",
+      "tipo": "cable",
+      "nombre": "ALIMENTACION",
+      "diametro_mm": 4.8,
+      "conductores": null,
+      "redes": [
+        "GND",
+        "+12V_PRE_F12",
+        "+12V_FUSIBLE",
+        "+12V_FAN_PRE_CORTE",
+        "+12V_BUCK",
+        "+12V_LED",
+        "+12V_CTRL"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              211,
+              12,
+              35
+            ],
+            [
+              211,
+              19,
+              35
+            ],
+            [
+              211,
+              19,
+              63
+            ],
+            [
+              132,
+              19,
+              63
+            ],
+            [
+              132,
+              99.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              127,
+              25,
+              24
+            ],
+            [
+              123.8,
+              25,
+              24
+            ],
+            [
+              123.8,
+              25,
+              63
+            ],
+            [
+              198,
+              25,
+              63
+            ],
+            [
+              198,
+              114,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              198,
+              114,
+              63
+            ],
+            [
+              172,
+              114,
+              63
+            ],
+            [
+              172,
+              114,
+              29
+            ],
+            [
+              172,
+              66,
+              29
+            ],
+            [
+              178.28,
+              66,
+              29
+            ],
+            [
+              178.28,
+              66,
+              19
+            ],
+            [
+              178.28,
+              61.62,
+              19
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              30.5,
+              63
+            ],
+            [
+              132,
+              30.5,
+              48.5
+            ],
+            [
+              138,
+              30.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              31.5,
+              48.5
+            ],
+            [
+              198,
+              31.5,
+              48.5
+            ],
+            [
+              198,
+              31.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              48.5,
+              63
+            ],
+            [
+              132,
+              48.5,
+              48.5
+            ],
+            [
+              138,
+              48.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              49.5,
+              48.5
+            ],
+            [
+              198,
+              49.5,
+              48.5
+            ],
+            [
+              198,
+              49.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              64.5,
+              63
+            ],
+            [
+              132,
+              64.5,
+              48.5
+            ],
+            [
+              138,
+              64.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              65.5,
+              48.5
+            ],
+            [
+              198,
+              65.5,
+              48.5
+            ],
+            [
+              198,
+              65.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              80.5,
+              63
+            ],
+            [
+              132,
+              80.5,
+              48.5
+            ],
+            [
+              138,
+              80.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              81.5,
+              48.5
+            ],
+            [
+              198,
+              81.5,
+              48.5
+            ],
+            [
+              198,
+              81.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              96.5,
+              63
+            ],
+            [
+              132,
+              96.5,
+              48.5
+            ],
+            [
+              138,
+              96.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              97.5,
+              48.5
+            ],
+            [
+              198,
+              97.5,
+              48.5
+            ],
+            [
+              198,
+              97.5,
+              63
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          211,
+          12,
+          35
+        ],
+        [
+          211,
+          19,
+          35
+        ],
+        [
+          211,
+          19,
+          63
+        ],
+        [
+          132,
+          19,
+          63
+        ],
+        [
+          132,
+          99.5,
+          63
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_JACK12",
+        "ref_control_DCTRL",
+        "ref_control_PCB_C3",
+        "ref_control_NANO_PCB",
+        "ref_control_SOCKET_2",
+        "ref_control_HF4",
+        "ref_control_HF3",
+        "ref_control_HF2",
+        "ref_control_HF1",
+        "ref_control_HF5"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "criterio_longitud": "Suma de tramos de reserva de mazo ramificado; no longitud de un conductor",
+      "mazo_ramificado": true,
+      "longitud_centrolinea_mm": 734.0201685880788
+    },
+    {
+      "id": "LED_INTERIOR",
+      "tipo": "cable",
+      "nombre": "LED_INTERIOR",
+      "diametro_mm": 4.8,
+      "conductores": null,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              134,
+              37,
+              24
+            ],
+            [
+              125,
+              37,
+              24
+            ],
+            [
+              125,
+              37,
+              57.2
+            ],
+            [
+              190,
+              37,
+              57.2
+            ],
+            [
+              190,
+              103,
+              57.2
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              55,
+              57.2
+            ],
+            [
+              190,
+              55,
+              32
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              71,
+              57.2
+            ],
+            [
+              190,
+              71,
+              35.2
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              87,
+              57.2
+            ],
+            [
+              190,
+              87,
+              38.4
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              103,
+              57.2
+            ],
+            [
+              190,
+              103,
+              41.6
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          134,
+          37,
+          24
+        ],
+        [
+          125,
+          37,
+          24
+        ],
+        [
+          125,
+          37,
+          57.2
+        ],
+        [
+          190,
+          37,
+          57.2
+        ],
+        [
+          190,
+          103,
+          57.2
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_conector_LED_1",
+        "ref_conector_LED_2",
+        "ref_conector_LED_3",
+        "ref_conector_LED_4"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "criterio_longitud": "Suma de tramos de reserva de mazo ramificado; no longitud de un conductor",
+      "mazo_ramificado": true,
+      "longitud_centrolinea_mm": 250.93716694115406
+    }
+  ],
+  "fuentes": [
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/catalogo.json",
+      "sha256": "8f8e7819805d26f1b2ac4743cdc57aa2388bad6f3b7ac05b445d7bd319a572c4"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/3d/vitrina-ensamblada.glb",
+      "sha256": "faa980b0b37da535f917f143a859d0097f4e4584bbe103c87ed785987abcf907"
+    }
+  ],
+  "distribucion": {
+    "cuerpo_mm": [
+      70,
+      42,
+      17.5
+    ],
+    "origen_mm": [
+      44,
+      90,
+      51.5
+    ],
+    "tapa_z_mm": [
+      69,
+      72
+    ],
+    "camara_mm": [
+      54,
+      22,
+      9
+    ],
+    "origen_camara_mm": [
+      50,
+      104,
+      60
+    ],
+    "socket_cartuchos_diametro_mm": 6.8,
+    "paso_cartucho_cuerpo_mm": 4,
+    "paso_espiga_mm": 3.2,
+    "camara_accesible": true,
+    "cuna_atada_al_suelo": true,
+    "marco_desmontable": true,
+    "junta_nominal_instalada_mm": 1,
+    "material_junta": null,
+    "radios_certificados": false,
+    "conexiones_flexibles_confirmadas": false,
+    "caudal_igual_por_ramal_validado": false,
+    "desconexion_completa_validada": false,
+    "salida_lateral_deposito_mm": [
+      114,
+      173,
+      77
+    ],
+    "chimenea_seca_t5": {
+      "centro_xy_mm": [
+        38,
+        190
+      ],
+      "interior_mm": 6.8,
+      "exterior_mm": 12.8,
+      "z_mm": [
+        72,
+        82
+      ],
+      "sellado_validado": false
+    }
+  },
+  "fuente_conexiones": "outputs/c3-conexiones-20261006",
+  "integracion": {
+    "riser_x_mm": 38,
+    "tubo_exterior_interior_mm": [
+      6,
+      4
+    ],
+    "radio_referencia_tubo_mm": 10,
+    "radio_nozzle_mm": 8,
+    "longitud_espiga_nozzle_mm": 8,
+    "interior_espiga_nozzle_mm": 3.2,
+    "boquillas_validacion_fisica": false,
+    "ventilacion_deposito_modelada": false,
+    "y_puntas_centrales_mm": [
+      110,
+      120,
+      129.5
+    ],
+    "recto_minimo_conexion_mm": 8
+  },
+  "electronica": "C3-E1",
+  "rutas_electricas": [
+    {
+      "id": "LED-1-1",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_1_1; pad real pendiente",
+      "peine": "C-F1",
+      "paso": "ref_paso_cable_1_1",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          76
+        ],
+        [
+          246,
+          40,
+          76
+        ],
+        [
+          147,
+          40,
+          76
+        ],
+        [
+          147,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes.",
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              55,
+              32
+            ],
+            [
+              230.6,
+              55,
+              32
+            ],
+            [
+              230.6,
+              62.45,
+              32
+            ],
+            [
+              230.6,
+              62.45,
+              43.25
+            ],
+            [
+              234,
+              62.45,
+              43.25
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              62.45,
+              43.25
+            ],
+            [
+              246,
+              62.45,
+              43.25
+            ],
+            [
+              246,
+              62.45,
+              76
+            ],
+            [
+              246,
+              40,
+              76
+            ],
+            [
+              147,
+              40,
+              76
+            ],
+            [
+              147,
+              19.75,
+              76
+            ],
+            [
+              100,
+              19.75,
+              76
+            ],
+            [
+              100,
+              19.75,
+              56
+            ],
+            [
+              37.6,
+              19.75,
+              56
+            ],
+            [
+              37.6,
+              19.75,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_1",
+        "ref_led_1_1"
+      ],
+      "longitud_centrolinea_mm": 355.9906984677966
+    },
+    {
+      "id": "LED-1-2",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_1_2; pad real pendiente",
+      "peine": "C-F2",
+      "paso": "ref_paso_cable_1_2",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          76
+        ],
+        [
+          242,
+          44,
+          76
+        ],
+        [
+          130,
+          44,
+          76
+        ],
+        [
+          130,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          56
+        ],
+        [
+          255,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              71,
+              35.2
+            ],
+            [
+              227.4,
+              71,
+              35.2
+            ],
+            [
+              227.4,
+              62.45,
+              35.2
+            ],
+            [
+              227.4,
+              62.45,
+              46.75
+            ],
+            [
+              234,
+              62.45,
+              46.75
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              62.45,
+              46.75
+            ],
+            [
+              242,
+              62.45,
+              46.75
+            ],
+            [
+              242,
+              62.45,
+              76
+            ],
+            [
+              242,
+              44,
+              76
+            ],
+            [
+              130,
+              44,
+              76
+            ],
+            [
+              130,
+              15.75,
+              72
+            ],
+            [
+              237,
+              15.75,
+              72
+            ],
+            [
+              237,
+              15.75,
+              56
+            ],
+            [
+              255,
+              19.75,
+              56
+            ],
+            [
+              271,
+              19.75,
+              56
+            ],
+            [
+              271,
+              19.75,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_2",
+        "ref_led_1_2"
+      ],
+      "longitud_centrolinea_mm": 395.2045638173142
+    },
+    {
+      "id": "LED-2-1",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_2_1; pad real pendiente",
+      "peine": "C-R1",
+      "paso": "ref_paso_cable_2_1",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          150,
+          43.25
+        ],
+        [
+          246,
+          150,
+          76
+        ],
+        [
+          246,
+          200,
+          76
+        ],
+        [
+          147,
+          200,
+          76
+        ],
+        [
+          147,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes.",
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              87,
+              38.4
+            ],
+            [
+              224.2,
+              87,
+              38.4
+            ],
+            [
+              224.2,
+              65.95,
+              38.4
+            ],
+            [
+              224.2,
+              65.95,
+              43.25
+            ],
+            [
+              234,
+              65.95,
+              43.25
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              65.95,
+              43.25
+            ],
+            [
+              246,
+              65.95,
+              43.25
+            ],
+            [
+              246,
+              150,
+              43.25
+            ],
+            [
+              246,
+              150,
+              76
+            ],
+            [
+              246,
+              200,
+              76
+            ],
+            [
+              147,
+              200,
+              76
+            ],
+            [
+              147,
+              220.25,
+              76
+            ],
+            [
+              100,
+              220.25,
+              76
+            ],
+            [
+              100,
+              220.25,
+              56
+            ],
+            [
+              37.6,
+              220.25,
+              56
+            ],
+            [
+              37.6,
+              220.25,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_3",
+        "ref_led_2_1"
+      ],
+      "longitud_centrolinea_mm": 471.3570690821559
+    },
+    {
+      "id": "LED-2-2",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Conector desmontable dentro de caja",
+      "destino": "Terminación previa a ref_led_2_2; pad real pendiente",
+      "peine": "C-R2",
+      "paso": "ref_paso_cable_2_2",
+      "radio_objetivo_mm": 2.4,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          154,
+          46.75
+        ],
+        [
+          242,
+          154,
+          76
+        ],
+        [
+          242,
+          196,
+          76
+        ],
+        [
+          130,
+          196,
+          76
+        ],
+        [
+          130,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          56
+        ],
+        [
+          255,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": true,
+      "tramos": [
+        {
+          "radio_mm": 2.4,
+          "puntos_mm": [
+            [
+              218,
+              103,
+              41.6
+            ],
+            [
+              221,
+              103,
+              41.6
+            ],
+            [
+              221,
+              65.95,
+              41.6
+            ],
+            [
+              221,
+              65.95,
+              46.75
+            ],
+            [
+              234,
+              65.95,
+              46.75
+            ]
+          ]
+        },
+        {
+          "radio_mm": 8,
+          "puntos_mm": [
+            [
+              234,
+              65.95,
+              46.75
+            ],
+            [
+              242,
+              65.95,
+              46.75
+            ],
+            [
+              242,
+              154,
+              46.75
+            ],
+            [
+              242,
+              154,
+              76
+            ],
+            [
+              242,
+              196,
+              76
+            ],
+            [
+              130,
+              196,
+              76
+            ],
+            [
+              130,
+              224.25,
+              72
+            ],
+            [
+              237,
+              224.25,
+              72
+            ],
+            [
+              237,
+              224.25,
+              56
+            ],
+            [
+              255,
+              220.25,
+              56
+            ],
+            [
+              271,
+              220.25,
+              56
+            ],
+            [
+              271,
+              220.25,
+              92
+            ]
+          ]
+        }
+      ],
+      "componentes_terminales": [
+        "ref_conector_LED_4",
+        "ref_led_2_2"
+      ],
+      "longitud_centrolinea_mm": 525.4709344316734
+    },
+    {
+      "id": "FAN",
+      "tipo": "cable",
+      "nombre": "FAN",
+      "diametro_mm": 4,
+      "conductores": 4,
+      "redes": [
+        "GND",
+        "+12V_FAN",
+        "TACH_RAW",
+        "PWM_FAN"
+      ],
+      "radio_objetivo_mm": 2.5,
+      "tramos": [
+        {
+          "radio_mm": 2.5,
+          "puntos_mm": [
+            [
+              178,
+              37,
+              26.5
+            ],
+            [
+              223,
+              37,
+              26.5
+            ],
+            [
+              223,
+              45,
+              26.5
+            ],
+            [
+              223,
+              45,
+              18.5
+            ],
+            [
+              223,
+              84,
+              18.5
+            ],
+            [
+              245,
+              84,
+              18.5
+            ],
+            [
+              245,
+              195,
+              18.5
+            ],
+            [
+              276,
+              195,
+              18.5
+            ],
+            [
+              276,
+              195,
+              30
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          178,
+          37,
+          26.5
+        ],
+        [
+          223,
+          37,
+          26.5
+        ],
+        [
+          223,
+          45,
+          26.5
+        ],
+        [
+          223,
+          45,
+          18.5
+        ],
+        [
+          223,
+          84,
+          18.5
+        ],
+        [
+          245,
+          84,
+          18.5
+        ],
+        [
+          245,
+          195,
+          18.5
+        ],
+        [
+          276,
+          195,
+          18.5
+        ],
+        [
+          276,
+          195,
+          30
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_conector_FAN"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 267.9889357189107
+    },
+    {
+      "id": "GROVE_ORIGINAL",
+      "tipo": "cable",
+      "nombre": "GROVE_ORIGINAL",
+      "diametro_mm": 3,
+      "conductores": null,
+      "redes": [
+        "Cable original de excitación; no cortar ni extender"
+      ],
+      "radio_objetivo_mm": 2,
+      "tramos": [
+        {
+          "radio_mm": 2,
+          "puntos_mm": [
+            [
+              168,
+              109,
+              25
+            ],
+            [
+              144,
+              109,
+              25
+            ],
+            [
+              144,
+              145,
+              25
+            ],
+            [
+              112,
+              145,
+              25
+            ],
+            [
+              112,
+              145,
+              84
+            ],
+            [
+              70,
+              145,
+              84
+            ],
+            [
+              70,
+              156,
+              84
+            ],
+            [
+              70,
+              156,
+              80
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          168,
+          109,
+          25
+        ],
+        [
+          144,
+          109,
+          25
+        ],
+        [
+          144,
+          145,
+          25
+        ],
+        [
+          112,
+          145,
+          25
+        ],
+        [
+          112,
+          145,
+          84
+        ],
+        [
+          70,
+          145,
+          84
+        ],
+        [
+          70,
+          156,
+          84
+        ],
+        [
+          70,
+          156,
+          80
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_GROVE_RESERVA"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 202.84955592153875
+    },
+    {
+      "id": "MCU",
+      "tipo": "cable",
+      "nombre": "MCU",
+      "diametro_mm": 5.6,
+      "conductores": 8,
+      "redes": [
+        "GND",
+        "+3V3_LOGICA",
+        "MIST_MANDO",
+        "LED_MANDO",
+        "FAN_PERMISO",
+        "TACH_LOGICA",
+        "PG_LOGICA",
+        "PWM_MANDO_INVERTIDO"
+      ],
+      "radio_objetivo_mm": 3.5,
+      "tramos": [
+        {
+          "radio_mm": 3.5,
+          "puntos_mm": [
+            [
+              206,
+              32,
+              21
+            ],
+            [
+              220,
+              32,
+              21
+            ],
+            [
+              220,
+              41,
+              21
+            ],
+            [
+              190,
+              41,
+              21
+            ],
+            [
+              190,
+              72,
+              21
+            ],
+            [
+              154,
+              72,
+              21
+            ],
+            [
+              154,
+              64,
+              21
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          206,
+          32,
+          21
+        ],
+        [
+          220,
+          32,
+          21
+        ],
+        [
+          220,
+          41,
+          21
+        ],
+        [
+          190,
+          41,
+          21
+        ],
+        [
+          190,
+          72,
+          21
+        ],
+        [
+          154,
+          72,
+          21
+        ],
+        [
+          154,
+          64,
+          21
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_control_SOCKET_2"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 120.48893571891068
+    },
+    {
+      "id": "GROVE_DRIVER",
+      "tipo": "cable",
+      "nombre": "GROVE_DRIVER",
+      "diametro_mm": 3.6,
+      "conductores": 3,
+      "redes": [
+        "GND",
+        "+5V_MIST",
+        "MIST_SIG"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              151,
+              37,
+              19
+            ],
+            [
+              151,
+              37,
+              35
+            ],
+            [
+              162,
+              37,
+              35
+            ],
+            [
+              162,
+              95,
+              35
+            ],
+            [
+              178,
+              95,
+              35
+            ],
+            [
+              178,
+              99,
+              25
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          151,
+          37,
+          19
+        ],
+        [
+          151,
+          37,
+          35
+        ],
+        [
+          162,
+          37,
+          35
+        ],
+        [
+          162,
+          95,
+          35
+        ],
+        [
+          178,
+          95,
+          35
+        ],
+        [
+          178,
+          99,
+          25
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_control_GROVE_RESERVA"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 106.61988553580775
+    },
+    {
+      "id": "BUTTON",
+      "tipo": "cable",
+      "nombre": "BUTTON",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "BUTTON_SIGNAL",
+        "GND"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              168.12,
+              46.38,
+              18.3
+            ],
+            [
+              168.12,
+              42,
+              18.3
+            ],
+            [
+              175,
+              42,
+              18.3
+            ],
+            [
+              175,
+              10,
+              18.3
+            ],
+            [
+              163,
+              10,
+              18.3
+            ],
+            [
+              163,
+              10,
+              50
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          168.12,
+          46.38,
+          18.3
+        ],
+        [
+          168.12,
+          42,
+          18.3
+        ],
+        [
+          175,
+          42,
+          18.3
+        ],
+        [
+          175,
+          10,
+          18.3
+        ],
+        [
+          163,
+          10,
+          18.3
+        ],
+        [
+          163,
+          10,
+          50
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_SOCKET_1",
+        "ref_control_BUTTON"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 81.80955592153876
+    },
+    {
+      "id": "POT",
+      "tipo": "cable",
+      "nombre": "POT",
+      "diametro_mm": 2.8,
+      "conductores": 3,
+      "redes": [
+        "GND",
+        "+3V3_LOGICA",
+        "AJUSTE"
+      ],
+      "radio_objetivo_mm": 2,
+      "tramos": [
+        {
+          "radio_mm": 2,
+          "puntos_mm": [
+            [
+              150.34,
+              61.62,
+              17.7
+            ],
+            [
+              148,
+              61.62,
+              17.7
+            ],
+            [
+              148,
+              68.5,
+              17.7
+            ],
+            [
+              148,
+              68.5,
+              37
+            ],
+            [
+              136,
+              68.5,
+              37
+            ],
+            [
+              136,
+              20,
+              37
+            ],
+            [
+              197,
+              20,
+              37
+            ],
+            [
+              197,
+              14,
+              37
+            ],
+            [
+              197,
+              14,
+              55
+            ],
+            [
+              211,
+              14,
+              55
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          150.34,
+          61.62,
+          17.7
+        ],
+        [
+          148,
+          61.62,
+          17.7
+        ],
+        [
+          148,
+          68.5,
+          17.7
+        ],
+        [
+          148,
+          68.5,
+          37
+        ],
+        [
+          136,
+          68.5,
+          37
+        ],
+        [
+          136,
+          20,
+          37
+        ],
+        [
+          197,
+          20,
+          37
+        ],
+        [
+          197,
+          14,
+          37
+        ],
+        [
+          197,
+          14,
+          55
+        ],
+        [
+          211,
+          14,
+          55
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_SOCKET_2",
+        "ref_control_NANO_PCB",
+        "ref_control_POT"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "longitud_centrolinea_mm": 181.15274122871836
+    },
+    {
+      "id": "ALIMENTACION",
+      "tipo": "cable",
+      "nombre": "ALIMENTACION",
+      "diametro_mm": 4.8,
+      "conductores": null,
+      "redes": [
+        "GND",
+        "+12V_PRE_F12",
+        "+12V_FUSIBLE",
+        "+12V_FAN_PRE_CORTE",
+        "+12V_BUCK",
+        "+12V_LED",
+        "+12V_CTRL"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              211,
+              12,
+              35
+            ],
+            [
+              211,
+              19,
+              35
+            ],
+            [
+              211,
+              19,
+              63
+            ],
+            [
+              132,
+              19,
+              63
+            ],
+            [
+              132,
+              99.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              127,
+              25,
+              24
+            ],
+            [
+              123.8,
+              25,
+              24
+            ],
+            [
+              123.8,
+              25,
+              63
+            ],
+            [
+              198,
+              25,
+              63
+            ],
+            [
+              198,
+              114,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              198,
+              114,
+              63
+            ],
+            [
+              172,
+              114,
+              63
+            ],
+            [
+              172,
+              114,
+              29
+            ],
+            [
+              172,
+              66,
+              29
+            ],
+            [
+              178.28,
+              66,
+              29
+            ],
+            [
+              178.28,
+              66,
+              19
+            ],
+            [
+              178.28,
+              61.62,
+              19
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              30.5,
+              63
+            ],
+            [
+              132,
+              30.5,
+              48.5
+            ],
+            [
+              138,
+              30.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              31.5,
+              48.5
+            ],
+            [
+              198,
+              31.5,
+              48.5
+            ],
+            [
+              198,
+              31.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              48.5,
+              63
+            ],
+            [
+              132,
+              48.5,
+              48.5
+            ],
+            [
+              138,
+              48.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              49.5,
+              48.5
+            ],
+            [
+              198,
+              49.5,
+              48.5
+            ],
+            [
+              198,
+              49.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              64.5,
+              63
+            ],
+            [
+              132,
+              64.5,
+              48.5
+            ],
+            [
+              138,
+              64.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              65.5,
+              48.5
+            ],
+            [
+              198,
+              65.5,
+              48.5
+            ],
+            [
+              198,
+              65.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              80.5,
+              63
+            ],
+            [
+              132,
+              80.5,
+              48.5
+            ],
+            [
+              138,
+              80.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              81.5,
+              48.5
+            ],
+            [
+              198,
+              81.5,
+              48.5
+            ],
+            [
+              198,
+              81.5,
+              63
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              132,
+              96.5,
+              63
+            ],
+            [
+              132,
+              96.5,
+              48.5
+            ],
+            [
+              138,
+              96.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              186.5,
+              97.5,
+              48.5
+            ],
+            [
+              198,
+              97.5,
+              48.5
+            ],
+            [
+              198,
+              97.5,
+              63
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          211,
+          12,
+          35
+        ],
+        [
+          211,
+          19,
+          35
+        ],
+        [
+          211,
+          19,
+          63
+        ],
+        [
+          132,
+          19,
+          63
+        ],
+        [
+          132,
+          99.5,
+          63
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_JACK12",
+        "ref_control_DCTRL",
+        "ref_control_PCB_C3",
+        "ref_control_NANO_PCB",
+        "ref_control_SOCKET_2",
+        "ref_control_HF4",
+        "ref_control_HF3",
+        "ref_control_HF2",
+        "ref_control_HF1",
+        "ref_control_HF5"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "criterio_longitud": "Suma de tramos de reserva de mazo ramificado; no longitud de un conductor",
+      "mazo_ramificado": true,
+      "longitud_centrolinea_mm": 734.0201685880788
+    },
+    {
+      "id": "LED_INTERIOR",
+      "tipo": "cable",
+      "nombre": "LED_INTERIOR",
+      "diametro_mm": 4.8,
+      "conductores": null,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "radio_objetivo_mm": 3,
+      "tramos": [
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              134,
+              37,
+              24
+            ],
+            [
+              125,
+              37,
+              24
+            ],
+            [
+              125,
+              37,
+              57.2
+            ],
+            [
+              190,
+              37,
+              57.2
+            ],
+            [
+              190,
+              103,
+              57.2
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              55,
+              57.2
+            ],
+            [
+              190,
+              55,
+              32
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              71,
+              57.2
+            ],
+            [
+              190,
+              71,
+              35.2
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              87,
+              57.2
+            ],
+            [
+              190,
+              87,
+              38.4
+            ]
+          ]
+        },
+        {
+          "radio_mm": 3,
+          "puntos_mm": [
+            [
+              190,
+              103,
+              57.2
+            ],
+            [
+              190,
+              103,
+              41.6
+            ]
+          ]
+        }
+      ],
+      "puntos_mm": [
+        [
+          134,
+          37,
+          24
+        ],
+        [
+          125,
+          37,
+          24
+        ],
+        [
+          125,
+          37,
+          57.2
+        ],
+        [
+          190,
+          37,
+          57.2
+        ],
+        [
+          190,
+          103,
+          57.2
+        ]
+      ],
+      "componentes_terminales": [
+        "ref_control_PCB_C3",
+        "ref_conector_LED_1",
+        "ref_conector_LED_2",
+        "ref_conector_LED_3",
+        "ref_conector_LED_4"
+      ],
+      "conexiones_fisicas_confirmadas": false,
+      "longitud_corte_mm": null,
+      "criterio_longitud": "Suma de tramos de reserva de mazo ramificado; no longitud de un conductor",
+      "mazo_ramificado": true,
+      "longitud_centrolinea_mm": 250.93716694115406
+    }
+  ],
+  "conectores": [
+    {
+      "id": "ref_conector_LED_1",
+      "tipo": "JST SM 4 vías candidato",
+      "envolvente_mm": [
+        30,
+        12,
+        8
+      ],
+      "centro_mm": [
+        203,
+        55,
+        32
+      ],
+      "redes": {
+        "1": "LED_NEG_CONMUTADO",
+        "2": "+12V_LED",
+        "3": "NC",
+        "4": "NC"
+      },
+      "desconexion_mm": [
+        -12,
+        0,
+        0
+      ],
+      "estado": "envolvente conservadora, conjunto comercial sin medir"
+    },
+    {
+      "id": "ref_conector_LED_2",
+      "tipo": "JST SM 4 vías candidato",
+      "envolvente_mm": [
+        30,
+        12,
+        8
+      ],
+      "centro_mm": [
+        203,
+        71,
+        35.2
+      ],
+      "redes": {
+        "1": "LED_NEG_CONMUTADO",
+        "2": "+12V_LED",
+        "3": "NC",
+        "4": "NC"
+      },
+      "desconexion_mm": [
+        -12,
+        0,
+        0
+      ],
+      "estado": "envolvente conservadora, conjunto comercial sin medir"
+    },
+    {
+      "id": "ref_conector_LED_3",
+      "tipo": "JST SM 4 vías candidato",
+      "envolvente_mm": [
+        30,
+        12,
+        8
+      ],
+      "centro_mm": [
+        203,
+        87,
+        38.4
+      ],
+      "redes": {
+        "1": "LED_NEG_CONMUTADO",
+        "2": "+12V_LED",
+        "3": "NC",
+        "4": "NC"
+      },
+      "desconexion_mm": [
+        -12,
+        0,
+        0
+      ],
+      "estado": "envolvente conservadora, conjunto comercial sin medir"
+    },
+    {
+      "id": "ref_conector_LED_4",
+      "tipo": "JST SM 4 vías candidato",
+      "envolvente_mm": [
+        30,
+        12,
+        8
+      ],
+      "centro_mm": [
+        203,
+        103,
+        41.6
+      ],
+      "redes": {
+        "1": "LED_NEG_CONMUTADO",
+        "2": "+12V_LED",
+        "3": "NC",
+        "4": "NC"
+      },
+      "desconexion_mm": [
+        -12,
+        0,
+        0
+      ],
+      "estado": "envolvente conservadora, conjunto comercial sin medir"
+    },
+    {
+      "id": "ref_conector_FAN",
+      "tipo": "Conector 4 vías del ventilador original",
+      "envolvente_mm": [
+        12,
+        20,
+        8
+      ],
+      "centro_mm": [
+        276,
+        195,
+        34
+      ],
+      "desconexion_mm": [
+        0,
+        20,
+        0
+      ],
+      "estado": "reserva propia; ubicación original pendiente"
+    }
+  ],
+  "soporte_nano": "Placa extraíble sobre dos zócalos 15 vías; alturas candidatas sin componentes medidos",
+  "alimentacion_banco": "N16R8 externo por USB, no usar el VIN 12 V del Nano en placa de banco sin identificar"
+}

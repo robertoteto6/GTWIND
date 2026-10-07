@@ -1,0 +1,127 @@
+{
+  "revision": "C2-D1",
+  "fecha": "2026-10-03",
+  "estado": "Primera fabricación completa diseñada en digital; sin impresión ni pruebas de flujo",
+  "salida": "outputs/c2-vitrina-completa-20261003",
+  "exterior_mm": [
+    660,
+    432,
+    260
+  ],
+  "camara_nominal_mm": [
+    420,
+    400,
+    150
+  ],
+  "origen_camara_mm": [
+    100,
+    16,
+    100
+  ],
+  "envolvente_coche_reservada_mm": [
+    280,
+    145,
+    90
+  ],
+  "origen_envolvente_coche_mm": [
+    160,
+    143.5,
+    104
+  ],
+  "dimensiones_coche_medidas_mm": null,
+  "dimensiones_coche_estimadas_mm": [
+    250.3333333333,
+    124.2222222222,
+    64.7222222222
+  ],
+  "impresion": {
+    "envolvente_maxima_mm": 180,
+    "material_candidato": "PETG",
+    "holgura_juntas_mm": 0.4,
+    "capa_candidata_mm": 0.2
+  },
+  "paneles_transparentes": {
+    "espesor_mm": 3,
+    "laterales_mm": [
+      419,
+      150.5
+    ],
+    "cantidad_laterales": 2,
+    "techo_mm": [
+      419,
+      422
+    ],
+    "cantidad_techo": 1,
+    "ranura_mm": 3.8
+  },
+  "ventilador": {
+    "modelo": "ARCTIC P12 Pro PST",
+    "cuerpo_mm": [
+      120,
+      120,
+      25
+    ],
+    "centro_xy_mm": [
+      585,
+      216
+    ],
+    "z_inferior_mm": 58,
+    "entre_centros_fijacion_mm": 105,
+    "diametro_paso_impreso_mm": 112,
+    "caudal_libre_m3_h": 131,
+    "presion_estatica_maxima_mm_h2o": 6.9,
+    "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf"
+  },
+  "boquillas": {
+    "y_mm": [
+      146,
+      216,
+      286
+    ],
+    "alturas_centrales_desde_suelo_mm": [
+      25,
+      55,
+      80
+    ],
+    "altura_laterales_desde_suelo_mm": 45,
+    "tubo_exterior_mm": 4,
+    "tubo_interior_mm": 2,
+    "punta_x_mm": 130,
+    "estado": "Cinco guías preparadas; comenzar la puesta en marcha con una salida. Suministro simultáneo sin validar."
+  },
+  "deposito": {
+    "candidato": "Vaso comercial de 100 mL, referencia dimensional DURAN 211062402",
+    "diametro_nominal_mm": 50,
+    "altura_nominal_mm": 70,
+    "reserva_con_pico_mm": [
+      64,
+      64,
+      75
+    ],
+    "estado": "Pico, borde, junta y montaje del transductor pendientes de confirmar; tapa con margen y junta adaptable",
+    "fuente": "https://wetenschapsshop.be/_clientfiles/PDF/PDF/DWK/Katalog%20DWK-Duran%202018.pdf"
+  },
+  "pulsador": {
+    "candidato": "Adafruit 1445, momentáneo, montaje de panel 16 mm",
+    "taladro_mm": 16.2,
+    "fuente": "https://www.adafruit.com/product/1445"
+  },
+  "velocidades_objetivo_m_s": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "ensayos_fisicos_realizados": 0,
+  "iluminacion": {
+    "candidato": "Adafruit 5864, blanca fría 6000 K, analógica de 12 V",
+    "cantidad_tramos": 6,
+    "longitud_tramo_mm": 87.5,
+    "seccion_mm": [
+      6,
+      1.8
+    ],
+    "corriente_tira_1m_max_a": 0.95,
+    "estado": "Referencia dimensional y eléctrica; fuente y cableado pendientes de elegir",
+    "fuente": "https://www.adafruit.com/product/5864"
+  }
+}

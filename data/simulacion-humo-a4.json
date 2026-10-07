@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "revision": "A4-C3",
+    "fecha": "2026-10-04",
+    "salida": "outputs/simulacion-humo-a4-20261004",
+    "estado": "Cálculo numérico exploratorio 3D; sin validación experimental"
+  },
+  "coche": {
+    "id": "GT18-006",
+    "nombre": "Lamborghini Huracán Performante",
+    "fabricante_miniatura": "Maisto",
+    "referencia": "31391",
+    "escala": 18,
+    "dimensiones_medidas_mm": null,
+    "fuente_dimensiones_medidas": null,
+    "dimensiones_estimadas_mm": [
+      250.3333333333,
+      124.2222222222,
+      64.7222222222
+    ],
+    "origen_estimacion": "Dimensiones del coche real 4506 × 2236 (con espejos) × 1165 mm divididas entre 18; no son medidas de la miniatura ni superficie de carrocería.",
+    "geometria_local_medida_mm": {
+      "parabrisas": null,
+      "techo": null,
+      "ala": null,
+      "bajos": null
+    },
+    "masa_medida_g": null,
+    "ensayo_aerodinamico": {
+      "cd_medido": null,
+      "area_frontal_medida_mm2": null,
+      "fuente": null,
+      "configuracion": null,
+      "estado": "Pendiente de medición en esta miniatura y configuración. No transferir Cd ni carga del coche real."
+    },
+    "sistema_real": "ALA y ala fija del vehículo real. Funcionamiento interno, conductos y fidelidad de bajos en la miniatura no verificados.",
+    "url_dimensiones": "https://www.lamborghini.com/en-en/history/huracan-performante?mode=list",
+    "url_miniatura": "https://maistolatam.com/wp-content/uploads/2025/03/2025_Maisto.pdf",
+    "estado": "Miniatura sin medir ni ensayar"
+  },
+  "settings": {
+    "chamber": [
+      350,
+      208,
+      110
+    ],
+    "car": [
+      250.3333333333,
+      124.2222222222,
+      64.7222222222
+    ],
+    "u": 0.3,
+    "v": 0.3,
+    "rho": 1.2,
+    "mu": 1.81e-05,
+    "nx": 48,
+    "front": 30,
+    "offset": 0,
+    "base": 4,
+    "yaw": 0,
+    "jetyaw": 0,
+    "jetpitch": 0,
+    "diameter": 2,
+    "droplet": 10,
+    "duration": 2,
+    "warmup": 0.3,
+    "nozzle": [
+      20,
+      104,
+      55
+    ],
+    "withCar": true,
+    "wing": true,
+    "profile": [
+      [
+        0,
+        0.27,
+        0.19,
+        0.3
+      ],
+      [
+        0.12,
+        0.44,
+        0.17,
+        0.38
+      ],
+      [
+        0.28,
+        0.46,
+        0.17,
+        0.43
+      ],
+      [
+        0.43,
+        0.46,
+        0.17,
+        0.94
+      ],
+      [
+        0.6,
+        0.46,
+        0.17,
+        0.96
+      ],
+      [
+        0.77,
+        0.48,
+        0.17,
+        0.58
+      ],
+      [
+        0.95,
+        0.46,
+        0.17,
+        0.48
+      ],
+      [
+        1,
+        0.39,
+        0.19,
+        0.44
+      ]
+    ]
+  },
+  "geometria": {
+    "origen": "Carrocería paramétrica supuesta, no escaneo ni CAD fiel de Maisto",
+    "perfil_columnas": [
+      "x/L",
+      "semiancho/W",
+      "z_inferior/H",
+      "z_superior/H"
+    ],
+    "ala_ruedas_espejos": "Elementos aproximados. No reproduce conductos ALA, bajos ni soportes medidos.",
+    "importacion": "STL cerrado en mm, x de morro a cola, z hacia arriba; geometría importada no verificada físicamente"
+  },
+  "fuentes": [
+    {
+      "id": "BRIDSON",
+      "url": "https://www.cs.ubc.ca/~rbridson/docs/brochu_phd.pdf",
+      "alcance": "Proyección de presión en malla escalonada, campos de flujo y advección"
+    },
+    {
+      "id": "FEDKIW",
+      "url": "https://www-graphics.stanford.edu/~henrik/papers/smoke/",
+      "alcance": "Simulación visual de humo basada en campo de velocidades; aquí sin confinamiento artificial de vorticidad"
+    },
+    {
+      "id": "OPENFOAM-DRAG",
+      "url": "https://api.openfoam.com/2312/classFoam_1_1SphereDragForce.html",
+      "alcance": "Arrastre de partículas esféricas; A4 usa límite de Stokes para gotas 0–30 µm, sujeto a Re relativo bajo"
+    }
+  ],
+  "limitaciones": [
+    "Malla gruesa, carrocería aproximada y boquilla regularizada; no resolución de capa límite ni del chorro de 2 mm.",
+    "Sin modelo de turbulencia, evaporación, coalescencia, humedad, distribución de gotas ni interacción de gotas con aire.",
+    "Depósito significa contacto con sólido voxelizado: sin adhesión, rebote ni cálculo de masa depositada.",
+    "Las partículas dibujadas son muestras numéricas, no número ni densidad óptica real de gotas.",
+    "La carga de presión solo describe el modelo voxelizado, sin tensión viscosa ni Cd/Cl validados.",
+    "Un residuo bajo y el balance de caudal no validan geometría, turbulencia ni resultados reales."
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "revision": "C3-R1",
+  "fecha": "2026-10-06",
+  "mecanica": "C3-M8",
+  "salida": "outputs/c3-recorridos-20261006",
+  "escala": "1:18",
+  "exterior_mm": [
+    400,
+    240,
+    210
+  ],
+  "fuente_geometria": "outputs/c3-organizacion-20261005",
+  "fuentes": [
+    {
+      "ruta": "data/c3-organizacion.json",
+      "sha256": "b28f26b36af816a29331d593cae15e2006d35f9315cf8f05239148db3bd8b4f7"
+    },
+    {
+      "ruta": "outputs/c3-organizacion-20261005/catalogo.json",
+      "sha256": "c1b81ff5300ab6bc648c238d73b98742466df9e9546cd2f0eb45cd12ea86ebe8"
+    },
+    {
+      "ruta": "outputs/c3-organizacion-20261005/3d/vitrina-ensamblada.glb",
+      "sha256": "302dad9331d11fa07c53457d11ed4a480452e2c5f06a616f9768dbd2ec31db0c"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/conexiones.md",
+      "sha256": "9ad42c5f8ed4ebcaa3ac8a1780d01dad0d2a8e790fc530bb107bf8add7c04bfb"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/arnes.json",
+      "sha256": "67c0a121cbd6a8e366846de69ff2b4b75fd02495ea8c2c49a4e969cc69fec045"
+    }
+  ],
+  "rutas": [
+    {
+      "id": "LED-1-1",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_1_1; pad real pendiente",
+      "peine": "C-F1",
+      "paso": "ref_paso_cable_1_1",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          43.25
+        ],
+        [
+          246,
+          62.45,
+          76
+        ],
+        [
+          246,
+          40,
+          76
+        ],
+        [
+          147,
+          40,
+          76
+        ],
+        [
+          147,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          76
+        ],
+        [
+          100,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          56
+        ],
+        [
+          37.6,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes."
+    },
+    {
+      "id": "LED-1-2",
+      "tipo": "cable",
+      "nombre": "Luz frontal, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_1_2; pad real pendiente",
+      "peine": "C-F2",
+      "paso": "ref_paso_cable_1_2",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          46.75
+        ],
+        [
+          242,
+          62.45,
+          76
+        ],
+        [
+          242,
+          44,
+          76
+        ],
+        [
+          130,
+          44,
+          76
+        ],
+        [
+          130,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          72
+        ],
+        [
+          237,
+          15.75,
+          56
+        ],
+        [
+          255,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          56
+        ],
+        [
+          271,
+          19.75,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false
+    },
+    {
+      "id": "LED-2-1",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 1",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_2_1; pad real pendiente",
+      "peine": "C-R1",
+      "paso": "ref_paso_cable_2_1",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          65.95,
+          43.25
+        ],
+        [
+          246,
+          150,
+          43.25
+        ],
+        [
+          246,
+          150,
+          76
+        ],
+        [
+          246,
+          200,
+          76
+        ],
+        [
+          147,
+          200,
+          76
+        ],
+        [
+          147,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          76
+        ],
+        [
+          100,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          56
+        ],
+        [
+          37.6,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false,
+      "descentrado_paso_mm": [
+        -0.4,
+        0
+      ],
+      "nota_paso": "Centro X=37,6 dentro del paso nominal X=38; evita labio de zócalo que empieza en X=39 bajo Z=86. Galga y diámetro real pendientes."
+    },
+    {
+      "id": "LED-2-2",
+      "tipo": "cable",
+      "nombre": "Luz trasera, tramo 2",
+      "diametro_mm": 2.4,
+      "conductores": 2,
+      "redes": [
+        "+12V_LED",
+        "LED_NEG_CONMUTADO"
+      ],
+      "origen": "Punto exterior X=234 tras salida de caja X=231; centro de ramal Y/Z=64,2/45 ±1,75. Interior y terminación no trazados",
+      "destino": "Terminación previa a ref_led_2_2; pad real pendiente",
+      "peine": "C-R2",
+      "paso": "ref_paso_cable_2_2",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        4,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          234,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          65.95,
+          46.75
+        ],
+        [
+          242,
+          154,
+          46.75
+        ],
+        [
+          242,
+          154,
+          76
+        ],
+        [
+          242,
+          196,
+          76
+        ],
+        [
+          130,
+          196,
+          76
+        ],
+        [
+          130,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          72
+        ],
+        [
+          237,
+          224.25,
+          56
+        ],
+        [
+          255,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          56
+        ],
+        [
+          271,
+          220.25,
+          92
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "conexion_interior_modelada": false
+    },
+    {
+      "id": "T1",
+      "tipo": "tubo",
+      "nombre": "Alimentación 1_45",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "origen": "Salida hipotética de distribuidor; no existe este racor en M8",
+      "destino": "Punta CAD ref_tubo_1_45",
+      "peine": "T1",
+      "paso": "ref_paso_tubo_1_45",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          60,
+          165,
+          84
+        ],
+        [
+          60,
+          145,
+          84
+        ],
+        [
+          60,
+          145,
+          66
+        ],
+        [
+          60,
+          75,
+          66
+        ],
+        [
+          10,
+          75,
+          66
+        ],
+        [
+          10,
+          50,
+          66
+        ],
+        [
+          51.5,
+          50,
+          66
+        ],
+        [
+          51.5,
+          50,
+          103
+        ],
+        [
+          18,
+          50,
+          103
+        ],
+        [
+          18,
+          50,
+          135
+        ],
+        [
+          45,
+          50,
+          135
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "distribuidor_modelado": false
+    },
+    {
+      "id": "T2",
+      "tipo": "tubo",
+      "nombre": "Alimentación 2_25",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "origen": "Salida hipotética de distribuidor; no existe este racor en M8",
+      "destino": "Punta CAD ref_tubo_2_25",
+      "peine": "T2",
+      "paso": "ref_paso_tubo_2_25",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          66,
+          165,
+          84
+        ],
+        [
+          66,
+          145,
+          84
+        ],
+        [
+          66,
+          145,
+          66
+        ],
+        [
+          66,
+          75,
+          66
+        ],
+        [
+          10,
+          75,
+          66
+        ],
+        [
+          10,
+          114,
+          66
+        ],
+        [
+          51.5,
+          114,
+          66
+        ],
+        [
+          51.5,
+          114,
+          83
+        ],
+        [
+          18,
+          120,
+          83
+        ],
+        [
+          18,
+          120,
+          115
+        ],
+        [
+          45,
+          120,
+          115
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "distribuidor_modelado": false
+    },
+    {
+      "id": "T3",
+      "tipo": "tubo",
+      "nombre": "Alimentación 2_55",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "origen": "Salida hipotética de distribuidor; no existe este racor en M8",
+      "destino": "Punta CAD ref_tubo_2_55",
+      "peine": "T3",
+      "paso": "ref_paso_tubo_2_55",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          72,
+          165,
+          84
+        ],
+        [
+          72,
+          145,
+          84
+        ],
+        [
+          72,
+          145,
+          66
+        ],
+        [
+          72,
+          75,
+          66
+        ],
+        [
+          10,
+          75,
+          66
+        ],
+        [
+          10,
+          120,
+          66
+        ],
+        [
+          51.5,
+          120,
+          66
+        ],
+        [
+          51.5,
+          120,
+          113
+        ],
+        [
+          18,
+          120,
+          113
+        ],
+        [
+          18,
+          120,
+          145
+        ],
+        [
+          45,
+          120,
+          145
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "distribuidor_modelado": false
+    },
+    {
+      "id": "T4",
+      "tipo": "tubo",
+      "nombre": "Alimentación 2_80",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "origen": "Salida hipotética de distribuidor; no existe este racor en M8",
+      "destino": "Punta CAD ref_tubo_2_80",
+      "peine": "T4",
+      "paso": "ref_paso_tubo_2_80",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          78,
+          165,
+          84
+        ],
+        [
+          78,
+          145,
+          84
+        ],
+        [
+          78,
+          145,
+          66
+        ],
+        [
+          78,
+          75,
+          66
+        ],
+        [
+          10,
+          75,
+          66
+        ],
+        [
+          10,
+          126,
+          66
+        ],
+        [
+          51.5,
+          126,
+          66
+        ],
+        [
+          51.5,
+          126,
+          138
+        ],
+        [
+          18,
+          120,
+          138
+        ],
+        [
+          18,
+          120,
+          170
+        ],
+        [
+          45,
+          120,
+          170
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "distribuidor_modelado": false
+    },
+    {
+      "id": "T5",
+      "tipo": "tubo",
+      "nombre": "Alimentación 3_45",
+      "diametro_mm": 4,
+      "interior_mm": 2,
+      "origen": "Salida hipotética de distribuidor; no existe este racor en M8",
+      "destino": "Punta CAD ref_tubo_3_45",
+      "peine": "T5",
+      "paso": "ref_paso_tubo_3_45",
+      "radio_objetivo_mm": 8,
+      "radios_estudio_mm": [
+        6,
+        8,
+        12
+      ],
+      "puntos_mm": [
+        [
+          84,
+          165,
+          84
+        ],
+        [
+          84,
+          145,
+          84
+        ],
+        [
+          84,
+          145,
+          66
+        ],
+        [
+          84,
+          75,
+          66
+        ],
+        [
+          10,
+          75,
+          66
+        ],
+        [
+          10,
+          190,
+          66
+        ],
+        [
+          51.5,
+          190,
+          66
+        ],
+        [
+          51.5,
+          190,
+          103
+        ],
+        [
+          18,
+          190,
+          103
+        ],
+        [
+          18,
+          190,
+          135
+        ],
+        [
+          45,
+          190,
+          135
+        ]
+      ],
+      "interfaz_confirmada": false,
+      "distribuidor_modelado": false
+    }
+  ],
+  "canales": [
+    {
+      "id": "C-F1",
+      "referencia_m8": "ref_organizacion_cable_frontal_1",
+      "centro_mm": [
+        193,
+        40,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "LED-1-1",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-F2",
+      "referencia_m8": "ref_organizacion_cable_frontal_2",
+      "centro_mm": [
+        193,
+        44,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "LED-1-2",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-F3",
+      "referencia_m8": "ref_organizacion_cable_frontal_3",
+      "centro_mm": [
+        193,
+        48,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "Reserva sin función asignada",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-F4",
+      "referencia_m8": "ref_organizacion_cable_frontal_4",
+      "centro_mm": [
+        193,
+        52,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "Reserva sin función asignada",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-R1",
+      "referencia_m8": "ref_organizacion_cable_trasero_1",
+      "centro_mm": [
+        193,
+        200,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "LED-2-1",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-R2",
+      "referencia_m8": "ref_organizacion_cable_trasero_2",
+      "centro_mm": [
+        193,
+        196,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "LED-2-2",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-R3",
+      "referencia_m8": "ref_organizacion_cable_trasero_3",
+      "centro_mm": [
+        193,
+        192,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "Reserva sin función asignada",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "C-R4",
+      "referencia_m8": "ref_organizacion_cable_trasero_4",
+      "centro_mm": [
+        193,
+        188,
+        76
+      ],
+      "eje": "X",
+      "longitud_paso_mm": 32,
+      "paso_mm": 3,
+      "funcion_propuesta": "Reserva sin función asignada",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "T1",
+      "referencia_m8": "ref_organizacion_tubo_1",
+      "centro_mm": [
+        60,
+        113,
+        66
+      ],
+      "eje": "Y",
+      "longitud_paso_mm": 36,
+      "paso_mm": 4.6,
+      "funcion_propuesta": "T1",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "T2",
+      "referencia_m8": "ref_organizacion_tubo_2",
+      "centro_mm": [
+        66,
+        113,
+        66
+      ],
+      "eje": "Y",
+      "longitud_paso_mm": 36,
+      "paso_mm": 4.6,
+      "funcion_propuesta": "T2",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "T3",
+      "referencia_m8": "ref_organizacion_tubo_3",
+      "centro_mm": [
+        72,
+        113,
+        66
+      ],
+      "eje": "Y",
+      "longitud_paso_mm": 36,
+      "paso_mm": 4.6,
+      "funcion_propuesta": "T3",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "T4",
+      "referencia_m8": "ref_organizacion_tubo_4",
+      "centro_mm": [
+        78,
+        113,
+        66
+      ],
+      "eje": "Y",
+      "longitud_paso_mm": 36,
+      "paso_mm": 4.6,
+      "funcion_propuesta": "T4",
+      "asignacion_definitiva": false
+    },
+    {
+      "id": "T5",
+      "referencia_m8": "ref_organizacion_tubo_5",
+      "centro_mm": [
+        84,
+        113,
+        66
+      ],
+      "eje": "Y",
+      "longitud_paso_mm": 36,
+      "paso_mm": 4.6,
+      "funcion_propuesta": "T5",
+      "asignacion_definitiva": false
+    }
+  ],
+  "interfaces_pendientes": [
+    {
+      "id": "FAN",
+      "redes": [
+        "GND",
+        "+12V_FAN",
+        "TACH_RAW",
+        "PWM_FAN"
+      ],
+      "conductores": 4,
+      "diametro_reserva_mm": 4,
+      "diametro_real_mm": null,
+      "nota": "Envolvente heredada E6; no pasa por Ø3. Cable original, salida del ventilador y conector reales por medir"
+    },
+    {
+      "id": "TRANSDUCTOR",
+      "conductores": null,
+      "diametro_real_mm": null,
+      "longitud_real_mm": null,
+      "nota": "Conservar cable original Grove, sin extensión ni corte; interfaz/posición real del transductor pendientes"
+    },
+    {
+      "id": "ALIMENTACION_USB_BOTON_POT",
+      "nota": "Enlaces interiores y entradas exteriores conservados como pendientes; no forman parte de las nueve rutas dibujadas"
+    }
+  ],
+  "conectores": {
+    "led": {
+      "vias": 2,
+      "pinout_logico": {
+        "1": "LED_NEG_CONMUTADO",
+        "2": "+12V_LED"
+      },
+      "referencia_comercial": null,
+      "envolvente_real_mm": null,
+      "nota": "Cuatro ramales en paralelo tras FLED; clave/polaridad/aislamiento y distribución por diseñar"
+    },
+    "tubo": {
+      "interior_mm": 2,
+      "exterior_mm": 4,
+      "referencia_comercial": null,
+      "envolvente_real_mm": null,
+      "nota": "Requiere salida común y distribuidor a cinco ramales, desmontables y estancos; no representados por puntos de origen"
+    },
+    "pasamuros": {
+      "nominal_led_mm": 4.5,
+      "nominal_tubo_mm": 5,
+      "diametro_libre_instalado_mm": null,
+      "nota": "Un conector mayor no atraviesa estos pasos; montar conductores antes de terminar o retirar suelo/peines. Goma/pasamuros reduce diámetro libre"
+    }
+  },
+  "criterios": {
+    "radios_son_objetivos_de_diseno": true,
+    "radios_certificados_por_fabricante": false,
+    "diametros_reales_medidos": false,
+    "envolvente_solida_conservadora": true,
+    "umbral_interseccion_mm3": 0.02,
+    "holgura_radial_galga_mm": 0.2,
+    "longitud_corte_definitiva": false,
+    "fabricacion_liberada": false,
+    "ensayos_fisicos": 0
+  }
+}

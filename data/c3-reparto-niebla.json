@@ -1,0 +1,29 @@
+{
+  "revision": "C3-N1",
+  "geometria": "C3-M9",
+  "fecha": "2026-10-06",
+  "salida": "outputs/c3-reparto-20261006",
+  "configuracion_mecanica": "data/c3-distribucion.json",
+  "informe_recorridos": "outputs/c3-distribucion-20261006/verificacion-montaje.json",
+  "referencia_salidas": "outputs/c3-distribucion-20261006/referencia-aerodinamica-m9.json",
+  "preferencias_usuario": {
+    "desarrollo_solo_digital": true,
+    "primer_efecto": "Cinco boquillas juntas, sin selección de zonas"
+  },
+  "aire_supuesto": {"viscosidad_pa_s": 0.0000181, "densidad_kg_m3": 1.2},
+  "presiones_exploratorias_pa": [0, 0.1, 0.5, 1, 2, 5, 10, 20, 40],
+  "velocidades_comparacion_m_s": [0.2, 0.3, 0.4],
+  "velocidad_referencia_m_s": 0.3,
+  "presion_perturbacion_supuesta_pa": 0.5,
+  "alternativas_sin_cad": {
+    "longitud_punta_mm": 20,
+    "interiores_transporte_mm": [3, 4]
+  },
+  "fuentes": [
+    {"url": "https://openstax.org/books/college-physics/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law", "titulo": "OpenStax: resistencia laminar y viscosidad del aire a 20 °C", "consulta": "2026-10-06"},
+    {"url": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf", "titulo": "ARCTIC P12 Pro PST: máximo estático 6,9 mmH2O", "consulta": "2026-10-06"}
+  ],
+  "maximo_estatico_fan_mm_h2o": 6.9,
+  "presion_disponible_medida_pa": null,
+  "ensayos_fisicos": 0
+}

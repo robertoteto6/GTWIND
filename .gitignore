@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+node_modules/
+/GTWIND/
+# Entregas y entradas históricas permanecen en disco. Véase guía de reproducción.
+/outputs/
+*.kicad_prl
+*-backups/

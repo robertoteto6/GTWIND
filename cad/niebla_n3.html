@@ -1,0 +1,93 @@
+<div id="gtwind-n3">
+  <h2>Reparto de las cinco salidas</h2>
+  <div class="viz-controls">
+    <label class="form-label">Boquillas
+      <select class="form-select" id="n3-variante">
+        <option value="actual">Montaje actual</option>
+        <option value="redondeado" selected>Propuesta de equilibrio</option>
+        <option value="equilibrado">Equilibrio matemático</option>
+      </select>
+    </label>
+    <label class="form-label">Entrada de aire propuesta
+      <select class="form-select" id="n3-entrada"><option value="2">Ø2 mm</option><option value="4" selected>Ø4 mm</option><option value="6">Ø6 mm</option></select>
+    </label>
+    <label class="form-label">Pérdidas locales supuestas
+      <select class="form-select" id="n3-perdidas"><option value="sin_locales">Sin pérdidas locales</option><option value="K2" selected>K2 · supuesto</option><option value="K8">K8 · supuesto</option></select>
+    </label>
+    <label class="form-label">Presión exterior–puntas
+      <select class="form-select" id="n3-presion"><option value="objetivo" selected>Necesaria para salida mínima 0,30 m/s</option><option value="0">0 Pa</option><option value="0.5">0,5 Pa</option><option value="1">1 Pa</option><option value="2">2 Pa</option><option value="5">5 Pa</option><option value="10">10 Pa</option><option value="20">20 Pa</option></select>
+    </label>
+  </div>
+  <div id="n3-summary" class="viz-row tabular-nums" aria-live="polite"></div>
+  <div class="text-small">Frente de la cámara · rectángulo interior: reserva de miniatura 1:18</div>
+  <svg class="n3-front" id="n3-front" role="img" aria-label="Vista frontal de las cinco boquillas sobre la reserva de la miniatura"></svg>
+  <div class="table-responsive">
+    <table class="table table-sm">
+      <caption>Caudal calculado de aire · las cinco salidas abiertas</caption>
+      <thead><tr><th>Salida / altura</th><th class="text-end">Cola interior</th><th class="text-end">Aire, L/min</th><th class="text-end">Salida, m/s</th><th>Reparto</th></tr></thead>
+      <tbody id="n3-rows"></tbody>
+    </table>
+  </div>
+  <div class="viz-row text-small" id="n3-budget"></div>
+  <span class="text-small">C3-N3 sobre M11 · aire seco calculado · propuestas sin integrar en CAD · niebla real pendiente</span>
+</div>
+<style>
+#gtwind-n3 .n3-front{display:block;width:100%;height:310px;margin-block:12px}
+#gtwind-n3 .n3-front text{fill:var(--foreground);font-weight:400}
+#gtwind-n3 .n3-track{width:100%;min-width:44px;background:var(--muted);height:8px}
+#gtwind-n3 .n3-fill{height:8px;background:var(--viz-series-1);transition:width 180ms}
+#gtwind-n3 caption{text-align:left;color:var(--muted-foreground);padding-block:10px}
+@media(prefers-reduced-motion:reduce){#gtwind-n3 .n3-fill{transition:none}}
+</style>
+<script>
+(()=>{
+  const root=document.getElementById('gtwind-n3');
+  const data=__N3_DATA__;
+  const controls=['variante','entrada','perdidas','presion'];
+  const get=id=>root.querySelector('#n3-'+id);
+  const fmt=(n,d=3)=>n.toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+  let current;
+  function drawFront(){
+    const svg=get('front'),width=svg.getBoundingClientRect().width||320;
+    const pad=44,available=width-2*pad,scale=Math.min(available/225,(310-75)/117),height=24+117*scale+48;
+    svg.style.height=height+'px';
+    svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+    const left=(width-225*scale)/2,top=24,bottom=top+117*scale;
+    const x=y=>left+(y-7.5)*scale,z=heightCad=>bottom-(heightCad-90)*scale;
+    const reserveLeft=x(47.5),reserveTop=z(184),reserveWidth=145*scale,reserveHeight=90*scale;
+    const labelY=top+117*scale+28;
+    let html=`<title>Posiciones M11, frente al coche</title><desc>Reserva rectangular de la miniatura. T1 y T5 a 45 mm; T2 a 25, T3 a 55 y T4 a 80 mm sobre el suelo. El tamaño de los círculos señala caudal de aire, sin simular trayectorias de niebla.</desc><rect x="${left}" y="${top}" width="${225*scale}" height="${117*scale}" fill="none" stroke="var(--border)"/><rect x="${reserveLeft}" y="${reserveTop}" width="${reserveWidth}" height="${reserveHeight}" fill="var(--muted)" stroke="var(--border)"/><text x="${left+225*scale/2}" y="${labelY}" text-anchor="middle">Ancho de cámara · 225 mm</text>`;
+    const max=Math.max(...current.ramales.map(r=>Math.abs(r.caudal_l_min)),.000001);
+    for(let i=0;i<5;i++){
+      const tip=data.tips[i],r=current.ramales[i],radius=4+7*Math.sqrt(Math.abs(r.caudal_l_min)/max);
+      html+=`<circle cx="${x(tip[1])}" cy="${z(tip[2])}" r="${radius}" fill="var(--viz-series-1)" fill-opacity=".65" data-tooltip="${r.id}: ${fmt(r.caudal_l_min)} L/min"/><text x="${x(tip[1])+14}" y="${z(tip[2])+4}">${r.id}</text>`;
+    }
+    svg.innerHTML=html;
+  }
+  function render(){
+    const variant=get('variante').value,inlet=Number(get('entrada').value),loss=get('perdidas').value,p=get('presion').value;
+    const s=data.scenarios.find(s=>s.variante===variant&&s.entrada_mm===inlet&&s.perdidas===loss);
+    current=p==='objetivo'?s.objetivo:s.barrido.find(s=>s.presion_fuente_pa===Number(p));
+    const diameters=data.variants.find(v=>v.id===variant).colas_mm;
+    const qs=current.ramales.map(r=>r.caudal_l_min),total=current.caudal_total_l_min;
+    get('summary').textContent=`${fmt(current.presion_fuente_pa,2)} Pa supuestos · ${fmt(total)} L/min · mayor/menor ${current.ratio_max_min===null?'sin flujo':fmt(current.ratio_max_min,3)+'×'}`;
+    get('rows').innerHTML=current.ramales.map((r,i)=>`<tr><th scope="row">${r.id} · ${data.tips[i][2]-90} mm</th><td class="text-end">${fmt(diameters[i],2)} mm</td><td class="text-end">${fmt(r.caudal_l_min)}</td><td class="text-end">${fmt(r.velocidad_m_s)}</td><td><div class="n3-track" aria-label="${total>0?fmt(qs[i]/total*100,1):'0'} % del aire"><div class="n3-fill" style="width:${total>0?qs[i]/total*100:0}%"></div></div></td></tr>`).join('');
+    get('budget').textContent=`Entrada ${fmt(current.perdida_entrada_pa,2)} Pa → común ${fmt(current.perdida_comun_pa,2)} Pa → distribuidor ${fmt(current.presion_distribuidor_pa,2)} Pa respecto a puntas`;
+    drawFront();
+  }
+  function restore(state){
+    const content=state?.modelContent;
+    if(content?.revision!=='C3-N3')return;
+    for(const key of controls){const el=get(key);if([...el.options].some(o=>o.value===String(content[key])))el.value=content[key]}
+  }
+  restore(window.openai?.widgetState);
+  for(const key of controls)get(key).addEventListener('change',()=>{
+    render();
+    const content={revision:'C3-N3'};for(const key of controls)content[key]=get(key).value;
+    const saved=window.openai?.setWidgetState?.({modelContent:content,privateContent:null});saved?.catch(()=>{});
+  });
+  window.addEventListener('openai:set_globals',event=>{restore(event.detail?.globals?.widgetState);render()});
+  new ResizeObserver(drawFront).observe(get('front'));
+  render();
+})();
+</script>

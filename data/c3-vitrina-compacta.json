@@ -1,0 +1,163 @@
+{
+  "revision": "C3-D1",
+  "fecha": "2026-10-04",
+  "estado": "Rediseño compacto digital; uniones estructurales, arnés y flujo pendientes de validar",
+  "salida": "outputs/c3-compacta-20261004",
+  "exterior_mm": [
+    400,
+    240,
+    210
+  ],
+  "camara_nominal_mm": [
+    350,
+    208,
+    110
+  ],
+  "origen_camara_mm": [
+    25,
+    16,
+    90
+  ],
+  "envolvente_coche_reservada_mm": [
+    280,
+    145,
+    90
+  ],
+  "origen_envolvente_coche_mm": [
+    55,
+    47.5,
+    94
+  ],
+  "dimensiones_coche_medidas_mm": null,
+  "dimensiones_coche_estimadas_mm": [
+    250.3333333333,
+    124.2222222222,
+    64.7222222222
+  ],
+  "impresion": {
+    "envolvente_maxima_mm": 180,
+    "material_candidato": "PETG",
+    "holgura_juntas_mm": 0.4,
+    "capa_candidata_mm": 0.2
+  },
+  "paneles_transparentes": {
+    "espesor_mm": 3,
+    "laterales_mm": [
+      349,
+      112.5
+    ],
+    "cantidad_laterales": 2,
+    "techo_mm": [
+      349,
+      230
+    ],
+    "cantidad_techo": 1,
+    "ranura_mm": 3.8
+  },
+  "ventilador": {
+    "modelo": "ARCTIC P12 Pro PST",
+    "cuerpo_mm": [
+      120,
+      120,
+      25
+    ],
+    "centro_xy_mm": [
+      320,
+      120
+    ],
+    "z_inferior_mm": 30,
+    "entre_centros_fijacion_mm": 105,
+    "diametro_paso_impreso_mm": 112,
+    "caudal_libre_m3_h": 131,
+    "presion_estatica_maxima_mm_h2o": 6.9,
+    "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf"
+  },
+  "boquillas": {
+    "y_mm": [
+      50,
+      120,
+      190
+    ],
+    "alturas_centrales_desde_suelo_mm": [
+      25,
+      55,
+      80
+    ],
+    "altura_laterales_desde_suelo_mm": 45,
+    "tubo_exterior_mm": 4,
+    "tubo_interior_mm": 2,
+    "punta_x_mm": 45,
+    "estado": "Cinco guías preparadas; comenzar la puesta en marcha con una salida. Suministro simultáneo sin validar."
+  },
+  "deposito": {
+    "candidato": "Vaso comercial de 100 mL, referencia dimensional DURAN 211062402",
+    "diametro_nominal_mm": 50,
+    "altura_nominal_mm": 70,
+    "reserva_con_pico_mm": [
+      64,
+      64,
+      75
+    ],
+    "estado": "Pico, borde, junta y montaje del transductor pendientes de confirmar; tapa con margen y junta adaptable",
+    "fuente": "https://wetenschapsshop.be/_clientfiles/PDF/PDF/DWK/Katalog%20DWK-Duran%202018.pdf"
+  },
+  "pulsador": {
+    "candidato": "Adafruit 1445, momentáneo, montaje de panel 16 mm",
+    "taladro_mm": 16.2,
+    "fuente": "https://www.adafruit.com/product/1445"
+  },
+  "velocidades_objetivo_m_s": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "ensayos_fisicos_realizados": 0,
+  "iluminacion": {
+    "candidato": "Adafruit 5864, blanca fría 6000 K, analógica de 12 V",
+    "cantidad_tramos": 4,
+    "longitud_tramo_mm": 87.5,
+    "seccion_mm": [
+      6,
+      1.8
+    ],
+    "corriente_tira_1m_max_a": 0.95,
+    "estado": "Cuatro tramos propuestos de 87,5 mm; arnés compacto pendiente",
+    "fuente": "https://www.adafruit.com/product/5864"
+  },
+  "compactacion": {
+    "anterior_exterior_mm": [
+      660,
+      432,
+      260
+    ],
+    "alto_base_mm": 90,
+    "retencion_estructural": "Anteproyecto segmentado; puentes entre módulos, fijación de suelo/marcos/ductos y juntas pendientes. STL de estudio, no kit listo para fabricar.",
+    "entrada": "Toma lateral X=0 bajo el suelo; subida por plenum delantero y enderezador corto de 12 mm.",
+    "salida_aire": "Rejilla vertical posterior central; descenso al ventilador horizontal y descarga exterior X=400 por base. Sin recirculación.",
+    "caja_m1_origen_mm": [
+      118,
+      3.2,
+      4
+    ],
+    "traslacion_m1_mm": [
+      -87,
+      0,
+      0
+    ],
+    "arnes_anterior_reutilizable": false,
+    "enderezador_longitud_mm": 12,
+    "flujo_real_validado": false
+  },
+  "fuentes_compactacion": [
+    {
+      "url": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf",
+      "consulta": "2026-10-04",
+      "uso": "Envolvente 120×120×25 mm y centros 105 mm; no punto de trabajo instalado"
+    },
+    {
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html",
+      "consulta": "2026-10-04",
+      "uso": "Inyección del trazador y observación del flujo; exige ensayo de la nueva entrada"
+    }
+  ]
+}

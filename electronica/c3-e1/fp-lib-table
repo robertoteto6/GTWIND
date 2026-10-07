@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "GTWIND_C3") (type "KiCad") (uri "${KIPRJMOD}/GTWIND_C3.pretty") (options "") (descr "Local footprints from preserved E6 source")))

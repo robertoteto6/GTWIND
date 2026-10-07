@@ -1,0 +1,659 @@
+{
+  "revision": "C2-E2",
+  "fecha": "2026-10-03",
+  "base_electrica": "C2-E1",
+  "geometria_base": "C2-D1",
+  "salida": "outputs/01a1015c-b590-73d0-8893-10f483f62665",
+  "alcance": "Plan digital de aprovisionamiento y arnés; sin compras ni fabricación",
+  "componentes": [
+    {
+      "id": "PS12",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "MEAN WELL GST25E12-P1J",
+      "especificacion": "12 V / 2,08 A, adaptador externo europeo",
+      "estado": "candidato documentado",
+      "fuente": "https://www.meanwell.com/Upload/PDF/GST25E/GST25E-SPEC.PDF",
+      "precio_unitario_eur": 15.4638,
+      "nombre": "Fuente 12 V",
+      "observacion_precio": {
+        "precio": 15.4638,
+        "proveedor": "DigiKey España",
+        "base": "IVA incluido; neto publicado 12,78 €",
+        "disponibilidad": "268 ud publicadas",
+        "url": "https://www.digikey.es/es/products/detail/mean-well-usa-inc/GST25E12-P1J/7703666"
+      }
+    },
+    {
+      "id": "PS5",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "MEAN WELL GST25E05-P1J",
+      "especificacion": "5 V / 4 A, adaptador externo; 80 mVpp de rizado publicado",
+      "estado": "candidato documentado; sobredimensionado, comparar coste con 5 V/2 A",
+      "fuente": "https://www.meanwell.com/Upload/PDF/GST25E/GST25E-SPEC.PDF",
+      "precio_unitario_eur": 15.4638,
+      "nombre": "Fuente 5 V de cargas",
+      "observacion_precio": {
+        "precio": 15.4638,
+        "proveedor": "DigiKey España",
+        "base": "IVA incluido; neto publicado 12,78 €",
+        "disponibilidad": "8 ud publicadas; revisar vendedor",
+        "url": "https://www.digikey.es/es/products/detail/mean-well-usa-inc/GST25E05-P1J/7703663"
+      }
+    },
+    {
+      "id": "USB",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "5 V regulados por USB-B para Uno; fuente separada de las cargas",
+      "estado": "selección pendiente",
+      "fuente": "https://support.arduino.cc/hc/en-us/articles/360018922259-What-power-supply-can-I-use-with-my-Arduino-board",
+      "precio_unitario_eur": null,
+      "nombre": "Alimentación USB de Uno",
+      "observacion_precio": null
+    },
+    {
+      "id": "MCU",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Arduino Uno R3",
+      "especificacion": "ATmega328P / 16 MHz / lógica 5 V",
+      "estado": "referencia del diseño",
+      "fuente": "https://docs.arduino.cc/hardware/uno-rev3/",
+      "precio_unitario_eur": 28.6407,
+      "nombre": "Arduino Uno R3",
+      "observacion_precio": {
+        "precio": 28.6407,
+        "proveedor": "Farnell España",
+        "base": "IVA incluido; importe publicado",
+        "disponibilidad": "Confirmar al cerrar cotización",
+        "url": "https://es.farnell.com/arduino/a000066/arduino-uno-placa-de-evaluaci/dp/2075382"
+      }
+    },
+    {
+      "id": "FAN",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "ARCTIC P12 Pro PST ACFAN00306A",
+      "especificacion": "120 × 120 × 25 mm, 12 V, 0,33 A; salida tach pin 3",
+      "estado": "documentado; niveles de tach pendientes de verificar",
+      "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf",
+      "precio_unitario_eur": null,
+      "nombre": "Ventilador",
+      "observacion_precio": null
+    },
+    {
+      "id": "MIST",
+      "cantidad": 1,
+      "unidad": "kit",
+      "referencia": "Seeed 101020090, driver y transductor originales",
+      "especificacion": "5 V / máximo 2 W; driver, transductor y cable originales",
+      "estado": "candidato; montaje y transporte pendientes",
+      "fuente": "https://wiki.seeedstudio.com/Grove-Water_Atomization/",
+      "precio_unitario_eur": 8.9,
+      "nombre": "Kit de atomización",
+      "observacion_precio": {
+        "precio": 8.9,
+        "proveedor": "BerryBase Alemania",
+        "base": "IVA incluido en web alemana; revisar destino España",
+        "disponibilidad": "4 ud publicadas; entrega España sin confirmar",
+        "url": "https://www.berrybase.de/seeed-grove-modul-fuer-vernebelung-von-wasser"
+      }
+    },
+    {
+      "id": "LED",
+      "cantidad": 1,
+      "unidad": "tira de 1 m",
+      "referencia": "Adafruit 5864",
+      "especificacion": "12 V; seis cortes de 87,5 mm; uso 525 mm",
+      "estado": "referencia C2-D1",
+      "fuente": "https://www.adafruit.com/product/5864",
+      "precio_unitario_eur": null,
+      "nombre": "Tira LED de 1 m",
+      "observacion_precio": null
+    },
+    {
+      "id": "QLED",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Infineon IRLZ44NPBF",
+      "especificacion": "MOSFET N de nivel lógico TO-220; LED por lado bajo",
+      "estado": "candidato documentado; patillas según ficha",
+      "fuente": "https://www.infineon.com/cms/de/product/power/mosfet/n-channel/irlz44n/?redirId=107346",
+      "precio_unitario_eur": null,
+      "nombre": "MOSFET de luz",
+      "observacion_precio": null
+    },
+    {
+      "id": "QPWM",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "onsemi P2N2222A",
+      "especificacion": "NPN de colector abierto para PWM; no conduce alimentación del ventilador",
+      "estado": "candidato documentado; confirmar encapsulado y patillas",
+      "fuente": "https://www.onsemi.com/pdf/datasheet/p2n2222a-d.pdf",
+      "precio_unitario_eur": null,
+      "nombre": "NPN de PWM",
+      "observacion_precio": null
+    },
+    {
+      "id": "RG",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "330 Ω / 0,25 W; serie de gate LED",
+      "estado": "valor de diseño",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Resistencia 330 Ω",
+      "observacion_precio": null
+    },
+    {
+      "id": "RB",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "1 kΩ / 0,25 W; serie base NPN",
+      "estado": "valor de diseño",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Resistencia 1 kΩ",
+      "observacion_precio": null
+    },
+    {
+      "id": "RPULL",
+      "cantidad": 4,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "10 kΩ / 0,25 W: SIG-GND, gate-source, base-5 V lógica, tach-5 V lógica",
+      "estado": "valores de diseño",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Resistencias 10 kΩ",
+      "observacion_precio": null
+    },
+    {
+      "id": "POT",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Potenciómetro lineal 10 kΩ",
+      "estado": "selección pendiente; ajuste dentro de caja",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Potenciómetro 10 kΩ",
+      "observacion_precio": null
+    },
+    {
+      "id": "BUTTON",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Adafruit 1445",
+      "especificacion": "Pulsador momentáneo normalmente abierto, panel 16 mm",
+      "estado": "referencia C2-D1",
+      "fuente": "https://www.adafruit.com/product/1445",
+      "precio_unitario_eur": null,
+      "nombre": "Pulsador",
+      "observacion_precio": null
+    },
+    {
+      "id": "F12",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Solo fusible candidato 1,5 A para entrada 12 V; portafusible incluido en HARNESS",
+      "estado": "verificar curva, arranque y poder de corte",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Fusible entrada 12 V",
+      "observacion_precio": null
+    },
+    {
+      "id": "FFAN",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Fusible lento candidato 0,5 A en rama ventilador",
+      "estado": "verificar corriente de arranque y coordinación",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Fusible ventilador",
+      "observacion_precio": null
+    },
+    {
+      "id": "FLED",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Fusible candidato 1 A en rama LED",
+      "estado": "verificar curva y cableado",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Fusible LED",
+      "observacion_precio": null
+    },
+    {
+      "id": "FMIST",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Fusible candidato 0,75 A en rama atomizador 5 V",
+      "estado": "verificar arranque, caída de tensión y coordinación",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Fusible atomizador",
+      "observacion_precio": null
+    },
+    {
+      "id": "WIRE",
+      "cantidad": null,
+      "unidad": "m",
+      "referencia": null,
+      "especificacion": "Cobre flexible AWG22 / 0,33 mm² para JST SM; diámetro de aislamiento 1,2–1,8 mm. Longitud y capacidad térmica pendientes",
+      "estado": "longitudes y capacidad según cable/protección pendientes",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Cable flexible",
+      "observacion_precio": null
+    },
+    {
+      "id": "HARNESS",
+      "cantidad": 1,
+      "unidad": "conjunto",
+      "referencia": null,
+      "especificacion": "JST SM 2/3/4 vías para 5 V / 12 V / LED; ventilador con su conector original. Incluye contactos, adaptaciones P1J retenidas, interfaz Grove y portafusibles, sin duplicar fusibles ni cable",
+      "estado": "selección y espacio pendientes; fuentes P1J comparten clavija",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Arnés y conexiones",
+      "observacion_precio": null
+    },
+    {
+      "id": "CAR",
+      "nombre": "Huracán Performante 1:18",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Maisto 31391, referencia y medidas pendientes",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "ACR",
+      "nombre": "Ventanas acrílicas cortadas",
+      "cantidad": 1,
+      "unidad": "lote de 3",
+      "referencia": null,
+      "especificacion": "3 mm: 2 × 419 × 150,5 mm y 1 × 419 × 422 mm",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "PRINT",
+      "nombre": "Fabricación de 111 piezas",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "72 STL únicos; material, horas y consumo por laminar",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "SCREW",
+      "nombre": "Tornillería y fijaciones",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Desglosar conforme al catálogo C2-D1; no son 134 tornillos por contar recorridos",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "TUBE",
+      "nombre": "Tubos, puntas y racores",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Una salida inicial; longitud y referencias pendientes",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "VESSEL",
+      "nombre": "Vaso y montaje de mecha",
+      "cantidad": 1,
+      "unidad": "conjunto",
+      "referencia": null,
+      "especificacion": "Reserva CAD Ø50 × 70 mm; vaso y apoyo reales sin elegir",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "SEAL",
+      "nombre": "Juntas y consumibles",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Capota, ventanas, retención de cables y limpieza; selección pendiente",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "MARGIN",
+      "nombre": "Reserva para ajustes",
+      "cantidad": null,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Asignar una cantidad y coste explícitos al cerrar el presupuesto",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    }
+  ],
+  "precios": {
+    "moneda": "EUR",
+    "criterio": "Precios unitarios publicados con impuestos, no oferta final para España. Portes pendientes. No se convierten USD ni se presume entrega",
+    "total_vitrina_eur": null,
+    "portes_eur": null,
+    "observaciones_con_precio": 4
+  },
+  "conectores": {
+    "familia": "JST SM",
+    "fuente": "https://www.jst-mfg.com/product/pdf/eng/eSM.pdf",
+    "corriente_max_ficha_a": 3,
+    "cable_mm2": [
+      0.08,
+      0.33
+    ],
+    "aislamiento_mm": [
+      1.2,
+      1.8
+    ],
+    "conectores": [
+      {
+        "id": "J5",
+        "vias": 2,
+        "pin_housing": "SMR-02V-B",
+        "socket_housing": "SMP-02V-BC",
+        "asignacion": {
+          "1": "GND",
+          "2": "+5V_MIST"
+        }
+      },
+      {
+        "id": "J12",
+        "vias": 3,
+        "pin_housing": "SMR-03V-B",
+        "socket_housing": "SMP-03V-BC",
+        "asignacion": {
+          "1": "GND",
+          "2": "+12V",
+          "3": "NC, cavidad vacía"
+        }
+      },
+      {
+        "id": "JLED",
+        "vias": 4,
+        "pin_housing": "SMR-04V-B",
+        "socket_housing": "SMP-04V-BC",
+        "asignacion": {
+          "1": "LED_NEG_CONMUTADO",
+          "2": "+12V_LED",
+          "3": "NC, cavidad vacía",
+          "4": "NC, cavidad vacía"
+        }
+      }
+    ],
+    "contacto_pin": "SYM-001T-P0.6",
+    "contacto_socket": "SHF-001T-0.8BS",
+    "cantidad_pin": 6,
+    "cantidad_socket": 6,
+    "orientacion": "Fuente: contactos hembra/socket; carga: contactos pin. Número estampado, no inferir izquierda/derecha",
+    "retencion_adaptaciones_p1j_resuelta": false,
+    "espacio_caja_verificado": false
+  },
+  "redes": [
+    {
+      "nombre": "GND",
+      "terminales": [
+        "PS12:-",
+        "PS5:-",
+        "J12:1",
+        "J5:1",
+        "FAN:1",
+        "GROVE:GND",
+        "QLED:S",
+        "QPWM:E",
+        "UNO:GND",
+        "POT:extremo_GND",
+        "BUTTON:2"
+      ]
+    },
+    {
+      "nombre": "+12V_PRE_F12",
+      "terminales": [
+        "PS12:+",
+        "J12:2",
+        "F12:entrada"
+      ]
+    },
+    {
+      "nombre": "+12V_FUSIBLE",
+      "terminales": [
+        "F12:salida",
+        "FFAN:entrada",
+        "FLED:entrada"
+      ]
+    },
+    {
+      "nombre": "+12V_FAN",
+      "terminales": [
+        "FFAN:salida",
+        "FAN:2"
+      ]
+    },
+    {
+      "nombre": "+12V_LED",
+      "terminales": [
+        "FLED:salida",
+        "JLED:2",
+        "LED:+"
+      ]
+    },
+    {
+      "nombre": "LED_NEG_CONMUTADO",
+      "terminales": [
+        "LED:-",
+        "JLED:1",
+        "QLED:D"
+      ]
+    },
+    {
+      "nombre": "+5V_PRE_FMIST",
+      "terminales": [
+        "PS5:+",
+        "J5:2",
+        "FMIST:entrada"
+      ]
+    },
+    {
+      "nombre": "+5V_MIST",
+      "terminales": [
+        "FMIST:salida",
+        "GROVE:VCC"
+      ]
+    },
+    {
+      "nombre": "+5V_LOGICA",
+      "terminales": [
+        "UNO:5V",
+        "POT:extremo_5V",
+        "RBASE:2",
+        "RTACH:2"
+      ]
+    },
+    {
+      "nombre": "BUTTON_SIGNAL",
+      "terminales": [
+        "UNO:D2",
+        "BUTTON:1"
+      ]
+    },
+    {
+      "nombre": "MIST_SIG",
+      "terminales": [
+        "UNO:D3",
+        "GROVE:SIG",
+        "RSIG:1"
+      ]
+    },
+    {
+      "nombre": "MIST_SIG_PULLDOWN",
+      "terminales": [
+        "RSIG:2",
+        "GND"
+      ]
+    },
+    {
+      "nombre": "LED_MANDO",
+      "terminales": [
+        "UNO:D4",
+        "RG:1"
+      ]
+    },
+    {
+      "nombre": "LED_GATE",
+      "terminales": [
+        "RG:2",
+        "QLED:G",
+        "RGATE:1"
+      ]
+    },
+    {
+      "nombre": "LED_GATE_PULLDOWN",
+      "terminales": [
+        "RGATE:2",
+        "GND"
+      ]
+    },
+    {
+      "nombre": "PWM_MANDO_INVERTIDO",
+      "terminales": [
+        "UNO:D9",
+        "RB:1"
+      ]
+    },
+    {
+      "nombre": "PWM_BASE",
+      "terminales": [
+        "RB:2",
+        "QPWM:B",
+        "RBASE:1"
+      ]
+    },
+    {
+      "nombre": "PWM_FAN",
+      "terminales": [
+        "QPWM:C",
+        "FAN:4"
+      ]
+    },
+    {
+      "nombre": "TACH_PENDIENTE",
+      "terminales": [
+        "FAN:3",
+        "UNO:D7",
+        "RTACH:1"
+      ]
+    },
+    {
+      "nombre": "AJUSTE",
+      "terminales": [
+        "POT:cursor",
+        "UNO:A0"
+      ]
+    }
+  ],
+  "controles_abiertos": [
+    "Tacómetro 0–5 V por confirmar antes de conectar D7",
+    "Retención no intercambiable de las adaptaciones P1J",
+    "Fusibles DC: curvas, coordinación y portafusibles",
+    "Patillas reales y espacio de conectores",
+    "Disco, mecha, vaso y cámara libre sin cotas suficientes"
+  ],
+  "calculo_cable": {
+    "modelo": "Cobre ideal a temperatura de referencia; resistividad supuesta 0,0175 Ω·mm²/m; ida y retorno iguales. Excluye contactos, fusibles, fuente y aumento térmico; no determina ampacidad",
+    "escenarios": [
+      {
+        "rama": "Entrada 12 V interna",
+        "tension_v": 12,
+        "corriente_a": 0.82875,
+        "longitud_ida_m": 0.5,
+        "seccion_mm2": 0.33,
+        "resistencia_bucle_ohm": 0.05303030303030303,
+        "caida_v": 0.04394886363636364,
+        "caida_porcentaje": 0.36624053030303033
+      },
+      {
+        "rama": "Ventilador",
+        "tension_v": 12,
+        "corriente_a": 0.33,
+        "longitud_ida_m": 0.5,
+        "seccion_mm2": 0.33,
+        "resistencia_bucle_ohm": 0.05303030303030303,
+        "caida_v": 0.0175,
+        "caida_porcentaje": 0.14583333333333334
+      },
+      {
+        "rama": "LED, equivalente agregado",
+        "tension_v": 12,
+        "corriente_a": 0.49875,
+        "longitud_ida_m": 0.5,
+        "seccion_mm2": 0.33,
+        "resistencia_bucle_ohm": 0.05303030303030303,
+        "caida_v": 0.02644886363636364,
+        "caida_porcentaje": 0.220407196969697
+      },
+      {
+        "rama": "Atomizador",
+        "tension_v": 5,
+        "corriente_a": 0.4,
+        "longitud_ida_m": 0.5,
+        "seccion_mm2": 0.33,
+        "resistencia_bucle_ohm": 0.05303030303030303,
+        "caida_v": 0.021212121212121213,
+        "caida_porcentaje": 0.4242424242424243
+      },
+      {
+        "rama": "Atomizador, cable de 1 m",
+        "tension_v": 5,
+        "corriente_a": 0.4,
+        "longitud_ida_m": 1,
+        "seccion_mm2": 0.33,
+        "resistencia_bucle_ohm": 0.10606060606060606,
+        "caida_v": 0.04242424242424243,
+        "caida_porcentaje": 0.8484848484848486
+      }
+    ]
+  },
+  "compras_realizadas": 0,
+  "impresiones_realizadas": 0,
+  "ensayos_fisicos_realizados": 0
+}

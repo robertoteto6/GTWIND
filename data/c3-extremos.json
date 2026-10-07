@@ -1,0 +1,323 @@
+{
+  "revision": "C3-M4",
+  "fecha": "2026-10-04",
+  "estado": "Extremos, tapas y rejilla atornillados; alojamientos de juntas nominales; ensayos pendientes",
+  "salida": "outputs/c3-extremos-20261004",
+  "exterior_mm": [
+    400,
+    240,
+    210
+  ],
+  "camara_nominal_mm": [
+    350,
+    208,
+    110
+  ],
+  "origen_camara_mm": [
+    25,
+    16,
+    90
+  ],
+  "envolvente_coche_reservada_mm": [
+    280,
+    145,
+    90
+  ],
+  "origen_envolvente_coche_mm": [
+    55,
+    47.5,
+    94
+  ],
+  "dimensiones_coche_medidas_mm": null,
+  "dimensiones_coche_estimadas_mm": [
+    250.3333333333,
+    124.2222222222,
+    64.7222222222
+  ],
+  "impresion": {
+    "envolvente_maxima_mm": 180,
+    "material_candidato": "PETG",
+    "holgura_juntas_mm": 0.4,
+    "capa_candidata_mm": 0.2
+  },
+  "paneles_transparentes": {
+    "espesor_mm": 3,
+    "laterales_mm": [
+      349,
+      120
+    ],
+    "cantidad_laterales": 2,
+    "techo_mm": [
+      349,
+      231
+    ],
+    "cantidad_techo": 1,
+    "ranura_mm": 3.8,
+    "z_lateral_inferior_mm": 87,
+    "z_techo_inferior_mm": 207,
+    "z_techo_superior_mm": 210,
+    "material_candidato": "Vidrio transparente nominal 3 mm, tipo y canto por confirmar",
+    "nota": "Tres paneles unidos como cubierta en U. No usar cortes D1/M1/M2. Adhesivo y espesor final pendientes."
+  },
+  "ventilador": {
+    "modelo": "ARCTIC P12 Pro PST",
+    "cuerpo_mm": [
+      120,
+      120,
+      25
+    ],
+    "centro_xy_mm": [
+      320,
+      120
+    ],
+    "z_inferior_mm": 30,
+    "entre_centros_fijacion_mm": 105,
+    "diametro_paso_impreso_mm": 112,
+    "caudal_libre_m3_h": 131,
+    "presion_estatica_maxima_mm_h2o": 6.9,
+    "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf"
+  },
+  "boquillas": {
+    "y_mm": [
+      50,
+      120,
+      190
+    ],
+    "alturas_centrales_desde_suelo_mm": [
+      25,
+      55,
+      80
+    ],
+    "altura_laterales_desde_suelo_mm": 45,
+    "tubo_exterior_mm": 4,
+    "tubo_interior_mm": 2,
+    "punta_x_mm": 45,
+    "estado": "Cinco guías preparadas; comenzar la puesta en marcha con una salida. Suministro simultáneo sin validar."
+  },
+  "deposito": {
+    "candidato": "Vaso comercial de 100 mL, referencia dimensional DURAN 211062402",
+    "diametro_nominal_mm": 50,
+    "altura_nominal_mm": 70,
+    "reserva_con_pico_mm": [
+      64,
+      64,
+      75
+    ],
+    "estado": "Pico, borde, junta y montaje del transductor pendientes de confirmar; tapa con margen y junta adaptable",
+    "fuente": "https://wetenschapsshop.be/_clientfiles/PDF/PDF/DWK/Katalog%20DWK-Duran%202018.pdf"
+  },
+  "pulsador": {
+    "candidato": "Adafruit 1445, momentáneo, montaje de panel 16 mm",
+    "taladro_mm": 16.2,
+    "fuente": "https://www.adafruit.com/product/1445"
+  },
+  "velocidades_objetivo_m_s": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "ensayos_fisicos_realizados": 0,
+  "iluminacion": {
+    "candidato": "Adafruit 5864, blanca fría 6000 K, analógica de 12 V",
+    "cantidad_tramos": 4,
+    "longitud_tramo_mm": 87.5,
+    "seccion_mm": [
+      6,
+      1.8
+    ],
+    "corriente_tira_1m_max_a": 0.95,
+    "estado": "Cuatro tramos trasladados al suelo; soporte/cableado y calidad óptica pendientes",
+    "fuente": "https://www.adafruit.com/product/5864"
+  },
+  "compactacion": {
+    "anterior_exterior_mm": [
+      660,
+      432,
+      260
+    ],
+    "alto_base_mm": 90,
+    "retencion_estructural": "Cubierta en U sin postes ni bridas, apoyada por peso en seis zócalos enterrados; unión transparente, transporte, juntas y ensayos pendientes",
+    "entrada": "Toma lateral X=0 bajo el suelo; subida por plenum delantero y enderezador corto de 12 mm.",
+    "salida_aire": "Rejilla vertical posterior central; descenso al ventilador horizontal y descarga exterior X=400 por base. Sin recirculación.",
+    "caja_m1_origen_mm": [
+      118,
+      3.2,
+      4
+    ],
+    "traslacion_m1_mm": [
+      -87,
+      0,
+      0
+    ],
+    "arnes_anterior_reutilizable": false,
+    "enderezador_longitud_mm": 12,
+    "flujo_real_validado": false
+  },
+  "fuentes_compactacion": [
+    {
+      "url": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf",
+      "consulta": "2026-10-04",
+      "uso": "Envolvente 120×120×25 mm y centros 105 mm; no punto de trabajo instalado"
+    },
+    {
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/tunvsmoke.html",
+      "consulta": "2026-10-04",
+      "uso": "Inyección del trazador y observación del flujo; exige ensayo de la nueva entrada"
+    }
+  ],
+  "montaje": {
+    "fuente_geometria": "outputs/c3-minimal-20261004",
+    "retencion_cerrada_digital": [
+      "mecanismos inferiores M1 conservados",
+      "seis zócalos enterrados sujetos al suelo",
+      "apoyo inferior y guiado lateral nominal de cubierta",
+      "plenums superiores sujetos por el reverso del suelo",
+      "enderezadores integrados en dos plenums delanteros",
+      "ocho tornillos de tapas superiores",
+      "cuatro tornillos de rejilla posterior"
+    ],
+    "pendiente": [
+      "uniones transparentes de vidrio y rigidez de cubierta",
+      "selección de junta, adhesivo, compresión real y prueba de fugas",
+      "cierre positivo para transporte, no modelado",
+      "retención de luces y boquillas",
+      "retención de caja seca y depósito",
+      "arnés compacto",
+      "ensayos físicos"
+    ],
+    "tornillos_nuevos": {
+      "M3x10_avellanado": 18,
+      "M3x12_avellanado": 32,
+      "M3x16_avellanado": 4,
+      "M3x35_cilindrico": 4,
+      "M3x8_avellanado": 12,
+      "M3x20_avellanado": 8
+    },
+    "tuercas_m3_nuevas": 78,
+    "arandelas_m3_nuevas": 4,
+    "taladro_m3_mm": 3.6,
+    "cabeza_avellanada_nominal_mm": [
+      6,
+      1.7
+    ],
+    "cabeza_cilindrica_nominal_mm": [
+      5.5,
+      3
+    ],
+    "tuerca_nominal_af_altura_mm": [
+      5.5,
+      2.4
+    ],
+    "cavidad_tuerca_af_altura_mm": [
+      5.9,
+      2.6
+    ],
+    "roscas_modeladas": false,
+    "par_apriete_definido": false,
+    "ensayos_fisicos": 0,
+    "boca_avellanado_impresa_mm": 6.5,
+    "cupon_calibracion": "Tres estaciones de cavidad AF 5,7/5,9/6,1 mm y boca 6,3/6,5/6,7 mm; pendiente de probar en impresora",
+    "alcance_catalogo": "Cubierta sin marcos sobre apoyo oculto; extremos, enderezador, tapas y rejilla retenidos nominalmente; juntas en estado instalado supuesto, sin ensayos",
+    "minimalista": {
+      "tornillos_zocalos": 12,
+      "cierre_vertical_positivo": false,
+      "labio_tuerca_mm": 0.5,
+      "profundidad_panel_en_base_mm": 3,
+      "altura_luz_sobre_suelo_mm": 5,
+      "union_cristales_validada": false,
+      "separacion_zocalos_mm": 6
+    },
+    "extremos": {
+      "anclajes_desde_reverso_suelo": 8,
+      "tornillos_tapas": 8,
+      "tornillos_rejilla": 4,
+      "enderezador_integrado": true,
+      "suelo_se_extrae_con_extremos": true,
+      "rejilla_ranuras": {
+        "cantidad": 11,
+        "ancho_mm": 112,
+        "alto_mm": 6,
+        "area_abierta_nominal_mm2": 7392,
+        "perdida_carga_validada": false
+      },
+      "bocas_tuercas_tapas_cubiertas": 8,
+      "holgura_prolongacion_tapa_mm": 0.2
+    }
+  },
+  "estetica": {
+    "sin_marcos_en_cristal": true,
+    "postes_laterales": 0,
+    "bridas_visibles_techo": 0,
+    "z_maximo_zocalo_mm": 90,
+    "acabado": "Negro mate y superficies transparentes continuas",
+    "iluminacion": "Cuatro canales trasladados al borde del suelo, Z=90–95",
+    "cubierta": "Laterales y techo unidos; retirar como una pieza",
+    "extremos": "Se conservan los plenums de entrada y salida de 25 mm por función del aire",
+    "acabado_tornilleria": "Negro como candidato visual; referencia comercial por confirmar"
+  },
+  "colores_cad": {
+    "base": [
+      25,
+      27,
+      29,
+      255
+    ],
+    "estructura": [
+      25,
+      27,
+      29,
+      255
+    ],
+    "aire": [
+      30,
+      33,
+      36,
+      255
+    ],
+    "coche": [
+      38,
+      40,
+      43,
+      255
+    ]
+  },
+  "fuentes_union_transparente": [
+    {
+      "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-aa-349/BP000000153570.html",
+      "consulta": "2026-10-04",
+      "uso": "Existencia de adhesivo transparente para unión vidrio-vidrio; no valida una capota de estas dimensiones ni su resistencia."
+    },
+    {
+      "url": "https://www.delo-adhesives.com/products/adhesives/detail/delo-photobond",
+      "consulta": "2026-10-04",
+      "uso": "Familia de adhesivos ópticamente transparentes para vidrio; elección y proceso por contrastar."
+    }
+  ],
+  "camara_libre_entre_cristales_mm": [
+    349,
+    225,
+    117
+  ],
+  "camara_nominal_nota": "350×208×110 conserva el paso nominal de entrada y la reserva conservadora. La sección entre cristales ahora mide 225×117; recalcular velocidad media usando esa sección.",
+  "color_herrajes_cad": [
+    45,
+    47,
+    49,
+    255
+  ],
+  "juntas_extremos": {
+    "cantidad": 2,
+    "geometria": "U en extremos X=25 y X=375; dos tiras laterales desde Z=90 y tira de techo",
+    "material_confirmado": false,
+    "material": "Junta flexible; material y adhesivo por elegir",
+    "ancho_tira_mm": 3,
+    "profundidad_alojamiento_mm": 0.5,
+    "holgura_cristal_extremo_mm": 0.5,
+    "espesor_instalado_mm": 1,
+    "espesor_libre_supuesto_mm": 1.2,
+    "compresion_supuesta_pct": 16.667,
+    "estado_modelo": "Volumen nominal ya comprimido, no simulación del material",
+    "sellado_validado": false,
+    "esquinas_y_juntas_base_pendientes": true
+  }
+}

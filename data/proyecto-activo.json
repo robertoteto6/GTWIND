@@ -1,0 +1,79 @@
+{
+  "esquema": 1,
+  "fecha": "2026-10-07",
+  "mecanica": {
+    "revision": "C3-M12",
+    "estudio": "C3-N4",
+    "configuracion": "data/c3-niebla-cad.json",
+    "catalogo": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+    "salida": "outputs/c3-entrada-boquillas-20261007"
+  },
+  "electronica": {
+    "revision": "C3-E1",
+    "configuracion": "data/c3-electronica.json",
+    "carpeta": "electronica/c3-e1"
+  },
+  "calculo_aire": {
+    "revision": "C3-N4",
+    "configuracion": "data/c3-niebla-n3.json",
+    "rutas": "outputs/c3-niebla-20261007/analisis-niebla.json",
+    "geometria": "C3-M12"
+  },
+  "simulador_exploratorio": {
+    "revision": "A8-C3",
+    "geometria": "C3-M6",
+    "configuracion": "data/simulacion-humo-a8.json",
+    "compatible_con_montaje_vigente": false,
+    "estado": "Exploratorio histórico; no representa M12"
+  },
+  "piloto": {
+    "revision": "C3-P1",
+    "configuracion": "data/cad-parametrico.json",
+    "sustituye_montaje": false,
+    "geometria_referencia": "data/boquilla-m12-referencia.json"
+  },
+  "unidades": {
+    "cad": "mm",
+    "glb": "m",
+    "calculo": "SI"
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    },
+    {
+      "ruta": "cad/generar_niebla_m12.py",
+      "sha256": "c78aac1d0ae5900dbdda58f0f2338792f3180612568fc1a99874f62d071fce88"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/simulacion-humo-a8.json",
+      "sha256": "fe0a0636df4638bf81c753c97565fca2aaf86054ba95877bdc9470227c37508b"
+    },
+    {
+      "ruta": "data/boquilla-m12-referencia.json",
+      "sha256": "a53a9404b285583f5f0bd9831399054f4551c750b1a24bfded96815a9d6696c5"
+    }
+  ],
+  "fabricacion_liberada": false
+}

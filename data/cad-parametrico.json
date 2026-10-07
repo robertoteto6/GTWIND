@@ -1,0 +1,12 @@
+{
+  "revision": "C3-P1",
+  "referencia": "C3-M12",
+  "unidades": "mm",
+  "salida": "outputs/cad-parametrico-p1-20261007",
+  "parametros": {
+    "colas_mm": null,
+    "tolerancia_exportacion_mm": 0.01,
+    "tolerancia_angular_rad": 0.05
+  },
+  "estado": "Candidato paramétrico; cinco interiores heredados de M12. Sin integración ni fabricación liberada."
+}

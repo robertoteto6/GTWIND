@@ -1,0 +1,30 @@
+# GTWIND: reglas de trabajo
+
+## Objetivo y decisiones del usuario
+- Desarrollar el proyecto digital con Codex, manteniendo fuentes editables y resultados reproducibles.
+- Vitrina para Lamborghini Huracán Performante a escala **1:18**. Exterior de referencia 400 × 240 × 210 mm, base negra, vidrio sin marcos superiores y cinco boquillas simultáneas.
+- Presupuesto de pruebas flexible. No realizar compras ni habilitar niebla por deducción.
+
+## Referencia y continuidad
+- Consultar `data/proyecto-activo.json` y `docs/00-versiones-y-nomenclatura.md` al empezar.
+- M12/N4 y C3-E1 son las referencias vigentes. El piloto P1 de CadQuery es un candidato independiente; no sustituye piezas del montaje.
+- A8 conserva M6. No presentar sus trayectorias como resultados del montaje M12 ni cambiar su etiqueta sin recalcular su geometría y comprobarla.
+- Conservar entregas históricas y sus fuentes con huellas. Los archivos de `outputs/` también pueden ser entradas de revisiones posteriores.
+
+## Parámetros, formatos y unidades
+- Para el piloto, resolver parámetros mediante `cad/proyecto.py`. Los diámetros se heredan de M12 salvo modificación explícita en `data/cad-parametrico.json`; CAD y cálculo deben usar la misma lista ordenada T1–T5.
+- La fuente editable es Python + JSON. STEP intercambia sólidos; STL/GLB son exportaciones, no sustitutos del historial paramétrico.
+- CAD/STL en mm; GLB en m; cálculo de red en SI. Convertir unidades explícitamente en los límites.
+- Distinguir datos medidos, nominales de fabricante, supuestos y resultados calculados. `null` significa desconocido; no reemplazarlo por cero.
+
+## Comprobaciones
+- Ejecutar `python gtwind.py estado` para revisar referencias y `python gtwind.py piloto` con el entorno CAD para generar, recalcular, comprobar y empaquetar el candidato.
+- No confundir comprobación de sólidos, huecos o ERC/DRC con validación física. Mantener fabricación no liberada y niebla OFF hasta evidencia y autorización específicas.
+- Para CAD comprobar sólidos, STEP recargado, dimensiones, pasos interiores, paridad de exportaciones y diferencias respecto a la referencia. Si cambia el montaje, añadir comprobaciones de encaje y mantenimiento pertinentes.
+- Preservar todos los registros de ensayos existentes. Nunca introducir lecturas ficticias en las entregas; los datos de prueba pertenecen a carpetas temporales.
+- Una comprobación fallida debe detener la entrega y producir un resultado fallido; no usar un informe antiguo como prueba del cambio actual.
+
+## Entorno e historial
+- Instalar dependencias en `.venv-cad`, usando `cad/requirements-piloto.lock.txt`. No modificar Python global.
+- No mover ni eliminar el repositorio Git anidado `GTWIND/.git`. La raíz de trabajo se versiona separadamente; ver la guía de flujo.
+- No subir archivos, publicar ni contactar a terceros sin instrucciones del usuario.

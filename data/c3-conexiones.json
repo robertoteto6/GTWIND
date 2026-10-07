@@ -1,0 +1,62 @@
+{
+  "revision": "C3-N2",
+  "fecha": "2026-10-06",
+  "salida": "outputs/c3-conexiones-20261006",
+  "geometria_contexto": "C3-M9",
+  "fuente_geometria": "outputs/c3-distribucion-20261006",
+  "exterior_mm": [
+    400,
+    240,
+    210
+  ],
+  "estado": "Módulo de interfaces candidato; no sustituye M9 ni incluye nuevos recorridos",
+  "centros_puertos_frontales_x_mm": [
+    52,
+    64,
+    76,
+    88,
+    100
+  ],
+  "eje_z_mm": 64,
+  "cara_frontal_y_mm": 90,
+  "cara_trasera_y_mm": 132,
+  "centro_entrada_x_mm": 95.5,
+  "socket_mm": 6.8,
+  "inserto_exterior_mm": 6.4,
+  "paso_cuerpo_mm": 4.4,
+  "paso_cartucho_mm": 4,
+  "espiga_interior_mm": 3.2,
+  "espiga_longitud_mm": 8,
+  "tubo_exterior_interior_mm": [
+    6,
+    4
+  ],
+  "punta_exterior_interior_mm": [
+    4,
+    2
+  ],
+  "retenedor_abertura_mm": 6.8,
+  "brida_diametro_mm": 10,
+  "junta_puerto_instalada_mm": 1,
+  "material_juntas": null,
+  "primer_efecto": "Cinco boquillas simultáneas",
+  "ensayos_fisicos": 0,
+  "fuentes": [
+    {
+      "ruta": "data/c3-distribucion.json",
+      "sha256": "1c8e006120dd8bc1dbd8dc4e0bc61d8e32602cf704a899d36fa1e927d37cb8b6"
+    },
+    {
+      "ruta": "outputs/c3-distribucion-20261006/catalogo.json",
+      "sha256": "8b732e615f167592332ee7d58558620df9c1b97a459f59effb61eaf5992da2bb"
+    },
+    {
+      "ruta": "outputs/c3-distribucion-20261006/3d/vitrina-ensamblada.glb",
+      "sha256": "a26fccadc38926766f0b65477d477e065470aa8d30ab2f6da63dea5caf1ad6f4"
+    },
+    {
+      "ruta": "outputs/c3-distribucion-20261006/verificacion-montaje.json",
+      "sha256": "c31a5468d1f8cb930b18beecfda72f352115ea47ebc281fe40399a0b31c51775"
+    }
+  ]
+}

@@ -1,0 +1,1300 @@
+{
+  "revision": "C2-E6",
+  "redes": [
+    {
+      "nombre": "GND",
+      "terminales": [
+        "PS12:-",
+        "J12:1",
+        "J5:1",
+        "FAN:1",
+        "GROVE:GND",
+        "QLED:S",
+        "UNO:GND",
+        "POT:extremo_GND",
+        "BUTTON:2",
+        "DCDC:2",
+        "BUFMIST:3",
+        "BUFMIST:1",
+        "CBUF:2",
+        "RIN:2",
+        "QPWM:S",
+        "RSIG:2",
+        "RGATE:2",
+        "RPWMGATE:2",
+        "UMIST:2",
+        "RILIM:2",
+        "CINM:2",
+        "COUTM:2",
+        "ISOPWM:4",
+        "ISOPWM:5",
+        "CPWM1:2",
+        "CPWM2:2",
+        "USUP:2",
+        "UBUF:2",
+        "UAND:3",
+        "QEN:S",
+        "RSUPL:2",
+        "REN:2",
+        "RGPEN:2",
+        "RDIS:2",
+        "RTACHL:2",
+        "CTACH:2",
+        "CSUP:2",
+        "CBUF2:2",
+        "CAND:2",
+        "USUPUSB:2",
+        "CUSB:2"
+      ]
+    },
+    {
+      "nombre": "+12V_PRE_F12",
+      "terminales": [
+        "PS12:+",
+        "J12:2",
+        "F12:entrada"
+      ]
+    },
+    {
+      "nombre": "+12V_FUSIBLE",
+      "terminales": [
+        "F12:salida",
+        "FFAN:entrada",
+        "FLED:entrada",
+        "FBUCK:entrada"
+      ]
+    },
+    {
+      "nombre": "+12V_FAN",
+      "terminales": [
+        "QFAN:D",
+        "FAN:2",
+        "RTACH:1",
+        "RDIS:1"
+      ]
+    },
+    {
+      "nombre": "+12V_LED",
+      "terminales": [
+        "FLED:salida",
+        "JLED:2",
+        "LED:+"
+      ]
+    },
+    {
+      "nombre": "LED_NEG_CONMUTADO",
+      "terminales": [
+        "LED:-",
+        "JLED:1",
+        "QLED:D"
+      ]
+    },
+    {
+      "nombre": "+5V_LOGICA",
+      "terminales": [
+        "UNO:5V",
+        "POT:extremo_5V",
+        "ISOPWM:1",
+        "ISOPWM:3",
+        "CPWM1:1",
+        "RPWMIN:2",
+        "USUP:6",
+        "USUP:3",
+        "UBUF:5",
+        "UAND:5",
+        "RPG:2",
+        "CSUP:1",
+        "CBUF2:1",
+        "CAND:1",
+        "USUPUSB:6",
+        "USUPUSB:5",
+        "USUPUSB:3",
+        "CUSB:1"
+      ]
+    },
+    {
+      "nombre": "BUTTON_SIGNAL",
+      "terminales": [
+        "UNO:D2",
+        "BUTTON:1"
+      ]
+    },
+    {
+      "nombre": "LED_MANDO",
+      "terminales": [
+        "UNO:D4",
+        "RG:1"
+      ]
+    },
+    {
+      "nombre": "LED_GATE",
+      "terminales": [
+        "RG:2",
+        "QLED:G",
+        "RGATE:1"
+      ]
+    },
+    {
+      "nombre": "AJUSTE",
+      "terminales": [
+        "POT:cursor",
+        "UNO:A0"
+      ]
+    },
+    {
+      "nombre": "+12V_BUCK",
+      "terminales": [
+        "FBUCK:salida",
+        "DCDC:1"
+      ]
+    },
+    {
+      "nombre": "+5V_BUCK",
+      "terminales": [
+        "DCDC:3",
+        "UMIST:1",
+        "UMIST:3",
+        "CINM:1",
+        "ISOPWM:8",
+        "CPWM2:1",
+        "RSUPH:1"
+      ]
+    },
+    {
+      "nombre": "+5V_MIST",
+      "terminales": [
+        "J5:2",
+        "GROVE:VCC",
+        "BUFMIST:5",
+        "CBUF:1",
+        "UMIST:6",
+        "COUTM:1"
+      ]
+    },
+    {
+      "nombre": "MIST_MANDO",
+      "terminales": [
+        "UNO:D3",
+        "BUFMIST:2",
+        "RIN:1"
+      ]
+    },
+    {
+      "nombre": "MIST_SIG",
+      "terminales": [
+        "BUFMIST:4",
+        "GROVE:SIG",
+        "RSIG:1"
+      ]
+    },
+    {
+      "nombre": "PWM_MANDO_INVERTIDO",
+      "terminales": [
+        "UNO:D9",
+        "ISOPWM:2",
+        "RPWMIN:1"
+      ]
+    },
+    {
+      "nombre": "PWM_SALIDA_AISLADOR",
+      "terminales": [
+        "ISOPWM:6",
+        "RGPWM:1"
+      ]
+    },
+    {
+      "nombre": "PWM_GATE",
+      "terminales": [
+        "RGPWM:2",
+        "QPWM:G",
+        "RPWMGATE:1"
+      ]
+    },
+    {
+      "nombre": "PWM_FAN",
+      "terminales": [
+        "QPWM:D",
+        "FAN:4"
+      ]
+    },
+    {
+      "nombre": "MIST_ILIM",
+      "terminales": [
+        "UMIST:5",
+        "RILIM:1"
+      ]
+    },
+    {
+      "nombre": "+12V_FAN_PRE_CORTE",
+      "terminales": [
+        "FFAN:salida",
+        "QFAN:S",
+        "RFANH:1"
+      ]
+    },
+    {
+      "nombre": "FAN_GATE_P",
+      "terminales": [
+        "QFAN:G",
+        "RFANH:2",
+        "RFANL:1"
+      ]
+    },
+    {
+      "nombre": "FAN_GATE_RETORNO",
+      "terminales": [
+        "RFANL:2",
+        "QEN:D"
+      ]
+    },
+    {
+      "nombre": "BUCK_SENSE",
+      "terminales": [
+        "RSUPH:2",
+        "RSUPL:1",
+        "USUP:5"
+      ]
+    },
+    {
+      "nombre": "PG_RAW",
+      "terminales": [
+        "USUP:1",
+        "RPG:1",
+        "UBUF:1",
+        "USUPUSB:1"
+      ]
+    },
+    {
+      "nombre": "PG_LOGICA",
+      "terminales": [
+        "UBUF:6",
+        "UNO:D8",
+        "UAND:2"
+      ]
+    },
+    {
+      "nombre": "FAN_PERMISO",
+      "terminales": [
+        "UNO:D5",
+        "UAND:1",
+        "REN:1"
+      ]
+    },
+    {
+      "nombre": "FAN_PERMISO_AND",
+      "terminales": [
+        "UAND:4",
+        "RGEN:1"
+      ]
+    },
+    {
+      "nombre": "FAN_GATE_N",
+      "terminales": [
+        "RGEN:2",
+        "QEN:G",
+        "RGPEN:1"
+      ]
+    },
+    {
+      "nombre": "TACH_RAW",
+      "terminales": [
+        "FAN:3",
+        "RTACH:2",
+        "RTACHL:1",
+        "RTACHS:1"
+      ]
+    },
+    {
+      "nombre": "TACH_FILTRADO",
+      "terminales": [
+        "RTACHS:2",
+        "CTACH:1",
+        "UBUF:3"
+      ]
+    },
+    {
+      "nombre": "TACH_LOGICA",
+      "terminales": [
+        "UBUF:4",
+        "UNO:D7"
+      ]
+    }
+  ],
+  "terminales_nc": [
+    "UMIST:4",
+    "ISOPWM:7",
+    "J12:3",
+    "JLED:3",
+    "JLED:4",
+    "USUP:4",
+    "USUPUSB:4"
+  ],
+  "pads": [
+    {
+      "ref": "DCDC",
+      "pad": 1,
+      "terminal": "DCDC:1",
+      "net": "+12V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "DCDC",
+      "pad": 2,
+      "terminal": "DCDC:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "DCDC",
+      "pad": 3,
+      "terminal": "DCDC:3",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "QLED",
+      "pad": 1,
+      "terminal": "QLED:G",
+      "net": "LED_GATE",
+      "NC": false
+    },
+    {
+      "ref": "QLED",
+      "pad": 2,
+      "terminal": "QLED:D",
+      "net": "LED_NEG_CONMUTADO",
+      "NC": false
+    },
+    {
+      "ref": "QLED",
+      "pad": 3,
+      "terminal": "QLED:S",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 1,
+      "terminal": "ISOPWM:1",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 2,
+      "terminal": "ISOPWM:2",
+      "net": "PWM_MANDO_INVERTIDO",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 3,
+      "terminal": "ISOPWM:3",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 4,
+      "terminal": "ISOPWM:4",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 5,
+      "terminal": "ISOPWM:5",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 6,
+      "terminal": "ISOPWM:6",
+      "net": "PWM_SALIDA_AISLADOR",
+      "NC": false
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 7,
+      "terminal": "ISOPWM:7",
+      "net": null,
+      "NC": true
+    },
+    {
+      "ref": "ISOPWM",
+      "pad": 8,
+      "terminal": "ISOPWM:8",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "BUFMIST",
+      "pad": 1,
+      "terminal": "BUFMIST:1",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "BUFMIST",
+      "pad": 2,
+      "terminal": "BUFMIST:2",
+      "net": "MIST_MANDO",
+      "NC": false
+    },
+    {
+      "ref": "BUFMIST",
+      "pad": 3,
+      "terminal": "BUFMIST:3",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "BUFMIST",
+      "pad": 4,
+      "terminal": "BUFMIST:4",
+      "net": "MIST_SIG",
+      "NC": false
+    },
+    {
+      "ref": "BUFMIST",
+      "pad": 5,
+      "terminal": "BUFMIST:5",
+      "net": "+5V_MIST",
+      "NC": false
+    },
+    {
+      "ref": "UMIST",
+      "pad": 1,
+      "terminal": "UMIST:1",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "UMIST",
+      "pad": 2,
+      "terminal": "UMIST:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "UMIST",
+      "pad": 3,
+      "terminal": "UMIST:3",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "UMIST",
+      "pad": 4,
+      "terminal": "UMIST:4",
+      "net": null,
+      "NC": true
+    },
+    {
+      "ref": "UMIST",
+      "pad": 5,
+      "terminal": "UMIST:5",
+      "net": "MIST_ILIM",
+      "NC": false
+    },
+    {
+      "ref": "UMIST",
+      "pad": 6,
+      "terminal": "UMIST:6",
+      "net": "+5V_MIST",
+      "NC": false
+    },
+    {
+      "ref": "USUP",
+      "pad": 1,
+      "terminal": "USUP:1",
+      "net": "PG_RAW",
+      "NC": false
+    },
+    {
+      "ref": "USUP",
+      "pad": 2,
+      "terminal": "USUP:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "USUP",
+      "pad": 3,
+      "terminal": "USUP:3",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "USUP",
+      "pad": 4,
+      "terminal": "USUP:4",
+      "net": null,
+      "NC": true
+    },
+    {
+      "ref": "USUP",
+      "pad": 5,
+      "terminal": "USUP:5",
+      "net": "BUCK_SENSE",
+      "NC": false
+    },
+    {
+      "ref": "USUP",
+      "pad": 6,
+      "terminal": "USUP:6",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "USUPUSB",
+      "pad": 1,
+      "terminal": "USUPUSB:1",
+      "net": "PG_RAW",
+      "NC": false
+    },
+    {
+      "ref": "USUPUSB",
+      "pad": 2,
+      "terminal": "USUPUSB:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "USUPUSB",
+      "pad": 3,
+      "terminal": "USUPUSB:3",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "USUPUSB",
+      "pad": 4,
+      "terminal": "USUPUSB:4",
+      "net": null,
+      "NC": true
+    },
+    {
+      "ref": "USUPUSB",
+      "pad": 5,
+      "terminal": "USUPUSB:5",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "USUPUSB",
+      "pad": 6,
+      "terminal": "USUPUSB:6",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "UBUF",
+      "pad": 1,
+      "terminal": "UBUF:1",
+      "net": "PG_RAW",
+      "NC": false
+    },
+    {
+      "ref": "UBUF",
+      "pad": 2,
+      "terminal": "UBUF:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "UBUF",
+      "pad": 3,
+      "terminal": "UBUF:3",
+      "net": "TACH_FILTRADO",
+      "NC": false
+    },
+    {
+      "ref": "UBUF",
+      "pad": 4,
+      "terminal": "UBUF:4",
+      "net": "TACH_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "UBUF",
+      "pad": 5,
+      "terminal": "UBUF:5",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "UBUF",
+      "pad": 6,
+      "terminal": "UBUF:6",
+      "net": "PG_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "UAND",
+      "pad": 1,
+      "terminal": "UAND:1",
+      "net": "FAN_PERMISO",
+      "NC": false
+    },
+    {
+      "ref": "UAND",
+      "pad": 2,
+      "terminal": "UAND:2",
+      "net": "PG_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "UAND",
+      "pad": 3,
+      "terminal": "UAND:3",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "UAND",
+      "pad": 4,
+      "terminal": "UAND:4",
+      "net": "FAN_PERMISO_AND",
+      "NC": false
+    },
+    {
+      "ref": "UAND",
+      "pad": 5,
+      "terminal": "UAND:5",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "QPWM",
+      "pad": 1,
+      "terminal": "QPWM:G",
+      "net": "PWM_GATE",
+      "NC": false
+    },
+    {
+      "ref": "QPWM",
+      "pad": 2,
+      "terminal": "QPWM:S",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "QPWM",
+      "pad": 3,
+      "terminal": "QPWM:D",
+      "net": "PWM_FAN",
+      "NC": false
+    },
+    {
+      "ref": "QFAN",
+      "pad": 1,
+      "terminal": "QFAN:G",
+      "net": "FAN_GATE_P",
+      "NC": false
+    },
+    {
+      "ref": "QFAN",
+      "pad": 2,
+      "terminal": "QFAN:S",
+      "net": "+12V_FAN_PRE_CORTE",
+      "NC": false
+    },
+    {
+      "ref": "QFAN",
+      "pad": 3,
+      "terminal": "QFAN:D",
+      "net": "+12V_FAN",
+      "NC": false
+    },
+    {
+      "ref": "QEN",
+      "pad": 1,
+      "terminal": "QEN:G",
+      "net": "FAN_GATE_N",
+      "NC": false
+    },
+    {
+      "ref": "QEN",
+      "pad": 2,
+      "terminal": "QEN:S",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "QEN",
+      "pad": 3,
+      "terminal": "QEN:D",
+      "net": "FAN_GATE_RETORNO",
+      "NC": false
+    },
+    {
+      "ref": "CBUF",
+      "pad": 1,
+      "terminal": "CBUF:1",
+      "net": "+5V_MIST",
+      "NC": false
+    },
+    {
+      "ref": "CBUF",
+      "pad": 2,
+      "terminal": "CBUF:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CINM",
+      "pad": 1,
+      "terminal": "CINM:1",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "CINM",
+      "pad": 2,
+      "terminal": "CINM:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "COUTM",
+      "pad": 1,
+      "terminal": "COUTM:1",
+      "net": "+5V_MIST",
+      "NC": false
+    },
+    {
+      "ref": "COUTM",
+      "pad": 2,
+      "terminal": "COUTM:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CPWM1",
+      "pad": 1,
+      "terminal": "CPWM1:1",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "CPWM1",
+      "pad": 2,
+      "terminal": "CPWM1:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CPWM2",
+      "pad": 1,
+      "terminal": "CPWM2:1",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "CPWM2",
+      "pad": 2,
+      "terminal": "CPWM2:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CTACH",
+      "pad": 1,
+      "terminal": "CTACH:1",
+      "net": "TACH_FILTRADO",
+      "NC": false
+    },
+    {
+      "ref": "CTACH",
+      "pad": 2,
+      "terminal": "CTACH:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CSUP",
+      "pad": 1,
+      "terminal": "CSUP:1",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "CSUP",
+      "pad": 2,
+      "terminal": "CSUP:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CBUF2",
+      "pad": 1,
+      "terminal": "CBUF2:1",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "CBUF2",
+      "pad": 2,
+      "terminal": "CBUF2:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CAND",
+      "pad": 1,
+      "terminal": "CAND:1",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "CAND",
+      "pad": 2,
+      "terminal": "CAND:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "CUSB",
+      "pad": 1,
+      "terminal": "CUSB:1",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "CUSB",
+      "pad": 2,
+      "terminal": "CUSB:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RG",
+      "pad": 1,
+      "terminal": "RG:1",
+      "net": "LED_MANDO",
+      "NC": false
+    },
+    {
+      "ref": "RG",
+      "pad": 2,
+      "terminal": "RG:2",
+      "net": "LED_GATE",
+      "NC": false
+    },
+    {
+      "ref": "RGPWM",
+      "pad": 1,
+      "terminal": "RGPWM:1",
+      "net": "PWM_SALIDA_AISLADOR",
+      "NC": false
+    },
+    {
+      "ref": "RGPWM",
+      "pad": 2,
+      "terminal": "RGPWM:2",
+      "net": "PWM_GATE",
+      "NC": false
+    },
+    {
+      "ref": "RSIG",
+      "pad": 1,
+      "terminal": "RSIG:1",
+      "net": "MIST_SIG",
+      "NC": false
+    },
+    {
+      "ref": "RSIG",
+      "pad": 2,
+      "terminal": "RSIG:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RGATE",
+      "pad": 1,
+      "terminal": "RGATE:1",
+      "net": "LED_GATE",
+      "NC": false
+    },
+    {
+      "ref": "RGATE",
+      "pad": 2,
+      "terminal": "RGATE:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RPWMGATE",
+      "pad": 1,
+      "terminal": "RPWMGATE:1",
+      "net": "PWM_GATE",
+      "NC": false
+    },
+    {
+      "ref": "RPWMGATE",
+      "pad": 2,
+      "terminal": "RPWMGATE:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RIN",
+      "pad": 1,
+      "terminal": "RIN:1",
+      "net": "MIST_MANDO",
+      "NC": false
+    },
+    {
+      "ref": "RIN",
+      "pad": 2,
+      "terminal": "RIN:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RILIM",
+      "pad": 1,
+      "terminal": "RILIM:1",
+      "net": "MIST_ILIM",
+      "NC": false
+    },
+    {
+      "ref": "RILIM",
+      "pad": 2,
+      "terminal": "RILIM:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RPWMIN",
+      "pad": 1,
+      "terminal": "RPWMIN:1",
+      "net": "PWM_MANDO_INVERTIDO",
+      "NC": false
+    },
+    {
+      "ref": "RPWMIN",
+      "pad": 2,
+      "terminal": "RPWMIN:2",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "RSUPH",
+      "pad": 1,
+      "terminal": "RSUPH:1",
+      "net": "+5V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "RSUPH",
+      "pad": 2,
+      "terminal": "RSUPH:2",
+      "net": "BUCK_SENSE",
+      "NC": false
+    },
+    {
+      "ref": "RSUPL",
+      "pad": 1,
+      "terminal": "RSUPL:1",
+      "net": "BUCK_SENSE",
+      "NC": false
+    },
+    {
+      "ref": "RSUPL",
+      "pad": 2,
+      "terminal": "RSUPL:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RPG",
+      "pad": 1,
+      "terminal": "RPG:1",
+      "net": "PG_RAW",
+      "NC": false
+    },
+    {
+      "ref": "RPG",
+      "pad": 2,
+      "terminal": "RPG:2",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "REN",
+      "pad": 1,
+      "terminal": "REN:1",
+      "net": "FAN_PERMISO",
+      "NC": false
+    },
+    {
+      "ref": "REN",
+      "pad": 2,
+      "terminal": "REN:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RGEN",
+      "pad": 1,
+      "terminal": "RGEN:1",
+      "net": "FAN_PERMISO_AND",
+      "NC": false
+    },
+    {
+      "ref": "RGEN",
+      "pad": 2,
+      "terminal": "RGEN:2",
+      "net": "FAN_GATE_N",
+      "NC": false
+    },
+    {
+      "ref": "RGPEN",
+      "pad": 1,
+      "terminal": "RGPEN:1",
+      "net": "FAN_GATE_N",
+      "NC": false
+    },
+    {
+      "ref": "RGPEN",
+      "pad": 2,
+      "terminal": "RGPEN:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RFANH",
+      "pad": 1,
+      "terminal": "RFANH:1",
+      "net": "+12V_FAN_PRE_CORTE",
+      "NC": false
+    },
+    {
+      "ref": "RFANH",
+      "pad": 2,
+      "terminal": "RFANH:2",
+      "net": "FAN_GATE_P",
+      "NC": false
+    },
+    {
+      "ref": "RFANL",
+      "pad": 1,
+      "terminal": "RFANL:1",
+      "net": "FAN_GATE_P",
+      "NC": false
+    },
+    {
+      "ref": "RFANL",
+      "pad": 2,
+      "terminal": "RFANL:2",
+      "net": "FAN_GATE_RETORNO",
+      "NC": false
+    },
+    {
+      "ref": "RDIS",
+      "pad": 1,
+      "terminal": "RDIS:1",
+      "net": "+12V_FAN",
+      "NC": false
+    },
+    {
+      "ref": "RDIS",
+      "pad": 2,
+      "terminal": "RDIS:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RTACH",
+      "pad": 1,
+      "terminal": "RTACH:1",
+      "net": "+12V_FAN",
+      "NC": false
+    },
+    {
+      "ref": "RTACH",
+      "pad": 2,
+      "terminal": "RTACH:2",
+      "net": "TACH_RAW",
+      "NC": false
+    },
+    {
+      "ref": "RTACHL",
+      "pad": 1,
+      "terminal": "RTACHL:1",
+      "net": "TACH_RAW",
+      "NC": false
+    },
+    {
+      "ref": "RTACHL",
+      "pad": 2,
+      "terminal": "RTACHL:2",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "RTACHS",
+      "pad": 1,
+      "terminal": "RTACHS:1",
+      "net": "TACH_RAW",
+      "NC": false
+    },
+    {
+      "ref": "RTACHS",
+      "pad": 2,
+      "terminal": "RTACHS:2",
+      "net": "TACH_FILTRADO",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 1,
+      "terminal": "JMCU:1",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 2,
+      "terminal": "JMCU:2",
+      "net": "+5V_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 3,
+      "terminal": "JMCU:3",
+      "net": "MIST_MANDO",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 4,
+      "terminal": "JMCU:4",
+      "net": "LED_MANDO",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 5,
+      "terminal": "JMCU:5",
+      "net": "FAN_PERMISO",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 6,
+      "terminal": "JMCU:6",
+      "net": "TACH_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 7,
+      "terminal": "JMCU:7",
+      "net": "PG_LOGICA",
+      "NC": false
+    },
+    {
+      "ref": "JMCU",
+      "pad": 8,
+      "terminal": "JMCU:8",
+      "net": "PWM_MANDO_INVERTIDO",
+      "NC": false
+    },
+    {
+      "ref": "JFAN",
+      "pad": 1,
+      "terminal": "JFAN:1",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "JFAN",
+      "pad": 2,
+      "terminal": "JFAN:2",
+      "net": "+12V_FAN",
+      "NC": false
+    },
+    {
+      "ref": "JFAN",
+      "pad": 3,
+      "terminal": "JFAN:3",
+      "net": "TACH_RAW",
+      "NC": false
+    },
+    {
+      "ref": "JFAN",
+      "pad": 4,
+      "terminal": "JFAN:4",
+      "net": "PWM_FAN",
+      "NC": false
+    },
+    {
+      "ref": "JMIST",
+      "pad": 1,
+      "terminal": "JMIST:1",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "JMIST",
+      "pad": 2,
+      "terminal": "JMIST:2",
+      "net": "+5V_MIST",
+      "NC": false
+    },
+    {
+      "ref": "JMIST",
+      "pad": 3,
+      "terminal": "JMIST:3",
+      "net": "MIST_SIG",
+      "NC": false
+    },
+    {
+      "ref": "JPOWER",
+      "pad": 1,
+      "terminal": "JPOWER:1",
+      "net": "GND",
+      "NC": false
+    },
+    {
+      "ref": "JPOWER",
+      "pad": 2,
+      "terminal": "JPOWER:2",
+      "net": "+12V_FAN_PRE_CORTE",
+      "NC": false
+    },
+    {
+      "ref": "JPOWER",
+      "pad": 3,
+      "terminal": "JPOWER:3",
+      "net": "+12V_BUCK",
+      "NC": false
+    },
+    {
+      "ref": "JPOWER",
+      "pad": 4,
+      "terminal": "JPOWER:4",
+      "net": "+12V_LED",
+      "NC": false
+    },
+    {
+      "ref": "JLEDPCB",
+      "pad": 1,
+      "terminal": "JLEDPCB:1",
+      "net": "+12V_LED",
+      "NC": false
+    },
+    {
+      "ref": "JLEDPCB",
+      "pad": 2,
+      "terminal": "JLEDPCB:2",
+      "net": "LED_NEG_CONMUTADO",
+      "NC": false
+    }
+  ]
+}

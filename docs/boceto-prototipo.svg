@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1140" viewBox="0 0 1600 1140"><title>GTWIND: boceto conceptual del prototipo a escala 1:18</title><defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#203148}.small{font-size:16px;fill:#536175}.label{font-size:20px;font-weight:600}.dim{font-size:16px;fill:#536175}.measure{stroke:#87919e;stroke-width:1.2;fill:none}.flow{stroke:#087f8c;stroke-width:3;fill:none;marker-end:url(#arrow)}</style><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9" fill="none" stroke="#087f8c" stroke-width="1.5"/></marker><marker id="dim" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0 L0 4 L8 8" fill="none" stroke="#87919e"/></marker><pattern id="channels" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 1 H12" stroke="#8ca5a8" stroke-width="1"/></pattern></defs><rect width="1600" height="1140" fill="#f7f5ef"/>
+<text x="64" y="58" class="label" text-anchor="start" style="font-size:32px">GTWIND</text>
+<text x="248" y="58" class="label" text-anchor="start" style="font-size:27px;font-weight:400">Banco de visualización · escala fija 1:18</text>
+<text x="64" y="94" class="small" text-anchor="start" >03 OCT 2026 · PROPUESTA CONCEPTUAL · Dimensiones interiores en mm · Aire de izquierda a derecha</text>
+<path d="M64 117 H1536" class="measure" />
+<rect x="120" y="200" width="125" height="500" rx="0" fill="#e3e9e8" stroke="#203148" stroke-width="2" />
+<rect x="140" y="200" width="50" height="500" rx="0" fill="url(#channels)" stroke="#203148" stroke-width="2" />
+<rect x="245" y="200" width="100" height="500" rx="0" fill="#e3e9e8" stroke="#203148" stroke-width="2" />
+<rect x="345" y="200" width="500" height="500" rx="0" fill="#e6f3f1" stroke="#203148" stroke-width="2" />
+<path d="M845 200 L1020 375 V525 L845 700 Z" class="measure" fill="#e3e9e8" style="stroke:#203148;stroke-width:2"/>
+<rect x="1020" y="375" width="31.25" height="150" rx="0" fill="#c4d0d1" stroke="#203148" stroke-width="2" />
+<path d="M1036 385 V515" class="measure" style="stroke:#203148;stroke-width:4"/>
+<path d="M95 250 H830" class="flow" />
+<path d="M95 650 H830" class="flow" />
+<path d="M920 402 H1100" class="flow" />
+<g transform="translate(420.0,375.0) scale(2.9545454545454546,3.0)">
+<path d="M0 17 Q1 10 12 8 L27 4 L86 4 L110 9 V41 L86 46 L27 46 L12 42 Q1 39 0 33 Z" fill="#bd4b39" stroke="#803c32"/><path d="M30 10 L58 10 L70 15 V35 L58 40 L30 40 L22 34 V16 Z" fill="#203148"/><path d="M32 14 H55 L63 19 V31 L55 36 H32 L28 31 V19 Z" fill="#a5b2c1"/>
+<rect x="18" y="0" width="18" height="6" fill="#203148"/>
+<rect x="18" y="44" width="18" height="6" fill="#203148"/>
+<rect x="84" y="0" width="18" height="6" fill="#203148"/>
+<rect x="84" y="44" width="18" height="6" fill="#203148"/>
+</g>
+<path d="M302 170 V435 L371 435" class="measure" style="stroke:#087f8c;stroke-width:3;stroke-dasharray:7 5"/>
+<rect x="371" y="431" width="9" height="8" rx="0" fill="#087f8c" stroke="#087f8c" stroke-width="2" />
+<text x="460" y="156" class="small" text-anchor="start" >Desde depósito externo</text>
+<text x="582" y="339" class="label" text-anchor="middle" >COCHE 1:18</text>
+<path d="M120 745 L1051.25 745" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="585.625" y="778" class="dim" text-anchor="middle" >745 mm de recorrido funcional</text>
+<path d="M1080 200 L1080 700" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="1115" y="458" class="dim" text-anchor="middle" >400 mm</text>
+<text x="182.5" y="182" class="dim" text-anchor="middle" >100 mm</text>
+<text x="182.5" y="727" class="small" text-anchor="middle" >Entrada</text>
+<text x="295.0" y="182" class="dim" text-anchor="middle" >80 mm</text>
+<text x="295.0" y="727" class="small" text-anchor="middle" >Transición</text>
+<text x="595.0" y="182" class="dim" text-anchor="middle" >400 mm</text>
+<text x="595.0" y="727" class="small" text-anchor="middle" >Cabina</text>
+<text x="932.5" y="182" class="dim" text-anchor="middle" >140 mm</text>
+<text x="932.5" y="727" class="small" text-anchor="middle" >Colector</text>
+<text x="1035.625" y="182" class="dim" text-anchor="middle" >25 mm</text>
+<text x="1035.625" y="687" class="small" text-anchor="middle" >Ventilador</text>
+<text x="64" y="156" class="label" text-anchor="start" >VISTA SUPERIOR</text>
+<rect x="1160" y="150" width="376" height="556" rx="16" fill="#fffdf8" stroke="#dedbd4" stroke-width="2" />
+<text x="1182" y="194" class="label" text-anchor="start" >Coche 1:18 de referencia</text>
+<text x="1182" y="228" class="small" text-anchor="start" >260 × 120 × 75 mm</text>
+<text x="1182" y="258" class="small" text-anchor="start" >Medidas exactas por confirmar</text>
+<text x="1182" y="310" class="label" text-anchor="start" >Cabina interior</text>
+<text x="1182" y="344" class="small" text-anchor="start" >400 × 400 × 150 mm</text>
+<text x="1182" y="378" class="small" text-anchor="start" >50 % del alto · 65 % del largo</text>
+<text x="1182" y="430" class="label" text-anchor="start" >Conjunto exterior estimado</text>
+<text x="1182" y="464" class="small" text-anchor="start" >760 × 420 × 210 mm</text>
+<text x="1182" y="498" class="small" text-anchor="start" >Depósito y fuentes aparte</text>
+<text x="1182" y="550" class="small" text-anchor="start" >Dos laterales y tapa transparentes</text>
+<text x="1182" y="580" class="small" text-anchor="start" >Tapa desmontable · luz lateral</text>
+<text x="1182" y="610" class="small" text-anchor="start" >Suelo plano y oscuro</text>
+<text x="1182" y="660" class="small" text-anchor="start" >Entrada y extracción ajustables</text>
+<text x="64" y="811" class="label" text-anchor="start" >VISTA LATERAL</text>
+<rect x="120" y="815.0" width="125" height="225.0" rx="0" fill="#e3e9e8" stroke="#203148" stroke-width="2" />
+<rect x="140" y="815.0" width="50" height="225.0" rx="0" fill="url(#channels)" stroke="#203148" stroke-width="2" />
+<path d="M245 815.0 L345 852.5 V1040 H245 Z" class="measure" fill="#e3e9e8" style="stroke:#203148;stroke-width:2"/>
+<rect x="345" y="852.5" width="500" height="187.5" rx="0" fill="#e6f3f1" stroke="#203148" stroke-width="2" />
+<path d="M845 852.5 L1020 890.0 V1040 H845 Z" class="measure" fill="#e3e9e8" style="stroke:#203148;stroke-width:2"/>
+<rect x="1020" y="890.0" width="31.25" height="150.0" rx="0" fill="#c4d0d1" stroke="#203148" stroke-width="2" />
+<path d="M120 1040 H1051.25" class="measure" style="stroke:#203148;stroke-width:5"/>
+<g transform="translate(420.0,1040) scale(2.9545454545454546,3.125)">
+<path d="M0 -9 L2 -18 L25 -23 L36 -30 L55 -30 L78 -19 L104 -15 L110 -10 L110 -7 L0 -7 Z" fill="#bd4b39" stroke="#803c32" stroke-width="1"/><path d="M30 -24 L38 -28 L53 -28 L67 -22 Z" fill="#203148"/>
+<circle cx="20" cy="-7" r="7" fill="#203148"/><circle cx="20" cy="-7" r="3" fill="#9ba7b4"/>
+<circle cx="88" cy="-7" r="7" fill="#203148"/><circle cx="88" cy="-7" r="3" fill="#9ba7b4"/>
+</g>
+<path d="M377 955 H409" class="flow" />
+<path d="M355 875 H828" class="flow" />
+<path d="M345 1065 L845 1065" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="595.0" y="1091" class="dim" text-anchor="middle" >400 mm</text>
+<path d="M1080 852.5 L1080 1040" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="1124" y="951.25" class="dim" text-anchor="middle" >150 mm</text>
+<text x="592" y="827" class="small" text-anchor="middle" >Tapa transparente desmontable</text>
+<text x="1180" y="849" class="label" text-anchor="start" >Trazas reales por ensayar</text>
+<text x="1180" y="885" class="small" text-anchor="start" >1. Ordenar el aire en la entrada</text>
+<text x="1180" y="918" class="small" text-anchor="start" >2. Inyectar niebla antes del coche</text>
+<text x="1180" y="951" class="small" text-anchor="start" >3. Extraer aire por detrás</text>
+<text x="1180" y="1002" class="small" text-anchor="start" >Circuito abierto en esta fase</text>
+<text x="64" y="1121" class="small" text-anchor="start" >Geometría y trazas ilustrativas · No es CFD · Sin tolerancias de fabricación · Presupuesto y caudal pendientes de validar.</text>
+</svg>

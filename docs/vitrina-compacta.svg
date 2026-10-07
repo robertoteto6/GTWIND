@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120">
+<title>GTWIND C1 — Vitrina elegante 1:18 y mecanismo por ciclos</title>
+<desc>Propuesta conceptual con base negra, modos perfil, laterales y conjunto. Objetivo exterior 620 por 420 por 260 milímetros. Extractor bajo la salida, depósito y electrónica separados. Trazas ilustrativas, pendientes de ensayo.</desc>
+<defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#20252a}.caption{font-size:18px;fill:#636a70}.label{font-size:21px;font-weight:600}.flow{fill:none;stroke:#2b969b;stroke-width:3;marker-end:url(#a)}.trace{fill:none;stroke:#e8edf0;stroke-width:3;stroke-dasharray:9 6}.fine{fill:none;stroke:#869298;stroke-width:1.5}.white{fill:#e4e8eb}</style>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#2b969b" stroke-width="1.4"/></marker>
+<linearGradient id="glass" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#303a43"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+<linearGradient id="base" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#26292c"/><stop offset="1" stop-color="#101214"/></linearGradient>
+</defs>
+<rect width="1500" height="1120" fill="#f5f4f0"/>
+<text x="55" y="58" font-size="35" font-weight="700">GTWIND</text><text x="255" y="58" font-size="29">C1 · Vitrina elegante a escala 1:18</text>
+<text x="55" y="93" class="caption">03 OCT 2026 · Propuesta de integración · Coche concreto · Geometría y efecto pendientes de ensayo</text>
+<path d="M55 116H1445" class="fine"/>
+<text x="55" y="157" class="label">ASPECTO EXTERIOR · VISTA LATERAL</text>
+<rect x="70" y="190" width="870" height="322" rx="12" fill="url(#base)"/>
+<rect x="215" y="200" width="560" height="201" rx="4" fill="url(#glass)" stroke="#626b71"/>
+<path d="M220 205H769" stroke="#eaf1ed" stroke-width="4"/>
+<path d="M229 381H761" stroke="#6f7980" stroke-width="2"/>
+<text x="86" y="303" font-size="16" class="white" transform="rotate(-90 86 303)">ENTRADA</text>
+<text x="917" y="287" font-size="16" class="white" transform="rotate(90 917 287)">SALIDA</text>
+<g transform="translate(300 382)">
+<path d="M0-14L10-32L88-42L129-80L198-80L247-49L338-38L364-19V-9H0Z" fill="#b94936" stroke="#f57b60"/>
+<path d="M111-44L135-72H191L230-47Z" fill="#172633" stroke="#6f939c"/>
+<circle cx="62" cy="-11" r="26" fill="#111315" stroke="#68727a"/><circle cx="62" cy="-11" r="13" fill="#969fa6"/>
+<circle cx="303" cy="-11" r="26" fill="#111315" stroke="#68727a"/><circle cx="303" cy="-11" r="13" fill="#969fa6"/>
+</g>
+<path d="M230 256H749M230 277H749M230 298H290" class="trace"/>
+<text x="479" y="237" font-size="15" class="white">Trazas ilustrativas · recorrido real por comprobar</text>
+<text x="107" y="454" font-size="24" fill="#ccd2d7" style="fill:#ccd2d7;letter-spacing:3px">GTWIND</text>
+<circle cx="685" cy="451" r="21" fill="#161a1e" stroke="#91aaa9" stroke-width="2"/>
+<path d="M680 442L693 451L680 460Z" fill="#d8e5e5"/>
+<circle cx="812" cy="451" r="15" fill="#15191c" stroke="#879096"/>
+<path d="M812 451L812 439" stroke="#d3dfdf" stroke-width="3"/>
+<text x="642" y="491" font-size="15" class="white">INICIAR</text><text x="788" y="491" font-size="15" class="white">MODO</text>
+<text x="990" y="215" class="label">Negro mate + luz blanca</text>
+<text x="990" y="250" class="caption">Paneles limpios y tapa desmontable.</text>
+<text x="990" y="303" class="label">Tres modos propuestos</text>
+<text x="990" y="337" class="caption">Perfil · Laterales · Conjunto</text>
+<text x="990" y="391" class="label">Objetivo exterior</text>
+<text x="990" y="426" font-size="28">62 × 42 × 26 cm</text>
+<text x="990" y="462" class="caption">Más corto; base más alta.</text>
+<text x="990" y="494" class="caption">Medidas aún por validar.</text>
+<text x="55" y="566" class="label">DISTRIBUCIÓN DEL MECANISMO · CORTE ESQUEMÁTICO</text>
+<rect x="70" y="605" width="870" height="314" rx="8" fill="#e5e7e6" stroke="#899398"/>
+<rect x="196" y="615" width="561" height="198" fill="#fbfcfa" stroke="#899398"/>
+<rect x="93" y="623" width="35" height="174" fill="#a6b8b8"/>
+<path d="M97 627H124M97 640H124M97 653H124M97 666H124M97 679H124M97 692H124M97 705H124M97 718H124M97 731H124M97 744H124M97 757H124M97 770H124M97 783H124" stroke="#617b7d"/>
+<path d="M137 658L196 632M137 774L196 795" class="fine"/>
+<text x="256" y="652" class="caption">Cabina útil: 40 × 40 × 15 cm</text>
+<path d="M223 765L239 749L329 739L366 707H434L481 742L564 748L589 766V777H223Z" fill="#bb5945"/>
+<circle cx="284" cy="776" r="17" fill="#232a30"/><circle cx="543" cy="776" r="17" fill="#232a30"/>
+<path d="M42 698H213M224 677H715M224 698H715" class="flow"/>
+<path d="M765 679H840Q876 679 876 721V831" class="flow"/>
+<path d="M816 805H925" stroke="#718084" stroke-width="3"/>
+<text x="828" y="796" font-size="14">Gotas</text>
+<rect x="822" y="847" width="101" height="17" fill="#62747c"/><path d="M833 851H913" stroke="#d5e2e5" stroke-width="3"/>
+<path d="M873 870V887H975" class="flow"/>
+<text x="783" y="910" font-size="16">Extractor en base</text>
+<rect x="110" y="835" width="170" height="66" rx="6" fill="#c5dedc" stroke="#63918e"/>
+<text x="129" y="861" font-size="17">Depósito extraíble</text><text x="129" y="886" font-size="16">+ atomizador</text>
+<path d="M271 842L285 825H180V721H208" fill="none" stroke="#638cbd" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="208" cy="721" r="5" fill="#638cbd"/>
+<rect x="361" y="835" width="302" height="65" rx="6" fill="#30363c"/>
+<text x="392" y="862" font-size="18" class="white">Control y conexiones</text><text x="392" y="888" font-size="16" class="white">Compartimento seco separado</text>
+<text x="990" y="631" class="label">Aire de izquierda a derecha</text>
+<text x="990" y="666" class="caption">Entrada → enderezador → coche.</text>
+<text x="990" y="719" class="label">Extracción por debajo</text>
+<text x="990" y="754" class="caption">El giro necesita comparación con B0.</text>
+<text x="990" y="807" class="label">Circuito abierto de prueba</text>
+<text x="990" y="842" class="caption">Puede salir niebla al ambiente.</text>
+<text x="990" y="877" class="caption">Recogida de gotas ≠ captura total.</text>
+<text x="55" y="969" class="label">CICLO INICIAL · PULSAR Y SOLTAR</text>
+<rect x="70" y="990" width="128" height="48" rx="5" fill="#d9e4e1"/><rect x="198" y="990" width="858" height="48" fill="#b4d0cc"/><rect x="1056" y="990" width="300" height="48" rx="5" fill="#d9e4e1"/>
+<text x="95" y="1020" font-size="17">Arranque</text><text x="550" y="1020" font-size="18">Niebla habilitada · efecto útil por medir</text><text x="1141" y="1020" font-size="17">Despejado</text>
+<text x="70" y="1066" class="caption">0 s</text><text x="198" y="1066" class="caption">3 s</text><text x="1056" y="1066" class="caption">23 s</text><text x="1330" y="1066" class="caption">30 s</text>
+<text x="55" y="1104" font-size="16" fill="#687076" style="fill:#687076">Sin ensayos físicos · Fuente externa aparte · No es plano de fabricación ni simulación aerodinámica</text>
+</svg>

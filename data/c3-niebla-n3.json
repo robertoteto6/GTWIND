@@ -1,0 +1,116 @@
+{
+  "revision": "C3-N3",
+  "geometria": "C3-M11",
+  "fecha": "2026-10-07",
+  "salida": "outputs/c3-niebla-20261007",
+  "fuentes": [
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/catalogo.json",
+      "sha256": "5d86145b662129fb5260b0b4b1b8ce98e24434ee560fed6c40b04b7956834cf7"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/catalogo.json",
+      "sha256": "8f8e7819805d26f1b2ac4743cdc57aa2388bad6f3b7ac05b445d7bd319a572c4"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/verificacion-montaje.json",
+      "sha256": "42ec6f7e6caa0db6a2f6112af867f1f77eec3711693e937541beabeb74891d52"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/comparacion-reparto.json",
+      "sha256": "9453b8fe71a0f4baf6f19610e6f2e52447a865fa784aef658023a9467dfc7668"
+    }
+  ],
+  "aire": {
+    "viscosidad_pa_s": 1.81e-05,
+    "densidad_kg_m3": 1.2
+  },
+  "velocidad_comparacion_m_s": 0.3,
+  "presiones_exploratorias_pa": [
+    0,
+    0.5,
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "entrada_aire_candidata": {
+    "longitud_mm": 20,
+    "interiores_mm": [
+      2,
+      4,
+      6
+    ],
+    "interior_referencia_mm": 4,
+    "cad_integrado": false
+  },
+  "sensibilidades_locales": [
+    {
+      "id": "sin_locales",
+      "k_punta": 0,
+      "k_por_curva_tubo": 0,
+      "k_comun": 0,
+      "k_entrada": 0
+    },
+    {
+      "id": "K2",
+      "k_punta": 2,
+      "k_por_curva_tubo": 0.5,
+      "k_comun": 2,
+      "k_entrada": 2
+    },
+    {
+      "id": "K8",
+      "k_punta": 8,
+      "k_por_curva_tubo": 2,
+      "k_comun": 8,
+      "k_entrada": 8
+    }
+  ],
+  "redondeo_cola_mm": 0.05,
+  "perturbaciones_interior_cola_mm": [
+    -0.1,
+    0,
+    0.1
+  ],
+  "presiones_puntas_sinteticas_pa": [
+    0,
+    0,
+    0,
+    0,
+    0.5
+  ],
+  "fuentes_externas": [
+    {
+      "titulo": "Poiseuille y viscosidad",
+      "url": "https://openstax.org/books/college-physics/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law",
+      "consulta": "2026-10-07"
+    },
+    {
+      "titulo": "DOE: pérdidas de carga y coeficientes locales",
+      "url": "https://www.energy.gov/ehss/articles/doe-hdbk-10123-92",
+      "consulta": "2026-10-07"
+    },
+    {
+      "titulo": "von der Weiden et al. (2009): pérdidas de aerosol en tubos",
+      "url": "https://amt.copernicus.org/articles/2/479/2009/amt-2-479-2009.html",
+      "consulta": "2026-10-07"
+    }
+  ],
+  "desarrollo_solo_digital": true,
+  "primer_efecto": "Cinco salidas simultáneas",
+  "ensayos_fisicos": 0
+}

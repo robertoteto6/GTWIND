@@ -1,0 +1,15 @@
+{
+  "exterior_codo_mm": 4,
+  "interior_codo_mm": 2,
+  "radio_codo_mm": 8,
+  "altura_eje_salida_mm": 35,
+  "distancia_salida_mm": 15,
+  "exterior_espiga_mm": 4.4,
+  "longitud_espiga_mm": 8,
+  "exterior_collar_mm": 6.4,
+  "longitud_collar_mm": 5.5,
+  "exterior_brida_mm": 6,
+  "longitud_brida_mm": 2,
+  "inicio_brida_x_mm": 9,
+  "procedencia": "Cotas exteriores reconstruidas del generador M12; referencia nominal sin ensayos físicos."
+}

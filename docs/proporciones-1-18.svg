@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="840" viewBox="0 0 1400 840"><title>GTWIND: escala fija 1:18 y proporciones de referencia</title>
+<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#203148}.small{font-size:16px;fill:#536175}.label{font-size:20px;font-weight:600}.dim{font-size:16px;fill:#536175}.measure{stroke:#87919e;stroke-width:1.2;fill:none}.flow{stroke:#087f8c;stroke-width:3;fill:none;marker-end:url(#arrow)}</style><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9" fill="none" stroke="#087f8c" stroke-width="1.5"/></marker><marker id="dim" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0 L0 4 L8 8" fill="none" stroke="#87919e"/></marker><pattern id="channels" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 1 H12" stroke="#8ca5a8" stroke-width="1"/></pattern></defs>
+<rect width="1400" height="840" fill="#f7f5ef"/>
+<text x="64" y="58" class="label" text-anchor="start" style="font-size:32px">GTWIND</text>
+<text x="248" y="58" class="label" text-anchor="start" style="font-size:28px;fill:#087f8c">Escala fija del proyecto: 1:18</text>
+<text x="64" y="95" class="small" text-anchor="start" >03 OCT 2026 · Vista lateral · Medidas interiores de referencia</text>
+<path d="M64 116 H1336" class="measure"/><rect x="64" y="145" width="1272" height="590" rx="18" fill="#fffdf8" stroke="#087f8c" stroke-width="2"/>
+<text x="94" y="186" class="label" text-anchor="start" >Coche deportivo 1:18 · 26 × 12 × 7,5 cm</text>
+<text x="94" y="218" class="small" text-anchor="start" >Cabina propuesta · 40 × 40 × 15 cm (largo × ancho × alto)</text>
+<rect x="260" y="260" width="800" height="300" fill="#e6f3f1" stroke="#203148" stroke-width="2"/><path d="M260 560 H1060" style="stroke:#203148;stroke-width:4"/><path d="M280 315 H1030" class="flow"/>
+<g transform="translate(380,560) scale(4.7272727273,5)"><path d="M0 -9 L2 -18 L25 -23 L36 -30 L55 -30 L78 -19 L104 -15 L110 -10 L110 -7 L0 -7 Z" fill="#bd4b39" stroke="#803c32" stroke-width="1"/><path d="M30 -24 L38 -28 L53 -28 L67 -22 Z" fill="#203148"/>
+<circle cx="20" cy="-7" r="7" fill="#203148"/><circle cx="20" cy="-7" r="3" fill="#9ba7b4"/>
+<circle cx="88" cy="-7" r="7" fill="#203148"/><circle cx="88" cy="-7" r="3" fill="#9ba7b4"/>
+</g>
+<path d="M260 598 L1060 598" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="660" y="625" class="dim" text-anchor="middle" >40 cm de cabina</text>
+<path d="M260 654 L380 654" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="320.0" y="681" class="dim" text-anchor="middle" >6 cm libres</text>
+<path d="M380 654 L900 654" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="640.0" y="681" class="dim" text-anchor="middle" >26 cm de coche</text>
+<path d="M900 654 L1060 654" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="980.0" y="681" class="dim" text-anchor="middle" >8 cm libres</text>
+<path d="M1090 260 L1090 560" class="measure" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="1140" y="415" class="dim" text-anchor="middle" >15 cm</text>
+<text x="660" y="718" class="label" text-anchor="middle" >El coche ocupa el 50 % de la altura y el 65 % del largo</text>
+<text x="64" y="775" class="small" text-anchor="start" >La escala 1:18 está definida. Las medidas se confirmarán con la miniatura elegida.</text>
+<text x="64" y="814" class="small" text-anchor="start" >Silueta y trazas ilustrativas · Geometría pendiente de pruebas · No es un plano de fabricación.</text>
+</svg>

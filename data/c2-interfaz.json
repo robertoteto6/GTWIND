@@ -1,0 +1,918 @@
+{
+  "revision": "C2-E4",
+  "fecha": "2026-10-03",
+  "base_electrica": "C2-E3",
+  "geometria_base": "C2-D1",
+  "salida": "outputs/c2-interfaz-20261003",
+  "alcance": "Borrador lógico de protección 5 V y PWM con USB ausente; sin PCB fabricable",
+  "componentes": [
+    {
+      "id": "PS12",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "MEAN WELL GST25E12-P1J",
+      "especificacion": "12 V / 2,08 A, adaptador externo europeo",
+      "estado": "candidato documentado",
+      "fuente": "https://www.meanwell.com/Upload/PDF/GST25E/GST25E-SPEC.PDF",
+      "precio_unitario_eur": 15.4638,
+      "nombre": "Fuente 12 V",
+      "observacion_precio": {
+        "precio": 15.4638,
+        "proveedor": "DigiKey España",
+        "base": "IVA incluido; neto publicado 12,78 €",
+        "disponibilidad": "268 ud publicadas",
+        "url": "https://www.digikey.es/es/products/detail/mean-well-usa-inc/GST25E12-P1J/7703666"
+      }
+    },
+    {
+      "id": "USB",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "5 V regulados por USB-B para Uno; fuente separada de las cargas",
+      "estado": "selección pendiente",
+      "fuente": "https://support.arduino.cc/hc/en-us/articles/360018922259-What-power-supply-can-I-use-with-my-Arduino-board",
+      "precio_unitario_eur": null,
+      "nombre": "Alimentación USB de Uno",
+      "observacion_precio": null
+    },
+    {
+      "id": "MCU",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Arduino Uno R3",
+      "especificacion": "ATmega328P / 16 MHz / lógica 5 V",
+      "estado": "referencia del diseño",
+      "fuente": "https://docs.arduino.cc/hardware/uno-rev3/",
+      "precio_unitario_eur": 28.6407,
+      "nombre": "Arduino Uno R3",
+      "observacion_precio": {
+        "precio": 28.6407,
+        "proveedor": "Farnell España",
+        "base": "IVA incluido; importe publicado",
+        "disponibilidad": "Confirmar al cerrar cotización",
+        "url": "https://es.farnell.com/arduino/a000066/arduino-uno-placa-de-evaluaci/dp/2075382"
+      }
+    },
+    {
+      "id": "FAN",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "ARCTIC P12 Pro PST ACFAN00306A",
+      "especificacion": "120 × 120 × 25 mm, 12 V, 0,33 A; salida tach pin 3",
+      "estado": "documentado; niveles de tach pendientes de verificar",
+      "fuente": "https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf",
+      "precio_unitario_eur": null,
+      "nombre": "Ventilador",
+      "observacion_precio": null
+    },
+    {
+      "id": "MIST",
+      "cantidad": 1,
+      "unidad": "kit",
+      "referencia": "Seeed 101020090, driver y transductor originales",
+      "especificacion": "5 V / máximo 2 W; driver, transductor y cable originales",
+      "estado": "candidato; montaje y transporte pendientes",
+      "fuente": "https://wiki.seeedstudio.com/Grove-Water_Atomization/",
+      "precio_unitario_eur": 8.9,
+      "nombre": "Kit de atomización",
+      "observacion_precio": {
+        "precio": 8.9,
+        "proveedor": "BerryBase Alemania",
+        "base": "IVA incluido en web alemana; revisar destino España",
+        "disponibilidad": "4 ud publicadas; entrega España sin confirmar",
+        "url": "https://www.berrybase.de/seeed-grove-modul-fuer-vernebelung-von-wasser"
+      }
+    },
+    {
+      "id": "LED",
+      "cantidad": 1,
+      "unidad": "tira de 1 m",
+      "referencia": "Adafruit 5864",
+      "especificacion": "12 V; seis cortes de 87,5 mm; uso 525 mm",
+      "estado": "referencia C2-D1",
+      "fuente": "https://www.adafruit.com/product/5864",
+      "precio_unitario_eur": null,
+      "nombre": "Tira LED de 1 m",
+      "observacion_precio": null
+    },
+    {
+      "id": "QLED",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Infineon IRLZ44NPBF",
+      "especificacion": "MOSFET N de nivel lógico TO-220; LED por lado bajo",
+      "estado": "candidato documentado; patillas según ficha",
+      "fuente": "https://www.infineon.com/cms/de/product/power/mosfet/n-channel/irlz44n/?redirId=107346",
+      "precio_unitario_eur": null,
+      "nombre": "MOSFET de luz",
+      "observacion_precio": null
+    },
+    {
+      "id": "QPWM",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Alpha & Omega AO3400A",
+      "especificacion": "MOSFET N SOT-23, drain abierto sobre FAN:4; sustituye P2N2222A. G/S/D pendientes de asociar al footprint",
+      "estado": "Candidato C2-E4; sin montaje",
+      "fuente": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+      "precio_unitario_eur": null,
+      "nombre": "NPN de PWM",
+      "observacion_precio": null
+    },
+    {
+      "id": "RG",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "330 Ω / 0,25 W; serie de gate LED",
+      "estado": "valor de diseño",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Resistencia 330 Ω",
+      "observacion_precio": null
+    },
+    {
+      "id": "RB",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "RGPWM: 1,5 kΩ / 1 %, salida ISO7710 a puerta QPWM; sustituye RB 1 kΩ",
+      "estado": "Candidato C2-E4; sin montaje",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Resistencia de puerta PWM",
+      "observacion_precio": null
+    },
+    {
+      "id": "RPULL",
+      "cantidad": 4,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "4 × 10 kΩ: RSIG a GND, RGATE LED a GND, RPWMGATE a GND y RTACH a +5V_LOGICA. RBASE desaparece",
+      "estado": "Candidato C2-E4; sin montaje",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Resistencias 10 kΩ",
+      "observacion_precio": null
+    },
+    {
+      "id": "POT",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Potenciómetro lineal 10 kΩ",
+      "estado": "selección pendiente; ajuste dentro de caja",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Potenciómetro 10 kΩ",
+      "observacion_precio": null
+    },
+    {
+      "id": "BUTTON",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Adafruit 1445",
+      "especificacion": "Pulsador momentáneo normalmente abierto, panel 16 mm",
+      "estado": "referencia C2-D1",
+      "fuente": "https://www.adafruit.com/product/1445",
+      "precio_unitario_eur": null,
+      "nombre": "Pulsador",
+      "observacion_precio": null
+    },
+    {
+      "id": "F12",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Littelfuse 0229002.MXP",
+      "especificacion": "Fusible lento 2 A / 2AG; sustituye 1,5 A preliminar",
+      "estado": "Candidato con especificación DC; arranque y coordinación pendientes",
+      "fuente": "https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b",
+      "precio_unitario_eur": null,
+      "nombre": "Fusible entrada 12 V",
+      "observacion_precio": null
+    },
+    {
+      "id": "FFAN",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Littelfuse 0229.500MXP",
+      "especificacion": "Fusible lento 0,5 A / 2AG",
+      "estado": "Candidato con especificación DC; arranque y coordinación pendientes",
+      "fuente": "https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b",
+      "precio_unitario_eur": null,
+      "nombre": "Fusible ventilador",
+      "observacion_precio": null
+    },
+    {
+      "id": "FLED",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": "Littelfuse 0229001.MXP",
+      "especificacion": "Fusible lento 1 A / 2AG",
+      "estado": "Candidato con especificación DC; arranque y coordinación pendientes",
+      "fuente": "https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b",
+      "precio_unitario_eur": null,
+      "nombre": "Fusible LED",
+      "observacion_precio": null
+    },
+    {
+      "id": "WIRE",
+      "cantidad": null,
+      "unidad": "m",
+      "referencia": null,
+      "especificacion": "Cobre flexible AWG22 / 0,33 mm² para JST SM; diámetro de aislamiento 1,2–1,8 mm. Longitud y capacidad térmica pendientes",
+      "estado": "longitudes y capacidad según cable/protección pendientes",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Cable flexible",
+      "observacion_precio": null
+    },
+    {
+      "id": "HARNESS",
+      "cantidad": 1,
+      "unidad": "conjunto",
+      "referencia": null,
+      "especificacion": "Tres parejas SM de 2/3/4 vías, Grove, ventilador y entrada 12 V. Excluye cable, fusibles, portafusibles y placa, cotizados aparte",
+      "estado": "Sin segundo adaptador P1J; retención y espacio de cables pendientes",
+      "fuente": null,
+      "precio_unitario_eur": null,
+      "nombre": "Arnés y conexiones",
+      "observacion_precio": null
+    },
+    {
+      "id": "CAR",
+      "nombre": "Huracán Performante 1:18",
+      "cantidad": 1,
+      "unidad": "ud",
+      "referencia": null,
+      "especificacion": "Maisto 31391, referencia y medidas pendientes",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "ACR",
+      "nombre": "Ventanas acrílicas cortadas",
+      "cantidad": 1,
+      "unidad": "lote de 3",
+      "referencia": null,
+      "especificacion": "3 mm: 2 × 419 × 150,5 mm y 1 × 419 × 422 mm",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "PRINT",
+      "nombre": "Fabricación de 111 piezas",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "72 STL únicos; material, horas y consumo por laminar",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "SCREW",
+      "nombre": "Tornillería y fijaciones",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Desglosar conforme al catálogo C2-D1; no son 134 tornillos por contar recorridos",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "TUBE",
+      "nombre": "Tubos, puntas y racores",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Una salida inicial; longitud y referencias pendientes",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "VESSEL",
+      "nombre": "Vaso y montaje de mecha",
+      "cantidad": 1,
+      "unidad": "conjunto",
+      "referencia": null,
+      "especificacion": "Reserva CAD Ø50 × 70 mm; vaso y apoyo reales sin elegir",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "SEAL",
+      "nombre": "Juntas y consumibles",
+      "cantidad": 1,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Capota, ventanas, retención de cables y limpieza; selección pendiente",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "MARGIN",
+      "nombre": "Reserva para ajustes",
+      "cantidad": null,
+      "unidad": "lote",
+      "referencia": null,
+      "especificacion": "Asignar una cantidad y coste explícitos al cerrar el presupuesto",
+      "estado": "pendiente de definición/cotización",
+      "fuente": "docs/06-vitrina-completa-digital.md",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "DCDC",
+      "nombre": "Convertidor 12 a 5 V",
+      "referencia": "TRACO POWER TSR 1-2450",
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "5 V fijos / 1 A; entrada 6,5–36 V; SIP3; no ajustable",
+      "fuente": "https://www.mouser.com/datasheet/2/687/tsr1_datasheet-3049675.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "FBUCK",
+      "nombre": "Fusible entrada del convertidor",
+      "referencia": "Littelfuse 022901.5MXP",
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "Lento 1,5 A / 2AG; candidato de aplicación, distinto de los 1,6 A recomendados para el TSR",
+      "fuente": "https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "HFS",
+      "nombre": "Portafusibles",
+      "referencia": "Littelfuse 01500274Z",
+      "cantidad": 4,
+      "unidad": "ud",
+      "especificacion": "4 portafusibles 2AG para F12/FFAN/FLED/FBUCK; AWG16 necesita transición a AWG22",
+      "fuente": "https://www.littelfuse.com/assetdocs/fuse-holder-150-datasheet?assetguid=662e5ae4-2c3a-4d7a-8642-e7d9db02703d",
+      "estado": "Candidato C2-E4; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "BUFMIST",
+      "nombre": "Buffer de señal de atomización",
+      "referencia": "TI SN74LVC1G125DBVR",
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "SOT-23-5; VCC desde +5V_MIST, entrada D3 y salida SIG; Ioff a VCC=0",
+      "fuente": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "CBUF",
+      "nombre": "Desacoplo del buffer",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "100 nF cerámico, ≥10 V, junto a BUFMIST; referencia pendiente",
+      "fuente": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "RIN",
+      "nombre": "Resistencia entrada del buffer",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "10 kΩ / 0,25 W, entrada A a GND; referencia pendiente",
+      "fuente": null,
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "PBOARD",
+      "nombre": "Placa de distribución y control",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "Reserva 40 × 25 mm heredada; no hay pistas, footprints, bornes ni encaje completo. Revisar con ocho partidas nuevas",
+      "fuente": null,
+      "estado": "Candidato C2-E4; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "UMIST",
+      "nombre": "Protección electrónica 5 V",
+      "referencia": "TI TPS2553DBVR-1",
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "DBV 6 pines; EN alto, bloqueo tras sobrecorriente sostenida. No confundir con TPS2553DBVR sin -1",
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "RILIM",
+      "nombre": "Resistencia de límite de corriente",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "49,9 kΩ / 1 % entre ILIM y GND; candidato con arranque desconocido",
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "CINM",
+      "nombre": "Desacoplo entrada protección",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "100 nF cerámico ≥10 V junto a IN/GND; valor efectivo mínimo 100 nF por verificar",
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "COUTM",
+      "nombre": "Reserva condensador salida",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "1 µF cerámico ≥10 V candidato; capacidad real de Grove y transitorios pendientes",
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "ISOPWM",
+      "nombre": "Interfaz PWM con estado alto por defecto",
+      "referencia": "TI ISO7710D",
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "SOIC D-8; sin F. VCC1 Uno/USB; VCC2 +5V_BUCK antes de UMIST; GND1/GND2 comunes",
+      "fuente": "https://www.ti.com/lit/ds/symlink/iso7710.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "CPWM1",
+      "nombre": "Desacoplo lado lógico PWM",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "100 nF cerámico ≥10 V junto a VCC1/GND1",
+      "fuente": "https://www.ti.com/lit/ds/symlink/iso7710.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "CPWM2",
+      "nombre": "Desacoplo lado cargas PWM",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "100 nF cerámico ≥10 V junto a VCC2/GND2",
+      "fuente": "https://www.ti.com/lit/ds/symlink/iso7710.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    },
+    {
+      "id": "RPWMIN",
+      "nombre": "Resistencia entrada PWM",
+      "referencia": null,
+      "cantidad": 1,
+      "unidad": "ud",
+      "especificacion": "10 kΩ de IN de ISO7710 a +5V_LOGICA; reset alto por defecto",
+      "fuente": "https://www.ti.com/lit/ds/symlink/iso7710.pdf",
+      "estado": "Candidato digital; sin montaje",
+      "precio_unitario_eur": null,
+      "observacion_precio": null
+    }
+  ],
+  "precios": {
+    "moneda": "EUR",
+    "criterio": "41 partidas C2-E4; tres precios heredados, sin cotización nueva. Excel C2-E2 histórico",
+    "total_vitrina_eur": null,
+    "portes_eur": null,
+    "observaciones_con_precio": 3
+  },
+  "conectores": {
+    "familia": "JST SM",
+    "fuente": "https://www.jst-mfg.com/product/pdf/eng/eSM.pdf",
+    "corriente_max_ficha_a": 3,
+    "cable_mm2": [
+      0.08,
+      0.33
+    ],
+    "aislamiento_mm": [
+      1.2,
+      1.8
+    ],
+    "conectores": [
+      {
+        "id": "J5",
+        "vias": 2,
+        "pin_housing": "SMR-02V-B",
+        "socket_housing": "SMP-02V-BC",
+        "asignacion": {
+          "1": "GND",
+          "2": "+5V_MIST"
+        }
+      },
+      {
+        "id": "J12",
+        "vias": 3,
+        "pin_housing": "SMR-03V-B",
+        "socket_housing": "SMP-03V-BC",
+        "asignacion": {
+          "1": "GND",
+          "2": "+12V",
+          "3": "NC, cavidad vacía"
+        }
+      },
+      {
+        "id": "JLED",
+        "vias": 4,
+        "pin_housing": "SMR-04V-B",
+        "socket_housing": "SMP-04V-BC",
+        "asignacion": {
+          "1": "LED_NEG_CONMUTADO",
+          "2": "+12V_LED",
+          "3": "NC, cavidad vacía",
+          "4": "NC, cavidad vacía"
+        }
+      }
+    ],
+    "contacto_pin": "SYM-001T-P0.6",
+    "contacto_socket": "SHF-001T-0.8BS",
+    "cantidad_pin": 6,
+    "cantidad_socket": 6,
+    "orientacion": "Fuente: contactos hembra/socket; carga: contactos pin. Número estampado, no inferir izquierda/derecha",
+    "retencion_adaptaciones_p1j_resuelta": null,
+    "espacio_caja_verificado": false,
+    "nota_retencion": "Dos adaptaciones P1J dejan de existir; retención de la única entrada aún pendiente",
+    "nota_j5": "Interno; pin 2 después de UMIST. No existe FMIST en esta revisión"
+  },
+  "redes": [
+    {
+      "nombre": "GND",
+      "terminales": [
+        "PS12:-",
+        "J12:1",
+        "J5:1",
+        "FAN:1",
+        "GROVE:GND",
+        "QLED:S",
+        "UNO:GND",
+        "POT:extremo_GND",
+        "BUTTON:2",
+        "DCDC:2",
+        "BUFMIST:3",
+        "BUFMIST:1",
+        "CBUF:2",
+        "RIN:2",
+        "QPWM:S",
+        "RSIG:2",
+        "RGATE:2",
+        "RPWMGATE:2",
+        "UMIST:2",
+        "RILIM:2",
+        "CINM:2",
+        "COUTM:2",
+        "ISOPWM:4",
+        "ISOPWM:5",
+        "CPWM1:2",
+        "CPWM2:2"
+      ]
+    },
+    {
+      "nombre": "+12V_PRE_F12",
+      "terminales": [
+        "PS12:+",
+        "J12:2",
+        "F12:entrada"
+      ]
+    },
+    {
+      "nombre": "+12V_FUSIBLE",
+      "terminales": [
+        "F12:salida",
+        "FFAN:entrada",
+        "FLED:entrada",
+        "FBUCK:entrada"
+      ]
+    },
+    {
+      "nombre": "+12V_FAN",
+      "terminales": [
+        "FFAN:salida",
+        "FAN:2"
+      ]
+    },
+    {
+      "nombre": "+12V_LED",
+      "terminales": [
+        "FLED:salida",
+        "JLED:2",
+        "LED:+"
+      ]
+    },
+    {
+      "nombre": "LED_NEG_CONMUTADO",
+      "terminales": [
+        "LED:-",
+        "JLED:1",
+        "QLED:D"
+      ]
+    },
+    {
+      "nombre": "+5V_LOGICA",
+      "terminales": [
+        "UNO:5V",
+        "POT:extremo_5V",
+        "RTACH:2",
+        "ISOPWM:1",
+        "ISOPWM:3",
+        "CPWM1:1",
+        "RPWMIN:2"
+      ]
+    },
+    {
+      "nombre": "BUTTON_SIGNAL",
+      "terminales": [
+        "UNO:D2",
+        "BUTTON:1"
+      ]
+    },
+    {
+      "nombre": "LED_MANDO",
+      "terminales": [
+        "UNO:D4",
+        "RG:1"
+      ]
+    },
+    {
+      "nombre": "LED_GATE",
+      "terminales": [
+        "RG:2",
+        "QLED:G",
+        "RGATE:1"
+      ]
+    },
+    {
+      "nombre": "TACH_PENDIENTE",
+      "terminales": [
+        "FAN:3",
+        "UNO:D7",
+        "RTACH:1"
+      ]
+    },
+    {
+      "nombre": "AJUSTE",
+      "terminales": [
+        "POT:cursor",
+        "UNO:A0"
+      ]
+    },
+    {
+      "nombre": "+12V_BUCK",
+      "terminales": [
+        "FBUCK:salida",
+        "DCDC:1"
+      ]
+    },
+    {
+      "nombre": "+5V_BUCK",
+      "terminales": [
+        "DCDC:3",
+        "UMIST:1",
+        "UMIST:3",
+        "CINM:1",
+        "ISOPWM:8",
+        "CPWM2:1"
+      ]
+    },
+    {
+      "nombre": "+5V_MIST",
+      "terminales": [
+        "J5:2",
+        "GROVE:VCC",
+        "BUFMIST:5",
+        "CBUF:1",
+        "UMIST:6",
+        "COUTM:1"
+      ]
+    },
+    {
+      "nombre": "MIST_MANDO",
+      "terminales": [
+        "UNO:D3",
+        "BUFMIST:2",
+        "RIN:1"
+      ]
+    },
+    {
+      "nombre": "MIST_SIG",
+      "terminales": [
+        "BUFMIST:4",
+        "GROVE:SIG",
+        "RSIG:1"
+      ]
+    },
+    {
+      "nombre": "PWM_MANDO_INVERTIDO",
+      "terminales": [
+        "UNO:D9",
+        "ISOPWM:2",
+        "RPWMIN:1"
+      ]
+    },
+    {
+      "nombre": "PWM_SALIDA_AISLADOR",
+      "terminales": [
+        "ISOPWM:6",
+        "RGPWM:1"
+      ]
+    },
+    {
+      "nombre": "PWM_GATE",
+      "terminales": [
+        "RGPWM:2",
+        "QPWM:G",
+        "RPWMGATE:1"
+      ]
+    },
+    {
+      "nombre": "PWM_FAN",
+      "terminales": [
+        "QPWM:D",
+        "FAN:4"
+      ]
+    },
+    {
+      "nombre": "MIST_ILIM",
+      "terminales": [
+        "UMIST:5",
+        "RILIM:1"
+      ]
+    }
+  ],
+  "controles_abiertos": [
+    "Grove: rango de tensión admisible, consumo, impulso de arranque y capacidad interna",
+    "Fallo de buck con 12 V presentes, brownout USB y retorno por tacómetro por resolver",
+    "Disparo/rearme electrónico y estados SIG durante pérdida parcial de alimentación",
+    "PCB, footprints, temperaturas, EMC, terminales, empalmes y espacio de servicio",
+    "Coordinación de los cuatro fusibles restantes e inversión/sobretensión no desarrolladas",
+    "Cotización de 41 partidas y actualización del Excel histórico",
+    "Interfaz de vaso/mecha/transductor y perfil de impresión sin medidas suficientes"
+  ],
+  "compras_realizadas": 0,
+  "impresiones_realizadas": 0,
+  "ensayos_fisicos_realizados": 0,
+  "alimentacion": {
+    "adaptadores_12v": 1,
+    "adaptadores_5v_de_cargas": 0,
+    "fuente_logica": "USB independiente para Uno",
+    "conversion": "TSR 1-2450 fijo, interno y no aislado",
+    "intercambio_dos_p1j_eliminado_en_esquema": true,
+    "entrada_12v_polaridad": "Centro positivo; conector y retención por seleccionar",
+    "proteccion_inversion_polaridad_diseniada": false,
+    "rail_5v_mist_rango_verificado": false,
+    "traco": {
+      "entrada_v": [
+        6.5,
+        36
+      ],
+      "salida_v": 5,
+      "salida_max_a": 1,
+      "rizado_tipico_mvpp": 50,
+      "exactitud_max_pct": 2,
+      "limitacion_corriente_tipica_a": 2.5,
+      "fusible_entrada_recomendado_a": 1.6,
+      "patillas": {
+        "1": "+Vin",
+        "2": "GND",
+        "3": "+Vout"
+      },
+      "envolvente_cuerpo_mm": [
+        11.7,
+        7.5,
+        10.1
+      ],
+      "ficha_revision": "2025-08-07",
+      "fuente": "https://www.mouser.com/datasheet/2/687/tsr1_datasheet-3049675.pdf"
+    },
+    "pwm": {
+      "aislador": "ISO7710D sin F",
+      "alimentacion_salida": "+5V_BUCK",
+      "usb_ausente_con_buck_valido": "Salida alta -> QPWM conduce -> PWM ventilador bajo -> petición 0 %",
+      "buck_ausente_con_12v_presentes": "Sin estado garantizado; PWM abierto y giro máximo posibles",
+      "aislamiento_galvanico_del_sistema": false,
+      "polaridad_firmware_cambia": false,
+      "parada_fisica_verificada": false
+    }
+  },
+  "protecciones": {
+    "serie": "Littelfuse 229; lenta 2AG",
+    "fuente": "https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b",
+    "rango_dc_ficha_v": 125,
+    "interrupcion_dc_ficha_a": 10000,
+    "apertura_200pct_s": [
+      3,
+      20
+    ],
+    "apertura_135pct_max_s": 3600,
+    "selectividad_validada": false,
+    "fusibles": [
+      {
+        "id": "F12",
+        "corriente_nominal_a": 2.0,
+        "resistencia_fria_nominal_ohm": 0.0698,
+        "i2t_fusion_nominal_a2s": 30.0
+      },
+      {
+        "id": "FFAN",
+        "corriente_nominal_a": 0.5,
+        "resistencia_fria_nominal_ohm": 0.6935,
+        "i2t_fusion_nominal_a2s": 1.64
+      },
+      {
+        "id": "FLED",
+        "corriente_nominal_a": 1.0,
+        "resistencia_fria_nominal_ohm": 0.212,
+        "i2t_fusion_nominal_a2s": 5.64
+      },
+      {
+        "id": "FBUCK",
+        "corriente_nominal_a": 1.5,
+        "resistencia_fria_nominal_ohm": 0.1077,
+        "i2t_fusion_nominal_a2s": 20.0
+      }
+    ],
+    "proteccion_mist": {
+      "referencia": "TPS2553DBVR-1",
+      "RILIM_ohm": 49900,
+      "tolerancia_resistor_pct": 1,
+      "r_on_tipica_25c_ohm": 0.085,
+      "r_on_max_25c_ohm": 0.095,
+      "r_on_max_menos40_a125c_ohm": 0.135,
+      "nominal_ficha_49_9k_a": 0.52,
+      "bloqueo_sobrecorriente_sostenida": true,
+      "retardo_fault_ms": [
+        5,
+        10
+      ],
+      "respuesta_corto_tipica_us": 2,
+      "rearme": "Cambiar EN o cortar/restaurar entrada; no mediante botón del firmware actual",
+      "proteccion_sobretension_5v": false,
+      "arranque_grove_validado": false,
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps2553.pdf"
+    }
+  },
+  "terminales_nc": [
+    "UMIST:4",
+    "ISOPWM:7",
+    "J12:3",
+    "JLED:3",
+    "JLED:4"
+  ],
+  "alias_partidas": {
+    "RB": [
+      "RGPWM"
+    ],
+    "RPULL": [
+      "RSIG",
+      "RGATE",
+      "RPWMGATE",
+      "RTACH"
+    ]
+  }
+}
