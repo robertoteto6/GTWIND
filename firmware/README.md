@@ -33,41 +33,6 @@ arduino-cli compile --fqbn arduino:avr:uno firmware/gtwind_c2_e5
 
 La entrega incluye pruebas y HEX seco compilado en `outputs/c2-supervision-20261003/`. No se ha cargado una placa. C2-E1 se conserva sin modificar.
 
-## Antecedente: C2-E1
+## Retirado: C2-E1 y C1-E1
 
-Abrir [gtwind_c2/gtwind_c2.ino](gtwind_c2/gtwind_c2.ino) para Uno R3 / ATmega328P. Ver [electrónica y protocolo C2-E1](../docs/07-desarrollo-digital-c2.md): luz a 12 V, tacómetro condicionado a 0–5 V en D7 y gate con 330 Ω. Es un sketch independiente con sus tres archivos; no mezclar su control con C1.
-
-La entrega usa `HABILITAR_NIEBLA = false` en `control.h`. Cuenta flancos de tacómetro antes de permitir niebla, aplica un impulso de 100 % durante el primer segundo, enclava fallos, reconoce sin reiniciar en la misma pulsación y habilita watchdog nominal de 1 s. Umbrales y tiempos son candidatos de ensayo. No hay sensor de nivel ni medición de caudal; verificar señales, circuitos y reset sobre la placa sigue pendiente.
-
-```sh
-clang++ -std=c++11 -Wall -Wextra -Werror tests/control_c2_test.cpp -o /tmp/gtwind-control-c2-test
-/tmp/gtwind-control-c2-test
-arduino-cli compile --fqbn arduino:avr:uno firmware/gtwind_c2
-```
-
-La compilación no conecta cargas ni programa una placa. El firmware seco compilado y el informe se guardan en `outputs/c2-desarrollo-digital-20261003/`. La resistencia a fallos del circuito real no se demuestra con pruebas de lógica.
-
-## Histórico: C1-E1
-
-También se conserva como control de puesta en marcha C2-D1. Para C2 usar las [conexiones de vitrina completa](../docs/06-vitrina-completa-digital.md): la tira LED candidata cambia a **12 V**; D4 sigue entregando únicamente señal al MOSFET. El esquema C1 de luz a 5 V es histórico. No hay válvulas ni modos de cinco salidas implementados.
-
-Abrir `gtwind_c1/gtwind_c1.ino` en Arduino IDE y elegir Uno R3 / ATmega328P. El montaje usa lógica de 5 V y Timer1 a 25 kHz; no emplear el mismo cableado en una placa de 3,3 V sin adaptar señales y alimentación.
-
-Consultar el [esquema y las conexiones de ensayo](../docs/04-preparacion-ensayo-c1.md) antes de conectar cargas. Los GPIO solo entregan señales. El circuito de potencia, sus protecciones, polaridad del PWM, alimentación USB y consumos deben verificarse en banco.
-
-Secuencia: 3 s de arranque, 20 s de habilitación, 7 s de despejado. Segunda pulsación durante arranque/niebla cancela generación; durante despejado se ignora. Tras reinicio queda en espera. Botón a GND, rebote de 35 ms y liberación previa si está retenido al iniciar. Un potenciómetro ajusta duty; no calcula velocidad del aire. Modo de una boquilla, sin válvulas ni sensores.
-
-Prueba de lógica, sin placa:
-
-```sh
-clang++ -std=c++11 -Wall -Wextra -Werror tests/ciclo_test.cpp -o /tmp/gtwind-ciclo-test
-/tmp/gtwind-ciclo-test
-```
-
-Compilación de firmware con el CLI de Arduino instalado:
-
-```sh
-arduino-cli compile --fqbn arduino:avr:uno firmware/gtwind_c1
-```
-
-Los tests simulan tiempo y pulsaciones. No confirman PWM físico, visibilidad ni resistencia a fallos de componentes. El programa no supervisa agua ni giro del ventilador.
+Los sketches `gtwind_c2` (C2-E1) y `gtwind_c1` (C1-E1, primer soporte de ensayo) y sus pruebas se retiraron el 11 de octubre de 2026 con el resto de fuentes de esas revisiones. Siguen en el historial de Git (`git show a2ebf9d:firmware/gtwind_c1/gtwind_c1.ino`) y sus conexiones en las guías [C2](../docs/06-vitrina-completa-digital.md) y [C1](../docs/05-impresion-montaje-c1.md).

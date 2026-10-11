@@ -10,7 +10,7 @@
 - M12/N4 y C3-E1 son las referencias vigentes. El piloto P1 de CadQuery es un candidato independiente; no sustituye piezas del montaje.
 - A8 conserva M6. No presentar sus trayectorias como resultados del montaje M12 ni cambiar su etiqueta sin recalcular su geometría y comprobarla.
 - `outputs/` guarda sólo lo vigente: las referencias M12/N4 y E1/M11, los estudios registrados en `data/proyecto-activo.json` y las entradas de entregas anteriores fijadas por huella. Por decisión del usuario (11-oct-2026) las entregas superadas no se conservan en disco ni en GitHub; su historial son las fuentes en Git.
-- No mover ni reescribir lo que queda en `outputs/`: también son entradas de revisiones posteriores. Los generadores y pruebas anteriores a M12 siguen como fuentes fijadas por huella, pero sin sus entregas ya no son ejecutables.
+- No mover ni reescribir lo que queda en `outputs/`: también son entradas de revisiones posteriores. De las revisiones anteriores a M12 quedan las guías y las fuentes fijadas por huella, que sin sus entregas no son ejecutables; el resto se retiró y está en el historial de Git (commit `a2ebf9d`).
 
 ## Parámetros, formatos y unidades
 - Para el piloto, resolver parámetros mediante `cad/proyecto.py`. Los diámetros se heredan de M12 salvo modificación explícita en `data/cad-parametrico.json`; CAD y cálculo deben usar la misma lista ordenada T1–T5.

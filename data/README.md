@@ -61,22 +61,22 @@ Reconstruir en una carpeta nueva con `python cad/reproducir_c3_e1.py`, herramien
 
 ## Conexiones desmontables candidatas C3-N2
 
-[c3-conexiones.json](c3-conexiones.json) registra las interfaces nominales del módulo, cinco puertos a 12 mm y entrada trasera X=95,5. Fuentes M9 con SHA-256; diez piezas, cinco pares M3 y tubos propuestos 6/4. La espiga reduce el paso a 3,2 mm durante 8 mm. [Guía](../docs/26-conexiones-desmontables-c3.md) · [Visor](../outputs/c3-conexiones-20261006/visor-conexiones.html). Candidato independiente, sin nuevas rutas completas ni anclajes: no sustituye M9.
+[c3-conexiones.json](c3-conexiones.json) registra las interfaces nominales del módulo, cinco puertos a 12 mm y entrada trasera X=95,5. Fuentes M9 con SHA-256; diez piezas, cinco pares M3 y tubos propuestos 6/4. La espiga reduce el paso a 3,2 mm durante 8 mm. [Guía](../docs/26-conexiones-desmontables-c3.md). Candidato independiente, sin nuevas rutas completas ni anclajes: no sustituye M9.
 
 ## Reparto de niebla C3-N1
 
-[c3-reparto-niebla.json](c3-reparto-niebla.json) configura una red de aire seco sobre longitudes verificadas M9, con cinco boquillas simultáneas. Presiones y variantes son supuestas; no sustituyen medidas. [Informe](../outputs/c3-reparto-20261006/LEEME.md) · [Guía](../docs/25-reparto-de-niebla-c3.md). `analizar_reparto_c3.py` conserva el registro físico existente al regenerar. Los STL y el paquete M9 se conservan como entrega anterior; N1 se entrega separado.
+[c3-reparto-niebla.json](c3-reparto-niebla.json) configura una red de aire seco sobre longitudes verificadas M9, con cinco boquillas simultáneas. Presiones y variantes son supuestas; no sustituyen medidas. [Guía](../docs/25-reparto-de-niebla-c3.md). `analizar_reparto_c3.py` conserva el registro físico existente al regenerar. Los STL y el paquete M9 se conservan como entrega anterior; N1 se entrega separado.
 
 ## Antecedente C3-M9: distribuidor y boquillas
 
-[c3-distribucion.json](../data/c3-distribucion.json) define cinco ramales y alimentación común, conserva cuatro rutas LED R1 y modifica campana, pasos y guías. Diez recorridos nominalmente libres con galga radial de 0,2 mm frente a piezas y entre galgas. 79 piezas, siete muestras, 138 pares; 56 STL M8 idénticos. [Guía M9](../docs/24-distribuidor-y-boquillas-c3.md) · [Visor](../outputs/c3-distribucion-20261006/visor-vitrina.html). Conexiones reales, sellado y arnés completo pendientes.
+[c3-distribucion.json](../data/c3-distribucion.json) define cinco ramales y alimentación común, conserva cuatro rutas LED R1 y modifica campana, pasos y guías. Diez recorridos nominalmente libres con galga radial de 0,2 mm frente a piezas y entre galgas. 79 piezas, siete muestras, 138 pares; 56 STL M8 idénticos. [Guía M9](../docs/24-distribuidor-y-boquillas-c3.md). Conexiones reales, sellado y arnés completo pendientes.
 
 Radios nominales LED/ramales R8 y común R10; 30 escenarios, 24 construibles. Longitudes entre puntos de servicio, sin cortes liberados. La referencia aerodinámica M9 se entrega separada: A8 continúa M6 y E6 no cambia. Material, radios comerciales, conexión axial y mantenimiento completo no confirmados.
 
 
 ## Recorridos de cables y tubos C3-R1
 
-[c3-recorridos.json](c3-recorridos.json) enlaza mediante SHA-256 la mecánica M8 y referencias E6. Asigna provisionalmente cuatro canales LED y cinco de tubo; conserva cuatro posiciones libres. Nueve polilíneas, diámetro nominal y tres radios por ruta, interfaces conocidas/desconocidas y criterios de holgura explícitos. Los radios son objetivos de diseño y no valores de fabricante. [Guía](../docs/23-recorridos-cables-y-tubos-c3.md) · [Visor](../outputs/c3-recorridos-20261006/visor-recorridos.html).
+[c3-recorridos.json](c3-recorridos.json) enlaza mediante SHA-256 la mecánica M8 y referencias E6. Asigna provisionalmente cuatro canales LED y cinco de tubo; conserva cuatro posiciones libres. Nueve polilíneas, diámetro nominal y tres radios por ruta, interfaces conocidas/desconocidas y criterios de holgura explícitos. Los radios son objetivos de diseño y no valores de fabricante. [Guía](../docs/23-recorridos-cables-y-tubos-c3.md).
 
 El generador rechaza fuentes cambiadas y radios que no caben; no reduce curvas automáticamente. Cuatro rutas LED libres frente a piezas/referencias, cinco candidatos de tubo con choques. Las longitudes no incluyen interiores, conectores ni bucles, y `longitud_corte_mm` queda vacía/nula. Los orígenes de los tubos representan un distribuidor hipotético, no conexiones existentes. M8, datos aerodinámicos, registros de ensayos y firmware se conservan.
 
@@ -85,18 +85,6 @@ El generador rechaza fuentes cambiadas y radios que no caben; no reduce curvas a
 [simulacion-humo-a8.json](simulacion-humo-a8.json) se genera con `cad/preparar_simulacion_proyecto.py --revision A8-C3` desde M6/catálogo/secciones y A6. Registra cámara 349×225×117, origen CAD [25,5;7,5;90], cinco puntas, reserva y 18 condiciones. Sus fuentes y las referencias A7 conservan SHA-256. [Simulador](../outputs/simulacion-humo-a8-20261005/simulador-humo.html) · [Guía](../docs/aerodinamica/README.md).
 
 El cuaderno local almacena medidas/repeticiones con instantáneas y se exporta como CSV/JSON. No cambia este JSON ni el CSV físico del proyecto. No hay medidas precargadas; ejemplos explícitamente sintéticos. Registro físico existente se conserva al regenerar. Caja/coche supuestos; no simula servicios o ventilador completos. A4–A7 y sus registros se conservan; un registro M5 no se renombra M6. [Datos A7](simulacion-humo-a7.json) · [Guía histórica A7](../docs/aerodinamica/historico-a7-c3.md).
-
-## Aerodinámica histórica A3-C3
-
-[aerodinamica-a3.json](aerodinamica-a3.json) continúa A2 con cámara 350 × 208 × 110 mm, ángulos horizontal/vertical de boquilla y nueve orientaciones de ensayo. Genera el [calculador A3](../outputs/aerodinamica-a3-20261004/calculador-aerodinamica.html) y 43 condiciones propuestas. Las medidas y coeficientes siguen pendientes. La comparativa del navegador no sincroniza este archivo ni el registro CSV. [Guía A3](../docs/aerodinamica/historico-a3-c3.md).
-
-## Aerodinámica histórica A1/C2
-
-[aerodinamica-coches.json](aerodinamica-coches.json) configura el nuevo [calculador por coche](../outputs/aerodinamica-20261004/calculador-aerodinamica.html). Contiene la cámara C2-D1, propiedades supuestas del aire, posición del coche y de la boquilla, sensibilidad del trazador y primera ficha Huracán GT18-006. Los campos de dimensiones medidas y coeficientes de ensayo siguen en `null`; no se sustituyen con coeficientes del vehículo real.
-
-Para añadir coches, conservar el ID de la base, la escala 18 y la procedencia de las medidas. Tres dimensiones positivas sustituyen la estimación; las medidas parciales no forman una envolvente completa. Las posiciones de ensayo y los resultados físicos son datos distintos. Exportar una configuración desde el visor no reescribe este archivo ni el catálogo histórico. [Guía A1](../docs/aerodinamica/historico-a1-c2.md).
-
-`python3 cad/analizar_aerodinamica.py` genera cálculos y escenarios en `outputs/aerodinamica-20261004`, y conserva el registro editable de resultados existente. El caudal y las velocidades son objetivos hasta medirlos. Las vistas representan colocación geométrica, sin resolver el humo alrededor de la carrocería.
 
 ## Catálogo de investigación inicial
 
@@ -107,7 +95,7 @@ Consulta: 3 de octubre de 2026. Contiene 14 candidatos, 39 referencias de fuente
 - `coches-1-18.csv`: tabla de 14 filas, separador coma y UTF-8 con BOM. Elegir estos ajustes al importar en Excel en español.
 - `coches-1-18.json`: registros completos, fuentes, metadatos y supuestos del proyecto.
 - `coches-1-18.sqlite`: tablas `coches`, `fuentes` y `metadatos`; `id` identifica de forma estable cada modelo.
-- [Excel editable](../outputs/coches-1-18-20261003/base-coches-1-18.xlsx): pestañas Impacto, Catalogo y Aerodinamica.
+- La hoja Excel editable (pestañas Impacto, Catalogo y Aerodinamica) formaba parte de la entrega `outputs/coches-1-18-20261003`, retirada el 11 de octubre de 2026.
 - [Análisis del proyecto](../docs/03-base-coches-1-18.md): selección, limitaciones y efecto en cabina, aire y presupuesto.
 
 Los formatos son una misma fotografía inicial. Editar Excel no actualiza automáticamente JSON, CSV o SQLite. Al actualizar, conservar los ID, documentar fecha y fuente, y sincronizar explícitamente las copias necesarias. Añadir nuevas filas requiere ampliar las tablas y rangos de cálculo del Excel; el archivo actual calcula los 14 candidatos.
@@ -127,6 +115,8 @@ Los formatos son una misma fotografía inicial. Editar Excel no actualiza autom�
 La disponibilidad describe la ficha consultada. «Añadir al carrito» no garantiza existencias futuras ni entrega. El precio del Solido agotado no se considera una oferta disponible. No se han aplicado descuentos ni convertido divisas. La base no contiene compras realizadas.
 
 ## Fórmulas del Excel
+
+La hoja se retiró con su entrega; estas son las fórmulas que aplicaba sobre los datos que siguen aquí.
 
 En Impacto, C5 fija la escala 18; C6:C20 contienen cabina, margen, velocidades, viscosidad y referencias de presupuesto B0 histórico. C18 = presupuesto B0 − coche incluido en B0. C21 es el coste del resto de C1, excluyendo coche: queda vacío hasta cotizarlo. El presupuesto actual de ensayos es flexible; 250 € es solo referencia histórica. En Catalogo M:O se introducen las medidas físicas completas, incluyendo espejos y ala.
 
@@ -148,63 +138,25 @@ La asociación entre pestañas utiliza ID mediante búsquedas exactas. Las URLs 
 
 Comprobar referencia, versión y precio entregado; medir o solicitar L/W/H completos; inspeccionar bajos, huecos y ala; confirmar fijación; validar niebla en el primer prototipo. Mantener notas de discrepancias de año/configuración: Ford Heritage, GT3 RS, GT3 Touring, GT2 RS y Bolide requieren especial atención.
 
-## Configuraciones del soporte de ensayo
-
-El antecedente de conjunto completo es `c2-vitrina-digital.json`, revisión C2-D1. Define carcasa de 660 × 432 × 260 mm, reserva del coche, ventanas y referencias comerciales; las dimensiones medidas siguen siendo `null`. Ver [guía de fabricación completa](../docs/06-vitrina-completa-digital.md). Los generadores no son paramétricos universales: cambios globales exigen revisar uniones y pruebas. La configuración mecánica vigente de 40 cm es C3-M9, descrita al final de esta guía.
-
-`c1-huracan.json` conserva el soporte inicial C1-E1. `c1-huracan-e1b.json` conserva su revisión con retención M3 y base de 12 mm; genera en una carpeta separada. Ambas mantienen las dimensiones del coche como estimaciones y los campos físicos desconocidos. Ver [montaje C1-E1b](../docs/05-impresion-montaje-c1.md).
-
-La ficha `outputs/c1-impresion-20261003/ficha-impresion.json` recoge impresora, laminado, ajustes y futuras mediciones. Rellenarla no sincroniza automáticamente las configuraciones ni el cuaderno Excel: introducir las medidas verificadas explícitamente al realizar el ensayo y conservar la revisión utilizada.
-
-## Datos de aprovisionamiento C2-E2
-
-`c2-aprovisionamiento.json` conserva la revisión C2-E2 para presupuesto, conectores y cable candidato. Conserva las 20 partidas eléctricas C2-E1 y añade ocho reservas del conjunto. Los cuatro precios son observaciones públicas con fuente/fecha, sin pedido ni coste total cerrado. Los valores `null` son pendientes, no cero. Incluye redes lógicas, tres parejas JST SM y cálculo ideal de caída de tensión.
-
-Las cotizaciones originales de la hoja se conservan en «Referencias»; las cantidades y precios de «Presupuesto» son editables y no reescriben este JSON automáticamente. Para regenerar con otros datos se debe actualizar el generador y su lista de observaciones. [Guía C2-E2](../docs/08-aprovisionamiento-y-cableado-c2.md).
-
-## Antecedente de alimentación C2-E3
-
-`c2-alimentacion.json` conserva el antecedente C2-E3 de alimentación, protecciones y señal SIG. Se genera con `cad/preparar_alimentacion_c2.py` desde la revisión histórica C2-E2 y las decisiones explícitas del generador. Tiene 34 partidas, elimina PS5 externa y añade siete líneas. Los tres precios restantes son históricos, no una nueva cotización. Incluye fuentes, redes lógicas, fichas, protecciones candidatas y límites pendientes. [Guía C2-E3](../docs/09-alimentacion-y-protecciones-c2.md).
-
-Los cálculos y seis pruebas futuras se guardan en `outputs/c2-alimentacion-20261003`. El generador no sobrescribe un registro de ensayos existente y no actualiza la hoja histórica C2-E2. Para cambiar decisiones de C2-E3, actualizar el generador antes de regenerar; editar solo el JSON no las conserva en la siguiente ejecución.
-
-## Antecedente de interfaz y protección C2-E4
-
-`c2-interfaz.json` prevalece en conexiones y componentes sobre C2-E3. Se genera desde ese antecedente con `cad/preparar_interfaz_c2.py`; tiene 41 partidas, sustituye FMIST por TPS2553DBVR-1 y cambia PWM a ISO7710D/AO3400A. Masas comunes, positivos USB/cargas separados. Retirar el fusible de niebla deja cuatro portafusibles. Precios heredados y total pendiente; el Excel histórico no se actualiza automáticamente. [Guía C2-E4](../docs/10-interfaz-y-proteccion-c2.md).
-
-`outputs/c2-interfaz-20261003` incluye 54 escenarios de caída, 12 estados estáticos, conexiones, esquema y cinco pruebas futuras pendientes. Las fichas nuevas descargadas tienen URL/fecha/SHA-256. El estado del ventilador sin buck, el rango Grove y el PCB siguen abiertos. El generador conserva cualquier registro físico existente, firmware y entregas anteriores.
-
 ## Antecedente de supervisión C2-E5
 
-`c2-supervision.json` se genera desde E4 con `cad/preparar_supervision_c2.py` y prevalece en redes/lista. Contiene 62 partidas, corte candidato fan, divisor supervisor, recepción Schmitt y ruta del firmware independiente E5. Los 48 estados y los márgenes DC no equivalen a ensayos eléctricos. Umbral de supervisión no valida tensión Grove; salida/pulsos del tacómetro, brownout, PCB, arnés y cotizaciones siguen abiertos. [Guía C2-E5](../docs/11-supervision-y-tacometro-c2.md).
+`c2-supervision.json` conserva las 62 partidas, las redes y la ruta del firmware independiente E5. Su generador y su entrega se retiraron; el archivo sigue porque `cad/preparar_placa_arnes_c2.py` lo cita como origen de E6. Los 48 estados y los márgenes DC que describe no equivalen a ensayos eléctricos.
 
-Las pruebas/compilación y el registro físico pendiente quedan en `outputs/c2-supervision-20261003`. El generador conserva el registro y las revisiones anteriores. Editar únicamente el JSON no cambia decisiones persistidas en el generador.
+## Antecedente C2-E6: placa y arnés
 
-## Placa y arnés vigentes C2-E6
-
-`c2-placa-arnes.json` se genera desde E5 con `cad/preparar_placa_arnes_c2.py` y prevalece en redes/lista de 64 partidas. Añade USUPUSB/CUSB y señala el firmware E6 y la placa 85×30 mm sin pistas. La captura por interrupción y los márgenes de supervisión son propuestas comprobadas en software/modelos, sin ensayo eléctrico.
-
-`outputs/c2-placa-arnes-20261003/arnes.json` conserva coordenadas, longitudes y reservas; `electronica/c2-e6/colocacion.json` conserva courtyards/pads de placa. La verificación mecánica usa las mallas D1 sin sobrescribirlas y añade tres sustituciones candidatas C2-D2. Registros físicos permanecen vacíos; presupuesto sin total. [Guía E6](../docs/12-placa-arnes-y-fallos-c2.md).
+`c2-placa-arnes.json` conserva las redes y la lista de 64 partidas de C2-E6, con el firmware E6 y la placa de 85×30 mm sin pistas; `electronica/c2-e6/colocacion.json` conserva courtyards y pads. Están fijados por huella porque E1, Q3 y Q6 parten de sus huellas KiCad. La entrega se retiró: de ella quedan sólo las ocho huellas de `outputs/c2-placa-arnes-20261003/fuentes`. [Guía E6](../docs/12-placa-arnes-y-fallos-c2.md).
 
 ## Sujeciones mecánicas C2-M1
 
-`c2-sujeciones.json` se genera con `cad/generar_sujeciones_c2.py`. Define bandeja, repisas, apoyos PCB, ranuras, seis tornillos/tuercas candidatos y nueve correas candidatas. Complementa las redes E6 sin modificarlas. La caja sustituye la anterior y la bandeja añade una pieza: 112 en el conjunto, más cupón de calibración separado.
-
-La salida `outputs/c2-sujeciones-20261004` conserva catálogo/transformaciones, barrido de extracción y cinco ensayos pendientes. Regenerar no borra resultados físicos existentes. Editar sólo JSON no persiste cambios del generador. [Guía M1](../docs/13-caja-desmontable-c2.md).
+`c2-sujeciones.json` define bandeja, repisas, apoyos de PCB, ranuras, seis tornillos y nueve correas candidatas de la caja de control. Su generador y su entrega se retiraron; el archivo sigue porque `cad/generar_compacta.py` (C3-D1) lo lee al trasladar la caja M1 al compacto. [Guía M1](../docs/13-caja-desmontable-c2.md).
 
 ## Rediseño C3 de 40 cm
 
-`c3-vitrina-compacta.json` define 400 × 240 × 210 mm y cámara 350 × 208 × 110 mm. `aerodinamica-c3.json` lleva esa cámara al calculador A2-C3 y su registro separado. Las configuraciones C2 y A1 se conservan como fuentes históricas; no copiar sus coordenadas de arnés al compacto. Caja M1: traslación (-87, 0, 0) mm, sin escalar.
+`c3-vitrina-compacta.json` define 400 × 240 × 210 mm y cámara 350 × 208 × 110 mm. No copiar al compacto las coordenadas de arnés de C2. Caja M1: traslación (-87, 0, 0) mm, sin escalar.
 
 ## Montaje inferior C3-M1
 
 `c3-montaje.json` conserva las dimensiones de C3 y define 46 fijaciones nuevas: 18 M3×10, 20 M3×12, 4 M3×16 avellanados y 4 M3×35 cilíndricos. El catálogo exporta sus posiciones y estados de acceso. Hay 69 mallas de montaje y un cupón separado; las rutas de arnés y retención superior siguen pendientes.
-
-## Antecedente de montaje C3-M2
-
-`c3-superior.json` continúa M1, con 400 × 240 × 210 mm y 24 M3×12/tuercas adicionales para marcos y techo. Total desde D1: 18 M3×10, 44 M3×12, 4 M3×16 avellanados y 4 M3×35 cilíndricos; 70 tuercas y cuatro arandelas. Se exportan 77 piezas de montaje, cupón general y cuatro muestras de interfaz separadas. Los laterales cambian a 349 × 110,5 mm y el techo baja a Z=203–206, con bridas hasta Z=210. Usar cortes, marcos y suelos M2 juntos. [Guía M2](../docs/16-marcos-techo-vitrina-40cm.md).
-
-Los generadores fijan los detalles geométricos de cada revisión y el catálogo registra las posiciones reales. Cambios globales de configuración requieren revisar generador y comprobaciones. Extremos, luces, juntas, arnés, impresión y ensayos físicos permanecen pendientes; E6 sigue seco.
 
 ## Distribuidor paramétrico candidato C3-P5
 

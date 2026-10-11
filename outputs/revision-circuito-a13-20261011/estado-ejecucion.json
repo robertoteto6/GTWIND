@@ -1901,7 +1901,7 @@
   "niebla_habilitada": false,
   "cad_piezas_candidatas": false,
   "fuentes_ejecucion": {
-    "AGENTS.md": "fce0d75233a257ffcf3f6f5268ebea198baf5726ddb531845e100ba54a28b961",
+    "AGENTS.md": "d5cc59911ac26d71a8edeba9d62896c546f3238fa0647183e8a800cd70f6a5d0",
     "cad/analizar_niebla_n3.py": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504",
     "cad/analizar_reparto_c3.py": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117",
     "cad/boquillas_parametricas.py": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577",
@@ -2000,7 +2000,7 @@
     "data/soportes-m12-referencia.json": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96",
     "data/soportes-parametricos-p6.json": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504",
     "data/supervision-grove-q2.json": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42",
-    "docs/00-versiones-y-nomenclatura.md": "280518354c4c7ae14082fc7281ad987cdcf26dffd99b0bd62b2dee7adaf87076",
+    "docs/00-versiones-y-nomenclatura.md": "916aaeddc29d66cce5adda4dd84320ae60f9f7fd67735cbd2d4b662ed66c4318",
     "docs/36-electronica-grove-c3-q3.md": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a",
     "docs/45-circuito-aire-a12.md": "c40ba44c2f4478990d52d421f1bd5e6d379cf5e56039b5737be0fb9627b78840",
     "docs/47-revision-circuito-aire-a13.md": "28cc98735bbaab5283906f7162c96e3e354b725096cefdad9c4152e23ada8536",
@@ -4278,7 +4278,7 @@
   },
   "avisos_celdas_sin_cortar": 97,
   "historicos": {
-    "archivos_verificados": 1976,
+    "archivos_verificados": 1971,
     "alterados": 0
   }
 }

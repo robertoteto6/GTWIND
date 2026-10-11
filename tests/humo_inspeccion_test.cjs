@@ -29,4 +29,6 @@ test('Escala basada en módulo de velocidad; curl lineal y diferencias que exclu
   data.solid[2+4*(0+4*2)]=1;near(cellValue(data,2,1,2,'vorticity'),2,1e-6);data.solid[2+4*(2+4*2)]=1;assert.equal(cellValue(data,2,1,2,'vorticity'),null);assert.equal(cellValue(data,2,0,2,'speed'),null);
   const map=slice(data,plane(data,'side',30),'vorticity');assert.ok(map.missing>0);assert.ok(map.max>1.99&&map.max<2.01);
 });
-const report={revision:'A6-C3',testsPassed:tests.length,tests,solver_modificado:false,validacion_fisica:false};const output=path.join(__dirname,'../outputs/simulacion-humo-a6-20261004');fs.mkdirSync(output,{recursive:true});fs.writeFileSync(path.join(output,'verificacion-inspeccion.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
+const report={revision:'A6-C3',testsPassed:tests.length,tests,solver_modificado:false,validacion_fisica:false};
+// La entrega A6 se retiró: el informe sólo se guarda en la carpeta que indique GTWIND_TEST_OUTPUT.
+const output=process.env.GTWIND_TEST_OUTPUT;if(output){fs.mkdirSync(output,{recursive:true});fs.writeFileSync(path.join(output,'verificacion-inspeccion.json'),JSON.stringify(report,null,2)+'\n');}console.log(JSON.stringify(report));
