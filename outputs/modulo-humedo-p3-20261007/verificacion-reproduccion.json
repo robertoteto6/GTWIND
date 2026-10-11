@@ -1,0 +1,16 @@
+{
+  "revision": "C3-P3",
+  "reconstruccion_desde_zip": true,
+  "analisis_identico": true,
+  "manifest_verificado": true,
+  "referencias_preservadas": true,
+  "registro_cero_y_null_preservado": true,
+  "fuente_modificada_rechazada": true,
+  "salida_intacta_tras_rechazo": true,
+  "fallo_sin_zip_ni_aprobacion_antigua": true,
+  "entrega_anterior_conservada_con_huella": true,
+  "regresiones_p1_p2_temporales": true,
+  "zip_p1_p2_independientes": true,
+  "estado_p3_en_zip_p1_p2": true,
+  "fabricacion_liberada": false
+}

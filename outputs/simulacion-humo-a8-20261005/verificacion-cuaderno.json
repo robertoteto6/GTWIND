@@ -1,0 +1,14 @@
+{
+  "revision": "A8-C3",
+  "fecha": "2026-10-05",
+  "testsPassed": 5,
+  "tests": [
+    "Medidas desconocidas y cero se distinguen; fechas y negativos se rechazan",
+    "Diferencias y balance usan medidas sin validar el modelo ni predecir despejado",
+    "Preparación usa U/V medidas, preserva precisión y exige misma referencia",
+    "CSV y JSON conservan instantánea, multilineas y observaciones; importación es atómica",
+    "Registro A7 conserva M5, filas vacías se omiten y reimportar no duplica"
+  ],
+  "datos_sinteticos": true,
+  "validacion_fisica": false
+}

@@ -1,0 +1,1 @@
+{"revision":"C3-M11","webgl_verificado":true,"controles":2,"vista_control":true,"seleccion_ruta":true,"anchos":[390,768,1360],"errores":[],"solicitudes_red":[]}

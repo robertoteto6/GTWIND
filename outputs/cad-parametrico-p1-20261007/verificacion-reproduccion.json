@@ -1,0 +1,10 @@
+{
+  "revision": "C3-P1",
+  "reconstruccion_desde_zip": true,
+  "step_volumen_reproducido": true,
+  "calculo_identico": true,
+  "registro_con_cero_preservado": true,
+  "fuente_modificada_rechazada": true,
+  "salida_intacta_tras_rechazo": true,
+  "fabricacion_liberada": false
+}

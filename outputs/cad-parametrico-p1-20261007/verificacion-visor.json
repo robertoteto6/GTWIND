@@ -1,0 +1,14 @@
+{
+  "revision": "C3-P1",
+  "webgl_verificado": true,
+  "vistas": 4,
+  "boquillas": 5,
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "errores": [],
+  "solicitudes_red": []
+}

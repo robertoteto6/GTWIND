@@ -1,0 +1,17 @@
+{
+  "estado": "exploracion_interrumpida",
+  "motivo": "Incorporar herrajes nominales y LED expuestos antes de calcular aire",
+  "archivos": {
+    "estado-ejecucion.json": "78d2c6fbe91500d87f72e1d187a92edb2777711daec124b976e34eda882b4af5",
+    "parametros-resueltos.json": "441ed439679ba43548437316128c5f9e50218811136d85f41988acfb2bedef42",
+    "verificacion-malla.json": "237b0481837d887aca6568fabd3714fc7396ac2c2520a10f376078a01005ba08",
+    "geometria-registrada.json": "094be4ad4efe16e76f19bc3d891ff1c533b63cfedf2854b33479d87632067f25",
+    "logs/checkMesh.log": "1adf72707396cec2892022040b63f5839356b69fa4939e77d3a4676ae942143d",
+    "logs/snappy.log": "84402777ef39b3fa0c675fe1a506fbc006485d097a4289f638f83142c0b743ac",
+    "logs/blockMesh.log": "9dd93b0542652f8131f0ee3a4ea57880435414abca1485e5cb48c7dac840fe3e",
+    "fuentes/cad/geometria_cfd_a12.py": "4ec66cd3b68d58ede5098cedff78143977eec7a4e219d52ed33b55f1fc795e07",
+    "fuentes/cad/openfoam_a12.py": "41eafaf18cb5d4aa54638cb84dfc82def2b58a320781e344ba9c61b1d8d0c5ea",
+    "fuentes/cad/circuito_aire_a12.py": "b34c9c6790c5e94e2eb7af234d4fbe212ad70b95c45930c464971d6119d7de04",
+    "fuentes/data/circuito-aire-a12.json": "448096da6cca6b78c7f361edb6de5dfd748f647f763a009962c1ddb3bb8ed716"
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "revision": "C3-P4",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "unidades": "mm",
+  "salida": "outputs/conjunto-parametrico-p4-20261009",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "parametros": {
+    "margen_radial_servicios_mm": 0.2,
+    "paso_mantenimiento_mm": 0.25
+  },
+  "fuentes": [
+    {
+      "ruta": "data/cad-parametrico.json",
+      "sha256": "56b74b05e035d1f2e2b1a00224a13cdcb4ec8b42550847dd7766d23f0f9b0ee9"
+    },
+    {
+      "ruta": "data/cad-campana-p2.json",
+      "sha256": "1b4664d9bd29ec63e612b01e4fc8fa752fb087f0bef1b5333f158aef216f635a"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/analizar_niebla_n3.py",
+      "sha256": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504"
+    },
+    {
+      "ruta": "cad/analizar_reparto_c3.py",
+      "sha256": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    }
+  ],
+  "boquillas": {
+    "revision": "C3-P1",
+    "referencia": "C3-M12",
+    "unidades": "mm",
+    "salida": "outputs/cad-parametrico-p1-20261007",
+    "parametros": {
+      "colas_mm": [
+        1.8,
+        2.0,
+        2.2,
+        2.5,
+        3.2
+      ],
+      "tolerancia_exportacion_mm": 0.01,
+      "tolerancia_angular_rad": 0.05,
+      "exterior_codo_mm": 4,
+      "interior_codo_mm": 2,
+      "radio_codo_mm": 8,
+      "altura_eje_salida_mm": 35,
+      "distancia_salida_mm": 15,
+      "exterior_espiga_mm": 4.4,
+      "longitud_espiga_mm": 8,
+      "exterior_collar_mm": 6.4,
+      "longitud_collar_mm": 5.5,
+      "exterior_brida_mm": 6,
+      "longitud_brida_mm": 2,
+      "inicio_brida_x_mm": 9,
+      "longitud_cola_mm": 13
+    },
+    "estado": "Candidato paramétrico; cinco interiores heredados de M12. Sin integración ni fabricación liberada.",
+    "entrada": {
+      "ambiente_mm": [
+        90,
+        240,
+        77
+      ],
+      "camara_mm": [
+        90,
+        210,
+        77
+      ],
+      "interior_mm": 4,
+      "exterior_mm": 8,
+      "longitud_recta_mm": 30,
+      "ranura_base": {
+        "origen_mm": [
+          85.8,
+          234,
+          72.8
+        ],
+        "dimensiones_mm": [
+          8.4,
+          6.2,
+          17.4
+        ]
+      },
+      "nivel_agua_maximo_medido_mm": null,
+      "proteccion_salpicaduras_validada": false
+    },
+    "boquillas": [
+      {
+        "id": "boquilla_1_45",
+        "ramal": "T1",
+        "centro_entrada_mm": [
+          38,
+          50,
+          100
+        ],
+        "punta_mm": [
+          53,
+          50,
+          135
+        ],
+        "paso_espiga_mm": 1.8,
+        "longitud_espiga_mm": 8,
+        "paso_cuerpo_mm": 1.8,
+        "longitud_cuerpo_mm": 5,
+        "interior_codo_mm": 2,
+        "longitud_mm": 33.56637061435917,
+        "radio_mm": 8,
+        "radio_maximo_polilinea_mm": 15.000000000000002,
+        "arcos": [
+          {
+            "vertice": 1,
+            "radio_mm": 8,
+            "angulo_rad": 1.5707963267948966,
+            "centro_mm": [
+              46.0,
+              50.0,
+              127.0
+            ],
+            "inicio_mm": [
+              38.0,
+              50.0,
+              127.0
+            ],
+            "fin_mm": [
+              46.0,
+              50.0,
+              135.0
+            ]
+          }
+        ],
+        "paso_maximo_muestreo_mm": 0.6,
+        "error_cuerda_maximo_mm": 0.004873383847233903,
+        "longitud_cola_total_mm": 13,
+        "diametro_candidato": true,
+        "ensayo_fisico": false
+      },
+      {
+        "id": "boquilla_2_25",
+        "ramal": "T2",
+        "centro_entrada_mm": [
+          38,
+          110,
+          80
+        ],
+        "punta_mm": [
+          53,
+          110,
+          115
+        ],
+        "paso_espiga_mm": 2.0,
+        "longitud_espiga_mm": 8,
+        "paso_cuerpo_mm": 2.0,
+        "longitud_cuerpo_mm": 5,
+        "interior_codo_mm": 2,
+        "longitud_mm": 33.56637061435917,
+        "radio_mm": 8,
+        "radio_maximo_polilinea_mm": 15.000000000000002,
+        "arcos": [
+          {
+            "vertice": 1,
+            "radio_mm": 8,
+            "angulo_rad": 1.5707963267948966,
+            "centro_mm": [
+              46.0,
+              110.0,
+              107.0
+            ],
+            "inicio_mm": [
+              38.0,
+              110.0,
+              107.0
+            ],
+            "fin_mm": [
+              46.0,
+              110.0,
+              115.0
+            ]
+          }
+        ],
+        "paso_maximo_muestreo_mm": 0.6,
+        "error_cuerda_maximo_mm": 0.004873383847233903,
+        "longitud_cola_total_mm": 13,
+        "diametro_candidato": true,
+        "ensayo_fisico": false
+      },
+      {
+        "id": "boquilla_2_55",
+        "ramal": "T3",
+        "centro_entrada_mm": [
+          38,
+          120,
+          110
+        ],
+        "punta_mm": [
+          53,
+          120,
+          145
+        ],
+        "paso_espiga_mm": 2.2,
+        "longitud_espiga_mm": 8,
+        "paso_cuerpo_mm": 2.2,
+        "longitud_cuerpo_mm": 5,
+        "interior_codo_mm": 2,
+        "longitud_mm": 33.56637061435917,
+        "radio_mm": 8,
+        "radio_maximo_polilinea_mm": 15.000000000000002,
+        "arcos": [
+          {
+            "vertice": 1,
+            "radio_mm": 8,
+            "angulo_rad": 1.5707963267948966,
+            "centro_mm": [
+              46.0,
+              120.0,
+              137.0
+            ],
+            "inicio_mm": [
+              38.0,
+              120.0,
+              137.0
+            ],
+            "fin_mm": [
+              46.0,
+              120.0,
+              145.0
+            ]
+          }
+        ],
+        "paso_maximo_muestreo_mm": 0.6,
+        "error_cuerda_maximo_mm": 0.004873383847233903,
+        "longitud_cola_total_mm": 13,
+        "diametro_candidato": true,
+        "ensayo_fisico": false
+      },
+      {
+        "id": "boquilla_2_80",
+        "ramal": "T4",
+        "centro_entrada_mm": [
+          38,
+          129.5,
+          135
+        ],
+        "punta_mm": [
+          53,
+          129.5,
+          170
+        ],
+        "paso_espiga_mm": 2.5,
+        "longitud_espiga_mm": 8,
+        "paso_cuerpo_mm": 2.5,
+        "longitud_cuerpo_mm": 5,
+        "interior_codo_mm": 2,
+        "longitud_mm": 33.56637061435917,
+        "radio_mm": 8,
+        "radio_maximo_polilinea_mm": 15.000000000000002,
+        "arcos": [
+          {
+            "vertice": 1,
+            "radio_mm": 8,
+            "angulo_rad": 1.5707963267948966,
+            "centro_mm": [
+              46.0,
+              129.5,
+              162.0
+            ],
+            "inicio_mm": [
+              38.0,
+              129.5,
+              162.0
+            ],
+            "fin_mm": [
+              46.0,
+              129.5,
+              170.0
+            ]
+          }
+        ],
+        "paso_maximo_muestreo_mm": 0.6,
+        "error_cuerda_maximo_mm": 0.004873383847233903,
+        "longitud_cola_total_mm": 13,
+        "diametro_candidato": true,
+        "ensayo_fisico": false
+      },
+      {
+        "id": "boquilla_3_45",
+        "ramal": "T5",
+        "centro_entrada_mm": [
+          38,
+          190,
+          100
+        ],
+        "punta_mm": [
+          53,
+          190,
+          135
+        ],
+        "paso_espiga_mm": 3.2,
+        "longitud_espiga_mm": 8,
+        "paso_cuerpo_mm": 3.2,
+        "longitud_cuerpo_mm": 5,
+        "interior_codo_mm": 2,
+        "longitud_mm": 33.56637061435917,
+        "radio_mm": 8,
+        "radio_maximo_polilinea_mm": 15.000000000000002,
+        "arcos": [
+          {
+            "vertice": 1,
+            "radio_mm": 8,
+            "angulo_rad": 1.5707963267948966,
+            "centro_mm": [
+              46.0,
+              190.0,
+              127.0
+            ],
+            "inicio_mm": [
+              38.0,
+              190.0,
+              127.0
+            ],
+            "fin_mm": [
+              46.0,
+              190.0,
+              135.0
+            ]
+          }
+        ],
+        "paso_maximo_muestreo_mm": 0.6,
+        "error_cuerda_maximo_mm": 0.004873383847233903,
+        "longitud_cola_total_mm": 13,
+        "diametro_candidato": true,
+        "ensayo_fisico": false
+      }
+    ],
+    "fuentes": [
+      {
+        "ruta": "data/c3-niebla-cad.json",
+        "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+        "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+        "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+      },
+      {
+        "ruta": "data/c3-niebla-n3.json",
+        "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+      },
+      {
+        "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+        "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+      },
+      {
+        "ruta": "cad/generar_niebla_m12.py",
+        "sha256": "c78aac1d0ae5900dbdda58f0f2338792f3180612568fc1a99874f62d071fce88"
+      },
+      {
+        "ruta": "data/c3-electronica.json",
+        "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+      },
+      {
+        "ruta": "data/simulacion-humo-a8.json",
+        "sha256": "fe0a0636df4638bf81c753c97565fca2aaf86054ba95877bdc9470227c37508b"
+      },
+      {
+        "ruta": "data/boquilla-m12-referencia.json",
+        "sha256": "a53a9404b285583f5f0bd9831399054f4551c750b1a24bfded96815a9d6696c5"
+      }
+    ],
+    "fuente_configuracion": {
+      "ruta": "/Users/robertoteto6/Documents/GTWIND/data/cad-parametrico.json",
+      "sha256": "56b74b05e035d1f2e2b1a00224a13cdcb4ec8b42550847dd7766d23f0f9b0ee9"
+    },
+    "colas_referencia_mm": [
+      1.8,
+      2.0,
+      2.2,
+      2.5,
+      3.2
+    ],
+    "revision_mecanica": "C3-M12",
+    "fabricacion_liberada": false,
+    "ensayos_fisicos": 0
+  },
+  "campana": {
+    "revision": "C3-P2",
+    "referencia": "C3-M12",
+    "unidades": "mm",
+    "salida": "outputs/cad-campana-p2-20261007",
+    "geometria_referencia": "data/campana-m12-referencia.json",
+    "parametros": {
+      "tolerancia_exportacion_mm": 0.01,
+      "tolerancia_angular_rad": 0.05
+    },
+    "fuentes": [
+      {
+        "ruta": "data/campana-m12-referencia.json",
+        "sha256": "07d5ed453e1fb5d6b1129cca10af1d31e89185840a5240965bdf5dd65d9c66ff"
+      },
+      {
+        "ruta": "data/c3-electromontaje.json",
+        "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+      },
+      {
+        "ruta": "data/c3-integracion.json",
+        "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+        "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+      },
+      {
+        "ruta": "cad/generar_modulos_c3.py",
+        "sha256": "ed2a4f4d90bee946b1e60a59a0e059ec5b926a8589e0164cf971a7f35613be5a"
+      },
+      {
+        "ruta": "cad/generar_distribucion_c3.py",
+        "sha256": "04c34cbf9d518c4dbeff4e40b7944937c9c93548d448723bde06d90b43329a94"
+      },
+      {
+        "ruta": "cad/generar_integracion_c3.py",
+        "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+      },
+      {
+        "ruta": "cad/generar_electromontaje_c3.py",
+        "sha256": "f517fc2033f0e0ed7936811cfe5f63e785d00a1d5d3cac9d313a91d9bb2c6400"
+      },
+      {
+        "ruta": "cad/generar_montaje_c3.py",
+        "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+      }
+    ],
+    "estado": "Campana paramétrica candidata; interfaces nominales M12 comprobadas, sin sustituir el montaje.",
+    "geometria": {
+      "revision": "C3-M12",
+      "unidades": "mm",
+      "cuerpo": {
+        "dimensiones_mm": [
+          80,
+          80,
+          10
+        ],
+        "origen_mm": [
+          30,
+          133,
+          72
+        ]
+      },
+      "camara": {
+        "dimensiones_mm": [
+          74,
+          74,
+          8
+        ],
+        "origen_mm": [
+          33,
+          136,
+          71
+        ]
+      },
+      "pasos_iniciales": [
+        {
+          "diametro_mm": 6.3,
+          "longitud_mm": 12,
+          "origen_mm": [
+            85,
+            173,
+            71
+          ]
+        },
+        {
+          "diametro_mm": 5.3,
+          "longitud_mm": 12,
+          "origen_mm": [
+            57,
+            173,
+            71
+          ]
+        },
+        {
+          "diametro_mm": 3.2,
+          "longitud_mm": 12,
+          "origen_mm": [
+            70,
+            156,
+            71
+          ]
+        }
+      ],
+      "aporte_m9": {
+        "cilindros": [
+          {
+            "diametro_mm": 6.5,
+            "longitud_mm": 3,
+            "origen_mm": [
+              85,
+              173,
+              79
+            ]
+          },
+          {
+            "diametro_mm": 10,
+            "longitud_mm": 10,
+            "origen_mm": [
+              36,
+              190,
+              72
+            ]
+          }
+        ],
+        "caja": {
+          "dimensiones_mm": [
+            4,
+            14,
+            10
+          ],
+          "origen_mm": [
+            110,
+            166,
+            72
+          ]
+        },
+        "cortes": [
+          {
+            "diametro_mm": 6.8,
+            "longitud_mm": 14,
+            "origen_mm": [
+              102,
+              173,
+              77
+            ],
+            "direccion": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "diametro_mm": 5,
+            "longitud_mm": 12,
+            "origen_mm": [
+              36,
+              190,
+              71
+            ]
+          }
+        ]
+      },
+      "aporte_m10": {
+        "cilindros": [
+          {
+            "diametro_mm": 10,
+            "longitud_mm": 10,
+            "origen_mm": [
+              36,
+              190,
+              72
+            ]
+          },
+          {
+            "diametro_mm": 12.8,
+            "longitud_mm": 10,
+            "origen_mm": [
+              38,
+              190,
+              72
+            ]
+          }
+        ],
+        "corte": {
+          "diametro_mm": 6.8,
+          "longitud_mm": 12,
+          "origen_mm": [
+            38,
+            190,
+            71
+          ]
+        }
+      },
+      "aporte_m11": {
+        "corte": {
+          "diametro_mm": 3.8,
+          "longitud_mm": 12,
+          "origen_mm": [
+            70,
+            156,
+            72
+          ]
+        }
+      },
+      "fijacion": {
+        "interior_mm": 3.6,
+        "exterior_asiento_mm": 6.5,
+        "profundidad_asiento_mm": 1.7,
+        "extension_superior_mm": 0.15
+      },
+      "procedencia": "Reconstrucción nominal de M6 → M9 → M10 → M11 → M12. Cotas de fuentes conservadas, no medidas físicas."
+    },
+    "entrada": {
+      "ambiente_mm": [
+        90,
+        240,
+        77
+      ],
+      "camara_mm": [
+        90,
+        210,
+        77
+      ],
+      "interior_mm": 4,
+      "exterior_mm": 8,
+      "longitud_recta_mm": 30,
+      "ranura_base": {
+        "origen_mm": [
+          85.8,
+          234,
+          72.8
+        ],
+        "dimensiones_mm": [
+          8.4,
+          6.2,
+          17.4
+        ]
+      },
+      "nivel_agua_maximo_medido_mm": null,
+      "proteccion_salpicaduras_validada": false
+    },
+    "fijaciones": [
+      {
+        "id": "campana_1_1",
+        "grupo": "campana_a_deposito",
+        "cabeza": "avellanado",
+        "longitud_mm": 16,
+        "origen_mm": [
+          34.0,
+          137.0,
+          82.0
+        ],
+        "direccion": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "tuerca_inicio_mm": [
+          34.0,
+          137.0,
+          69.5
+        ],
+        "acceso_requiere": [
+          "suelo completo retirado",
+          "campana retirada para cargar tuercas"
+        ],
+        "taladro_mm": 3.6,
+        "tornillo": "ref_fijacion_campana_1_1_tornillo",
+        "tuerca": "ref_fijacion_campana_1_1_tuerca"
+      },
+      {
+        "id": "campana_1_2",
+        "grupo": "campana_a_deposito",
+        "cabeza": "avellanado",
+        "longitud_mm": 16,
+        "origen_mm": [
+          34.0,
+          209.0,
+          82.0
+        ],
+        "direccion": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "tuerca_inicio_mm": [
+          34.0,
+          209.0,
+          69.5
+        ],
+        "acceso_requiere": [
+          "suelo completo retirado",
+          "campana retirada para cargar tuercas"
+        ],
+        "taladro_mm": 3.6,
+        "tornillo": "ref_fijacion_campana_1_2_tornillo",
+        "tuerca": "ref_fijacion_campana_1_2_tuerca"
+      },
+      {
+        "id": "campana_2_1",
+        "grupo": "campana_a_deposito",
+        "cabeza": "avellanado",
+        "longitud_mm": 16,
+        "origen_mm": [
+          106.0,
+          137.0,
+          82.0
+        ],
+        "direccion": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "tuerca_inicio_mm": [
+          106.0,
+          137.0,
+          69.5
+        ],
+        "acceso_requiere": [
+          "suelo completo retirado",
+          "campana retirada para cargar tuercas"
+        ],
+        "taladro_mm": 3.6,
+        "tornillo": "ref_fijacion_campana_2_1_tornillo",
+        "tuerca": "ref_fijacion_campana_2_1_tuerca"
+      },
+      {
+        "id": "campana_2_2",
+        "grupo": "campana_a_deposito",
+        "cabeza": "avellanado",
+        "longitud_mm": 16,
+        "origen_mm": [
+          106.0,
+          209.0,
+          82.0
+        ],
+        "direccion": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "tuerca_inicio_mm": [
+          106.0,
+          209.0,
+          69.5
+        ],
+        "acceso_requiere": [
+          "suelo completo retirado",
+          "campana retirada para cargar tuercas"
+        ],
+        "taladro_mm": 3.6,
+        "tornillo": "ref_fijacion_campana_2_2_tornillo",
+        "tuerca": "ref_fijacion_campana_2_2_tuerca"
+      }
+    ],
+    "fuente_configuracion": {
+      "ruta": "/Users/robertoteto6/Documents/GTWIND/data/cad-campana-p2.json",
+      "sha256": "1b4664d9bd29ec63e612b01e4fc8fa752fb087f0bef1b5333f158aef216f635a"
+    },
+    "fabricacion_liberada": false,
+    "ensayos_fisicos": 0,
+    "sustituye_montaje": false
+  }
+}

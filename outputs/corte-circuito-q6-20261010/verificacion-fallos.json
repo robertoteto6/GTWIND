@@ -1,0 +1,59 @@
+{
+  "revision": "C3-Q6",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "control",
+      "superado": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "json_invalido",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fallo_herramienta",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "permiso_wdi",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "red_intercambiada",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "temporizador_corto",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "vias_gemelas",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "ruteo_incompleto",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

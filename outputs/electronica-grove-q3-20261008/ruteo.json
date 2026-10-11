@@ -1,0 +1,152 @@
+{
+  "segmentos": 2752,
+  "vias": 117,
+  "enlaces": [
+    {
+      "net": "FAN_PERMISO",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_FAULT_N",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_REQ",
+      "enlaces": 2
+    },
+    {
+      "net": "MIST_MANDO",
+      "enlaces": 2
+    },
+    {
+      "net": "SENSE_3V3",
+      "enlaces": 2
+    },
+    {
+      "net": "PG_LOGICA",
+      "enlaces": 3
+    },
+    {
+      "net": "+12V_FAN",
+      "enlaces": 3
+    },
+    {
+      "net": "+5V_MIST",
+      "enlaces": 4
+    },
+    {
+      "net": "+5V_BUCK",
+      "enlaces": 8
+    },
+    {
+      "net": "+3V3_LOGICA",
+      "enlaces": 23
+    },
+    {
+      "net": "GND",
+      "enlaces": 48
+    },
+    {
+      "net": "FAN_GATE_RETORNO",
+      "enlaces": 1
+    },
+    {
+      "net": "FAN_PERMISO_AND",
+      "enlaces": 1
+    },
+    {
+      "net": "LED_BUFFER",
+      "enlaces": 1
+    },
+    {
+      "net": "LED_NEG_CONMUTADO",
+      "enlaces": 1
+    },
+    {
+      "net": "MIST_ILIM",
+      "enlaces": 1
+    },
+    {
+      "net": "PWM_FAN",
+      "enlaces": 1
+    },
+    {
+      "net": "PWM_SALIDA_AISLADOR",
+      "enlaces": 1
+    },
+    {
+      "net": "TACH_LOGICA",
+      "enlaces": 1
+    },
+    {
+      "net": "BUCK_SENSE",
+      "enlaces": 2
+    },
+    {
+      "net": "FAN_GATE_N",
+      "enlaces": 2
+    },
+    {
+      "net": "FAN_GATE_P",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_EN",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_FAULT_RAW_N",
+      "enlaces": 2
+    },
+    {
+      "net": "LED_GATE",
+      "enlaces": 2
+    },
+    {
+      "net": "LED_MANDO",
+      "enlaces": 2
+    },
+    {
+      "net": "MIST_SIG",
+      "enlaces": 2
+    },
+    {
+      "net": "PWM_GATE",
+      "enlaces": 2
+    },
+    {
+      "net": "PWM_MANDO_INVERTIDO",
+      "enlaces": 2
+    },
+    {
+      "net": "TACH_FILTRADO",
+      "enlaces": 2
+    },
+    {
+      "net": "PG_RAW",
+      "enlaces": 3
+    },
+    {
+      "net": "TACH_RAW",
+      "enlaces": 3
+    },
+    {
+      "net": "+12V_BUCK",
+      "enlaces": 1
+    },
+    {
+      "net": "+12V_LED",
+      "enlaces": 1
+    },
+    {
+      "net": "+12V_FAN_PRE_CORTE",
+      "enlaces": 2
+    }
+  ],
+  "fallos": [],
+  "grid_mm": 0.1,
+  "clearance_objetivo_mm": 0.15,
+  "segundos": 4.74,
+  "ruteada": true,
+  "validacion_nativa_pendiente": true
+}

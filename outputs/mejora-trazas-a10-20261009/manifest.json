@@ -1,0 +1,151 @@
+{
+  "revision": "A10-C3",
+  "archivos": [
+    {
+      "ruta": "AGENTS.md",
+      "sha256": "c8431f60cc6d2f49a32d9d7c684724113b6d9424e101e8ce22287fe5fa5504ea"
+    },
+    {
+      "ruta": "cad/calcular_mejora_trazas_a10.cjs",
+      "sha256": "386eb6e935ea374361144f5901e01906ff89e9ba79dfec035ee5cfd466ba74fa"
+    },
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "cad/flujo3d_a9.js",
+      "sha256": "15ff33e1e4fbef551f175048a145a429166b317f2b00e7be7ec6639f825049cb"
+    },
+    {
+      "ruta": "cad/mejora_trazas_a10.py",
+      "sha256": "aa327553a0fa85bd932669f8080864487d40b87ec1bea57cddff79eb21b4abf9"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "cad/simulacion_m12_a9.py",
+      "sha256": "9b66f5c509d452411abecd1af803b097c19ad6f72160f8836a8ce2dbe1ba67f7"
+    },
+    {
+      "ruta": "cad/visor_mejora_trazas_a10.html",
+      "sha256": "b98fc1e9068f2a23c093a88c5fc0554ec748d08efce925db09f67b9d4c223bca"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/mejora-trazas-a10.json",
+      "sha256": "61b10d7be6c596be4597828b6f7412975f7be4068bb0018da010d883f0a44fc5"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "data/simulacion-m12-a9.json",
+      "sha256": "f39040237fdd7520b1fc878504678edb323fbf3727a34a7714efd182ccaf40b6"
+    },
+    {
+      "ruta": "docs/42-mejora-aire-y-trazas-a10.md",
+      "sha256": "1e90fd155f0439ec561906208376a0222f7e2cc01012c3c9d05695f4f5728a5f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/LEEME.md",
+      "sha256": "1e90fd155f0439ec561906208376a0222f7e2cc01012c3c9d05695f4f5728a5f"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/campana-calculos.json",
+      "sha256": "9c6b96d73ed7254cbbb090e6da3c828c01452b899cf06d1401e32bab9c918069"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/candidato.png",
+      "sha256": "bb0c21b5f86a329e251b8d864492b88748ae1662f3912106b3f9df76379237a3"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/comparacion-diseno.md",
+      "sha256": "0f977ab064ad7debcc7d978df032de779d74fc372d85408c210552a8fbc200b7"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/decision-diseno.json",
+      "sha256": "9a385e14fd29d3b561e1a18824c24ca30518b1e6c94166570b1ae4bbc9a84e12"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/referencia.png",
+      "sha256": "f3f9d341f48686fbe1e0b1fed7283666286769dd2c85dc9aec73a3fa07b9b96c"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/resultados-comparacion.json",
+      "sha256": "ab05483cec47d92781cc710ac0d522f1e3c6ce2762394164c65a9455dfb6c37f"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/traza-t2-elevada.png",
+      "sha256": "ef569d5f21a58f1fd5087a9a5fc0206c558fb02b2aa87778ef663c86ba0cd271"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/verificacion-flujo.json",
+      "sha256": "e0de637ae4ccc7924d5d51f40396986ce13763ae23adc4ac80c4c1c2d2f12a05"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/verificacion-reproduccion.json",
+      "sha256": "210cce8f8d9bc6af182ef47ff8eb1a587c09471cf0d2d103a6ef3af61f0eb731"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/verificacion-visor.json",
+      "sha256": "bd6e030c1667194750bb6eafe5bffa39029298ebabaa33624d4cd3cd75d330ef"
+    },
+    {
+      "ruta": "outputs/mejora-trazas-a10-20261009/visor-comparacion.html",
+      "sha256": "0ccc101d53d4f3ac865a7b467f4ae0fb3dbdcbad3fc098513d906aa9c5942fac"
+    },
+    {
+      "ruta": "tests/mejora_trazas_a10_test.cjs",
+      "sha256": "80122515285f80c92d539578da6f18dccf12bfe281f5d5be60edb172ef4717d7"
+    },
+    {
+      "ruta": "tests/mejora_trazas_a10_test.py",
+      "sha256": "58b87f469ae7110dbb72f0b08b7bf17cde89d987c8c2fc4abb68a6decb4ae2ba"
+    },
+    {
+      "ruta": "tests/mejora_trazas_a10_visor_test.cjs",
+      "sha256": "087ce86a68de14a3d214bc707054b653d8611f468d4fab0842d81527055b44ea"
+    }
+  ],
+  "fabricacion_liberada": false,
+  "validacion_fisica": false
+}

@@ -1,0 +1,440 @@
+{
+  "proyecto": "GTWIND",
+  "revision": "A8-C3",
+  "tipo": "Ficha de preparación y referencia CAD",
+  "revisionMecanica": "C3-M6",
+  "sources": [
+    {
+      "path": "data/c3-modulos.json",
+      "sha256": "e4664a4c7525bae60fcb12d069b0b6e5f48f81fcbd23c7acff78bef4bde8407a"
+    },
+    {
+      "path": "outputs/c3-modulos-20261005/catalogo.json",
+      "sha256": "a1409f9172fa2756c01aec8852baec3d98a409f699be5f5b97b35bcddf6eaa21"
+    },
+    {
+      "path": "outputs/c3-modulos-20261005/secciones-y-caudales.json",
+      "sha256": "28f55862c0db3cf54a7a44261d72d391dee662e983597173b5de6c3a344f4d59"
+    },
+    {
+      "path": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "path": "data/simulacion-humo-a7.json",
+      "sha256": "fef07082ecd1a89a6a956ea75af0e828865bfa7bea88a1f36c8ad82033cc6d64"
+    }
+  ],
+  "domain": {
+    "id": "m6-visible",
+    "name": "C3-M6 · entre cristales",
+    "chamber": [
+      349,
+      225,
+      117
+    ],
+    "originCAD": [
+      25.5,
+      7.5,
+      90
+    ]
+  },
+  "modelScope": "Caja rectangular registrada entre cristales + coche. Sin plenums, rejilla, mástiles, luces, soportes ni pérdidas del ventilador.",
+  "nozzle": {
+    "localMM": [
+      19.5,
+      112.5,
+      55
+    ],
+    "cadMM": [
+      45,
+      120,
+      145
+    ],
+    "guideId": "ref_tubo_2_55",
+    "guideName": "Central · 55 mm",
+    "fixedDirection": true,
+    "diameterMatches": true,
+    "mountMatch": true
+  },
+  "car": {
+    "included": true,
+    "localBoundsMM": {
+      "center": [
+        154.66666666665,
+        112.5,
+        36.3611111111
+      ],
+      "low": [
+        29.5,
+        50.3888888889,
+        4
+      ],
+      "high": [
+        279.8333333333,
+        174.6111111111,
+        68.7222222222
+      ]
+    },
+    "cadBoundsMM": {
+      "low": [
+        55,
+        57.8888888889,
+        94
+      ],
+      "high": [
+        305.3333333333,
+        182.1111111111,
+        158.7222222222
+      ],
+      "center": [
+        180.16666666665,
+        120,
+        126.3611111111
+      ]
+    },
+    "glassMarginsMM": [
+      29.5,
+      50.3888888889,
+      4,
+      69.1666666667,
+      50.3888888889,
+      48.2777777778
+    ],
+    "reserveMarginsMM": [
+      0,
+      10.388888888899999,
+      0,
+      29.666666666699996,
+      10.388888888899999,
+      25.277777777799997
+    ],
+    "insideChamber": true,
+    "insideReserve": true
+  },
+  "flow": {
+    "bulkIdealM3H": 25.587900000000005,
+    "jetIdealLMin": 0.06031857894892403,
+    "outletIdealM3H": 25.59151911473694,
+    "entryEquivalentMS": 0.3106534090909091,
+    "solvedInletM3H": null,
+    "nominalTransitS": 1.2925925925925925
+  },
+  "matchingPlanIds": [],
+  "simulationTimeS": null,
+  "settings": {
+    "chamber": [
+      349,
+      225,
+      117
+    ],
+    "car": [
+      250.3333333333,
+      124.2222222222,
+      64.7222222222
+    ],
+    "u": 0.27,
+    "v": 0.32,
+    "rho": 1.2,
+    "mu": 0.0000181,
+    "nx": 32,
+    "front": 29.5,
+    "offset": 0,
+    "base": 4,
+    "yaw": 0,
+    "jetyaw": 0,
+    "jetpitch": 0,
+    "diameter": 2,
+    "droplet": 5,
+    "duration": 0.12,
+    "warmup": 0.06,
+    "nozzle": [
+      19.5,
+      112.5,
+      55
+    ],
+    "withCar": true,
+    "wing": true,
+    "profile": [
+      [
+        0,
+        0.27,
+        0.19,
+        0.3
+      ],
+      [
+        0.12,
+        0.44,
+        0.17,
+        0.38
+      ],
+      [
+        0.28,
+        0.46,
+        0.17,
+        0.43
+      ],
+      [
+        0.43,
+        0.46,
+        0.17,
+        0.94
+      ],
+      [
+        0.6,
+        0.46,
+        0.17,
+        0.96
+      ],
+      [
+        0.77,
+        0.48,
+        0.17,
+        0.58
+      ],
+      [
+        0.95,
+        0.46,
+        0.17,
+        0.48
+      ],
+      [
+        1,
+        0.39,
+        0.19,
+        0.44
+      ]
+    ],
+    "sourceRadiusMM": 12,
+    "dtScale": 1
+  },
+  "physicalMeasurements": null,
+  "validatedPhysically": false,
+  "ensayo_fisico_referencia": {
+    "id": "72c6f877-0e5e-4ea5-9a85-85d364317b8a",
+    "planId": "A8-M6-U030-2_55",
+    "nominal": {
+      "planId": "A8-M6-U030-2_55",
+      "revisionMecanica": "C3-M6",
+      "nozzleId": "ref_tubo_2_55",
+      "controlId": "A8-M6-U030-VACIA",
+      "settings": {
+        "chamber": [
+          349,
+          225,
+          117
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3,
+        "rho": 1.2,
+        "mu": 0.0000181,
+        "nx": 48,
+        "front": 29.5,
+        "offset": 0,
+        "base": 4,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 2,
+        "warmup": 0.3,
+        "nozzle": [
+          19.5,
+          112.5,
+          55
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1
+      },
+      "originCAD": [
+        25.5,
+        7.5,
+        90
+      ],
+      "sources": [
+        {
+          "path": "data/c3-modulos.json",
+          "sha256": "e4664a4c7525bae60fcb12d069b0b6e5f48f81fcbd23c7acff78bef4bde8407a"
+        },
+        {
+          "path": "outputs/c3-modulos-20261005/catalogo.json",
+          "sha256": "a1409f9172fa2756c01aec8852baec3d98a409f699be5f5b97b35bcddf6eaa21"
+        },
+        {
+          "path": "outputs/c3-modulos-20261005/secciones-y-caudales.json",
+          "sha256": "28f55862c0db3cf54a7a44261d72d391dee662e983597173b5de6c3a344f4d59"
+        },
+        {
+          "path": "data/simulacion-humo-a6.json",
+          "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+        },
+        {
+          "path": "data/simulacion-humo-a7.json",
+          "sha256": "fef07082ecd1a89a6a956ea75af0e828865bfa7bea88a1f36c8ad82033cc6d64"
+        }
+      ]
+    },
+    "measurements": {
+      "fecha_ensayo": "2026-10-05",
+      "montaje_y_metodo": "DATOS SINTÉTICOS DE PRUEBA, no ensayo físico. Media de sección ficticia.",
+      "video_referencia": "video-ficticio.mp4",
+      "visibilidad_antes_sobre_detras": "",
+      "condensacion_observada": "",
+      "ruido_observado": "",
+      "observaciones": "DATOS SINTÉTICOS. Coma, \"comillas\"\ny segunda línea.",
+      "U_medida_m_s": 0.27,
+      "V_medida_m_s": 0.32,
+      "gota_medida_um": 5,
+      "tiempo_llegada_s": 1.4,
+      "tiempo_despejado_s": 22
+    },
+    "createdAt": "2026-10-05T09:42:34.086Z",
+    "origin": "Entrada manual",
+    "geometryScope": "Geometría nominal del plan; montaje descrito por el usuario, sin geometría medida importada.",
+    "validatedPhysically": false,
+    "appliedSettings": {
+      "chamber": [
+        349,
+        225,
+        117
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.27,
+      "v": 0.32,
+      "rho": 1.2,
+      "mu": 0.0000181,
+      "nx": 32,
+      "front": 29.5,
+      "offset": 0,
+      "base": 4,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 5,
+      "duration": 0.12,
+      "warmup": 0.06,
+      "nozzle": [
+        19.5,
+        112.5,
+        55
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "revision": "A9-C3",
+  "resultado": "superado",
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "calculo_worker_verificado": true,
+  "exportacion_verificada": true,
+  "invalida_al_cambiar": true,
+  "errores": [],
+  "solicitudes_red": []
+}

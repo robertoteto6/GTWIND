@@ -1,0 +1,617 @@
+{
+  "revision": "C3-N3",
+  "geometria": "C3-M11",
+  "fuentes_plan": [
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/catalogo.json",
+      "sha256": "5d86145b662129fb5260b0b4b1b8ce98e24434ee560fed6c40b04b7956834cf7"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/catalogo.json",
+      "sha256": "8f8e7819805d26f1b2ac4743cdc57aa2388bad6f3b7ac05b445d7bd319a572c4"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/verificacion-montaje.json",
+      "sha256": "42ec6f7e6caa0db6a2f6112af867f1f77eec3711693e937541beabeb74891d52"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/comparacion-reparto.json",
+      "sha256": "9453b8fe71a0f4baf6f19610e6f2e52447a865fa784aef658023a9467dfc7668"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    }
+  ],
+  "ensayos": [
+    {
+      "id": "N3-aire_seco-1",
+      "fase": "aire_seco",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-aire_seco-2",
+      "fase": "aire_seco",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-aire_seco-3",
+      "fase": "aire_seco",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-niebla_camara_vacia-1",
+      "fase": "niebla_camara_vacia",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-niebla_camara_vacia-2",
+      "fase": "niebla_camara_vacia",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-niebla_camara_vacia-3",
+      "fase": "niebla_camara_vacia",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-niebla_con_miniatura-1",
+      "fase": "niebla_con_miniatura",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-niebla_con_miniatura-2",
+      "fase": "niebla_con_miniatura",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    },
+    {
+      "id": "N3-niebla_con_miniatura-3",
+      "fase": "niebla_con_miniatura",
+      "salidas_abiertas": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "medidas": {
+        "fecha": null,
+        "montaje": null,
+        "miniatura_y_posicion": null,
+        "metodo_instrumento": null,
+        "video": null,
+        "ajuste_extractor": null,
+        "presion_exterior_pa": null,
+        "presion_campana_pa": null,
+        "presion_distribuidor_pa": null,
+        "u_media_camara_m_s": null,
+        "duracion_ciclo_s": null,
+        "tiempo_util_s": null,
+        "tiempo_despejado_s": null,
+        "observaciones": null
+      },
+      "ramales": {
+        "T1": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T2": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T3": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T4": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        },
+        "T5": {
+          "caudal_l_min": null,
+          "presion_punta_pa": null,
+          "tiempo_llegada_s": null,
+          "visibilidad": null,
+          "goteo": null
+        }
+      }
+    }
+  ],
+  "nota": "Plan nominal M11; registrar cualquier cambio real. Vacío significa desconocido."
+}

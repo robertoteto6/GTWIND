@@ -1,0 +1,2 @@
+PASS C3-E1: 151 pads, four parallel LED branches, VIN diode, 32 static states, native checks and immutable sources
+PASS C3-E1: native ERC/DRC, parity, exports and host control

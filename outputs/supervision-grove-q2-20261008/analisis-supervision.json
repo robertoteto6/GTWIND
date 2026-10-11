@@ -1,0 +1,4072 @@
+{
+  "revision": "C3-Q2",
+  "mecanica": "C3-M12",
+  "electronica": "C3-E1",
+  "naturaleza": "Contrato lógico candidato; sin implementación eléctrica",
+  "datos_fabricante": {
+    "consulta": "2026-10-08",
+    "tipo": "DATOS_FABRICANTE_NO_MEDIDOS",
+    "referencia": "TPS2553DBVR-1",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "documento": "SLVS841F, revisión F agosto 2016, apartados 7.3, 7.5, 9.3.1–9.3.6",
+    "en_activo_alto": true,
+    "fault_drenador_abierto_activo_bajo": true,
+    "en_vil_max_v": 0.66,
+    "en_vih_min_v": 1.1,
+    "en_fuga_max_abs_ua": 0.5,
+    "retardo_fault_sobrecorriente_ms": [
+      5,
+      7.5,
+      10
+    ],
+    "retardo_fault_tension_inversa_ms": [
+      2,
+      4,
+      6
+    ],
+    "fault_termico_sin_filtro": true,
+    "bloqueo_sobrecorriente_y_tension_inversa": true,
+    "termico_puede_reactivar_al_enfriarse": true,
+    "rearme": "Cambiar EN o cortar/restaurar entrada. FAULT puede desactivarse al deshabilitar.",
+    "pulso_en_bajo_minimo_validado_gtwind_ms": null,
+    "nota": "Los tiempos de EN/OUT publicados usan CL=1 µF y RL=100 Ω; no caracterizan Grove instalado. La lectura FAULT alta tras corte no demuestra eliminación de la causa."
+  },
+  "niebla": "OFF",
+  "fabricacion_liberada": false,
+  "gpio": null,
+  "componentes_nuevos": null,
+  "tiempos": {
+    "tipo": "SUPUESTOS_PARA_PRUEBAS_LOGICAS",
+    "valores": {
+      "estabilidad_ms": 100,
+      "en_bajo_rearme_ms": 20,
+      "confirmacion_fault_alto_ms": 20,
+      "espera_rearme_max_ms": 500,
+      "observacion_arranque_ms": 50,
+      "ciclo_seco_max_ms": 1000
+    }
+  },
+  "medidas": {
+    "retardo_corte_instalado_ms": null,
+    "pulso_en_bajo_validado_ms": null,
+    "corriente_arranque_a": null,
+    "tension_grove_v": null,
+    "retroalimentacion_ma": null
+  },
+  "escenarios": [
+    {
+      "id": "ciclo_seco",
+      "descripcion": "Alimentar una carga de banco abstracta y acabar por tiempo.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 151,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "LISTO_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 1101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "boton_mantenido",
+      "descripcion": "El nivel alto inicial no cuenta como una nueva pulsación.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "sin_banco",
+      "descripcion": "Sin confirmar carga seca, EN permanece bajo.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": false,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": false,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": false,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "fault_activo",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "pg_bajo",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": false,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "SIN_ALIMENTACION",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "solo_usb",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": false,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "SIN_ALIMENTACION",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "solo_buck",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": false,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "SIN_ALIMENTACION",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "ALIMENTACION",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "fault_desconocido",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": null,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_DESCONOCIDO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_DESCONOCIDO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_DESCONOCIDO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "evento_entre_muestras",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": true,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "EVENTO_CAPTURADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "EVENTO_CAPTURADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "EVENTO_CAPTURADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "banco_retirado",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": false,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "BANCO_NO_CONFIRMADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "BANCO_NO_CONFIRMADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "BANCO_NO_CONFIRMADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "descripcion": "Interrumpir el permiso y mantener el retorno sin arranque automático.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": true
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 204,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "rearme_manual",
+      "descripcion": "Reconocer con EN bajo, confirmar /FAULT y pulsar otra vez.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 105,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 125,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 126,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "rearme_boton_mantenido",
+      "descripcion": "Mantener reconocimiento no inicia otro ciclo.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 105,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 125,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 126,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "rearme_fallo_persistente",
+      "descripcion": "El rearme agota su ventana, sin bucle de reintento.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 604,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "REARME_AGOTADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 605,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "REARME_AGOTADO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    },
+    {
+      "id": "fallo_recurrente",
+      "descripcion": "Una causa que reaparece al reactivar vuelve a enclavar.",
+      "tipo": "SIMULACION_LOGICA",
+      "traza": [
+        {
+          "ms": 0,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESTABILIZANDO",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 100,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 101,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 102,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 103,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 104,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 105,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "REARME",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 125,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ESPERA",
+          "causa": null,
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 126,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": true,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "ARRANQUE_SECO",
+          "causa": null,
+          "en_modelado": true,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 127,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": false,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        },
+        {
+          "ms": 128,
+          "entradas": {
+            "logica": true,
+            "buck": true,
+            "pg": true,
+            "fault_n": true,
+            "banco_seco": true,
+            "boton": false,
+            "fallo_capturado": false,
+            "reset": false
+          },
+          "estado": "FALLO",
+          "causa": "FAULT_ACTIVO",
+          "en_modelado": false,
+          "senal_grove": false,
+          "atomizacion": false
+        }
+      ]
+    }
+  ],
+  "matriz_alimentacion": [
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": false,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": true
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": true,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": false,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": true,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": false,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": true,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": false,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": true,
+      "peticion": null,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": false,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": true,
+      "en_requerido": false
+    },
+    {
+      "logica": null,
+      "buck": null,
+      "pg": null,
+      "fault_n": null,
+      "peticion": null,
+      "en_requerido": false
+    }
+  ],
+  "pendientes": [
+    {
+      "id": "H1",
+      "requisito": "EN bajo en reset, GPIO flotante y alimentación parcial; permiso hardware independiente de ejecución.",
+      "estado": "PENDIENTE_ESQUEMA_Y_BANCO"
+    },
+    {
+      "id": "H2",
+      "requisito": "/FAULT a dominio de 3,3 V con captura de eventos; límites y aislamiento sin retroalimentar MCU apagado.",
+      "estado": "PENDIENTE_ESQUEMA_Y_BANCO"
+    },
+    {
+      "id": "H3",
+      "requisito": "Separar permiso de alimentación y señal Grove; impedir señal cuando driver no está alimentado.",
+      "estado": "PENDIENTE_ESQUEMA_Y_BANCO"
+    },
+    {
+      "id": "H4",
+      "requisito": "Rearme manual con EN bajo; confirmar recuperación sin inferir eliminación de la causa.",
+      "estado": "MODELO_COMPROBABLE_IMPLEMENTACION_PENDIENTE"
+    },
+    {
+      "id": "H5",
+      "requisito": "GPIO contrastados en Nano y N16R8; dos esquemas ERC y placa DRC; compilación de ambos perfiles con niebla OFF.",
+      "estado": "PENDIENTE_INTEGRACION_ELECTRICA"
+    },
+    {
+      "id": "H6",
+      "requisito": "Caracterizar corto, sobretemperatura, tensión inversa, arranque y descarga con carga seca e instrumentos.",
+      "estado": "PENDIENTE_BANCO"
+    },
+    {
+      "id": "H7",
+      "requisito": "Medidas de vaso, transductor, mecha, presión y condensado; sin sensores propios en este contrato.",
+      "estado": "PENDIENTE_DATOS_FISICOS"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "revision": "A8-C3",
+  "fecha": "2026-10-05",
+  "fuentes_locales": [
+    {
+      "path": "data/c3-modulos.json",
+      "sha256": "e4664a4c7525bae60fcb12d069b0b6e5f48f81fcbd23c7acff78bef4bde8407a"
+    },
+    {
+      "path": "outputs/c3-modulos-20261005/catalogo.json",
+      "sha256": "a1409f9172fa2756c01aec8852baec3d98a409f699be5f5b97b35bcddf6eaa21"
+    },
+    {
+      "path": "outputs/c3-modulos-20261005/secciones-y-caudales.json",
+      "sha256": "28f55862c0db3cf54a7a44261d72d391dee662e983597173b5de6c3a344f4d59"
+    },
+    {
+      "path": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "path": "data/simulacion-humo-a7.json",
+      "sha256": "fef07082ecd1a89a6a956ea75af0e828865bfa7bea88a1f36c8ad82033cc6d64"
+    }
+  ],
+  "validacion_fisica": false
+}

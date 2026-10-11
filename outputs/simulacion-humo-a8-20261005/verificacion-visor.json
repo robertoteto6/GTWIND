@@ -1,0 +1,20 @@
+{
+  "revision": "A8-C3",
+  "fecha": "2026-10-05",
+  "ejecucion_3d_en_worker": true,
+  "camara_vacia": true,
+  "importacion_stl_cerrado": true,
+  "rechazo_stl_abierto": true,
+  "cancelacion_y_resultado_parcial": true,
+  "recuperacion_tiempo": true,
+  "descarga_json_csv": true,
+  "sin_red": true,
+  "anchos_sin_desbordamiento": [
+    360,
+    390,
+    768,
+    1440
+  ],
+  "errores_navegador": [],
+  "validacion_fisica": false
+}

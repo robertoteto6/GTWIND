@@ -1,0 +1,46 @@
+{
+  "revision": "C3-Q2",
+  "mecanica": "C3-M12",
+  "electronica": "C3-E1",
+  "salida": "outputs/supervision-grove-q2-20261008",
+  "gpio": null,
+  "componentes_nuevos": null,
+  "supuestos_temporales_ms": {
+    "estabilidad_ms": 100,
+    "en_bajo_rearme_ms": 20,
+    "confirmacion_fault_alto_ms": 20,
+    "espera_rearme_max_ms": 500,
+    "observacion_arranque_ms": 50,
+    "ciclo_seco_max_ms": 1000
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/control-niebla-q1.json",
+      "sha256": "8d26eff75f8b489e7b54c14db4542285eaf89d6564e286a5f020d5445f479bd9"
+    },
+    {
+      "ruta": "data/ficha-supervision-q2.json",
+      "sha256": "8c941c3d7f71b97782212a7d0317b16e022dd95937dfbe356c3784f61e325bd2"
+    },
+    {
+      "ruta": "data/humedo-p3.json",
+      "sha256": "9a6604024878ccafb40ef501c844c787ab200adab8b5d7e0dee046a7706fd9a3"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    }
+  ]
+}

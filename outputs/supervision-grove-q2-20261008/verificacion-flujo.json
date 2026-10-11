@@ -1,0 +1,14 @@
+{
+  "revision": "C3-Q2",
+  "resultado": "superado",
+  "escenarios": 15,
+  "combinaciones_alimentacion": 243,
+  "fuentes_preservadas": true,
+  "registros_preservados": 14,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "implementacion_electrica": "pendiente",
+  "resultado_fisico": "pendiente",
+  "niebla": "OFF",
+  "fabricacion_liberada": false
+}

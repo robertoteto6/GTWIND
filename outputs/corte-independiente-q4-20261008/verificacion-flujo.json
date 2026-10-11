@@ -1,0 +1,14 @@
+{
+  "revision": "C3-Q4",
+  "resultado": "superado",
+  "fuentes_preservadas": true,
+  "registros_preservados": 14,
+  "escenarios": 17,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "implementacion_electrica": "PENDIENTE",
+  "resultado_fisico": "PENDIENTE",
+  "niebla": "OFF",
+  "banco_seco_habilitado": false,
+  "fabricacion_liberada": false
+}

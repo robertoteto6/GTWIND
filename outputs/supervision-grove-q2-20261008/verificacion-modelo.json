@@ -1,0 +1,9 @@
+{
+  "revision": "C3-Q2",
+  "resultado": "superado",
+  "pruebas": 19,
+  "secuencias_exhaustivas": 2401,
+  "pasos_exhaustivos": 9604,
+  "ensayos_fisicos": 0,
+  "atomizacion": false
+}

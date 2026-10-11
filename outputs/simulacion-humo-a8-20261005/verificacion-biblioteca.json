@@ -1,0 +1,21 @@
+{
+  "revision": "A8-C3",
+  "indexeddb_recarga_y_borrado": true,
+  "importacion_a4_a5": true,
+  "rechazo_corrupto_conserva_resultado": true,
+  "estudios_malla_y_tiempo": true,
+  "radio_fijo_y_tiempo_emparejado": true,
+  "cancelacion_sin_segundo_calculo": true,
+  "resultados_parciales_identificados": true,
+  "limite_biblioteca": true,
+  "comparacion_exportada": true,
+  "anchos_sin_desbordamiento": [
+    360,
+    390,
+    768,
+    1440
+  ],
+  "errores_navegador": [],
+  "sin_red": true,
+  "validacion_fisica": false
+}

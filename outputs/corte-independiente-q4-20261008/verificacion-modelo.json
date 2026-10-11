@@ -1,0 +1,10 @@
+{
+  "revision": "C3-Q4",
+  "resultado": "superado",
+  "pruebas": 16,
+  "historias": 19683,
+  "pasos": 78732,
+  "combinaciones_puerta": 1458,
+  "ensayos_fisicos": 0,
+  "circuito_implementado": false
+}

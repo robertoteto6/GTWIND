@@ -1,0 +1,14 @@
+{
+  "revision": "C3-Q1",
+  "resultado": "superado",
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "escenarios_interactivos": true,
+  "presion_cero_verificada": true,
+  "errores": [],
+  "solicitudes_red": []
+}

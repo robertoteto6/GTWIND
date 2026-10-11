@@ -1,0 +1,2 @@
+Plotted to '/Users/robertoteto6/Documents/GTWIND/outputs/corte-circuito-q6-20261010/placa-cobre.svg'.
+Done.

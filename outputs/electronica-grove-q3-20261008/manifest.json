@@ -1,0 +1,510 @@
+{
+  "revision": "C3-Q3",
+  "archivos": [
+    {
+      "ruta": "cad/compilar_control_c3.py",
+      "sha256": "517ed71278154529b7301ae850fc4c95633f68ec72c6792eede13dd9cf9fd7d7"
+    },
+    {
+      "ruta": "cad/compilar_grove_q3.py",
+      "sha256": "ff043c36aed467ef9446b18f0297292c53e01a83952553e71ba0535f7735815d"
+    },
+    {
+      "ruta": "cad/contrato_grove_q3.py",
+      "sha256": "803e283f59859c7aa77ed19bd72b44be3e3c986255376fdca2ab599b8db932c1"
+    },
+    {
+      "ruta": "cad/electronica_q3_base.py",
+      "sha256": "69046cde3cfd87d7f1912285927c2687dbd6c053bc6b4f03ce7cbb0cbf8e4bc8"
+    },
+    {
+      "ruta": "cad/grove_q3.py",
+      "sha256": "3beb7b893dbc8564d142cfad2b2df99300260fd22ad7cada7b7c7fd006c94241"
+    },
+    {
+      "ruta": "cad/normalizar_electronica_c3.py",
+      "sha256": "050a6c45b82eb009e5b220cdd1df057422cf79f78156dbda79c28a13263197a4"
+    },
+    {
+      "ruta": "cad/normalizar_grove_q3.py",
+      "sha256": "6d3563295f823410a84f971f6971c297c6b3c164718d12eec16e17c6eca525a1"
+    },
+    {
+      "ruta": "cad/preparar_contrato_electrico_c3.py",
+      "sha256": "7458068ee6685d854fe1908035d0a594e172809dcd50e9201f3b37bc7ecbf917"
+    },
+    {
+      "ruta": "cad/preparar_electronica_c3.py",
+      "sha256": "2fc9f9ee9702b3c65e33b2d63254ddec1f000d47a4f43d5896b09d59d87f353f"
+    },
+    {
+      "ruta": "cad/preparar_grove_q3.py",
+      "sha256": "d79db391585b00ded2d1533c239fdded42f989cbc1b850a1ea03f36565b49d3b"
+    },
+    {
+      "ruta": "cad/preparar_placa_arnes_c2.py",
+      "sha256": "025e89515f7f6bb0e0cb671a79a112075fab4e92680cc813148abcbcec3a62c5"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "815383228e5cb63141e4b756f196af84e7aa04cb6531b62b4bcd4732cfe9391a"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "cad/requirements-piloto.txt",
+      "sha256": "4ffa0bf986ed782fc2d246f2c1c3fb74ed5dc2b1249cb1b237a0e99681596372"
+    },
+    {
+      "ruta": "cad/rutear_electronica_c3.py",
+      "sha256": "c9386069a45f082ad70461816f75f9f1253d5129f9c17610a87f6ba580040ec2"
+    },
+    {
+      "ruta": "cad/rutear_grove_q3.py",
+      "sha256": "e4d141e9175e8c7741bc755bcc3913f7bc9a2f3751abe3855330a87a523bd9ec"
+    },
+    {
+      "ruta": "cad/supervision_grove_q2.py",
+      "sha256": "cf3aa882bf75fe7741b9e311556a62095dda1974c07c8cb6d90883b9719b8ca2"
+    },
+    {
+      "ruta": "data/c3-electronica-q3-resuelta.json",
+      "sha256": "3ad108041d8066dbe265ca11a69a20c6292e55c12964d0f4cca55bcb0dc6be9d"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/electronica-grove-q3.json",
+      "sha256": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f"
+    },
+    {
+      "ruta": "data/fichas-grove-q3.json",
+      "sha256": "1a856c51e5c5224d1c7f2dcca7f86c34c80c8b295e5fd704a969fd58895055f9"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "docs/36-electronica-grove-c3-q3.md",
+      "sha256": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a"
+    },
+    {
+      "ruta": "electronica/c3-e1/colocacion.json",
+      "sha256": "955565eed187f3be94766783716fe48d1a445ce215a859a74a0698290957792f"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.kicad_sym",
+      "sha256": "b663cc4bc1e53c0a03550dc39d43172a5d3a750ab683bd33eb0583f5f04df19c"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/C-0805.kicad_mod",
+      "sha256": "e20abca0a61c22b0ebc92a4ef0f35573d341ae64f52873b9fe397241d1394ec1"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/MountingHole.kicad_mod",
+      "sha256": "8cd39d1effde445ff6b1c42a41c0176aa321ff4bd6cc615b78c1177d89871775"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/R-0805.kicad_mod",
+      "sha256": "1e95a90b0f77a1fc00e4838f544868c966b6703e4bc6cb74e0d6d8d22231e043"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/SOIC-8.kicad_mod",
+      "sha256": "490924a0dc276d0072b4841087d998bedf0e37a2128606774a64f72459bfc975"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/SOT-23-5.kicad_mod",
+      "sha256": "13de2692ecb5165a433f576292ddb200105a75c083545406494cd6d36ede19eb"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/SOT-23-6.kicad_mod",
+      "sha256": "94e5b461a225be14948a2abc62009d4a9ffd5bf40392781b8734d82e627400f1"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/SOT-23.kicad_mod",
+      "sha256": "0e75767d4a2e6312f8e7e32e3960564a8f300e0473df1e9f11fae9fb43cb9ee9"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/TO-220.kicad_mod",
+      "sha256": "481cbcf77614aa9b5af5f7e47d107afa5e3240a79b3067689f86caee58c53c8c"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/TSR-1.kicad_mod",
+      "sha256": "cf28ba40cbc117c65bec333cc08fcedaa13c0481ff40359e0a7815dad3b0af08"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/WirePads_2.kicad_mod",
+      "sha256": "0c688503d25fc19fc2ce8ba1b967165477d43f0f07ef75648cf5193c037616cb"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/WirePads_2V.kicad_mod",
+      "sha256": "30237181b8084d1f310811c3b61947f6710f23c999a81799e4d262653abba61a"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/WirePads_3.kicad_mod",
+      "sha256": "79c75682f89f7b557fcfef8b5158c860ccfdf304e21993ff2d9628475f936d5a"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/WirePads_4.kicad_mod",
+      "sha256": "9ab99b96bf74cb55fe99d0680627c8a174ce1c30a6642251c9461ae8ed7ec4f7"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/WirePads_4V.kicad_mod",
+      "sha256": "9619c40acf698e8048f477d7939a0b536696120dcd3ad8f4ad8fff4a394c4313"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_C3.pretty/WirePads_8.kicad_mod",
+      "sha256": "48231d3863652040e49942dfe95ed74549b17d9e962ee816992d4eb70065f1b4"
+    },
+    {
+      "ruta": "electronica/c3-q3/GTWIND_SYS.kicad_sym",
+      "sha256": "629a781a3240cb80695cbb83415ce2e75efb8f7fdd316676d2c76100e074858a"
+    },
+    {
+      "ruta": "electronica/c3-q3/README.md",
+      "sha256": "4f6623e3524a4be44db7e5b7339f462f5f21524c423afaa169d6c760e075bc23"
+    },
+    {
+      "ruta": "electronica/c3-q3/colocacion.json",
+      "sha256": "1db423a381dba13be511317fc4a25d0f19c0dc6b2634b4c6cd6b2e9586e6f582"
+    },
+    {
+      "ruta": "electronica/c3-q3/fp-lib-table",
+      "sha256": "54a36feaaf4adc944a8314baf90512b4acf6fe5230db3f37e07809a98b9adb02"
+    },
+    {
+      "ruta": "electronica/c3-q3/gtwind-c3-q3.kicad_dru",
+      "sha256": "9e4494838a214dd845b916aa101ceba7f6b2fa774aa92601305607129c9f7dad"
+    },
+    {
+      "ruta": "electronica/c3-q3/gtwind-c3-q3.kicad_pcb",
+      "sha256": "5cf03a0d101516d9ccec4ed94f266b20a50dec3501fe92770e3f9cc38689c4de"
+    },
+    {
+      "ruta": "electronica/c3-q3/gtwind-c3-q3.kicad_pro",
+      "sha256": "aea9a2970acf428d587235c7e35875a1c7b31e37d17418707478c95a45f522c0"
+    },
+    {
+      "ruta": "electronica/c3-q3/gtwind-c3-q3.kicad_sch",
+      "sha256": "c562b12a41c5945e6496ca605352465d04086abdcf617d36c5c9604fac7d94a5"
+    },
+    {
+      "ruta": "electronica/c3-q3/netlist-completa.json",
+      "sha256": "8ed6c4dd3decd5fbcc0a5ad5a87de451ce9de177cb15aa6befe1b7c52840029b"
+    },
+    {
+      "ruta": "electronica/c3-q3/pads-redes.json",
+      "sha256": "7f49c7f472eb7042dd4480fcd33345b2f24c4c5a781553a4f12316dab55bc269"
+    },
+    {
+      "ruta": "electronica/c3-q3/sistema-c3-q3.kicad_pro",
+      "sha256": "3684649af63d4a3878fc170552729e15143b558089eca2b0520bb3c5d4f127d8"
+    },
+    {
+      "ruta": "electronica/c3-q3/sistema-c3-q3.kicad_sch",
+      "sha256": "26b9155bb31bddab4241450096280242ac772e22a3ccd3003bd3b4b6a59ed6de"
+    },
+    {
+      "ruta": "electronica/c3-q3/sym-lib-table",
+      "sha256": "fc63e4996986c9b09fe4b155fd40f6a8a24808040c86c2fd88524bca734608e8"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/perfil.h",
+      "sha256": "f91ada93b84be87b12b1093efcf196402bd7755dceb5239abf3c488b701027ef"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/README.md",
+      "sha256": "1e31933be82762749f7806eef4024b33055868d79d04ba54d59874cf6e81c76c"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/ajustes_grove.h",
+      "sha256": "4f225c9902be26c07cf5c12b8aae4eac6dff6968b149f6663a8fa46a2a71616b"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/gtwind_c3_q3.ino",
+      "sha256": "4d605f991db14aec81d107d77d3cee0dc98537bf4036143b6ca0188450d861bd"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/perfil.h",
+      "sha256": "26290218ef86b107712c43758d5076c60320bdafc859efe261e654a7e5859183"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/supervisor_grove.h",
+      "sha256": "33a73fb1defea1b7b34c8d93f69064df2aa3d8eba1fc94fad79ad87325228f10"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/C-0805.kicad_mod",
+      "sha256": "99fff2e6692af4126feb9f9ebdfd454834bf414b13d04be0d075dffc23cfbd02"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/R-0805.kicad_mod",
+      "sha256": "34ef5a7238e8aa2622071b1ded0ce1aaaf9fd5fd2fa2d5e9914f8ee250ac3f7c"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOIC-8.kicad_mod",
+      "sha256": "c11287038ffba034da8faed0c90c4ef9d7d34bb728d370c841215c275677dcaf"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-5.kicad_mod",
+      "sha256": "559f4c60fd9a2f3b575b5c4efb9bcb51863ea2c8e3837c27504059c8fa704827"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-6.kicad_mod",
+      "sha256": "fa43b3b798136815af9733d3fe45e1547111765e49c0274d86c8ea7942f8e63b"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23.kicad_mod",
+      "sha256": "db5b998f0d36708205a4b8edc0db1501deb0246a81b52e9cb036cfd58b7570d3"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TO-220.kicad_mod",
+      "sha256": "d736a000415c944a7f1f47f396c126a4b78c9a96d6f81223ba1df51c9352f2af"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TSR-1.kicad_mod",
+      "sha256": "c2ef3bce5e591cd4ca4d1afbbc107ed98fb273d4b69d78f4389f4fc13536dc67"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/LEEME.md",
+      "sha256": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/analisis-interfaz.json",
+      "sha256": "2e811d32e95f40701642495523259b417f428baf5302fe3f4b34eb56c6cc0474"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/compilacion-n16r8.txt",
+      "sha256": "743c992784d6948c2c31cf578a5d851c15c2dda9b73b5fe72a14ce5a63cc656d"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/compilacion-nano.txt",
+      "sha256": "e0c5b2b3f7461e9c869dbe509bc4e461e694c0d374c9a229586c13aef70720b1"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/compilacion.txt",
+      "sha256": "5b0ea11255974e8a86cc37d6b3fa4b483cab86a14b8cc35b9800211c1638096b"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/compilaciones.json",
+      "sha256": "9f3eea1b2b3214ae5cbd9711407de911199d0e9547f56a9ddd695898d988bcb6"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/componentes.csv",
+      "sha256": "436cb39c454e0b387aeede57b288dacfd6525ad89cc25e1652256f0c72ab978e"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/conexiones-placa.csv",
+      "sha256": "a71e53e69d14c9031cce4dbdebc9537119c4cfce4c2b42d4a278f4e8bb26c7cf"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/conexiones-sistema.csv",
+      "sha256": "7b918bc61058539d3cb43ec53e5696c0a0dc09b97bec9ba4072dc8ca2f4d1c8e"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/contrato.txt",
+      "sha256": "19690f519b7f68474d47d181d86edc0f53664d343d7b48bdbc91ae31daca9d39"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/drc.json",
+      "sha256": "963825bc61a334ab4955c3fc18b6b338e6280674fd9f0c745f321c4b7a5b0ca1"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/drc.txt",
+      "sha256": "befe1ad1ae04b9ff7f375abca74013adb6e743d758415da3a8cf4dfa227a8048"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/erc-sistema.json",
+      "sha256": "9acaefae7f26d30fbdd9fed95ab4b7251700f14b392407d4c6ee7cf818a62dcb"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/erc-sistema.txt",
+      "sha256": "e9d0b18753d2e87e0bd70bcd676e2b5d9f88cef45ce6ce7543030c993dd1d0ab"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/erc.json",
+      "sha256": "fe9b96b6e97dc50dde76eb56d1220ef93aa25eb841311a873f3157103baa8741"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/erc.txt",
+      "sha256": "bea74523f7e3e65e7646c8897fa3c98678824254aaeb34af490a6180cd1b1a08"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/esquema-placa.pdf",
+      "sha256": "ad1817b594f26356eda023068e59a2f9290f2cff5f4895c3301fc990ac376ebd"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/esquema-placa.txt",
+      "sha256": "88cfe7f2ea69a09b1ce201fe2949213bb3bab72dc335051f1ede6fda7d5984b6"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/esquema-sistema.pdf",
+      "sha256": "0b47d9d5c12100a6beb81184e4de9ad1814772022c7c3789c032cc51a6d0faf9"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/esquema-sistema.txt",
+      "sha256": "b17dfa876b23fc95b5780a0754aae4584c148c88da3cc9ab98f643f9c32871cf"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/boot_app0.bin",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/gtwind_c3_q3.ino.bin",
+      "sha256": "5773f57b8626030f393395d4358727b09f696500fa1e7e1c000e8fe5333822e4"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/gtwind_c3_q3.ino.bootloader.bin",
+      "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/gtwind_c3_q3.ino.elf",
+      "sha256": "e92432ca02e2e87221e27a22a61cf61e0194c3ca3bdd9d16c6a1b97610107217"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/gtwind_c3_q3.ino.map",
+      "sha256": "8cf9a1dcb01844b0c182799a15d2b75c2d02804e7f6a32bb90d1e521aec39890"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/gtwind_c3_q3.ino.merged.bin",
+      "sha256": "f8d8dca61d7b068c67f8b13f9997f22bd18a7dae0ab60a66e98d47a1b87f07da"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/n16r8/gtwind_c3_q3.ino.partitions.bin",
+      "sha256": "ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/boot_app0.bin",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/gtwind_c3_q3.ino.bin",
+      "sha256": "1bed5802af7489a7be3851186fc0414ee7a71732e61e456d860fa762a109360c"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/gtwind_c3_q3.ino.bootloader.bin",
+      "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/gtwind_c3_q3.ino.elf",
+      "sha256": "2386ccf9df8b430e9c2ddde689236f8aed4df9af8a0eccbdfd53f8b7d885c15c"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/gtwind_c3_q3.ino.map",
+      "sha256": "53bc5c6211b46c30fb604d1ad6cb2e63502a15540fa83e44070c3d125dca8f87"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/gtwind_c3_q3.ino.merged.bin",
+      "sha256": "adec999532ff2c4a007c0330529c4df52017d7b40a8fc38c4e91cb0a21a26cb5"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/firmware/nano/gtwind_c3_q3.ino.partitions.bin",
+      "sha256": "a8ed437803d579ea4db97d60e6b2eac9fc8a8ffadf6cfdcd2493130b17144e40"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/generacion.txt",
+      "sha256": "c2d4090a262d665330d26758a2899b014a7302c95fd76a3e627f3263ebdb1940"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/normalizacion.txt",
+      "sha256": "cab12a3535b6cde489b22d50f2e999705964a7fd2dd09e07edeb2911c527e480"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/placa-cobre.svg",
+      "sha256": "31259c1b7fe58db2105fe147e4f7dc981df0cd32d537acd629be52d75673a089"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/placa-cobre.txt",
+      "sha256": "34eb1fc9d95f791a7266d2a89745af64f24357edb53ade2910d9962818f1debc"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/pruebas-fallos.txt",
+      "sha256": "56ed54592c9bbfa5b5ef797af34c68f069137b203710edcbe8399daf982121f3"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/pruebas.txt",
+      "sha256": "f6e139429609552904528d52711766c5662f7765ee0e29d42c9cef753be837a7"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/reconstruccion.txt",
+      "sha256": "5c2e0329b9f33bd20b19b1e92d77822058becc90799a7f8c23f783d9c106ee30"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/ruteo.json",
+      "sha256": "21207fcb0544a46229e717824236f8982acc7571e089a5f343efe3d35357343e"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/ruteo.txt",
+      "sha256": "e9201e426cbf87da594808d994d4c78e962f09bf21d58d3520e621f375c5f97a"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/validacion-nativa.json",
+      "sha256": "d228cc9883d7078ff4899fef1a88330574fa4db83b5ea739c503822e5a03598b"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/verificacion-fallos.json",
+      "sha256": "96251ab7b518f01d8455f84ae1aaeb4970b55c696a5673d6575bbfb5934cb1ce"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/verificacion-flujo.json",
+      "sha256": "a0be4881ca1f31c4e34bc9c03380d394be2b3ea3ae6c37f95360f77ab7e77422"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/verificacion-planos.json",
+      "sha256": "7b71940f2255e5e318138c2193ef86546dcd4a6041b79015f9d06b53c5636eba"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/verificacion-q3.json",
+      "sha256": "fcadffe8f2667e19229c2350200ebdf87d6760bfa2a7348a4c79f80d6e6dcddf"
+    },
+    {
+      "ruta": "outputs/electronica-grove-q3-20261008/verificacion-reproduccion.json",
+      "sha256": "07e8400a801773802c9acb6f41d3cdf750e8c629ddfdc95fbb0051770b4b6f42"
+    },
+    {
+      "ruta": "tests/grove_q3_fallos_test.py",
+      "sha256": "62eec6b9558eb996fc54504052495915f79dd1a5e7f4fd5f17601494fb3367cd"
+    },
+    {
+      "ruta": "tests/grove_q3_test.cpp",
+      "sha256": "58ccb6142a63617399545f459b1cd7125646a93df3fe1ed1e461f366c25efd14"
+    },
+    {
+      "ruta": "tests/grove_q3_test.py",
+      "sha256": "121840b63e3ebbf5a8c4d1cffbc9308c094f36db18b9353265b2c000d5d1c69f"
+    }
+  ],
+  "fabricacion_liberada": false
+}

@@ -1,0 +1,80 @@
+{
+  "revision": "C3-Q3",
+  "resultado": "superado",
+  "pasos": [
+    {
+      "paso": "generacion",
+      "codigo": 0,
+      "segundos": 0.092
+    },
+    {
+      "paso": "ruteo",
+      "codigo": 0,
+      "segundos": 5.017
+    },
+    {
+      "paso": "normalizacion",
+      "codigo": 0,
+      "segundos": 0.469
+    },
+    {
+      "paso": "contrato",
+      "codigo": 0,
+      "segundos": 0.058
+    },
+    {
+      "paso": "erc",
+      "codigo": 0,
+      "segundos": 0.215
+    },
+    {
+      "paso": "erc-sistema",
+      "codigo": 0,
+      "segundos": 0.209
+    },
+    {
+      "paso": "drc",
+      "codigo": 0,
+      "segundos": 0.67
+    },
+    {
+      "paso": "pruebas",
+      "codigo": 0,
+      "segundos": 0.705
+    },
+    {
+      "paso": "compilacion",
+      "codigo": 0,
+      "segundos": 21.322
+    },
+    {
+      "paso": "esquema-placa",
+      "codigo": 0,
+      "segundos": 0.237
+    },
+    {
+      "paso": "esquema-sistema",
+      "codigo": 0,
+      "segundos": 0.222
+    },
+    {
+      "paso": "placa-cobre",
+      "codigo": 0,
+      "segundos": 0.311
+    },
+    {
+      "paso": "pruebas-fallos",
+      "codigo": 0,
+      "segundos": 5.995
+    }
+  ],
+  "fuentes_preservadas": true,
+  "registros_preservados": 14,
+  "niebla": "OFF",
+  "banco_seco_habilitado": false,
+  "fabricacion_liberada": false,
+  "reconstruccion_desde_zip": true,
+  "segundos": 72.84,
+  "planos_revisados": true,
+  "rechazo_fuente_json_y_herramienta_verificado": true
+}

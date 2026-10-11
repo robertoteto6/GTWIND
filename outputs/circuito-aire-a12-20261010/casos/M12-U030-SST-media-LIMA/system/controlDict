@@ -1,0 +1,39 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object controlDict; }
+application foamRun;
+        solver incompressibleFluid;
+        startFrom startTime; startTime 0; stopAt endTime; endTime 4000;
+        deltaT 1;
+        writeControl timeStep;
+        writeInterval 100;
+        purgeWrite 4; writeFormat ascii; writePrecision 12; writeCompression off;
+        timeFormat general; timePrecision 10; runTimeModifiable false;
+        adjustTimeStep false; maxCo 0.5; maxDeltaT .01;
+        functions { flux_entrada
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name entrada; operation sum; fields (phi); }
+flux_salida
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name salida; operation sum; fields (phi); }
+flux_T1
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name T1; operation sum; fields (phi); }
+flux_T2
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name T2; operation sum; fields (phi); }
+flux_T3
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name T3; operation sum; fields (phi); }
+flux_T4
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name T4; operation sum; fields (phi); }
+flux_T5
+        { type surfaceFieldValue; libs ("libfieldFunctionObjects.so");
+           writeControl timeStep; writeInterval 10; log false;
+           regionType patch; name T5; operation sum; fields (phi); } }

@@ -1,0 +1,18 @@
+{
+  "revision": "C3-Q3",
+  "resultado": "superado",
+  "metodo": "Render Poppler e inspección visual de las dos páginas completas",
+  "planos": [
+    {
+      "archivo": "esquema-placa.pdf",
+      "paginas": 1,
+      "sha256": "ad1817b594f26356eda023068e59a2f9290f2cff5f4895c3301fc990ac376ebd"
+    },
+    {
+      "archivo": "esquema-sistema.pdf",
+      "paginas": 1,
+      "sha256": "0b47d9d5c12100a6beb81184e4de9ad1814772022c7c3789c032cc51a6d0faf9"
+    }
+  ],
+  "recortes_o_solapes_detectados": false
+}

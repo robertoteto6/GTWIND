@@ -1,0 +1,11 @@
+{
+  "revision": "C3-M12",
+  "zip_verificado": true,
+  "archivos_con_hash": 234,
+  "sha256_zip": "11d6f0d6b7bbc47de886a8de041a05c4d8f2159f9b38a3b12d8880eeaefa0bad",
+  "piezas_montaje": 97,
+  "piezas_m11_identicas": 91,
+  "pares_M3": 155,
+  "ensayos_fisicos": 0,
+  "fabricacion_liberada": false
+}

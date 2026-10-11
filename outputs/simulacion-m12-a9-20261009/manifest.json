@@ -1,0 +1,139 @@
+{
+  "revision": "A9-C3",
+  "archivos": [
+    {
+      "ruta": "AGENTS.md",
+      "sha256": "c8431f60cc6d2f49a32d9d7c684724113b6d9424e101e8ce22287fe5fa5504ea"
+    },
+    {
+      "ruta": "cad/calcular_m12_a9.cjs",
+      "sha256": "092c1b4bcd55a8cfd4e0bb5817804b439e7c7cff114000329fa264ab3e37a4d4"
+    },
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "cad/flujo3d_a9.js",
+      "sha256": "15ff33e1e4fbef551f175048a145a429166b317f2b00e7be7ec6639f825049cb"
+    },
+    {
+      "ruta": "cad/simulacion_m12_a9.py",
+      "sha256": "9b66f5c509d452411abecd1af803b097c19ad6f72160f8836a8ce2dbe1ba67f7"
+    },
+    {
+      "ruta": "cad/visor_m12_a9.html",
+      "sha256": "04b357be1750c5592667ada9e7b9b156a584fe2c294c3e0da6e3d4670e631fb9"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "data/simulacion-m12-a9.json",
+      "sha256": "f39040237fdd7520b1fc878504678edb323fbf3727a34a7714efd182ccaf40b6"
+    },
+    {
+      "ruta": "docs/38-flujo-m12-cinco-boquillas-a9.md",
+      "sha256": "3f87ae46c3cfa2ff881ac01cf6c461d40c0a6aa9b3f28c3ebcd4a8928bbbae39"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/LEEME.md",
+      "sha256": "3f87ae46c3cfa2ff881ac01cf6c461d40c0a6aa9b3f28c3ebcd4a8928bbbae39"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/campana-calculos.json",
+      "sha256": "315c8841adb3c0c5d0c028291c051cbde2a5afad698dde3f5aa9fcd5e03760a4"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/enlace-geometria.json",
+      "sha256": "8cf44c87588ad1c9fbabd606e002572339429c91d68a7b10dc44c3306d8ed272"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/parametros-resueltos.json",
+      "sha256": "0de31b1bda1ac2989174cfb2c33837f0f290cf98611f44d692f01630d210ce66"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/resultados-numericos.json",
+      "sha256": "97dccd9acb7a292ba32c030d201949fef20be888de4e19ea4808102a60818918"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/verificacion-flujo.json",
+      "sha256": "7d145561f1fa919a4ed3bd6c3600122780be656fde89f9e1cc8658cac47fea12"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/verificacion-pruebas.json",
+      "sha256": "38e3fc9b4146c631636a211a18d66d3e610690a2fbc04cf41b58e3fcca712509"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/verificacion-reproduccion.json",
+      "sha256": "604158cd258736805de6c1411aa7455822eea20f7197395ff4827c19bfe4e090"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/verificacion-visor.json",
+      "sha256": "ce0a6a106ba5a08251f1056d85ab170fac3c4a05d935d6a2ae21a2717fe1f3ae"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/visor-m12.html",
+      "sha256": "3d923f6ad28d6d26b2e33ddf60cf12f25604c92600925e529fd9822313896c04"
+    },
+    {
+      "ruta": "outputs/simulacion-m12-a9-20261009/visor-preview.png",
+      "sha256": "44a64dcabd923354beb9c0d72fa28b6d51168e75ccf86b2488b1a6c2654e1579"
+    },
+    {
+      "ruta": "tests/flujo_m12_a9_test.cjs",
+      "sha256": "6b89d61376f98da289ce34f2e426d5738ac3347c0b0deb1182ef9ff31bb7b193"
+    },
+    {
+      "ruta": "tests/flujo_m12_a9_visor_test.cjs",
+      "sha256": "c56ee0bd1a02220c55ce0c42fe72d1a3406084fc4b8647659fd3da77663ab24e"
+    },
+    {
+      "ruta": "tests/simulacion_m12_a9_test.py",
+      "sha256": "e1a255d83a06af4344b01cba9d0cde5c81b49a71b1183911247452b3b95693d7"
+    }
+  ],
+  "unidades": {
+    "entrada": "mm",
+    "solver": "SI"
+  },
+  "validacion_fisica": false,
+  "fabricacion_liberada": false
+}

@@ -1,0 +1,71 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : blockMesh
+Date   : Oct 10 2026
+Time   : 11:21:49
+Host   : "gtwind-cfd-a12"
+PID    : 38538
+I/O    : uncollated
+Case   : /home/ubuntu/gtwind-a12-native/3d92e162cc72fd45/casos/M12-U030-SST-gruesa-HISTORICA
+nProcs : 1
+sigFpe : Floating point exception trapping - not supported on this platform
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Deleting polyMesh directory
+    "/home/ubuntu/gtwind-a12-native/3d92e162cc72fd45/casos/M12-U030-SST-gruesa-HISTORICA/constant/polyMesh"
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Basic statistics
+    Number of internal faces : 0
+    Number of boundary faces : 6
+    Number of defined boundary faces : 6
+    Number of undefined boundary faces : 0
+
+Checking topology
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.00556164383562 .. 0.00556164383562
+        j : 0.00559090909091
+        k : 0.00553846153846 .. 0.00553846153846
+Creating cells
+Creating patches
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-0.003 -0.003 -0.003) (0.403 0.243 0.213)
+  nPoints: 133200
+  nCells: 125268
+  nFaces: 383579
+  nInternalFaces: 368029
+----------------
+Patches
+----------------
+  patch 0 (start: 368029 size: 15550) name: exterior
+
+End
+

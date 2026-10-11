@@ -1,0 +1,5 @@
+/Users/robertoteto6/.cache/gtwind/c3-tools/cad-env/lib/python3.14/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+/Users/robertoteto6/.cache/gtwind/c3-tools/cad-env/lib/python3.14/site-packages/trimesh/triangles.py:302: RuntimeWarning: divide by zero encountered in divide
+  center_mass = integrated[1:4] / volume
+{"impresas": [], "componentes": [], "pares": [], "rutas": [], "mutuas": [], "galgas": [], "tubos": [{"id": "T1", "interferencias_m11": []}, {"id": "T2", "interferencias_m11": []}, {"id": "T3", "interferencias_m11": []}, {"id": "T4", "interferencias_m11": []}, {"id": "T5", "interferencias_m11": []}, {"id": "COMUN", "interferencias_m11": []}], "mantenimiento": []}

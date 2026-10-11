@@ -1,0 +1,5271 @@
+{
+  "revision": "A12-C3",
+  "resultado": "fallido",
+  "casos": [],
+  "diseno_seleccionado": null,
+  "validacion_fisica": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "fuentes_ejecucion": {
+    "cad/circuito_aire_a12.py": "b34c9c6790c5e94e2eb7af234d4fbe212ad70b95c45930c464971d6119d7de04",
+    "cad/geometria_cfd_a12.py": "4ec66cd3b68d58ede5098cedff78143977eec7a4e219d52ed33b55f1fc795e07",
+    "cad/instalar_cfd_a12.py": "ef7432d0cdeed77d9fd7f14c2ea9c93390116e53842413ecdfc2c1b29ebb8659",
+    "cad/openfoam_a12.py": "41eafaf18cb5d4aa54638cb84dfc82def2b58a320781e344ba9c61b1d8d0c5ea",
+    "cad/postproceso_cfd_a12.py": "90f45f72863d35edf5120a7ef73cd94072788ce9c2fbc2b2eff4e6b189c989af",
+    "cad/proyecto.py": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069",
+    "cad/requirements-piloto.lock.txt": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c",
+    "cad/visor_circuito_a12.html": "e39afcfd387aecdc17e5495feb34aff57181b2477b05ccd887848365d88185fc",
+    "data/c3-electromontaje.json": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915",
+    "data/c3-niebla-cad.json": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25",
+    "data/circuito-aire-a12.json": "448096da6cca6b78c7f361edb6de5dfd748f647f763a009962c1ddb3bb8ed716",
+    "data/miniatura-maisto-31391.json": "d2fc2003223b36785e679ceeaa989052b1f3cd42f5dc642d1d6bdc81be142c9e",
+    "data/proyecto-activo.json": "e8bb58122d4bf875782036318d74ad2f7612cc42010d54d790a7a3f84fc6008d",
+    "data/simulacion-humo-a6.json": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6",
+    "docs/00-versiones-y-nomenclatura.md": "3e392db7522da4b1803a9f2e9372cbdf357be6fd6d489db40dbf0edac8b577ed",
+    "docs/45-circuito-aire-a12.md": "1cc047f1b4c2eada9375e363af8e7124491f698565e5f55bf0bd0761b199edff",
+    "gtwind.py": "bb9fc9ff5d79f223b08b2d010de0dcbaa605d074de80b9638187e8ce90bb5b74",
+    "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_1.stl": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+    "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_2.stl": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+    "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_3.stl": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+    "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_4.stl": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+    "outputs/c3-entrada-boquillas-20261007/3d/bandeja_deposito.stl": "f6f696e9ee36d1623ecd2766b671906110fc7512480d5fd1061de76fe3f6f109",
+    "outputs/c3-entrada-boquillas-20261007/3d/bandeja_fusibles.stl": "5f430417235146eed3b9e0795d5041db370d333f96e3db354e631d1168099b20",
+    "outputs/c3-entrada-boquillas-20261007/3d/base_1_1.stl": "7fe258cbc1a5f5910e171104e39a519122ba824e1278fb30e7aeab242ce2c7df",
+    "outputs/c3-entrada-boquillas-20261007/3d/base_1_2.stl": "7d2314faf8fe1b94840103a370cf235c03f38390be21be8b74621a60c2c60d16",
+    "outputs/c3-entrada-boquillas-20261007/3d/base_2_1.stl": "25f44b60482ae4d08c4944b077290ce0f1acfb6922b923cca7955a8ae79c3c0f",
+    "outputs/c3-entrada-boquillas-20261007/3d/base_2_2.stl": "741032ea8cdeb3b26556c735cc73e9d5e827a505f04bcd272a8ab8753ce2c804",
+    "outputs/c3-entrada-boquillas-20261007/3d/base_3_1.stl": "af91b252a7d5e087aeb0c24aa937bb105fb13ba8637d5006a4262154d79afce4",
+    "outputs/c3-entrada-boquillas-20261007/3d/base_3_2.stl": "9ab1df914b1864f25c7bddfc9c41d0d1d2df1227271b551f6b82b49c35e17206",
+    "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be",
+    "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac",
+    "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7",
+    "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f",
+    "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6",
+    "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895",
+    "outputs/c3-entrada-boquillas-20261007/3d/caja_descarga_ventilador.stl": "a5f02293e3286fb55d6accb26a97b5aa15d52281ec6bfab20f6f1bc42ee55da6",
+    "outputs/c3-entrada-boquillas-20261007/3d/campana_deposito.stl": "ce5f279f9bb652ff3d551ee04327b4f0a10ccabf73278b2a56b64538ffc9809f",
+    "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_1_1.stl": "1bddc3b0d6780483d3fa491242ff4b56e7bc1727beeeb6c8c31c29725b57c4d3",
+    "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_1_2.stl": "f94893f25106957892bd0af93955665a0b50cfc8e4104da22a28a03c78cae70e",
+    "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_2_1.stl": "9ab58e495bb84a2b0161e79d8ecbe570d5a30e20d7ecb9b50072ddedfba8cfac",
+    "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_2_2.stl": "45ec6eea281f137a90ddd996ee5c4ee267adf95ec21f3303530f946eca4a8993",
+    "outputs/c3-entrada-boquillas-20261007/3d/conducto_descarga.stl": "1230a923ecb763f77eb3e85d19de876f628a292d2f60b1af797afb55f2a7b0f6",
+    "outputs/c3-entrada-boquillas-20261007/3d/conducto_entrada_1.stl": "5d43aacf49cfff5a043b07c2abcb170e7f8dfee2682fc523c1884405d8c2cad2",
+    "outputs/c3-entrada-boquillas-20261007/3d/conducto_entrada_2.stl": "a19b150236b72edc40603058ae6ac0213587f7deeb1a19a16ce77dce2c1f581f",
+    "outputs/c3-entrada-boquillas-20261007/3d/cuello_colector_ventilador.stl": "52c62a78eb4ae46b4c8d8ee47d8ee173602d5a7792100491686662db53ba003a",
+    "outputs/c3-entrada-boquillas-20261007/3d/cuna_distribuidor.stl": "41b40b94a333d6d475ee37967d8e669bd0c7356b133763ce094658ea4df21843",
+    "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_1_45.stl": "a94840dcae708c470b08b52eaebce26815bfb7482e9efbcd281f519e65b26f98",
+    "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_25.stl": "529c6af03f3b204646b97e7a5bb0df8447ed70ba2757883d67423477c67c3914",
+    "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_55.stl": "93d4d0f7b3a1b9bcff6b3568b26e09461fa55016d3d4d4054c78c166902ebe75",
+    "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_80.stl": "7b3bf600121d1eae0144a8d04d413e726fa199c4bbb7f397bc4aab45a07e7ed3",
+    "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_3_45.stl": "e5b93b04d551b2324c0ebee71d7ef71c1020dffa8890849af3daf4ab1f082fae",
+    "outputs/c3-entrada-boquillas-20261007/3d/marco_distribuidor.stl": "6a7de4603e0c952cc077d9b51aeb4f737cebc25ca6744839c6c811f0ac67514f",
+    "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_1.stl": "095b395da3a240d5c3c947b70eceb3976bfa9014f4db49147d5e3d2728c992e5",
+    "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_2.stl": "ee6742b929c69539b6eeaf92922e9cbb14d04a2b6e92dd36147a86b12abbdc5c",
+    "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_3.stl": "8e32dd179a4a9690937cb8663de7e2723dfa6eb9595176a43f8f9d4c7a46f45f",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_COMUN.stl": "29ac8bffcc9c7eb12e3bd62997687660ba2847932ce44530e00cb9ce3eac63b8",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T1.stl": "eca7ff15bd43049447eb4b6dd202779adddf49ff79f69154b236f4a3e991f9dc",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T2.stl": "1acb4c0023758dfbdeea6276b36f8eff3f87424f59c9a92f019e74dce478ee0a",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T3.stl": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T4.stl": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T5.stl": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_distribuidor.stl": "18d264243749891997ac88f6636e12463ea05df19bb464f7ca4869224f175446",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_reten_entrada.stl": "40d5344905870618b4c1c028d6ea946f55da532b0492a2cc3905c8e17a31968a",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_reten_frontal.stl": "3decc495fd84f6819a214e6b858a0a675f6a36c38e318c4891c0fa7e2529109b",
+    "outputs/c3-entrada-boquillas-20261007/3d/n2_tapa.stl": "7b3b4239c0802e23e8c1bd78232cef861890c6a083722f500ce154a04811549d",
+    "outputs/c3-entrada-boquillas-20261007/3d/pared_salida_1_1.stl": "b78cdbecca42d89895089519d74735ad924b23c65599fbaa9dc75d7b5f41475a",
+    "outputs/c3-entrada-boquillas-20261007/3d/pared_salida_1_2.stl": "78ac92ddafc2c6e20b1db2de7210cdaca6e4d807ca79a743a1c0205b8abb7620",
+    "outputs/c3-entrada-boquillas-20261007/3d/peine_cables_frontal.stl": "6b0990173328445684b7d4742cad76507bb0198288c48eff6be17ff3f613cc98",
+    "outputs/c3-entrada-boquillas-20261007/3d/peine_cables_trasero.stl": "16d6d4c49a7fb8083c9706d8b7cdb009f903d9e0658f1af0131109d3b2bbad19",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_1.stl": "e203cf2201b2560c6470dc807fe9ada97f37edb8cb90c7e620a4ecdaee45dfbf",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_2.stl": "897c4ac8a9352bed6cb4f04cfa45b47cc009b13a58e6721c8919205c0b4cfd17",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_3.stl": "02db3505c940ae81824bdf04d7fe98a2bdd2e583e5fb549131df741b12251465",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_4.stl": "b45daa16b765757ba9fb1bda66a50ee280969edc542ec3827710c273450d4e8a",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_5.stl": "eab3dbd73e2dd3729614c33489b64640db96f5d7b3aaf3fe77822a5f6ca976ec",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_6.stl": "35aabea61f93e5b7411cec819c63a128078e163282bac0d8d379aea173188e64",
+    "outputs/c3-entrada-boquillas-20261007/3d/placa_ventilador.stl": "96c3c6bd1a44150d775d46ead32c870ac5f06232ba0b8a78cd6f729801c51278",
+    "outputs/c3-entrada-boquillas-20261007/3d/plenum_entrada_1.stl": "961b802be1e088387c4abcb74995ef6aff3e0edd19e8515fd6d0404ea18b1c06",
+    "outputs/c3-entrada-boquillas-20261007/3d/plenum_entrada_2.stl": "77dd9bbfb8bf0f472eb0c5462ccb3519ca48ebc9630202c226170f10d199d495",
+    "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_central_1.stl": "b67c840942467194f0e9b46ba492fd666645ea8a8fcbf770ccab3dd8c1689505",
+    "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_central_2.stl": "9fb1914d3ed6e4a5ee9e2d3d694359aa98691aeeb147801ce768897bdd35b9c8",
+    "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_lateral_1.stl": "064c47fd093d50f7571a623de8b238ad58236c141fd7915177642aa58c3ee8d6",
+    "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_lateral_2.stl": "70a431261f08f603fc3c27c408ec918fdf23dc7277abbfb3c79d396541a800ee",
+    "outputs/c3-entrada-boquillas-20261007/3d/registro_caja.stl": "771e9bf6cb0410ce5ae3928abce3a598bc71cb9ba8ab13a7f360767a6821a252",
+    "outputs/c3-entrada-boquillas-20261007/3d/registro_suelo.stl": "5c8ca3d6c185dbdf488a34d7f06b5833b8ae04a79bb17cca148e44a5458b9ee5",
+    "outputs/c3-entrada-boquillas-20261007/3d/rejilla_salida_vertical.stl": "c28d97f7d659feaee59a9c6276a1d3a9df64913acfb677d222ffab1a485117ea",
+    "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_1_1.stl": "41bd35151c7714abfdfbba4459628a07572b55b601791e197a09e9e99ab282d1",
+    "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_1_2.stl": "b169e68e835e887ebbcd303d354f4a37ae3c75578ce81d4bf2f906c72d34b75e",
+    "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_2_1.stl": "ff90dc9bc767066e0841afeb9be264e72dc3d437a0114b6a1990e0a0b8bf091f",
+    "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_2_2.stl": "fa41b7732ac72a786dde61545334381f5f152e66f3ea41324ed4fadddb124bbc",
+    "outputs/c3-entrada-boquillas-20261007/3d/soporte_nano_desmontable.stl": "d5551b0b0b4572f421e66f4fce5c62b2cd0eeec8f78a591e209785ef24124bc9",
+    "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_1_1.stl": "d3ad47b1b7cfef57f039bf6dc2edd7b96e2eb38d4e93665401c2504986f9f3bd",
+    "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_1_2.stl": "1b7bf4c15ec96ce8cf8a5c26a038602b01da919c433e1cd75a742edc4e8b00e0",
+    "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_2_1.stl": "187b7c6d3ab45cfe02a4ebcf19e39ad829e1d814484302a64b4f2743d197902c",
+    "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_2_2.stl": "03301848a262a91b64b93a986a9d8e853b7286284d4340bb1913e6aa02f0751e",
+    "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_3_1.stl": "7172ce75c46f801823e79e7ba8b238d6352984850a3c7482e40a11e9b60d4b35",
+    "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_3_2.stl": "56a382200963cbbbb0a1e6e83cdf0458bfb76c80bcf789505a35473b68c8392b",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_control.stl": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_entrada_1.stl": "b88f2caf19f58b4e343fe93aad1777b3b8780ae46a77a4ff9681d56a211c4f41",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_entrada_2.stl": "ac352e94430bf834de8b0ddeb4eb5688a2de47663d6f0d2325465e313bcf4562",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_1_45.stl": "90f55e5f0747c3d191e44a9608411472c5c13aec875fc1f4d1ecbd6e9f66b1ac",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_25.stl": "15354245aa2f39aa5a79ae67e34d2509c24a9c61fc3937417c58aef606c4f520",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_55.stl": "fda5c303fc598729d901a8c17db37a0113be899fbb1a8e03f1f2274ffb236012",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_80.stl": "7349baceaa9b85274e5e850a7ecdd007b260b24be075d28c502fff6cf94201c4",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_3_45.stl": "d6c44e7db71e4933589b53c55de76c097251180875c981ff9e0cf220c9708554",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_peine_frontal.stl": "3455ca5f2c68438923332aba6da001e371eb8c0c9bb19f7ac960ce5593e3c1ef",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_peine_trasero.stl": "34324319347f9b33825c41baebfd9ee88c5b59b18ff3040dfb8ecbf5fa4eae2b",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_salida_1.stl": "18865194bf23375888842fcdeb8d3ba285de6855484d9081cd0e8fa140b5faa7",
+    "outputs/c3-entrada-boquillas-20261007/3d/tapa_salida_2.stl": "f7f69c78d5dbe7f8f6baf5a965f66b0d4396701cb87fafda047f7f1618b64aca",
+    "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68",
+    "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_1.stl": "f9ca0c0a78d887cf8f9e12a107247aa8a8db90e24cc512268752ff14c30b0ca0",
+    "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_2.stl": "16d688763b99c5a43f71833189c9312cd9864a0620d64fcc48f54bdd0a6729af",
+    "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_3.stl": "4928c204771303406933fb907f7c13a38e484bae0be817f708294e6c11d41f0e",
+    "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_1.stl": "c16840f68f3e9c62510d3e60abbbbcde9e5a4fe8a4fdad4f45d32adaef69dc5b",
+    "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_2.stl": "348bcb3518ffb86f8e0432289382d3d75f38b73a997b1bf12ed17433ceb35e16",
+    "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_3.stl": "e61a01a2fc25707ea29e5f2d3de4c8935696d43dcfc7e842fa02e245599d90e9",
+    "outputs/c3-entrada-boquillas-20261007/catalogo.json": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76",
+    "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7",
+    "tests/circuito_a12_test.py": "6cdf0d1dc5f5a72a82e80e145fe702a84912f93158f86ed747f7064ca358477a",
+    "tests/circuito_a12_visor_test.cjs": "7858a236ece08d754080bba0b650dd0568f91ab5d231d507970054b75f5c4b10"
+  },
+  "campana": [
+    {
+      "id": "M12-U020-SST-media-HISTORICA",
+      "u": 0.2,
+      "modelo": "kOmegaSST",
+      "malla": 1,
+      "variante": "HISTORICA",
+      "caudal_principal_m3_s": 0.005265000000000001,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.005269731691691754,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-SST-media-HISTORICA",
+      "u": 0.3,
+      "modelo": "kOmegaSST",
+      "malla": 1,
+      "variante": "HISTORICA",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    },
+    {
+      "id": "M12-U040-SST-media-HISTORICA",
+      "u": 0.4,
+      "modelo": "kOmegaSST",
+      "malla": 1,
+      "variante": "HISTORICA",
+      "caudal_principal_m3_s": 0.010530000000000001,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.010534731691691755,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-SST-gruesa-HISTORICA",
+      "u": 0.3,
+      "modelo": "kOmegaSST",
+      "malla": 0,
+      "variante": "HISTORICA",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-SST-fina-HISTORICA",
+      "u": 0.3,
+      "modelo": "kOmegaSST",
+      "malla": 2,
+      "variante": "HISTORICA",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-SST-media-VACIA",
+      "u": 0.3,
+      "modelo": "kOmegaSST",
+      "malla": 1,
+      "variante": "VACIA",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-SST-media-TARGET",
+      "u": 0.3,
+      "modelo": "kOmegaSST",
+      "malla": 1,
+      "variante": "TARGET",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-SST-media-LIMA",
+      "u": 0.3,
+      "modelo": "kOmegaSST",
+      "malla": 1,
+      "variante": "LIMA",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    },
+    {
+      "id": "M12-U030-laminar-media-HISTORICA",
+      "u": 0.3,
+      "modelo": "laminar",
+      "malla": 1,
+      "variante": "HISTORICA",
+      "caudal_principal_m3_s": 0.0078975,
+      "caudales_boquillas_m3_s": [
+        9.510931487439452e-07,
+        9.424777960769378e-07,
+        9.460297248516329e-07,
+        9.463651791647939e-07,
+        9.457258429162049e-07
+      ],
+      "caudal_fan_m3_s": 0.007902231691691753,
+      "medidas": null
+    }
+  ],
+  "geometria": {
+    "revision": "A12-C3",
+    "mecanica": "C3-M12",
+    "unidades_superficies": "m",
+    "transformaciones_verificadas": true,
+    "referencias_materiales": [
+      "ref_panel_lateral_1",
+      "ref_panel_lateral_2",
+      "ref_panel_techo",
+      "ref_junta_extremo_salida",
+      "ref_junta_extremo_entrada"
+    ],
+    "instancias": [
+      {
+        "id": "base_1_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_1_1.stl",
+        "sha256": "7fe258cbc1a5f5910e171104e39a519122ba824e1278fb30e7aeab242ce2c7df",
+        "limites_cad_mm": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            133.13333129882812,
+            119.80000305175781,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "base_1_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_1_2.stl",
+        "sha256": "7d2314faf8fe1b94840103a370cf235c03f38390be21be8b74621a60c2c60d16",
+        "limites_cad_mm": [
+          [
+            0.0,
+            120.19999694824219,
+            0.0
+          ],
+          [
+            133.13333129882812,
+            240.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "base_2_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_2_1.stl",
+        "sha256": "25f44b60482ae4d08c4944b077290ce0f1acfb6922b923cca7955a8ae79c3c0f",
+        "limites_cad_mm": [
+          [
+            133.53334045410156,
+            0.0,
+            0.0
+          ],
+          [
+            266.4666748046875,
+            119.80000305175781,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            133.53334045410156
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "base_2_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_2_2.stl",
+        "sha256": "741032ea8cdeb3b26556c735cc73e9d5e827a505f04bcd272a8ab8753ce2c804",
+        "limites_cad_mm": [
+          [
+            133.53334045410156,
+            120.19999694824219,
+            0.0
+          ],
+          [
+            266.4666748046875,
+            240.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            133.53334045410156
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "base_3_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_3_1.stl",
+        "sha256": "af91b252a7d5e087aeb0c24aa937bb105fb13ba8637d5006a4262154d79afce4",
+        "limites_cad_mm": [
+          [
+            266.8666687011719,
+            0.0,
+            0.0
+          ],
+          [
+            400.0,
+            119.80000305175781,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            266.8666687011719
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "base_3_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_3_2.stl",
+        "sha256": "9ab1df914b1864f25c7bddfc9c41d0d1d2df1227271b551f6b82b49c35e17206",
+        "limites_cad_mm": [
+          [
+            266.8666687011719,
+            120.19999694824219,
+            0.0
+          ],
+          [
+            400.0,
+            240.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            266.8666687011719
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "suelo_camara_1_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_1_1.stl",
+        "sha256": "d3ad47b1b7cfef57f039bf6dc2edd7b96e2eb38d4e93665401c2504986f9f3bd",
+        "limites_cad_mm": [
+          [
+            0.0,
+            0.0,
+            86.0
+          ],
+          [
+            133.13333129882812,
+            119.80000305175781,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            86.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "suelo_camara_1_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_1_2.stl",
+        "sha256": "1b7bf4c15ec96ce8cf8a5c26a038602b01da919c433e1cd75a742edc4e8b00e0",
+        "limites_cad_mm": [
+          [
+            0.0,
+            120.19999694824219,
+            86.0
+          ],
+          [
+            133.13333129882812,
+            240.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            86.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "suelo_camara_2_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_2_1.stl",
+        "sha256": "187b7c6d3ab45cfe02a4ebcf19e39ad829e1d814484302a64b4f2743d197902c",
+        "limites_cad_mm": [
+          [
+            133.53334045410156,
+            0.0,
+            78.0
+          ],
+          [
+            266.4666748046875,
+            119.80000305175781,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            133.53334045410156
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            78.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "suelo_camara_2_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_2_2.stl",
+        "sha256": "03301848a262a91b64b93a986a9d8e853b7286284d4340bb1913e6aa02f0751e",
+        "limites_cad_mm": [
+          [
+            133.53334045410156,
+            120.19999694824219,
+            86.0
+          ],
+          [
+            266.4666748046875,
+            240.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            133.53334045410156
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            86.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "suelo_camara_3_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_3_1.stl",
+        "sha256": "7172ce75c46f801823e79e7ba8b238d6352984850a3c7482e40a11e9b60d4b35",
+        "limites_cad_mm": [
+          [
+            266.8666687011719,
+            0.0,
+            86.0
+          ],
+          [
+            400.0,
+            119.80000305175781,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            266.8666687011719
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            86.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "suelo_camara_3_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_3_2.stl",
+        "sha256": "56a382200963cbbbb0a1e6e83cdf0458bfb76c80bcf789505a35473b68c8392b",
+        "limites_cad_mm": [
+          [
+            266.8666687011719,
+            120.19999694824219,
+            86.0
+          ],
+          [
+            400.0,
+            240.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            266.8666687011719
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            86.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "conducto_entrada_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/conducto_entrada_1.stl",
+        "sha256": "5d43aacf49cfff5a043b07c2abcb170e7f8dfee2682fc523c1884405d8c2cad2",
+        "limites_cad_mm": [
+          [
+            3.0,
+            16.0,
+            24.0
+          ],
+          [
+            25.0,
+            120.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            16.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            24.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "conducto_entrada_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/conducto_entrada_2.stl",
+        "sha256": "a19b150236b72edc40603058ae6ac0213587f7deeb1a19a16ce77dce2c1f581f",
+        "limites_cad_mm": [
+          [
+            3.0,
+            120.0,
+            24.0
+          ],
+          [
+            25.0,
+            224.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            24.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_entrada_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_entrada_1.stl",
+        "sha256": "b88f2caf19f58b4e343fe93aad1777b3b8780ae46a77a4ff9681d56a211c4f41",
+        "limites_cad_mm": [
+          [
+            0.0,
+            0.0,
+            191.0
+          ],
+          [
+            25.0,
+            120.0,
+            210.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            191.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_entrada_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_entrada_2.stl",
+        "sha256": "ac352e94430bf834de8b0ddeb4eb5688a2de47663d6f0d2325465e313bcf4562",
+        "limites_cad_mm": [
+          [
+            0.0,
+            120.0,
+            191.0
+          ],
+          [
+            25.0,
+            240.0,
+            210.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            191.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "pared_salida_1_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/pared_salida_1_1.stl",
+        "sha256": "b78cdbecca42d89895089519d74735ad924b23c65599fbaa9dc75d7b5f41475a",
+        "limites_cad_mm": [
+          [
+            375.0,
+            0.0,
+            90.0
+          ],
+          [
+            400.0,
+            120.0,
+            200.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            375.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "pared_salida_1_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/pared_salida_1_2.stl",
+        "sha256": "78ac92ddafc2c6e20b1db2de7210cdaca6e4d807ca79a743a1c0205b8abb7620",
+        "limites_cad_mm": [
+          [
+            375.0,
+            120.0,
+            90.0
+          ],
+          [
+            400.0,
+            240.0,
+            200.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            375.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_salida_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_salida_1.stl",
+        "sha256": "18865194bf23375888842fcdeb8d3ba285de6855484d9081cd0e8fa140b5faa7",
+        "limites_cad_mm": [
+          [
+            375.0,
+            0.0,
+            191.0
+          ],
+          [
+            400.0,
+            120.0,
+            210.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            375.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            191.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_salida_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_salida_2.stl",
+        "sha256": "f7f69c78d5dbe7f8f6baf5a965f66b0d4396701cb87fafda047f7f1618b64aca",
+        "limites_cad_mm": [
+          [
+            375.0,
+            120.0,
+            191.0
+          ],
+          [
+            400.0,
+            240.0,
+            210.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            375.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            191.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "rejilla_salida_vertical",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/rejilla_salida_vertical.stl",
+        "sha256": "c28d97f7d659feaee59a9c6276a1d3a9df64913acfb677d222ffab1a485117ea",
+        "limites_cad_mm": [
+          [
+            375.0,
+            56.0,
+            90.0
+          ],
+          [
+            379.0,
+            184.0,
+            200.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            375.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            56.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_ventilador",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_ventilador.stl",
+        "sha256": "96c3c6bd1a44150d775d46ead32c870ac5f06232ba0b8a78cd6f729801c51278",
+        "limites_cad_mm": [
+          [
+            257.0,
+            57.0,
+            55.0
+          ],
+          [
+            383.0,
+            183.0,
+            59.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            257.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            57.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            55.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "cuello_colector_ventilador",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/cuello_colector_ventilador.stl",
+        "sha256": "52c62a78eb4ae46b4c8d8ee47d8ee173602d5a7792100491686662db53ba003a",
+        "limites_cad_mm": [
+          [
+            253.0,
+            53.0,
+            59.0
+          ],
+          [
+            393.0,
+            187.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            253.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            53.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "caja_descarga_ventilador",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_descarga_ventilador.stl",
+        "sha256": "a5f02293e3286fb55d6accb26a97b5aa15d52281ec6bfab20f6f1bc42ee55da6",
+        "limites_cad_mm": [
+          [
+            257.0,
+            57.0,
+            3.0
+          ],
+          [
+            383.0,
+            183.0,
+            30.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            257.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            57.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "conducto_descarga",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/conducto_descarga.stl",
+        "sha256": "1230a923ecb763f77eb3e85d19de876f628a292d2f60b1af797afb55f2a7b0f6",
+        "limites_cad_mm": [
+          [
+            383.0,
+            57.0,
+            3.0
+          ],
+          [
+            397.0,
+            183.0,
+            30.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            383.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            57.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "caja_control_seca",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",
+        "sha256": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895",
+        "limites_cad_mm": [
+          [
+            112.0,
+            3.200000047683716,
+            3.0
+          ],
+          [
+            242.0,
+            125.20000004768372,
+            67.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            112.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.200000047683716
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "bandeja_fusibles",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/bandeja_fusibles.stl",
+        "sha256": "5f430417235146eed3b9e0795d5041db370d333f96e3db354e631d1168099b20",
+        "limites_cad_mm": [
+          [
+            121.5,
+            26.0,
+            40.0
+          ],
+          [
+            216.0,
+            110.0,
+            43.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            121.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            40.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_control",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_control.stl",
+        "sha256": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523",
+        "limites_cad_mm": [
+          [
+            118.0,
+            3.200000047683716,
+            59.0
+          ],
+          [
+            231.0,
+            125.20000004768372,
+            70.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            118.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.200000047683716
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "bandeja_deposito",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/bandeja_deposito.stl",
+        "sha256": "f6f696e9ee36d1623ecd2766b671906110fc7512480d5fd1061de76fe3f6f109",
+        "limites_cad_mm": [
+          [
+            30.0,
+            121.0,
+            3.0
+          ],
+          [
+            110.0,
+            222.0,
+            72.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            30.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            121.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "campana_deposito",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/campana_deposito.stl",
+        "sha256": "ce5f279f9bb652ff3d551ee04327b4f0a10ccabf73278b2a56b64538ffc9809f",
+        "limites_cad_mm": [
+          [
+            30.0,
+            133.0,
+            72.0
+          ],
+          [
+            114.0,
+            240.0,
+            82.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            30.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            133.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            72.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "mastil_boquillas_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_1.stl",
+        "sha256": "095b395da3a240d5c3c947b70eceb3976bfa9014f4db49147d5e3d2728c992e5",
+        "limites_cad_mm": [
+          [
+            27.0,
+            31.0,
+            90.0
+          ],
+          [
+            55.0,
+            60.0,
+            188.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            27.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            31.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "guia_tubo_1_45",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_1_45.stl",
+        "sha256": "a94840dcae708c470b08b52eaebce26815bfb7482e9efbcd281f519e65b26f98",
+        "limites_cad_mm": [
+          [
+            34.0,
+            28.0,
+            126.0
+          ],
+          [
+            52.0,
+            56.0,
+            135.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            28.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            126.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "mastil_boquillas_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_2.stl",
+        "sha256": "ee6742b929c69539b6eeaf92922e9cbb14d04a2b6e92dd36147a86b12abbdc5c",
+        "limites_cad_mm": [
+          [
+            27.0,
+            97.0,
+            90.0
+          ],
+          [
+            55.0,
+            130.0,
+            188.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            27.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            97.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "guia_tubo_2_25",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_25.stl",
+        "sha256": "529c6af03f3b204646b97e7a5bb0df8447ed70ba2757883d67423477c67c3914",
+        "limites_cad_mm": [
+          [
+            34.0,
+            94.0,
+            106.0
+          ],
+          [
+            52.0,
+            116.0,
+            115.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            94.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            106.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "guia_tubo_2_55",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_55.stl",
+        "sha256": "93d4d0f7b3a1b9bcff6b3568b26e09461fa55016d3d4d4054c78c166902ebe75",
+        "limites_cad_mm": [
+          [
+            34.0,
+            98.0,
+            136.0
+          ],
+          [
+            52.0,
+            126.0,
+            145.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            98.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            136.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "guia_tubo_2_80",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_80.stl",
+        "sha256": "7b3bf600121d1eae0144a8d04d413e726fa199c4bbb7f397bc4aab45a07e7ed3",
+        "limites_cad_mm": [
+          [
+            34.0,
+            98.0,
+            161.0
+          ],
+          [
+            52.0,
+            135.5,
+            170.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            98.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            161.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "mastil_boquillas_3",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_3.stl",
+        "sha256": "8e32dd179a4a9690937cb8663de7e2723dfa6eb9595176a43f8f9d4c7a46f45f",
+        "limites_cad_mm": [
+          [
+            27.0,
+            171.0,
+            90.0
+          ],
+          [
+            55.0,
+            200.0,
+            188.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            27.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            171.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "guia_tubo_3_45",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_3_45.stl",
+        "sha256": "e5b93b04d551b2324c0ebee71d7ef71c1020dffa8890849af3daf4ab1f082fae",
+        "limites_cad_mm": [
+          [
+            34.0,
+            168.0,
+            126.0
+          ],
+          [
+            52.0,
+            196.0,
+            135.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            168.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            126.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_rueda_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_1.stl",
+        "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+        "limites_cad_mm": [
+          [
+            72.0,
+            57.0,
+            90.0
+          ],
+          [
+            108.0,
+            83.0,
+            94.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            72.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            57.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_rueda_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_2.stl",
+        "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+        "limites_cad_mm": [
+          [
+            72.0,
+            157.0,
+            90.0
+          ],
+          [
+            108.0,
+            183.0,
+            94.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            72.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            157.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_rueda_3",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_3.stl",
+        "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+        "limites_cad_mm": [
+          [
+            272.0,
+            57.0,
+            90.0
+          ],
+          [
+            308.0,
+            83.0,
+            94.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            272.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            57.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_rueda_4",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_4.stl",
+        "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe",
+        "limites_cad_mm": [
+          [
+            272.0,
+            157.0,
+            90.0
+          ],
+          [
+            308.0,
+            183.0,
+            94.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            272.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            157.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "canal_luz_1_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_1_1.stl",
+        "sha256": "1bddc3b0d6780483d3fa491242ff4b56e7bc1727beeeb6c8c31c29725b57c4d3",
+        "limites_cad_mm": [
+          [
+            36.0,
+            13.0,
+            87.0
+          ],
+          [
+            132.0,
+            34.5,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            36.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            13.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            87.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "canal_luz_1_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_1_2.stl",
+        "sha256": "f94893f25106957892bd0af93955665a0b50cfc8e4104da22a28a03c78cae70e",
+        "limites_cad_mm": [
+          [
+            269.0,
+            13.0,
+            87.0
+          ],
+          [
+            365.0,
+            34.5,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            269.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            13.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            87.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "canal_luz_2_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_2_1.stl",
+        "sha256": "9ab58e495bb84a2b0161e79d8ecbe570d5a30e20d7ecb9b50072ddedfba8cfac",
+        "limites_cad_mm": [
+          [
+            36.0,
+            205.5,
+            87.0
+          ],
+          [
+            132.0,
+            227.0,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            36.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            205.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            87.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "canal_luz_2_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_2_2.stl",
+        "sha256": "45ec6eea281f137a90ddd996ee5c4ee267adf95ec21f3303530f946eca4a8993",
+        "limites_cad_mm": [
+          [
+            269.0,
+            205.5,
+            87.0
+          ],
+          [
+            365.0,
+            227.0,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            269.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            205.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            87.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_union_base_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_1.stl",
+        "sha256": "e203cf2201b2560c6470dc807fe9ada97f37edb8cb90c7e620a4ecdaee45dfbf",
+        "limites_cad_mm": [
+          [
+            116.33333587646484,
+            3.0,
+            74.0
+          ],
+          [
+            150.3333282470703,
+            10.0,
+            84.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            116.33333587646484
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            74.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_union_base_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_2.stl",
+        "sha256": "897c4ac8a9352bed6cb4f04cfa45b47cc009b13a58e6721c8919205c0b4cfd17",
+        "limites_cad_mm": [
+          [
+            116.33333587646484,
+            230.0,
+            74.0
+          ],
+          [
+            150.3333282470703,
+            237.0,
+            84.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            116.33333587646484
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            230.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            74.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_union_base_3",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_3.stl",
+        "sha256": "02db3505c940ae81824bdf04d7fe98a2bdd2e583e5fb549131df741b12251465",
+        "limites_cad_mm": [
+          [
+            249.6666717529297,
+            3.0,
+            74.0
+          ],
+          [
+            283.6666564941406,
+            10.0,
+            84.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            249.6666717529297
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            74.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_union_base_4",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_4.stl",
+        "sha256": "b45daa16b765757ba9fb1bda66a50ee280969edc542ec3827710c273450d4e8a",
+        "limites_cad_mm": [
+          [
+            249.6666717529297,
+            230.0,
+            74.0
+          ],
+          [
+            283.6666564941406,
+            237.0,
+            84.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            249.6666717529297
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            230.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            74.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_union_base_5",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_5.stl",
+        "sha256": "eab3dbd73e2dd3729614c33489b64640db96f5d7b3aaf3fe77822a5f6ca976ec",
+        "limites_cad_mm": [
+          [
+            3.0,
+            103.0,
+            14.0
+          ],
+          [
+            10.0,
+            137.0,
+            24.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            103.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            14.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "placa_union_base_6",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_6.stl",
+        "sha256": "35aabea61f93e5b7411cec819c63a128078e163282bac0d8d379aea173188e64",
+        "limites_cad_mm": [
+          [
+            390.0,
+            103.0,
+            34.0
+          ],
+          [
+            397.0,
+            137.0,
+            44.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            390.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            103.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            34.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "puente_suelo_central_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_central_1.stl",
+        "sha256": "b67c840942467194f0e9b46ba492fd666645ea8a8fcbf770ccab3dd8c1689505",
+        "limites_cad_mm": [
+          [
+            25.0,
+            107.0,
+            76.0
+          ],
+          [
+            149.8000030517578,
+            133.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            25.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            107.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            76.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "puente_suelo_central_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_central_2.stl",
+        "sha256": "9fb1914d3ed6e4a5ee9e2d3d694359aa98691aeeb147801ce768897bdd35b9c8",
+        "limites_cad_mm": [
+          [
+            150.1999969482422,
+            107.0,
+            76.0
+          ],
+          [
+            253.0,
+            133.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            150.1999969482422
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            107.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            76.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_lateral_1.stl",
+        "sha256": "064c47fd093d50f7571a623de8b238ad58236c141fd7915177642aa58c3ee8d6",
+        "limites_cad_mm": [
+          [
+            248.6666717529297,
+            17.0,
+            76.0
+          ],
+          [
+            284.6666564941406,
+            33.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            248.6666717529297
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            17.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            76.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_lateral_2.stl",
+        "sha256": "70a431261f08f603fc3c27c408ec918fdf23dc7277abbfb3c79d396541a800ee",
+        "limites_cad_mm": [
+          [
+            248.6666717529297,
+            207.0,
+            76.0
+          ],
+          [
+            284.6666564941406,
+            223.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            248.6666717529297
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            207.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            76.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_1.stl",
+        "sha256": "f9ca0c0a78d887cf8f9e12a107247aa8a8db90e24cc512268752ff14c30b0ca0",
+        "limites_cad_mm": [
+          [
+            25.5,
+            3.0,
+            82.5
+          ],
+          [
+            130.3333282470703,
+            23.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            25.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            82.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_2.stl",
+        "sha256": "16d688763b99c5a43f71833189c9312cd9864a0620d64fcc48f54bdd0a6729af",
+        "limites_cad_mm": [
+          [
+            136.3333282470703,
+            3.0,
+            82.5
+          ],
+          [
+            263.6666564941406,
+            23.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            136.3333282470703
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            82.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_3",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_3.stl",
+        "sha256": "4928c204771303406933fb907f7c13a38e484bae0be817f708294e6c11d41f0e",
+        "limites_cad_mm": [
+          [
+            269.6666564941406,
+            3.0,
+            82.5
+          ],
+          [
+            374.5,
+            23.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            269.6666564941406
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            82.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_1.stl",
+        "sha256": "c16840f68f3e9c62510d3e60abbbbcde9e5a4fe8a4fdad4f45d32adaef69dc5b",
+        "limites_cad_mm": [
+          [
+            25.5,
+            217.0,
+            82.5
+          ],
+          [
+            130.3333282470703,
+            237.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            25.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            217.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            82.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_2.stl",
+        "sha256": "348bcb3518ffb86f8e0432289382d3d75f38b73a997b1bf12ed17433ceb35e16",
+        "limites_cad_mm": [
+          [
+            136.3333282470703,
+            217.0,
+            82.5
+          ],
+          [
+            263.6666564941406,
+            237.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            136.3333282470703
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            217.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            82.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_3",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_3.stl",
+        "sha256": "e61a01a2fc25707ea29e5f2d3de4c8935696d43dcfc7e842fa02e245599d90e9",
+        "limites_cad_mm": [
+          [
+            269.6666564941406,
+            217.0,
+            82.5
+          ],
+          [
+            374.5,
+            237.0,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            269.6666564941406
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            217.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            82.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "plenum_entrada_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/plenum_entrada_1.stl",
+        "sha256": "961b802be1e088387c4abcb74995ef6aff3e0edd19e8515fd6d0404ea18b1c06",
+        "limites_cad_mm": [
+          [
+            0.0,
+            0.0,
+            90.0
+          ],
+          [
+            25.0,
+            120.0,
+            200.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "plenum_entrada_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/plenum_entrada_2.stl",
+        "sha256": "77dd9bbfb8bf0f472eb0c5462ccb3519ca48ebc9630202c226170f10d199d495",
+        "limites_cad_mm": [
+          [
+            0.0,
+            120.0,
+            90.0
+          ],
+          [
+            25.0,
+            240.0,
+            200.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            120.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "retenedor_led_1_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_1_1.stl",
+        "sha256": "41bd35151c7714abfdfbba4459628a07572b55b601791e197a09e9e99ab282d1",
+        "limites_cad_mm": [
+          [
+            39.5,
+            15.600000381469727,
+            93.0
+          ],
+          [
+            128.0,
+            34.5,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            39.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            15.600000381469727
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            93.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "retenedor_led_1_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_1_2.stl",
+        "sha256": "b169e68e835e887ebbcd303d354f4a37ae3c75578ce81d4bf2f906c72d34b75e",
+        "limites_cad_mm": [
+          [
+            272.5,
+            15.600000381469727,
+            93.0
+          ],
+          [
+            361.0,
+            34.5,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            272.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            15.600000381469727
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            93.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "retenedor_led_2_1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_2_1.stl",
+        "sha256": "ff90dc9bc767066e0841afeb9be264e72dc3d437a0114b6a1990e0a0b8bf091f",
+        "limites_cad_mm": [
+          [
+            39.5,
+            205.5,
+            93.0
+          ],
+          [
+            128.0,
+            224.3000030517578,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            39.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            205.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            93.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "retenedor_led_2_2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_2_2.stl",
+        "sha256": "fa41b7732ac72a786dde61545334381f5f152e66f3ea41324ed4fadddb124bbc",
+        "limites_cad_mm": [
+          [
+            272.5,
+            205.5,
+            93.0
+          ],
+          [
+            361.0,
+            224.3000030517578,
+            95.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            272.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            205.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            93.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_guia_1_45",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_1_45.stl",
+        "sha256": "90f55e5f0747c3d191e44a9608411472c5c13aec875fc1f4d1ecbd6e9f66b1ac",
+        "limites_cad_mm": [
+          [
+            44.0,
+            44.5,
+            133.0
+          ],
+          [
+            52.0,
+            56.0,
+            140.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            44.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            133.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_guia_2_25",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_25.stl",
+        "sha256": "15354245aa2f39aa5a79ae67e34d2509c24a9c61fc3937417c58aef606c4f520",
+        "limites_cad_mm": [
+          [
+            44.0,
+            104.5,
+            113.0
+          ],
+          [
+            52.0,
+            116.0,
+            120.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            104.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            113.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_guia_2_55",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_55.stl",
+        "sha256": "fda5c303fc598729d901a8c17db37a0113be899fbb1a8e03f1f2274ffb236012",
+        "limites_cad_mm": [
+          [
+            44.0,
+            114.5,
+            143.0
+          ],
+          [
+            52.0,
+            126.0,
+            150.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            114.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            143.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_guia_2_80",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_80.stl",
+        "sha256": "7349baceaa9b85274e5e850a7ecdd007b260b24be075d28c502fff6cf94201c4",
+        "limites_cad_mm": [
+          [
+            44.0,
+            124.0,
+            168.0
+          ],
+          [
+            52.0,
+            135.5,
+            175.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            124.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            168.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_guia_3_45",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_3_45.stl",
+        "sha256": "d6c44e7db71e4933589b53c55de76c097251180875c981ff9e0cf220c9708554",
+        "limites_cad_mm": [
+          [
+            44.0,
+            184.5,
+            133.0
+          ],
+          [
+            52.0,
+            196.0,
+            140.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            184.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            133.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "peine_cables_frontal",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/peine_cables_frontal.stl",
+        "sha256": "6b0990173328445684b7d4742cad76507bb0198288c48eff6be17ff3f613cc98",
+        "limites_cad_mm": [
+          [
+            170.0,
+            26.0,
+            71.0
+          ],
+          [
+            216.0,
+            64.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            170.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            71.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_peine_frontal",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_peine_frontal.stl",
+        "sha256": "3455ca5f2c68438923332aba6da001e371eb8c0c9bb19f7ac960ce5593e3c1ef",
+        "limites_cad_mm": [
+          [
+            177.0,
+            28.0,
+            76.0
+          ],
+          [
+            209.0,
+            64.0,
+            81.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            177.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            28.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            76.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "peine_cables_trasero",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/peine_cables_trasero.stl",
+        "sha256": "16d6d4c49a7fb8083c9706d8b7cdb009f903d9e0658f1af0131109d3b2bbad19",
+        "limites_cad_mm": [
+          [
+            170.0,
+            176.0,
+            71.0
+          ],
+          [
+            216.0,
+            214.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            170.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            176.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            71.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "tapa_peine_trasero",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_peine_trasero.stl",
+        "sha256": "34324319347f9b33825c41baebfd9ee88c5b59b18ff3040dfb8ecbf5fa4eae2b",
+        "limites_cad_mm": [
+          [
+            177.0,
+            176.0,
+            76.0
+          ],
+          [
+            209.0,
+            212.0,
+            81.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            177.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            176.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            76.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_cartucho_COMUN",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_COMUN.stl",
+        "sha256": "29ac8bffcc9c7eb12e3bd62997687660ba2847932ce44530e00cb9ce3eac63b8",
+        "limites_cad_mm": [
+          [
+            90.5,
+            126.0,
+            59.00000000000001
+          ],
+          [
+            100.5,
+            147.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            90.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            126.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_cartucho_T5",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T5.stl",
+        "sha256": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4",
+        "limites_cad_mm": [
+          [
+            95.0,
+            75.0,
+            59.00000000000001
+          ],
+          [
+            105.0,
+            96.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            95.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            75.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_cartucho_T4",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T4.stl",
+        "sha256": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4",
+        "limites_cad_mm": [
+          [
+            83.0,
+            75.0,
+            59.00000000000001
+          ],
+          [
+            93.0,
+            96.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            83.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            75.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_cartucho_T3",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T3.stl",
+        "sha256": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4",
+        "limites_cad_mm": [
+          [
+            71.00000000000001,
+            75.0,
+            59.00000000000001
+          ],
+          [
+            81.00000000000001,
+            96.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            71.00000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            75.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_cartucho_T2",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T2.stl",
+        "sha256": "1acb4c0023758dfbdeea6276b36f8eff3f87424f59c9a92f019e74dce478ee0a",
+        "limites_cad_mm": [
+          [
+            59.00000000000001,
+            75.0,
+            59.00000000000001
+          ],
+          [
+            69.0,
+            96.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            75.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_cartucho_T1",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T1.stl",
+        "sha256": "eca7ff15bd43049447eb4b6dd202779adddf49ff79f69154b236f4a3e991f9dc",
+        "limites_cad_mm": [
+          [
+            47.0,
+            75.0,
+            59.00000000000001
+          ],
+          [
+            57.0,
+            96.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            47.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            75.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            59.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_reten_entrada",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_reten_entrada.stl",
+        "sha256": "40d5344905870618b4c1c028d6ea946f55da532b0492a2cc3905c8e17a31968a",
+        "limites_cad_mm": [
+          [
+            89.5,
+            135.0,
+            52.00000000000001
+          ],
+          [
+            101.5,
+            138.0,
+            70.5
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            89.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            135.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            52.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_reten_frontal",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_reten_frontal.stl",
+        "sha256": "3decc495fd84f6819a214e6b858a0a675f6a36c38e318c4891c0fa7e2529109b",
+        "limites_cad_mm": [
+          [
+            46.0,
+            84.0,
+            52.00000000000001
+          ],
+          [
+            110.0,
+            87.0,
+            70.5
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            46.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            84.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            52.00000000000001
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_tapa",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_tapa.stl",
+        "sha256": "7b3b4239c0802e23e8c1bd78232cef861890c6a083722f500ce154a04811549d",
+        "limites_cad_mm": [
+          [
+            44.0,
+            90.0,
+            69.0
+          ],
+          [
+            114.0,
+            132.0,
+            72.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            69.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "n2_distribuidor",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_distribuidor.stl",
+        "sha256": "18d264243749891997ac88f6636e12463ea05df19bb464f7ca4869224f175446",
+        "limites_cad_mm": [
+          [
+            44.0,
+            90.0,
+            51.5
+          ],
+          [
+            114.0,
+            132.0,
+            69.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            44.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            51.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "boquilla_1_45",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+        "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be",
+        "limites_cad_mm": [
+          [
+            34.79999923706055,
+            46.79999923706055,
+            100.0
+          ],
+          [
+            53.0,
+            53.20000076293945,
+            138.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.79999923706055
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            46.79999923706055
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            100.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "boquilla_2_25",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+        "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac",
+        "limites_cad_mm": [
+          [
+            34.79999923706055,
+            106.80000305175781,
+            80.0
+          ],
+          [
+            53.0,
+            113.19999694824219,
+            118.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.79999923706055
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            106.80000305175781
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            80.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "boquilla_2_55",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+        "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7",
+        "limites_cad_mm": [
+          [
+            34.79999923706055,
+            116.80000305175781,
+            110.0
+          ],
+          [
+            53.0,
+            123.19999694824219,
+            148.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.79999923706055
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            116.80000305175781
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            110.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "boquilla_2_80",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+        "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f",
+        "limites_cad_mm": [
+          [
+            34.79999923706055,
+            126.30000305175781,
+            135.0
+          ],
+          [
+            53.0,
+            132.6999969482422,
+            173.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.79999923706055
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            126.30000305175781
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            135.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "boquilla_3_45",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+        "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6",
+        "limites_cad_mm": [
+          [
+            34.79999923706055,
+            186.8000030517578,
+            100.0
+          ],
+          [
+            53.0,
+            193.1999969482422,
+            138.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            34.79999923706055
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            186.8000030517578
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            100.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "cuna_distribuidor",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/cuna_distribuidor.stl",
+        "sha256": "41b40b94a333d6d475ee37967d8e669bd0c7356b133763ce094658ea4df21843",
+        "limites_cad_mm": [
+          [
+            30.0,
+            88.0,
+            44.5
+          ],
+          [
+            126.0,
+            148.0,
+            86.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            30.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            88.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            44.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "marco_distribuidor",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/marco_distribuidor.stl",
+        "sha256": "6a7de4603e0c952cc077d9b51aeb4f737cebc25ca6744839c6c811f0ac67514f",
+        "limites_cad_mm": [
+          [
+            42.0,
+            90.0,
+            72.0
+          ],
+          [
+            116.0,
+            132.0,
+            75.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            42.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            90.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            72.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "soporte_nano_desmontable",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/soporte_nano_desmontable.stl",
+        "sha256": "d5551b0b0b4572f421e66f4fce5c62b2cd0eeec8f78a591e209785ef24124bc9",
+        "limites_cad_mm": [
+          [
+            134.0,
+            41.0,
+            13.0
+          ],
+          [
+            187.0,
+            71.0,
+            16.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            134.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            41.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            13.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "registro_suelo",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/registro_suelo.stl",
+        "sha256": "5c8ca3d6c185dbdf488a34d7f06b5833b8ae04a79bb17cca148e44a5458b9ee5",
+        "limites_cad_mm": [
+          [
+            139.1999969482422,
+            65.19999694824219,
+            86.0
+          ],
+          [
+            224.8000030517578,
+            104.80000305175781,
+            90.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            139.1999969482422
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            65.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            86.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "id": "registro_caja",
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/registro_caja.stl",
+        "sha256": "771e9bf6cb0410ce5ae3928abce3a598bc71cb9ba8ab13a7f360767a6821a252",
+        "limites_cad_mm": [
+          [
+            149.1999969482422,
+            73.19999694824219,
+            67.0
+          ],
+          [
+            214.8000030517578,
+            104.80000305175781,
+            70.0
+          ]
+        ],
+        "transformacion_mm": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            149.1999969482422
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            73.19999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            67.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "dominio_nominal_mm": [
+      {
+        "id": "boca_entrada",
+        "minimo_mm": [
+          0,
+          19,
+          26
+        ],
+        "maximo_mm": [
+          4,
+          221,
+          75
+        ]
+      },
+      {
+        "id": "subida_entrada",
+        "minimo_mm": [
+          3,
+          19,
+          26
+        ],
+        "maximo_mm": [
+          22,
+          221,
+          90
+        ]
+      },
+      {
+        "id": "plenum_entrada",
+        "minimo_mm": [
+          3,
+          16,
+          89
+        ],
+        "maximo_mm": [
+          25.5,
+          224,
+          200
+        ]
+      },
+      {
+        "id": "camara",
+        "minimo_mm": [
+          25.5,
+          7.5,
+          90
+        ],
+        "maximo_mm": [
+          374.5,
+          232.5,
+          207
+        ]
+      },
+      {
+        "id": "plenum_salida",
+        "minimo_mm": [
+          374.5,
+          56,
+          89
+        ],
+        "maximo_mm": [
+          398,
+          184,
+          200
+        ]
+      },
+      {
+        "id": "descenso_salida",
+        "minimo_mm": [
+          375,
+          56,
+          62
+        ],
+        "maximo_mm": [
+          398,
+          184,
+          90
+        ]
+      },
+      {
+        "id": "colector_superior",
+        "minimo_mm": [
+          256,
+          56,
+          62
+        ],
+        "maximo_mm": [
+          390,
+          184,
+          86
+        ]
+      },
+      {
+        "id": "descarga_inferior",
+        "minimo_mm": [
+          260,
+          60,
+          6
+        ],
+        "maximo_mm": [
+          400,
+          180,
+          30
+        ]
+      }
+    ],
+    "cierres_ideales": [
+      "Circuito seco delimitado por los volúmenes de paso nominales de M12; juntas sin fuga, sin cambiar STL originales.",
+      "Cubierta de vidrio y juntas nominales incluidas; huecos de montaje fuera del volumen funcional quedan cerrados idealmente.",
+      "Interior de cada boquilla excluido aguas arriba de su boca Ø2; N4 representa esa red. Cada boca es un puerto de caudal impuesto.",
+      "Depósito, mecha, transductor y producción/transporte de gotas fuera del dominio; no se modela la ventilación húmeda.",
+      "El alojamiento del ventilador conserva un paso nominal Ø112 derivado de la placa CAD; no representa la apertura medida del rotor."
+    ],
+    "validacion_fisica": false,
+    "ensamblaje_material_cerrado": true,
+    "variantes": [
+      {
+        "id": "HISTORICA",
+        "dimensiones_mm": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "clasificacion": "supuesto",
+        "volumen_m3": 0.010373185568699457,
+        "superficies": [
+          {
+            "id": "paredes",
+            "area_m2": 0.689334138766611,
+            "limites_m": [
+              [
+                0.0,
+                0.0075,
+                0.006
+              ],
+              [
+                0.4,
+                0.2325,
+                0.20700000000000002
+              ]
+            ],
+            "caras": 211769,
+            "sha256": "0d3fa27fad5231e9c7d2aaa6ae9c35a8fdee983a5a7801fa73ec51131bcbdbf5"
+          },
+          {
+            "id": "entrada",
+            "area_m2": 0.009897999999999999,
+            "limites_m": [
+              [
+                0.0,
+                0.019,
+                0.026000000000000002
+              ],
+              [
+                0.0,
+                0.221,
+                0.075
+              ]
+            ],
+            "caras": 4,
+            "sha256": "c12b4c6dcd509823b98a3d01c50aa83a399847801f1353640a7d0f5ef92e8700"
+          },
+          {
+            "id": "salida",
+            "area_m2": 0.002521199981689453,
+            "limites_m": [
+              [
+                0.4,
+                0.06,
+                0.006
+              ],
+              [
+                0.4,
+                0.18,
+                0.03
+              ]
+            ],
+            "caras": 7,
+            "sha256": "bc1113bb90e49fa753725404538662b9ec195a4bb415dc546b319af88f2b5ef0"
+          },
+          {
+            "id": "T1",
+            "area_m2": 3.1289277171599697e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.049,
+                0.134
+              ],
+              [
+                0.053,
+                0.051000000000000004,
+                0.136
+              ]
+            ],
+            "caras": 66,
+            "sha256": "3c9fe77daaa7745ea4c0643caee24514e287bf0e7fa7890aa15595c873c343b9"
+          },
+          {
+            "id": "T2",
+            "area_m2": 3.128679988905793e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.109,
+                0.114
+              ],
+              [
+                0.053,
+                0.111,
+                0.116
+              ]
+            ],
+            "caras": 40,
+            "sha256": "d754982920a600982f23aef68deea3ee0dea4fd454140cf7700c7d43344c3b7f"
+          },
+          {
+            "id": "T3",
+            "area_m2": 3.1289922967552985e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.11900000000000001,
+                0.14400000000000002
+              ],
+              [
+                0.053,
+                0.121,
+                0.146
+              ]
+            ],
+            "caras": 59,
+            "sha256": "208e17093e1472f8d064eb3423d864c8890c70a0f3c39d32a426d698c43e6f4a"
+          },
+          {
+            "id": "T4",
+            "area_m2": 3.1290097899036426e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.1285,
+                0.169
+              ],
+              [
+                0.053,
+                0.1305,
+                0.171
+              ]
+            ],
+            "caras": 56,
+            "sha256": "3bee317a63902cc9059ee84366ecfca0ed88d0ac36d55e36325cdf1a073c8d3d"
+          },
+          {
+            "id": "T5",
+            "area_m2": 3.1290098268073083e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.189,
+                0.134
+              ],
+              [
+                0.053,
+                0.191,
+                0.136
+              ]
+            ],
+            "caras": 59,
+            "sha256": "47a7bc92138c6ad698add6fdfac9300c3c21cdf9e26d9269162046a4a52f50de"
+          }
+        ],
+        "sha256": "c9ee30e4d140dd19d4693a541abfd2dff911c6dc48dbe6b92daaf4820db1e631",
+        "posicion_coche_cad_mm": [
+          55.0,
+          120.0,
+          94.0
+        ],
+        "componentes_superficie": 2,
+        "superficie_exportada_reconstruida": true,
+        "motor_paridad": "Manifold3D merge de identidades STL",
+        "continuidad_volumen_validada": false,
+        "aperturas_esperadas": 7
+      },
+      {
+        "id": "TARGET",
+        "dimensiones_mm": [
+          241.3,
+          127,
+          63.5
+        ],
+        "clasificacion": "comercial_aproximado",
+        "volumen_m3": 0.010401279341500454,
+        "superficies": [
+          {
+            "id": "paredes",
+            "area_m2": 0.68762829765696,
+            "limites_m": [
+              [
+                0.0,
+                0.0075,
+                0.006
+              ],
+              [
+                0.4,
+                0.2325,
+                0.20700000000000002
+              ]
+            ],
+            "caras": 211769,
+            "sha256": "2102a75cddd659dc0ae5f59ffdc95da48b9a88724ead3f27513c607d0be51e7f"
+          },
+          {
+            "id": "entrada",
+            "area_m2": 0.009897999999999999,
+            "limites_m": [
+              [
+                0.0,
+                0.019,
+                0.026000000000000002
+              ],
+              [
+                0.0,
+                0.221,
+                0.075
+              ]
+            ],
+            "caras": 4,
+            "sha256": "c12b4c6dcd509823b98a3d01c50aa83a399847801f1353640a7d0f5ef92e8700"
+          },
+          {
+            "id": "salida",
+            "area_m2": 0.002521199981689453,
+            "limites_m": [
+              [
+                0.4,
+                0.06,
+                0.006
+              ],
+              [
+                0.4,
+                0.18,
+                0.03
+              ]
+            ],
+            "caras": 7,
+            "sha256": "bc1113bb90e49fa753725404538662b9ec195a4bb415dc546b319af88f2b5ef0"
+          },
+          {
+            "id": "T1",
+            "area_m2": 3.1289277171599697e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.049,
+                0.134
+              ],
+              [
+                0.053,
+                0.051000000000000004,
+                0.136
+              ]
+            ],
+            "caras": 66,
+            "sha256": "3c9fe77daaa7745ea4c0643caee24514e287bf0e7fa7890aa15595c873c343b9"
+          },
+          {
+            "id": "T2",
+            "area_m2": 3.128679988905793e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.109,
+                0.114
+              ],
+              [
+                0.053,
+                0.111,
+                0.116
+              ]
+            ],
+            "caras": 40,
+            "sha256": "d754982920a600982f23aef68deea3ee0dea4fd454140cf7700c7d43344c3b7f"
+          },
+          {
+            "id": "T3",
+            "area_m2": 3.1289922967552985e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.11900000000000001,
+                0.14400000000000002
+              ],
+              [
+                0.053,
+                0.121,
+                0.146
+              ]
+            ],
+            "caras": 59,
+            "sha256": "208e17093e1472f8d064eb3423d864c8890c70a0f3c39d32a426d698c43e6f4a"
+          },
+          {
+            "id": "T4",
+            "area_m2": 3.1290097899036426e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.1285,
+                0.169
+              ],
+              [
+                0.053,
+                0.1305,
+                0.171
+              ]
+            ],
+            "caras": 56,
+            "sha256": "3bee317a63902cc9059ee84366ecfca0ed88d0ac36d55e36325cdf1a073c8d3d"
+          },
+          {
+            "id": "T5",
+            "area_m2": 3.1290098268073083e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.189,
+                0.134
+              ],
+              [
+                0.053,
+                0.191,
+                0.136
+              ]
+            ],
+            "caras": 59,
+            "sha256": "47a7bc92138c6ad698add6fdfac9300c3c21cdf9e26d9269162046a4a52f50de"
+          }
+        ],
+        "sha256": "b3178c028941738a1fa6914575510432674a8dcc2ddce729659db710002d4b0b",
+        "posicion_coche_cad_mm": [
+          55.0,
+          120.0,
+          94.0
+        ],
+        "componentes_superficie": 2,
+        "superficie_exportada_reconstruida": true,
+        "motor_paridad": "Manifold3D merge de identidades STL",
+        "continuidad_volumen_validada": false,
+        "aperturas_esperadas": 7
+      },
+      {
+        "id": "LIMA",
+        "dimensiones_mm": [
+          250,
+          95,
+          65
+        ],
+        "clasificacion": "comercial_aproximado",
+        "volumen_m3": 0.010573399021802795,
+        "superficies": [
+          {
+            "id": "paredes",
+            "area_m2": 0.6731544184957465,
+            "limites_m": [
+              [
+                0.0,
+                0.0075,
+                0.006
+              ],
+              [
+                0.4,
+                0.2325,
+                0.20700000000000002
+              ]
+            ],
+            "caras": 211769,
+            "sha256": "c140ad12969ebdffacdb55b23acd17905bcc97fd598be7ddfaff34136a2b3cad"
+          },
+          {
+            "id": "entrada",
+            "area_m2": 0.009897999999999999,
+            "limites_m": [
+              [
+                0.0,
+                0.019,
+                0.026000000000000002
+              ],
+              [
+                0.0,
+                0.221,
+                0.075
+              ]
+            ],
+            "caras": 4,
+            "sha256": "c12b4c6dcd509823b98a3d01c50aa83a399847801f1353640a7d0f5ef92e8700"
+          },
+          {
+            "id": "salida",
+            "area_m2": 0.002521199981689453,
+            "limites_m": [
+              [
+                0.4,
+                0.06,
+                0.006
+              ],
+              [
+                0.4,
+                0.18,
+                0.03
+              ]
+            ],
+            "caras": 7,
+            "sha256": "bc1113bb90e49fa753725404538662b9ec195a4bb415dc546b319af88f2b5ef0"
+          },
+          {
+            "id": "T1",
+            "area_m2": 3.1289277171599697e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.049,
+                0.134
+              ],
+              [
+                0.053,
+                0.051000000000000004,
+                0.136
+              ]
+            ],
+            "caras": 66,
+            "sha256": "3c9fe77daaa7745ea4c0643caee24514e287bf0e7fa7890aa15595c873c343b9"
+          },
+          {
+            "id": "T2",
+            "area_m2": 3.128679988905793e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.109,
+                0.114
+              ],
+              [
+                0.053,
+                0.111,
+                0.116
+              ]
+            ],
+            "caras": 40,
+            "sha256": "d754982920a600982f23aef68deea3ee0dea4fd454140cf7700c7d43344c3b7f"
+          },
+          {
+            "id": "T3",
+            "area_m2": 3.1289922967552985e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.11900000000000001,
+                0.14400000000000002
+              ],
+              [
+                0.053,
+                0.121,
+                0.146
+              ]
+            ],
+            "caras": 59,
+            "sha256": "208e17093e1472f8d064eb3423d864c8890c70a0f3c39d32a426d698c43e6f4a"
+          },
+          {
+            "id": "T4",
+            "area_m2": 3.1290097899036426e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.1285,
+                0.169
+              ],
+              [
+                0.053,
+                0.1305,
+                0.171
+              ]
+            ],
+            "caras": 56,
+            "sha256": "3bee317a63902cc9059ee84366ecfca0ed88d0ac36d55e36325cdf1a073c8d3d"
+          },
+          {
+            "id": "T5",
+            "area_m2": 3.1290098268073083e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.189,
+                0.134
+              ],
+              [
+                0.053,
+                0.191,
+                0.136
+              ]
+            ],
+            "caras": 59,
+            "sha256": "47a7bc92138c6ad698add6fdfac9300c3c21cdf9e26d9269162046a4a52f50de"
+          }
+        ],
+        "sha256": "7f403d1de347663795f875ae886f9dcacb257f8bdff8ec350be841b05913c39c",
+        "posicion_coche_cad_mm": [
+          55.0,
+          120.0,
+          94.0
+        ],
+        "componentes_superficie": 2,
+        "superficie_exportada_reconstruida": true,
+        "motor_paridad": "Manifold3D merge de identidades STL",
+        "continuidad_volumen_validada": false,
+        "aperturas_esperadas": 7
+      },
+      {
+        "id": "VACIA",
+        "dimensiones_mm": null,
+        "clasificacion": "control_sin_coche",
+        "volumen_m3": 0.011232966398665499,
+        "superficies": [
+          {
+            "id": "paredes",
+            "area_m2": 0.6034265188002605,
+            "limites_m": [
+              [
+                0.0,
+                0.0075,
+                0.006
+              ],
+              [
+                0.4,
+                0.2325,
+                0.20700000000000002
+              ]
+            ],
+            "caras": 210907,
+            "sha256": "e7a4adec0b9c4c6ce41af5915ca592367ca0a6d95ffea171f6a5f383a1022fe3"
+          },
+          {
+            "id": "entrada",
+            "area_m2": 0.009897999999999999,
+            "limites_m": [
+              [
+                0.0,
+                0.019,
+                0.026000000000000002
+              ],
+              [
+                0.0,
+                0.221,
+                0.075
+              ]
+            ],
+            "caras": 4,
+            "sha256": "621cc2efa953c7e926583b490072e6018131beebf8476ef1f167a6927a41ff86"
+          },
+          {
+            "id": "salida",
+            "area_m2": 0.002521199981689453,
+            "limites_m": [
+              [
+                0.4,
+                0.06,
+                0.006
+              ],
+              [
+                0.4,
+                0.18,
+                0.03
+              ]
+            ],
+            "caras": 7,
+            "sha256": "5d8047653ee3a4edcbd56e7769099d4e618103041846af207b513f6abf5cc2b7"
+          },
+          {
+            "id": "T1",
+            "area_m2": 3.1289277171599697e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.049,
+                0.134
+              ],
+              [
+                0.053,
+                0.051000000000000004,
+                0.136
+              ]
+            ],
+            "caras": 66,
+            "sha256": "127809410ec6f1927980729a950d711a5a8585f185c59ad7c0c70295b9c6dca4"
+          },
+          {
+            "id": "T2",
+            "area_m2": 3.128679988905793e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.109,
+                0.114
+              ],
+              [
+                0.053,
+                0.111,
+                0.116
+              ]
+            ],
+            "caras": 40,
+            "sha256": "fa15f84517cfc9aaca1bb12f1825e10fc4a51af1e15ba9946f236144d5a096c3"
+          },
+          {
+            "id": "T3",
+            "area_m2": 3.128992296755299e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.11900000000000001,
+                0.14400000000000002
+              ],
+              [
+                0.053,
+                0.121,
+                0.146
+              ]
+            ],
+            "caras": 59,
+            "sha256": "510b21ccbb25fc24b146c72e15391e980c808218041fd4dc350dfbf97282add1"
+          },
+          {
+            "id": "T4",
+            "area_m2": 3.1290097899036426e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.1285,
+                0.169
+              ],
+              [
+                0.053,
+                0.1305,
+                0.171
+              ]
+            ],
+            "caras": 56,
+            "sha256": "8747658840eeab9da48fa4fab9ec2919aaf51bccefc5a6d1e97f15ae74c249b7"
+          },
+          {
+            "id": "T5",
+            "area_m2": 3.1290098268073083e-06,
+            "limites_m": [
+              [
+                0.053,
+                0.189,
+                0.134
+              ],
+              [
+                0.053,
+                0.191,
+                0.136
+              ]
+            ],
+            "caras": 59,
+            "sha256": "79ae722d021210dc25001e6c89a910dc78351db5d75d424bfc0d04193ccce49f"
+          }
+        ],
+        "sha256": "a0cae5d4444d49e2cf11628155ba05254676d4eded2446b76db19c949abf488a",
+        "posicion_coche_cad_mm": null,
+        "componentes_superficie": 1,
+        "superficie_exportada_reconstruida": true,
+        "motor_paridad": "Manifold3D merge de identidades STL",
+        "continuidad_volumen_validada": false,
+        "aperturas_esperadas": 7
+      }
+    ],
+    "vacios_aislados_excluidos": {
+      "componentes": 2325,
+      "volumen_absoluto_mm3": 0.061785628330644986,
+      "motivo": "Cavidades cerradas sin puerto de aire; restos numéricos y volumen interior N4 excluido. No se eliminan pasos conectados."
+    }
+  },
+  "conducto": {
+    "ancho_m": 0.01,
+    "longitud_m": 0.1,
+    "velocidad_media_m_s": 0.02,
+    "presion_analitica_pa": 0.010300403664581547,
+    "clasificacion": "solucion_analitica",
+    "serie_terminos": 5000,
+    "presion_calculada_pa": 0.01026179410662,
+    "error_relativo": 0.0037483538722183907,
+    "aprobado": true
+  },
+  "caso_en_curso": "M12-U030-SST-gruesa-HISTORICA",
+  "etapa": "malla",
+  "error": "Malla CFD no aprobada por checkMesh: ***Cells with small determinant (< 0.001) found, number of cells: 28; ***Concave cells (using face planes) found, number of cells: 52528; ***Faces with small interpolation weight (< 0.05) found, number of faces: 13",
+  "historicos": {
+    "archivos_verificados": 2572,
+    "alterados": 0
+  }
+}

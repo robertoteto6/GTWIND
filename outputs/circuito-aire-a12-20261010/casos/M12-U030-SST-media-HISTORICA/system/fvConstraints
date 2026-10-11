@@ -1,0 +1,5 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object fvConstraints; }
+fanIdeal { type meanVelocityForce;
+        cellZone { type cylinder; point1 (.32 .12 .035); point2 (.32 .12 .05); radius .056; }
+        U U; Ubar (0 0 -0.8020913489733243); relaxation .2; }

@@ -4,6 +4,8 @@ Documento de proyecto · actualizado el 11 de octubre de 2026 · Versión 5.0
 
 > **Nomenclatura y estado:** **C3-M12 / N4** es el montaje digital vigente, con entrada de aire y boquillas candidatas; **C3-E1** conserva Nano ESP32 desmontable y ESP32-S3 N16R8 externa para banco. M11 se mantiene como fuente de esta continuación. Consulta la [guía M12](docs/30-entrada-aire-y-boquillas-c3.md), la [entrega eléctrica](docs/28-electronica-compacta-c3.md) y las [versiones](docs/00-versiones-y-nomenclatura.md).
 
+> **Repositorio y entregas:** desde el 11 de octubre de 2026 `outputs/` se versiona en Git y contiene sólo las referencias vigentes, los estudios registrados y las entradas fijadas por huella; un clon basta para `python3 gtwind.py estado` y para regenerar los candidatos. Las entregas anteriores a M11 se retiraron: los enlaces de este documento a sus archivos de `outputs/` ya no resuelven y quedan como referencia de lo que contenían. Los «visores locales» pesados y los ZIP de los estudios no están en Git; se obtienen ejecutando la acción indicada. Detalle en [qué contiene `outputs/`](docs/00-versiones-y-nomenclatura.md#qué-contiene-outputs).
+
 ## Estudios y candidatos recientes
 
 Del más reciente al más antiguo; ninguno sustituye M12/E1. `python3 gtwind.py --help` lista las acciones y su revisión.

@@ -1,0 +1,57 @@
+[
+  {
+    "paso": "prepare",
+    "codigo": 0,
+    "segundos": 0.08
+  },
+  {
+    "paso": "route",
+    "codigo": 0,
+    "segundos": 3.75
+  },
+  {
+    "paso": "canonical",
+    "codigo": 0,
+    "segundos": 0.66
+  },
+  {
+    "paso": "contract",
+    "codigo": 0,
+    "segundos": 0.05
+  },
+  {
+    "paso": "native-and-control",
+    "codigo": 0,
+    "segundos": 2.67
+  },
+  {
+    "paso": "geometry",
+    "codigo": 0,
+    "segundos": 2.26
+  },
+  {
+    "paso": "assembly",
+    "codigo": 0,
+    "segundos": 27.01
+  },
+  {
+    "paso": "firmware",
+    "codigo": 0,
+    "segundos": 19.36
+  },
+  {
+    "paso": "documentation",
+    "codigo": 0,
+    "segundos": 0.03
+  },
+  {
+    "paso": "viewer",
+    "codigo": 0,
+    "segundos": 1.14
+  },
+  {
+    "paso": "browser",
+    "codigo": 0,
+    "segundos": 1.59
+  }
+]

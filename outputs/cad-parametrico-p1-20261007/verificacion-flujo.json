@@ -1,0 +1,14 @@
+{
+  "revision": "C3-P1",
+  "resultado": "superado",
+  "boquillas": 5,
+  "parametros_compartidos": true,
+  "registros_preservados": 15,
+  "fuentes_preservadas": true,
+  "navegador_verificado": true,
+  "segundos": 12.13,
+  "montaje_integrado": false,
+  "fabricacion_liberada": false,
+  "ensayos_fisicos": 0,
+  "reconstruccion_desde_zip": true
+}

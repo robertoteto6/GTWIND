@@ -1,0 +1,15 @@
+{
+  "revision": "A9-C3",
+  "resultado": "superado",
+  "geometria": "C3-M12",
+  "cinco_boquillas_simultaneas": true,
+  "condiciones_preparadas": 18,
+  "fuentes_y_registros_preservados": true,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "convergencia_malla_demostrada": false,
+  "validacion_fisica": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0
+}

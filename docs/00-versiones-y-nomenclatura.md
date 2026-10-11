@@ -4,7 +4,7 @@
 
 La **vitrina compacta C3-M12 / N4** continúa M11: 400 × 240 × 210 mm, entrada de aire trasera Ø4 × 30 mm y cuatro boquillas con colas candidatas. Conserva 91 STL de M11, cinco salidas simultáneas, seis tubos y doce rutas eléctricas; 97 STL y 155 pares M3. Geometría, galgas, pasos internos y mantenimiento en estados declarados comprobados. Nivel de agua, salpicaduras, sellado, condensado, flexión y ensayos reales pendientes. [Guía M12](30-entrada-aire-y-boquillas-c3.md). La entrega E1/M11 se conserva como fuente eléctrica y mecánica anterior.
 
-La electrónica vigente **C3-E1** usa Nano ESP32 definitivo y ESP32-S3 N16R8 de banco externo, una fuente de 12 V y lógica de 3,3 V. Dos esquemas y placa ruteada pasan ERC/DRC nativos; los dos perfiles compilan con niebla OFF y radios sin iniciar. **C2-E6** y **C3-M10** son antecedentes conservados, con sus paquetes y huellas; no deben mezclarse sus asignaciones eléctricas de 5 V/Uno con C3-E1.
+La electrónica vigente **C3-E1** usa Nano ESP32 definitivo y ESP32-S3 N16R8 de banco externo, una fuente de 12 V y lógica de 3,3 V. Dos esquemas y placa ruteada pasan ERC/DRC nativos; los dos perfiles compilan con niebla OFF y radios sin iniciar. **C2-E6** y **C3-M10** son antecedentes: de sus entregas quedan sólo las entradas que E1, N3 y los candidatos Q fijan por huella. No deben mezclarse sus asignaciones eléctricas de 5 V/Uno con C3-E1.
 
 El antecedente **C3-R1** estudia nueve recorridos curvos sobre M8 sin cambiar piezas. Cuatro candidatos LED quedan nominalmente libres; cinco candidatos de tubo tienen interferencias. No sustituye M8 ni cierra el arnés o sus conexiones. Consulta la [guía de recorridos](23-recorridos-cables-y-tubos-c3.md).
 
@@ -93,12 +93,24 @@ El patrón general es **familia + área + revisión**. La familia C indica una g
 | **C3-M6** | Fija caja y depósito; añade tapas desmontables y preserva el fondo de goteo. | Módulos conservados en M7–M9; campana sustituida en M9. |
 | **C3-M7** | Añade retenedores de tira LED y tapas de guía desmontables. | Retención conservada en M8. |
 | **C3-M8** | Añade tres peines partidos y 13 reservas locales bajo el suelo. | Antecedente; peine de tubos sustituido en M9. |
-| **C3-M9** | Distribuidor y salida lateral; pasos y boquillas revisados, diez recorridos libres. | Antecedente de M10; conservar sus paquetes y registros. |
-| **C3-M10** | Integra N2 con cuna, marco, seis tubos anchos y cinco boquillas rígidas. | Antecedente conservado de M11; niebla y vidrio se preservan. |
+| **C3-M9** | Distribuidor y salida lateral; pasos y boquillas revisados, diez recorridos libres. | Antecedente de M10. |
+| **C3-M10** | Integra N2 con cuna, marco, seis tubos anchos y cinco boquillas rígidas. | Antecedente de M11; niebla y vidrio se preservan. |
 | **C3-M11** | Nano desmontable, quinta rama protegida, registros y doce rutas eléctricas. | Fuente conservada de M12 y entrega eléctrica C3-E1. |
 | **C3-M12 / N4** | Entrada trasera y colas de boquilla candidatas integradas. | Vigente con C3-E1; nivel de agua, salpicaduras, sellado, condensado y ensayos pendientes. |
 
 Para reconstruir el montaje vigente, usa las referencias y paquetes indicados en la guía M12/N4 y la entrega eléctrica C3-E1/M11. No combines suelos, paneles, cortes ni paquetes M1/M2/M3 por el mero hecho de compartir las dimensiones exteriores.
+
+## Qué contiene `outputs/`
+
+Desde el 11 de octubre de 2026 `outputs/` guarda sólo lo vigente y se versiona en Git:
+
+- **Referencias, completas:** `c3-entrada-boquillas-20261007` (M12/N4), `c3-niebla-20261007` (cálculo N3/N4), `c3-electronica-20261006` (E1) y `c3-electromontaje-20261006` (M11, fuente de M12 y montaje eléctrico de E1).
+- **Estudios y candidatos registrados:** una carpeta por cada entrada de `data/proyecto-activo.json` (P1–P9, Q1–Q6, A9–A13) y el simulador exploratorio A8.
+- **Entradas fijadas por huella de entregas retiradas:** ocho huellas KiCad de C2-E6 (`c2-placa-arnes-20261003/fuentes`), catálogo, comprobaciones y GLB de M10 (`c3-integracion-20261006`) y los catálogos y secciones M5/M6 que lee A8 (`c3-servicios-20261004`, `c3-modulos-20261005`).
+
+Las demás entregas —B0, C1, C2, C3-D1 a M10, R1, N1, N2 y A1 a A7— se retiraron por decisión del usuario. Sus guías, generadores, configuraciones y pruebas siguen en el repositorio como antecedente y como fuentes fijadas por huella, pero los enlaces a sus archivos de `outputs/` ya no resuelven y esas pruebas no pueden ejecutarse.
+
+Git no incluye lo que cada acción regenera: el paquete ZIP y el visor con el modelo incrustado de los estudios (`visor-conjunto.html`, `visor-boquillas.html`), las superficies, mallas y campos CFD de A12/A13 y `outputs/historico/`, donde las acciones archivan el paquete anterior al regenerar. En un clon, `python3 gtwind.py estado` y `verificar-m12` funcionan sin más archivos; el resto se obtiene ejecutando la acción correspondiente.
 
 ## Qué significan las etiquetas de entrega
 

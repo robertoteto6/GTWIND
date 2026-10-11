@@ -1,0 +1,120 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : decomposePar -force
+Date   : Oct 10 2026
+Time   : 22:51:30
+Host   : "gtwind-cfd-a12"
+PID    : 13520
+I/O    : uncollated
+Case   : /home/ubuntu/gtwind-a12-native/ba25a5e6360af565/casos/A13-REF
+nProcs : 1
+sigFpe : Floating point exception trapping - not supported on this platform
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Removing 0 existing processor directories
+
+Calculating distribution of cells
+
+
+Selecting decomposer scotch
+
+Finished decomposition in 0.550389 s
+
+Calculating original mesh data
+
+Distributing cells to processors
+
+Distributing faces to processors
+
+Distributing points to processors
+
+Constructing processor meshes
+
+Processor 0
+    Number of cells = 111057
+    Number of faces shared with processor 1 = 85
+    Number of faces shared with processor 2 = 759
+    Number of faces shared with processor 4 = 703
+    Number of processor patches = 3
+    Number of processor faces = 1547
+    Number of boundary faces = 16338
+
+Processor 1
+    Number of cells = 111163
+    Number of faces shared with processor 0 = 85
+    Number of faces shared with processor 2 = 780
+    Number of faces shared with processor 4 = 577
+    Number of processor patches = 3
+    Number of processor faces = 1442
+    Number of boundary faces = 21387
+
+Processor 2
+    Number of cells = 111505
+    Number of faces shared with processor 0 = 759
+    Number of faces shared with processor 1 = 780
+    Number of faces shared with processor 4 = 2300
+    Number of processor patches = 3
+    Number of processor faces = 3839
+    Number of boundary faces = 41814
+
+Processor 3
+    Number of cells = 111846
+    Number of faces shared with processor 5 = 1353
+    Number of processor patches = 1
+    Number of processor faces = 1353
+    Number of boundary faces = 30928
+
+Processor 4
+    Number of cells = 112880
+    Number of faces shared with processor 0 = 703
+    Number of faces shared with processor 1 = 577
+    Number of faces shared with processor 2 = 2300
+    Number of faces shared with processor 5 = 1917
+    Number of processor patches = 4
+    Number of processor faces = 5497
+    Number of boundary faces = 36750
+
+Processor 5
+    Number of cells = 112237
+    Number of faces shared with processor 3 = 1353
+    Number of faces shared with processor 4 = 1917
+    Number of processor patches = 2
+    Number of processor faces = 3270
+    Number of boundary faces = 27548
+
+Number of processor faces = 8474
+Max number of cells = 112880 (0.982871320197% above average 111781.333333)
+Max number of processor patches = 4 (50% above average 2.66666666667)
+Max number of faces between processors = 5497 (94.6070332783% above average 2824.66666667)
+
+Time = 0s
+
+Decomposing FV fields
+
+    Decomposing volScalarFields
+
+        p
+        nut
+        k
+        omega
+
+    Decomposing volVectorFields
+
+        U
+
+Decomposing point fields
+
+    (no point fields)
+
+End
+

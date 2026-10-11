@@ -1,0 +1,305 @@
+{
+  "revision": "C3-M12",
+  "estudio": "C3-N4",
+  "fuentes_plan": [
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/catalogo.json",
+      "sha256": "5d86145b662129fb5260b0b4b1b8ce98e24434ee560fed6c40b04b7956834cf7"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/vitrina-ensamblada.glb",
+      "sha256": "7c1730b646bc2f72db6e4712357ac0397e24cd854a80e80f70afae8d39fb2946"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    },
+    {
+      "ruta": "electronica/c3-e1/gtwind-c3-e1.kicad_pcb",
+      "sha256": "6156ac31f99622b479d2297003dbb3e509a1c9c78e908155e82809a9852616c8"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    }
+  ],
+  "ensayos": [
+    {
+      "id": "N4-aire_seco-1",
+      "fase": "aire_seco",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-aire_seco-2",
+      "fase": "aire_seco",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-aire_seco-3",
+      "fase": "aire_seco",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-niebla_camara_vacia-1",
+      "fase": "niebla_camara_vacia",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-niebla_camara_vacia-2",
+      "fase": "niebla_camara_vacia",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-niebla_camara_vacia-3",
+      "fase": "niebla_camara_vacia",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-niebla_con_miniatura-1",
+      "fase": "niebla_con_miniatura",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-niebla_con_miniatura-2",
+      "fase": "niebla_con_miniatura",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    },
+    {
+      "id": "N4-niebla_con_miniatura-3",
+      "fase": "niebla_con_miniatura",
+      "cinco_salidas_abiertas": true,
+      "revision_montada": null,
+      "cambios_montaje": null,
+      "instrumento": null,
+      "video": null,
+      "nivel_agua_cad_mm": null,
+      "presion_exterior_puntas_pa": null,
+      "reparto_caudal_l_min": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "llegada_niebla_s": {
+        "T1": null,
+        "T2": null,
+        "T3": null,
+        "T4": null,
+        "T5": null
+      },
+      "tiempo_util_s": null,
+      "agua_en_entrada": null,
+      "agua_en_tubos": null,
+      "observaciones": null
+    }
+  ]
+}

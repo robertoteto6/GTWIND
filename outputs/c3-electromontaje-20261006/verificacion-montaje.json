@@ -1,0 +1,441 @@
+{
+  "revision": "C3-M11",
+  "piezas": 97,
+  "fijaciones": 155,
+  "colisiones_impresas": [],
+  "colisiones_componentes": [],
+  "colisiones_entre_referencias": [],
+  "rutas": [
+    {
+      "id": "LED-1-1",
+      "radio_objetivo_mm": 2.4,
+      "escenarios": [
+        {
+          "radio_mm": 2.4,
+          "radio_cabe": true,
+          "longitud_mm": 355.9906984677966,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_conector_LED_1",
+            "ref_led_1_1"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "LED-1-2",
+      "radio_objetivo_mm": 2.4,
+      "escenarios": [
+        {
+          "radio_mm": 2.4,
+          "radio_cabe": true,
+          "longitud_mm": 395.2045638173142,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_conector_LED_2",
+            "ref_led_1_2"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "LED-2-1",
+      "radio_objetivo_mm": 2.4,
+      "escenarios": [
+        {
+          "radio_mm": 2.4,
+          "radio_cabe": true,
+          "longitud_mm": 471.3570690821559,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_conector_LED_3",
+            "ref_led_2_1"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "LED-2-2",
+      "radio_objetivo_mm": 2.4,
+      "escenarios": [
+        {
+          "radio_mm": 2.4,
+          "radio_cabe": true,
+          "longitud_mm": 525.4709344316734,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_conector_LED_4",
+            "ref_led_2_2"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "FAN",
+      "radio_objetivo_mm": 2.5,
+      "escenarios": [
+        {
+          "radio_mm": 2.5,
+          "radio_cabe": true,
+          "longitud_mm": 267.9889357189107,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_PCB_C3",
+            "ref_conector_FAN"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "GROVE_ORIGINAL",
+      "radio_objetivo_mm": 2,
+      "escenarios": [
+        {
+          "radio_mm": 2,
+          "radio_cabe": true,
+          "longitud_mm": 202.84955592153875,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_GROVE_RESERVA"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "MCU",
+      "radio_objetivo_mm": 3.5,
+      "escenarios": [
+        {
+          "radio_mm": 3.5,
+          "radio_cabe": true,
+          "longitud_mm": 120.48893571891068,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_PCB_C3",
+            "ref_control_SOCKET_2"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "GROVE_DRIVER",
+      "radio_objetivo_mm": 3,
+      "escenarios": [
+        {
+          "radio_mm": 3,
+          "radio_cabe": true,
+          "longitud_mm": 106.61988553580775,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_PCB_C3",
+            "ref_control_GROVE_RESERVA"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "BUTTON",
+      "radio_objetivo_mm": 3,
+      "escenarios": [
+        {
+          "radio_mm": 3,
+          "radio_cabe": true,
+          "longitud_mm": 81.80955592153876,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_SOCKET_1",
+            "ref_control_BUTTON"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "POT",
+      "radio_objetivo_mm": 2,
+      "escenarios": [
+        {
+          "radio_mm": 2,
+          "radio_cabe": true,
+          "longitud_mm": 181.15274122871836,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_SOCKET_2",
+            "ref_control_NANO_PCB",
+            "ref_control_POT"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "ALIMENTACION",
+      "radio_objetivo_mm": 3,
+      "escenarios": [
+        {
+          "radio_mm": 3,
+          "radio_cabe": true,
+          "longitud_mm": 734.0201685880788,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_JACK12",
+            "ref_control_DCTRL",
+            "ref_control_PCB_C3",
+            "ref_control_NANO_PCB",
+            "ref_control_SOCKET_2",
+            "ref_control_HF4",
+            "ref_control_HF3",
+            "ref_control_HF2",
+            "ref_control_HF1",
+            "ref_control_HF5"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    },
+    {
+      "id": "LED_INTERIOR",
+      "radio_objetivo_mm": 3,
+      "escenarios": [
+        {
+          "radio_mm": 3,
+          "radio_cabe": true,
+          "longitud_mm": 250.93716694115406,
+          "interferencias": [],
+          "interferencias_galga_radial_02mm": [],
+          "nominal_libre": true,
+          "galga_libre": true,
+          "contactos_terminales": [
+            "ref_control_PCB_C3",
+            "ref_conector_LED_1",
+            "ref_conector_LED_2",
+            "ref_conector_LED_3",
+            "ref_conector_LED_4"
+          ],
+          "longitud_corte_mm": null
+        }
+      ]
+    }
+  ],
+  "interferencias_entre_rutas": [],
+  "interferencias_entre_galgas": [],
+  "comprobacion_tubos": [
+    {
+      "id": "T1",
+      "interferencias_m11": []
+    },
+    {
+      "id": "T2",
+      "interferencias_m11": []
+    },
+    {
+      "id": "T3",
+      "interferencias_m11": []
+    },
+    {
+      "id": "T4",
+      "interferencias_m11": []
+    },
+    {
+      "id": "T5",
+      "interferencias_m11": []
+    },
+    {
+      "id": "COMUN",
+      "interferencias_m11": []
+    }
+  ],
+  "mantenimiento": [
+    {
+      "pieza": "registro_suelo",
+      "movimientos_mm": [
+        [
+          0,
+          0,
+          15
+        ]
+      ],
+      "estado": "Sin tensión, USB fuera, vidrio y miniatura fuera; tornillos propios retirados; registro del suelo abierto antes del registro de caja",
+      "retirados": [
+        "ref_coche_reserva",
+        "ref_panel_techo",
+        "ref_panel_lateral_2",
+        "ref_panel_lateral_1",
+        "ref_fijacion_m11_registro_suelo_4_tuerca",
+        "ref_fijacion_m11_registro_suelo_4_tornillo",
+        "ref_fijacion_m11_registro_suelo_3_tuerca",
+        "ref_fijacion_m11_registro_suelo_3_tornillo",
+        "ref_fijacion_m11_registro_suelo_2_tuerca",
+        "ref_fijacion_m11_registro_suelo_2_tornillo",
+        "ref_fijacion_m11_registro_suelo_1_tuerca",
+        "ref_fijacion_m11_registro_suelo_1_tornillo"
+      ],
+      "interferencias": [],
+      "metodo": "Posiciones cada 0,25 mm, barrido no certificado"
+    },
+    {
+      "pieza": "registro_caja",
+      "movimientos_mm": [
+        [
+          0,
+          0,
+          35
+        ]
+      ],
+      "estado": "Sin tensión, USB fuera, vidrio y miniatura fuera; tornillos propios retirados; registro del suelo abierto antes del registro de caja",
+      "retirados": [
+        "ref_coche_reserva",
+        "ref_panel_techo",
+        "ref_panel_lateral_2",
+        "ref_panel_lateral_1",
+        "ref_fijacion_m11_registro_caja_4_tuerca",
+        "ref_fijacion_m11_registro_caja_4_tornillo",
+        "ref_fijacion_m11_registro_caja_3_tuerca",
+        "ref_fijacion_m11_registro_caja_3_tornillo",
+        "ref_fijacion_m11_registro_caja_2_tuerca",
+        "ref_fijacion_m11_registro_caja_2_tornillo",
+        "ref_fijacion_m11_registro_caja_1_tuerca",
+        "ref_fijacion_m11_registro_caja_1_tornillo",
+        "registro_suelo"
+      ],
+      "interferencias": [],
+      "metodo": "Posiciones cada 0,25 mm, barrido no certificado"
+    },
+    {
+      "pieza": "ref_control_NANO_PCB",
+      "movimientos_mm": [
+        [
+          0,
+          0,
+          22
+        ],
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          35,
+          0
+        ],
+        [
+          0,
+          0,
+          70
+        ]
+      ],
+      "estado": "Fuentes y USB fuera; registros, bandeja/fusibles, arnés de potencia, ramificación LED interior y cable Grove de baja tensión desconectados retirados. Zócalos y soporte quedan instalados. Flexión de mazos no validada.",
+      "retirados": [
+        "ref_coche_reserva",
+        "ref_panel_techo",
+        "ref_panel_lateral_2",
+        "ref_panel_lateral_1",
+        "registro_suelo",
+        "registro_caja",
+        "bandeja_fusibles",
+        "ref_control_USB_NANO",
+        "ref_control_NANO_COMPONENTES",
+        "ref_control_HF5",
+        "ref_control_HF1",
+        "ref_control_HF2",
+        "ref_control_HF3",
+        "ref_control_HF4",
+        "cable_ALIMENTACION",
+        "ref_control_DCTRL",
+        "cable_LED_INTERIOR",
+        "cable_GROVE_DRIVER"
+      ],
+      "interferencias": [],
+      "metodo": "Posiciones cada 0,25 mm, barrido no certificado"
+    }
+  ],
+  "accesos_conectores": [
+    {
+      "interfaz": "ref_conector_LED_1",
+      "diametro_herramienta_mm": 6,
+      "interferencias": [],
+      "estado": "Ambos registros fuera, fuentes desconectadas; sonda hasta la envolvente propia del cierre candidato",
+      "cierre_comercial_medido": false
+    },
+    {
+      "interfaz": "ref_conector_LED_2",
+      "diametro_herramienta_mm": 6,
+      "interferencias": [],
+      "estado": "Ambos registros fuera, fuentes desconectadas; sonda hasta la envolvente propia del cierre candidato",
+      "cierre_comercial_medido": false
+    },
+    {
+      "interfaz": "ref_conector_LED_3",
+      "diametro_herramienta_mm": 6,
+      "interferencias": [],
+      "estado": "Ambos registros fuera, fuentes desconectadas; sonda hasta la envolvente propia del cierre candidato",
+      "cierre_comercial_medido": false
+    },
+    {
+      "interfaz": "ref_conector_LED_4",
+      "diametro_herramienta_mm": 6,
+      "interferencias": [],
+      "estado": "Ambos registros fuera, fuentes desconectadas; sonda hasta la envolvente propia del cierre candidato",
+      "cierre_comercial_medido": false
+    }
+  ],
+  "tubos_m10_conservados": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "COMUN"
+  ],
+  "ensayos_fisicos": 0,
+  "fabricacion_liberada": false,
+  "comprobacion_completa": false,
+  "geometria_libre": true,
+  "mantenimiento_rigido_libre": true,
+  "flexion_mazos_verificada": false,
+  "retirada_inicial_arnes_validada": false,
+  "radio_comercial_cables_confirmado": false,
+  "pruebas_digitales_superadas": true
+}

@@ -1,0 +1,274 @@
+{
+  "revision": "C3-P6",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "unidades": "mm",
+  "salida": "outputs/soportes-parametricos-p6-20261009",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "parametros": {
+    "tolerancia_exportacion_mm": 0.01,
+    "tolerancia_angular_rad": 0.05,
+    "margen_sonda_radial_mm": 0.08,
+    "paso_mantenimiento_mm": 0.25,
+    "limite_diferencia_simetrica_porcentaje": 2.5
+  },
+  "geometria": {
+    "cuna_cajas": [
+      [
+        [
+          74,
+          42,
+          7
+        ],
+        [
+          42,
+          90,
+          44.5
+        ]
+      ],
+      [
+        [
+          2,
+          42,
+          23.5
+        ],
+        [
+          42,
+          90,
+          48.5
+        ]
+      ],
+      [
+        [
+          2,
+          42,
+          23.5
+        ],
+        [
+          114,
+          90,
+          48.5
+        ]
+      ],
+      [
+        [
+          12,
+          12,
+          37.5
+        ],
+        [
+          30,
+          88,
+          48.5
+        ]
+      ],
+      [
+        [
+          16,
+          10,
+          3
+        ],
+        [
+          30,
+          90,
+          48.5
+        ]
+      ],
+      [
+        [
+          22,
+          6,
+          3
+        ],
+        [
+          104,
+          126,
+          48.5
+        ]
+      ],
+      [
+        [
+          12,
+          16,
+          3
+        ],
+        [
+          114,
+          126,
+          48.5
+        ]
+      ],
+      [
+        [
+          12,
+          12,
+          37.5
+        ],
+        [
+          114,
+          136,
+          48.5
+        ]
+      ]
+    ],
+    "cuna_rebaje": [
+      [
+        3,
+        9,
+        12
+      ],
+      [
+        41.5,
+        97.5,
+        61
+      ]
+    ],
+    "marco_exterior": [
+      [
+        74,
+        42,
+        3
+      ],
+      [
+        42,
+        90,
+        72
+      ]
+    ],
+    "marco_interior": [
+      [
+        62,
+        30,
+        3.2
+      ],
+      [
+        48,
+        96,
+        71.9
+      ]
+    ],
+    "fijaciones_cuna": [
+      {
+        "id": "m10_marco_1",
+        "eje_ranura": 1,
+        "borde_mm": 90
+      },
+      {
+        "id": "m10_marco_2",
+        "eje_ranura": 1,
+        "borde_mm": 132
+      },
+      {
+        "id": "m10_cuna_1",
+        "eje_ranura": 0,
+        "borde_mm": 30
+      },
+      {
+        "id": "m10_cuna_2",
+        "eje_ranura": 0,
+        "borde_mm": 126
+      }
+    ],
+    "guias": [
+      {
+        "sufijo": "1_45",
+        "y_mm": 50,
+        "z_mm": 135,
+        "anclaje_y_mm": 34,
+        "borde_mastil_y_mm": 31
+      },
+      {
+        "sufijo": "2_25",
+        "y_mm": 110,
+        "z_mm": 115,
+        "anclaje_y_mm": 100,
+        "borde_mastil_y_mm": 97
+      },
+      {
+        "sufijo": "2_55",
+        "y_mm": 120,
+        "z_mm": 145,
+        "anclaje_y_mm": 104,
+        "borde_mastil_y_mm": 101
+      },
+      {
+        "sufijo": "2_80",
+        "y_mm": 129.5,
+        "z_mm": 170,
+        "anclaje_y_mm": 104,
+        "borde_mastil_y_mm": 101
+      },
+      {
+        "sufijo": "3_45",
+        "y_mm": 190,
+        "z_mm": 135,
+        "anclaje_y_mm": 174,
+        "borde_mastil_y_mm": 171
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-conexiones.json",
+      "sha256": "332eda9d1e4e243bcd1c8dac8f51070b0242a7f7ae29be9db753b3edca709158"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/conjunto-parametrico-p4.json",
+      "sha256": "6f1cde14131555cacab026ead41e45d9e2ede1b5ad7ee2f1aaeca2aac4b3ca7b"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/generar_conexiones_c3.py",
+      "sha256": "2fe22c7b10ef6d33b7ef14000fd3ccd49a8dd06833d4951fd3970de8bcc44c0b"
+    },
+    {
+      "ruta": "cad/generar_integracion_c3.py",
+      "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+    },
+    {
+      "ruta": "cad/generar_extremos_c3.py",
+      "sha256": "9f22f307d6f97f2e17ecc6543fb8cbd84c1b40d1f13698f829e13b5e306a5522"
+    },
+    {
+      "ruta": "cad/generar_montaje_c3.py",
+      "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "data/distribuidor-parametrico-p5.json",
+      "sha256": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25"
+    },
+    {
+      "ruta": "data/soportes-m12-referencia.json",
+      "sha256": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96"
+    }
+  ]
+}

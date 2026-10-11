@@ -1,0 +1,163 @@
+{
+  "revision": "A11-C3",
+  "archivos": [
+    {
+      "ruta": "AGENTS.md",
+      "sha256": "c8431f60cc6d2f49a32d9d7c684724113b6d9424e101e8ce22287fe5fa5504ea"
+    },
+    {
+      "ruta": "cad/calcular_mejora_trazas_a10.cjs",
+      "sha256": "386eb6e935ea374361144f5901e01906ff89e9ba79dfec035ee5cfd466ba74fa"
+    },
+    {
+      "ruta": "cad/calcular_orientacion_trazas_a11.cjs",
+      "sha256": "047dd78c574b7585a082fb789e67f6a06b477e4cfed80f5a0777233ebf2bdadd"
+    },
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "cad/flujo3d_a11.js",
+      "sha256": "b2bd56f3effd6c92e85084e2808b4bf9d899e888f7c04405e8b0c896cd49b475"
+    },
+    {
+      "ruta": "cad/flujo3d_a9.js",
+      "sha256": "15ff33e1e4fbef551f175048a145a429166b317f2b00e7be7ec6639f825049cb"
+    },
+    {
+      "ruta": "cad/mejora_trazas_a10.py",
+      "sha256": "aa327553a0fa85bd932669f8080864487d40b87ec1bea57cddff79eb21b4abf9"
+    },
+    {
+      "ruta": "cad/orientacion_trazas_a11.py",
+      "sha256": "0c78e36181023ca9698b295256119729a9df5bbaa18314cc1db982e69366ed96"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "cad/simulacion_m12_a9.py",
+      "sha256": "9b66f5c509d452411abecd1af803b097c19ad6f72160f8836a8ce2dbe1ba67f7"
+    },
+    {
+      "ruta": "cad/visor_orientacion_trazas_a11.html",
+      "sha256": "563739767c493b0e9ee815fbdf4761cc4255e2e7db773eca1c45be9541cc9fda"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/mejora-trazas-a10.json",
+      "sha256": "61b10d7be6c596be4597828b6f7412975f7be4068bb0018da010d883f0a44fc5"
+    },
+    {
+      "ruta": "data/orientacion-trazas-a11.json",
+      "sha256": "4adbd9dabeadea49fe730625c1baa991f94fc703627b04f0cc74ac94c4c0f2d9"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "data/simulacion-m12-a9.json",
+      "sha256": "f39040237fdd7520b1fc878504678edb323fbf3727a34a7714efd182ccaf40b6"
+    },
+    {
+      "ruta": "docs/43-orientacion-trazas-a11.md",
+      "sha256": "7f35037eff5aeb28f027091dec19987ef0ff2a4a29e002a7f09a8d28f740c150"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/LEEME.md",
+      "sha256": "7f35037eff5aeb28f027091dec19987ef0ff2a4a29e002a7f09a8d28f740c150"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/campana-calculos.json",
+      "sha256": "f8dbf3515a9ed47a42e47702040e213f6b48d3b11df31564e2323e0ed06ce8fc"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/candidato.png",
+      "sha256": "d5739fdd02d77bb671087089ac01cd2dd050f751e0d8990a92cd09aaa5ab0bcf"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/comparacion-diseno.md",
+      "sha256": "d4230cd0fd5649041daf00e37129ee2f854829554bc61c0176ae0de46923f48e"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/decision-diseno.json",
+      "sha256": "0a195b4a479d1fe66c0a931949eb50e2844cdc5878c54a61bd46082d86a77f07"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/referencia.png",
+      "sha256": "d5c6f319fc43a5d198fa414c0ec491680b5fd2c41a20dc54a70e8a66a064e5a8"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/resultados-comparacion.json",
+      "sha256": "96832f02fe8e2d9560479f26ec0d391ab004b238d0c76d00883223c54b7435c4"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/verificacion-flujo.json",
+      "sha256": "336166a2b6ea04cdd16c82ed1eb3117fd0d1b07b47bc7ccf6d874c1a2d1b5e5d"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/verificacion-reproduccion.json",
+      "sha256": "b53af6d603a4a53d5347fc5940ccd5ab2e44236f31644120d61de5eb4179bfa4"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/verificacion-visor.json",
+      "sha256": "a8946e731a2128d8ff3e27c48c96b4aee78750dd017441cb8703503a2c0fd2c8"
+    },
+    {
+      "ruta": "outputs/orientacion-trazas-a11-20261009/visor-comparacion.html",
+      "sha256": "c59de5cbccc936b65f11bbc4153247ddd2c11baf79547c19d3994b7793fbbc1e"
+    },
+    {
+      "ruta": "tests/orientacion_trazas_a11_test.cjs",
+      "sha256": "e2ea06e66a5d3be0eebd39c1a7f08dbcbc3be81f2bfe35b69e28b1370fefd746"
+    },
+    {
+      "ruta": "tests/orientacion_trazas_a11_test.py",
+      "sha256": "b87f36cbecab4a91cdd30475809993b9eceee8cc5be7a03ec78b2dadb2916b6d"
+    },
+    {
+      "ruta": "tests/orientacion_trazas_a11_visor_test.cjs",
+      "sha256": "184c1ec62546df5ded73ce64072a9d730aa1400481133b9a909daa279d255be0"
+    }
+  ],
+  "fabricacion_liberada": false,
+  "validacion_fisica": false
+}

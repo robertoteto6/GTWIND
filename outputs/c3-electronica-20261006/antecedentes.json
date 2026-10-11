@@ -1,0 +1,26 @@
+{
+  "revision": "C3-E1/M11",
+  "entradas": [
+    {
+      "ruta": "data/c2-placa-arnes.json",
+      "sha256": "56b1acef35856a812b2914fea6a5f08d7f7b7cdcef8ef3957414ca8f177bdd2c"
+    },
+    {
+      "ruta": "electronica/c2-e6/gtwind-c2-e6.kicad_pcb",
+      "sha256": "b8c488e68d23446586da8958d373ea630fa337c5424717c4b37116c98b2b807d"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/catalogo.json",
+      "sha256": "8f8e7819805d26f1b2ac4743cdc57aa2388bad6f3b7ac05b445d7bd319a572c4"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/3d/vitrina-ensamblada.glb",
+      "sha256": "faa980b0b37da535f917f143a859d0097f4e4584bbe103c87ed785987abcf907"
+    }
+  ],
+  "criterio": "C2-E6 y C3-M10 conservados; dependencias de importación incluidas sin regenerar antecedentes"
+}

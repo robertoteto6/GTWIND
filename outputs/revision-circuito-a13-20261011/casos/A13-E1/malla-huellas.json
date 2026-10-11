@@ -1,0 +1,21 @@
+{
+  "entradas": {
+    "system/blockMeshDict": "9a0266796ee7b991e27c3fada5b05af29ed5a2b75abdbbe73c33fec455298694",
+    "system/snappyHexMeshDict": "0e84129cb3fa540f523015f60a5bd341f673aad482a946e8f754baf27f1eee60",
+    "constant/triSurface/circuito.stl": "9fe11683dcde9f42690a551260bd32847ac682ae8539740e3a50641f301608c3"
+  },
+  "archivos": {
+    "constant/polyMesh/faces.gz": "e50514ebda409b4ab76bbcfac64c78c5e4c9e58f81397dfa7ea981e062ee39b9",
+    "constant/polyMesh/pointLevel.gz": "c3294c9968334e66d4184646565cedee465b9729dbd6259329f98e0fd70ea90b",
+    "constant/polyMesh/points.gz": "85ddfe6fcbfb5762a1645c57613db44bf41ef5720f1f831db97bbe9362024711",
+    "constant/polyMesh/cellLevel.gz": "2043360a9f5006825702f1ba1fc69bb8e99b664270b7f9c295c3f90261bfe473",
+    "constant/polyMesh/level0Edge": "b89c6c178a6e82b722e39ea4caf401b0e8871ab82ee321f905fcd70ae616ad93",
+    "constant/polyMesh/owner.gz": "35ec801bc4503dab2d4090ca73750fbb3e8777647c8a3747ba7ebc779666a442",
+    "constant/polyMesh/boundary": "545d4db8a5e203f4d41a500ded77106e4be6aa1ef0329832afcf05e6ae71c49b",
+    "constant/polyMesh/surfaceIndex.gz": "29b5b9d0a5500ab2b95e575258314295e95a655a9a9fb895d3bf25362e274e62",
+    "constant/polyMesh/neighbour.gz": "f8aa3ed8abe8618adb656de01c4219893ba53e9cf7bfa4c8ffb665c9a5a8aa65"
+  },
+  "motor": "gtwind-cfd-a12",
+  "resultado_no_inferido": true,
+  "nota": "Reutiliza solo la malla con entradas y archivos id\u00e9nticos; checkMesh se ejecuta siempre de nuevo."
+}

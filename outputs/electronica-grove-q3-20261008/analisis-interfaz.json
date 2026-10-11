@@ -1,0 +1,121 @@
+{
+  "revision": "C3-Q3",
+  "naturaleza": "Candidato electrico y firmware seco; sin integración en M12",
+  "estados_nominales": [
+    {
+      "logica_nominal": false,
+      "buck_nominal": false,
+      "peticion": false,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": false,
+      "buck_nominal": false,
+      "peticion": true,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": false,
+      "buck_nominal": false,
+      "peticion": null,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": false,
+      "buck_nominal": true,
+      "peticion": false,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": false,
+      "buck_nominal": true,
+      "peticion": true,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": false,
+      "buck_nominal": true,
+      "peticion": null,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": true,
+      "buck_nominal": false,
+      "peticion": false,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": true,
+      "buck_nominal": false,
+      "peticion": true,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": true,
+      "buck_nominal": false,
+      "peticion": null,
+      "PG_supuesto": false,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": true,
+      "buck_nominal": true,
+      "peticion": false,
+      "PG_supuesto": true,
+      "EN_estatico": false,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": true,
+      "buck_nominal": true,
+      "peticion": true,
+      "PG_supuesto": true,
+      "EN_estatico": true,
+      "senal_grove": false
+    },
+    {
+      "logica_nominal": true,
+      "buck_nominal": true,
+      "peticion": null,
+      "PG_supuesto": true,
+      "EN_estatico": false,
+      "senal_grove": false
+    }
+  ],
+  "niebla": "OFF",
+  "banco_seco_habilitado": false,
+  "medidas": {
+    "latencia_isr_ms": null,
+    "pulso_capturable_min_ms": null,
+    "en_bajo_validado_ms": null,
+    "retroalimentacion_ma": null,
+    "descarga_grove_ms": null
+  },
+  "limites": {
+    "rampa_brownout_validada": false,
+    "fallo_corta_via_isr": true,
+    "latencia_corte_ms": null,
+    "enclavamiento_hardware": false,
+    "watchdog_externo": false,
+    "reset_requiere_nueva_pulsacion": true,
+    "matriz_q2_instantanea_demostrada": false
+  },
+  "fabricacion_liberada": false
+}

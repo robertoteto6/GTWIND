@@ -1,0 +1,16 @@
+{
+  "revision": "A10-C3",
+  "resultado": "superado",
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "vistas": 3,
+  "alternativas": 8,
+  "seleccion_sensibilidad_verificada": true,
+  "descarga_verificada": true,
+  "errores": [],
+  "solicitudes_red": []
+}

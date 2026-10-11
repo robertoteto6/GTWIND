@@ -1,0 +1,14 @@
+{
+  "revision": "C3-N3",
+  "sha256_zip": "a92930f11b0be6adfe048243c64653e2f3c342741a32929bb67c976aed9d4018",
+  "reconstruccion_desde_zip": true,
+  "archivos_identicos": [
+    "analisis-niebla.json",
+    "comparacion.csv",
+    "visor-niebla.html",
+    "LEEME.md"
+  ],
+  "registro_existente_conservado": true,
+  "pruebas_calculo": 8,
+  "pruebas_superadas": true
+}

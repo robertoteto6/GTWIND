@@ -1,0 +1,21 @@
+{
+  "revision": "A8-C3",
+  "fecha": "2026-10-05",
+  "registro_y_recarga": true,
+  "medidas_en_ficha_y_resultado": true,
+  "cambio_de_ajustes_retira_enlace": true,
+  "importacion_csv_json_atomica": true,
+  "antecedente_m5_preservado": true,
+  "pestanas_conservan_registros": true,
+  "original_local_incompleto_preservado": true,
+  "anchos_sin_desbordamiento": [
+    360,
+    390,
+    768,
+    1440
+  ],
+  "errores_navegador": [],
+  "sin_red": true,
+  "datos_sinteticos": true,
+  "validacion_fisica": false
+}

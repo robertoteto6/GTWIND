@@ -1,0 +1,26 @@
+{
+  "revision": "C3-Q1",
+  "estado": "no_ejecutado",
+  "fecha": null,
+  "operador": null,
+  "instrumentos": null,
+  "evidencia": null,
+  "contexto": "Banco seco previsto; no autoriza energizar ni atomizar",
+  "medidas": {
+    "tension_buck_v": null,
+    "tension_grove_v": null,
+    "rizado_grove_vpp": null,
+    "corriente_grove_estable_a": null,
+    "corriente_grove_arranque_a": null,
+    "presion_exterior_puntas_pa": null,
+    "velocidad_salida_m_s": {
+      "T1": null,
+      "T2": null,
+      "T3": null,
+      "T4": null,
+      "T5": null
+    }
+  },
+  "niebla": "OFF",
+  "fabricacion_liberada": false
+}

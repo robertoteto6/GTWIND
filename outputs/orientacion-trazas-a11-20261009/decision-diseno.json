@@ -1,0 +1,41 @@
+{
+  "revision": "A11-C3",
+  "prioridad_usuario": "Aire y trazas alrededor del coche",
+  "candidatos_a_estudiar": [
+    "H10M5",
+    "H10P5"
+  ],
+  "diseno_seleccionado": null,
+  "parametrizacion_adicional_aplazada": true,
+  "geometria_m12_modificada": false,
+  "validacion_fisica": false,
+  "encaje_cad_validado": false,
+  "niebla": "OFF",
+  "condiciones_calculadas": 27,
+  "sensibilidad": {
+    "REF": {
+      "contactos_t2_min": 10,
+      "contactos_t2_max": 34,
+      "condiciones": 6,
+      "sin_contactos_en_todas": false
+    },
+    "H10": {
+      "contactos_t2_min": 0,
+      "contactos_t2_max": 4,
+      "condiciones": 6,
+      "sin_contactos_en_todas": false
+    },
+    "H10M5": {
+      "contactos_t2_min": 0,
+      "contactos_t2_max": 5,
+      "condiciones": 6,
+      "sin_contactos_en_todas": false
+    },
+    "H10P5": {
+      "contactos_t2_min": 0,
+      "contactos_t2_max": 6,
+      "condiciones": 6,
+      "sin_contactos_en_todas": false
+    }
+  }
+}

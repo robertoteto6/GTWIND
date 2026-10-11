@@ -1,0 +1,22 @@
+{
+  "revision": "C3-M12",
+  "webgl_verificado": true,
+  "vistas": 4,
+  "cortes_boquillas": 5,
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "controles_verificados": [
+    "vista",
+    "boquilla",
+    "contexto",
+    "vidrio",
+    "giro",
+    "restablecer"
+  ],
+  "errores": [],
+  "solicitudes_red": []
+}

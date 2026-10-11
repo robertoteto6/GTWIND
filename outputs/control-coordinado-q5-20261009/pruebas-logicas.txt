@@ -1,0 +1,1 @@
+{"revision":"C3-Q5","resultado":"superado","historias_logicas":22,"combinaciones_puerta":128,"tipo_evidencia":"pruebas de software con entradas sinteticas","ensayos_fisicos":0}

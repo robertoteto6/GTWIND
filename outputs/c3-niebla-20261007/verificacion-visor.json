@@ -1,0 +1,12 @@
+{
+  "revision": "C3-N3",
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "combinaciones": 27,
+  "errores": [],
+  "pruebas_superadas": true
+}

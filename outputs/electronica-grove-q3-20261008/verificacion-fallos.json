@@ -1,0 +1,24 @@
+{
+  "revision": "C3-Q3",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "json_invalido",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fallo_herramienta",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

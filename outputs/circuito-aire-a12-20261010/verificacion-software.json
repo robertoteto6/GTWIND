@@ -1,0 +1,29 @@
+{
+  "resultado": "aprobado",
+  "alcance": "Pruebas de software; sin ensayo ni validación física",
+  "contratos_y_rechazos": {
+    "pruebas": 12,
+    "aprobadas": 12
+  },
+  "compatibilidad_proyecto": {
+    "pruebas": 3,
+    "aprobadas": 3
+  },
+  "motor_nativo": {
+    "SST": true,
+    "seleccion_cilindrica": true,
+    "cinco_escalares_pasivos": true,
+    "campo_velocidad_congelado": true,
+    "lectura_VTK": true,
+    "datos_artificiales_solo_en_carpeta_temporal": true,
+    "fuente_prueba": "pruebas/motor-nativo.py",
+    "sha256_fuente": "d69f95a36b75baa062c680f20716f812628afe072173ff282108f8e2a5f3d48d"
+  },
+  "fuentes_verificadas": {
+    "cad/openfoam_a12.py": "51f9b86f3caa48c65a23ec1f027a56c3b3e13b924148bbc3d3996a96e686466a",
+    "cad/postproceso_cfd_a12.py": "5014989af7c7b95343294cb4c8b5753a3a2f4af798f444ea64fb04dd97c4ae79",
+    "tests/circuito_a12_test.py": "1540215bb1a880e099edab543028078092058bc1604e044d86677c5a993b5261"
+  },
+  "validacion_fisica": false,
+  "fecha_verificacion": "2026-10-10"
+}

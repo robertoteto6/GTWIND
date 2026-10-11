@@ -1,0 +1,25 @@
+{
+  "aprobado": true,
+  "regiones": 1,
+  "celdas": 726933,
+  "incidencias": [
+    "***Concave cells (using face planes) found, number of cells: 19166"
+  ],
+  "clasificacion": "comprobacion_numerica",
+  "validacion_fisica": false,
+  "incidencias_declaradas": [
+    "***Concave cells (using face planes) found, number of cells: 19166"
+  ],
+  "incidencias_no_admitidas": [],
+  "puertos": {
+    "entrada": "entrada",
+    "salida": "salida",
+    "paredes": "paredes",
+    "T1": "T1",
+    "T2": "T2",
+    "T3": "T3",
+    "T4": "T4",
+    "T5": "T5"
+  },
+  "continuidad_y_puertos": true
+}

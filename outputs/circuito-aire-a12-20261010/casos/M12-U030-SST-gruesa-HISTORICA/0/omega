@@ -1,0 +1,15 @@
+FoamFile
+{ version 2.0; format ascii; class volScalarField; object omega; }
+dimensions [0 0 -1 0 0 0 0];
+internalField uniform 0.8385254915624212;
+boundaryField
+{
+entrada { type fixedValue; value uniform 0.8385254915624212; }
+salida { type inletOutlet; inletValue uniform 0.8385254915624212; value uniform 0.8385254915624212; }
+T1 { type fixedValue; value uniform 0.8385254915624212; }
+T2 { type fixedValue; value uniform 0.8385254915624212; }
+T3 { type fixedValue; value uniform 0.8385254915624212; }
+T4 { type fixedValue; value uniform 0.8385254915624212; }
+T5 { type fixedValue; value uniform 0.8385254915624212; }
+paredes { type omegaWallFunction; value uniform 0.8385254915624212; }
+}

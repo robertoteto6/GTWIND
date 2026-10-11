@@ -1,0 +1,214 @@
+{
+  "revision": "C3-M12",
+  "rutas": [
+    {
+      "id": "T1",
+      "z_minimo_eje_mm": 64.0,
+      "vertices_bajos_mm": [
+        [
+          52,
+          75,
+          64
+        ],
+        [
+          52,
+          62,
+          64
+        ],
+        [
+          38,
+          50,
+          64
+        ]
+      ],
+      "punto_servicio_inicial_mm": [
+        52,
+        75,
+        64
+      ],
+      "punto_servicio_final_mm": [
+        38,
+        50,
+        100
+      ],
+      "tubo_flexible_medido": false,
+      "drenaje_instalado": false
+    },
+    {
+      "id": "T2",
+      "z_minimo_eje_mm": 44.0,
+      "vertices_bajos_mm": [
+        [
+          64,
+          35,
+          44
+        ],
+        [
+          38,
+          35,
+          44
+        ],
+        [
+          38,
+          110,
+          44
+        ]
+      ],
+      "punto_servicio_inicial_mm": [
+        64,
+        75,
+        64
+      ],
+      "punto_servicio_final_mm": [
+        38,
+        110,
+        80
+      ],
+      "tubo_flexible_medido": false,
+      "drenaje_instalado": false
+    },
+    {
+      "id": "T3",
+      "z_minimo_eje_mm": 32.0,
+      "vertices_bajos_mm": [
+        [
+          76,
+          42,
+          32
+        ],
+        [
+          38,
+          42,
+          32
+        ],
+        [
+          38,
+          120,
+          32
+        ]
+      ],
+      "punto_servicio_inicial_mm": [
+        76,
+        75,
+        64
+      ],
+      "punto_servicio_final_mm": [
+        38,
+        120,
+        110
+      ],
+      "tubo_flexible_medido": false,
+      "drenaje_instalado": false
+    },
+    {
+      "id": "T4",
+      "z_minimo_eje_mm": 20.0,
+      "vertices_bajos_mm": [
+        [
+          88.0,
+          49.0,
+          20.0
+        ],
+        [
+          38.0,
+          49.0,
+          20.0
+        ],
+        [
+          38.0,
+          129.5,
+          20.0
+        ]
+      ],
+      "punto_servicio_inicial_mm": [
+        88.0,
+        75.0,
+        64.0
+      ],
+      "punto_servicio_final_mm": [
+        38.0,
+        129.5,
+        135.0
+      ],
+      "tubo_flexible_medido": false,
+      "drenaje_instalado": false
+    },
+    {
+      "id": "T5",
+      "z_minimo_eje_mm": 8.0,
+      "vertices_bajos_mm": [
+        [
+          100,
+          56,
+          8
+        ],
+        [
+          26,
+          56,
+          8
+        ],
+        [
+          26,
+          135,
+          8
+        ]
+      ],
+      "punto_servicio_inicial_mm": [
+        100,
+        75,
+        64
+      ],
+      "punto_servicio_final_mm": [
+        38,
+        190,
+        100
+      ],
+      "tubo_flexible_medido": false,
+      "drenaje_instalado": false
+    },
+    {
+      "id": "COMUN",
+      "z_minimo_eje_mm": 64.0,
+      "vertices_bajos_mm": [
+        [
+          142.0,
+          140.0,
+          64.0
+        ],
+        [
+          170.0,
+          140.0,
+          64.0
+        ],
+        [
+          170.0,
+          165.0,
+          64.0
+        ],
+        [
+          95.5,
+          165.0,
+          64.0
+        ],
+        [
+          95.5,
+          147.0,
+          64.0
+        ]
+      ],
+      "punto_servicio_inicial_mm": [
+        104.0,
+        173.0,
+        77.0
+      ],
+      "punto_servicio_final_mm": [
+        95.5,
+        147.0,
+        64.0
+      ],
+      "tubo_flexible_medido": false,
+      "drenaje_instalado": false
+    }
+  ],
+  "nota": "Inspeccionar tras ciclos. No instalar un drenaje abierto sin revisar fugas; el fondo de bandeja no vacía los tubos."
+}

@@ -1,0 +1,3 @@
+Fontconfig error: Cannot load default config file: File not found
+Plotted to '/Users/robertoteto6/Documents/GTWIND/outputs/corte-circuito-q6-20261010/esquema-sistema.pdf'.
+Done.

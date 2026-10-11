@@ -1,0 +1,14 @@
+{
+  "revision": "C3-P2",
+  "resultado": "superado",
+  "diferencia_simetrica_porcentaje": 0.05276265580980579,
+  "rutas_comprobadas": 18,
+  "registros_preservados": 14,
+  "fuentes_preservadas": true,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "segundos": 25.96,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "ensayos_fisicos": 0
+}

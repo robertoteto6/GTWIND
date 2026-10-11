@@ -1,0 +1,20 @@
+{
+  "resultado": "fallido",
+  "aprobado": false,
+  "error": "Malla CFD no aprobada por checkMesh: ***Cells with small determinant (< 0.001) found, number of cells: 29; ***Concave cells (using face planes) found, number of cells: 51782; ***Faces with small interpolation weight (< 0.05) found, number of faces: 15",
+  "conducto": {
+    "ancho_m": 0.01,
+    "longitud_m": 0.1,
+    "velocidad_media_m_s": 0.02,
+    "presion_analitica_pa": 0.010300403664581547,
+    "clasificacion": "solucion_analitica",
+    "serie_terminos": 5000,
+    "presion_calculada_pa": 0.01026179410662,
+    "error_relativo": 0.0037483538722183907,
+    "aprobado": true
+  },
+  "contraste_mallas": null,
+  "casos_aprobados": 0,
+  "casos_exigidos": 9,
+  "validacion_fisica": false
+}

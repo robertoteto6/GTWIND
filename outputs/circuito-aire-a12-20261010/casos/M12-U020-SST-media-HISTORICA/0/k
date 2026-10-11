@@ -1,0 +1,15 @@
+FoamFile
+{ version 2.0; format ascii; class volScalarField; object k; }
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform 6e-06;
+boundaryField
+{
+entrada { type fixedValue; value uniform 6e-06; }
+salida { type inletOutlet; inletValue uniform 6e-06; value uniform 6e-06; }
+T1 { type fixedValue; value uniform 6e-06; }
+T2 { type fixedValue; value uniform 6e-06; }
+T3 { type fixedValue; value uniform 6e-06; }
+T4 { type fixedValue; value uniform 6e-06; }
+T5 { type fixedValue; value uniform 6e-06; }
+paredes { type kqRWallFunction; value uniform 6e-06; }
+}

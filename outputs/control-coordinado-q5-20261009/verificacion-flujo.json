@@ -1,0 +1,15 @@
+{
+  "revision": "C3-Q5",
+  "resultado": "superado",
+  "historias_logicas": 22,
+  "combinaciones_puerta": 128,
+  "perfiles_compilados": 2,
+  "fuentes_y_registros_preservados": true,
+  "niebla": "OFF",
+  "banco_seco_habilitado": false,
+  "wdi_habilitado": false,
+  "circuito_q4_implementado": false,
+  "fabricacion_liberada": false,
+  "ensayos_fisicos": 0,
+  "reconstruccion_desde_zip": true
+}

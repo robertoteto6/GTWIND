@@ -1,0 +1,17 @@
+{
+  "revision": "C3-P3",
+  "resultado": "superado",
+  "puertos": 4,
+  "rutas": 6,
+  "completitud_fisica": "pendiente",
+  "registros_preservados": 14,
+  "fuentes_preservadas": true,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 62.17,
+  "regresiones_p1_p2_temporales": true
+}

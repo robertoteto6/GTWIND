@@ -1,0 +1,30 @@
+{
+  "revision": "C3-Q4",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "json_invalido",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "permiso_niebla",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fallo_prueba",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

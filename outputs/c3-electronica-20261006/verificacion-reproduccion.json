@@ -1,0 +1,73 @@
+{
+  "revision": "C3-E1/M11",
+  "reconstruccion_desde_zip": true,
+  "salidas_eda_geometria_binarios_borradas": true,
+  "configuraciones_candidatas_borradas": true,
+  "archivos_contrato_identicos": 8,
+  "STL_montaje_identicos": 97,
+  "geometrias_GLB_comparadas": 541,
+  "cobre_identico_sin_comparar_uuid": true,
+  "pasos": [
+    {
+      "paso": "prepare",
+      "codigo": 0,
+      "segundos": 0.09
+    },
+    {
+      "paso": "route",
+      "codigo": 0,
+      "segundos": 3.8
+    },
+    {
+      "paso": "canonical",
+      "codigo": 0,
+      "segundos": 0.69
+    },
+    {
+      "paso": "contract",
+      "codigo": 0,
+      "segundos": 0.06
+    },
+    {
+      "paso": "native-and-control",
+      "codigo": 0,
+      "segundos": 2.51
+    },
+    {
+      "paso": "geometry",
+      "codigo": 0,
+      "segundos": 2.35
+    },
+    {
+      "paso": "assembly",
+      "codigo": 0,
+      "segundos": 28.28
+    },
+    {
+      "paso": "firmware",
+      "codigo": 0,
+      "segundos": 20.68
+    },
+    {
+      "paso": "documentation",
+      "codigo": 0,
+      "segundos": 0.03
+    },
+    {
+      "paso": "viewer",
+      "codigo": 0,
+      "segundos": 1.19
+    },
+    {
+      "paso": "browser",
+      "codigo": 0,
+      "segundos": 1.7
+    }
+  ],
+  "ERC_DRC_nativos_repetidos": true,
+  "ambos_perfiles_recompilados": true,
+  "visor_sin_red_repetido": true,
+  "fuentes_antecedentes_intactas": true,
+  "criterio": "STL y contratos idénticos; GLB por nodos/cotas/volumen y PCB por cobre. No exige UUID, PDF, rutas de símbolos ELF o sellos de tiempo idénticos.",
+  "fabricacion_liberada": false
+}

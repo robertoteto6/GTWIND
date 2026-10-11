@@ -1,0 +1,14 @@
+{
+  "revision": "C3-Q4",
+  "resultado": "superado",
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "escenarios": 17,
+  "pasos_comparados": 976,
+  "errores": [],
+  "solicitudes_red": []
+}

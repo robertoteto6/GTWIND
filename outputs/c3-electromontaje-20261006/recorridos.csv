@@ -1,0 +1,13 @@
+ruta,diametro_reserva_mm,radio_objetivo_mm,longitud_eje_o_suma_tramos_mm,reserva_mantenimiento_propuesta_mm,corte_mm,radio_comercial_confirmado,criterio
+LED-1-1,2.4,2.4,355.991,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+LED-1-2,2.4,2.4,395.205,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+LED-2-1,2.4,2.4,471.357,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+LED-2-2,2.4,2.4,525.471,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+FAN,4,2.5,267.989,40,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+GROVE_ORIGINAL,3,2,202.85,,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+MCU,5.6,3.5,120.489,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+GROVE_DRIVER,3.6,3,106.62,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+BUTTON,2.4,3,81.81,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+POT,2.8,2,181.153,25,,False,Distancia de eje entre puntos de servicio; terminales candidatos
+ALIMENTACION,4.8,3,734.02,30,,False,Suma de tramos de reserva de mazo ramificado; no longitud de un conductor
+LED_INTERIOR,4.8,3,250.937,25,,False,Suma de tramos de reserva de mazo ramificado; no longitud de un conductor

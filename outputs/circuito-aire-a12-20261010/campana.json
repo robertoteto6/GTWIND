@@ -1,0 +1,155 @@
+[
+  {
+    "id": "M12-U020-SST-media-HISTORICA",
+    "u": 0.2,
+    "modelo": "kOmegaSST",
+    "malla": 1,
+    "variante": "HISTORICA",
+    "caudal_principal_m3_s": 0.005265000000000001,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.005269731691691754,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-SST-media-HISTORICA",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 1,
+    "variante": "HISTORICA",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "M12-U040-SST-media-HISTORICA",
+    "u": 0.4,
+    "modelo": "kOmegaSST",
+    "malla": 1,
+    "variante": "HISTORICA",
+    "caudal_principal_m3_s": 0.010530000000000001,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.010534731691691755,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-SST-gruesa-HISTORICA",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 0,
+    "variante": "HISTORICA",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-SST-fina-HISTORICA",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 2,
+    "variante": "HISTORICA",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-SST-media-VACIA",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 1,
+    "variante": "VACIA",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-SST-media-TARGET",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 1,
+    "variante": "TARGET",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-SST-media-LIMA",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 1,
+    "variante": "LIMA",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "M12-U030-laminar-media-HISTORICA",
+    "u": 0.3,
+    "modelo": "laminar",
+    "malla": 1,
+    "variante": "HISTORICA",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  }
+]

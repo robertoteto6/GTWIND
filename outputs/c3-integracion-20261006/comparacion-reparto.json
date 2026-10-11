@@ -1,0 +1,56 @@
+{
+  "fuentes_m10": [
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/catalogo.json",
+      "sha256": "8f8e7819805d26f1b2ac4743cdc57aa2388bad6f3b7ac05b445d7bd319a572c4"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/3d/vitrina-ensamblada.glb",
+      "sha256": "faa980b0b37da535f917f143a859d0097f4e4584bbe103c87ed785987abcf907"
+    }
+  ],
+  "revision": "C3-M10",
+  "rutas_geometricas_integradas": true,
+  "longitudes_mm": {
+    "LED-1-1": 324.38096491487335,
+    "LED-1-2": 362.19483026439093,
+    "LED-2-1": 432.5473355292326,
+    "LED-2-2": 470.3612008787502,
+    "T1": 62.57005427979875,
+    "T2": 179.83185307179588,
+    "T3": 241.83185307179588,
+    "T4": 298.3318530717959,
+    "T5": 351.24838501329185,
+    "COMUN": 197.50811204168124
+  },
+  "modelo": "Poiseuille: aire seco, estacionario, igual presión en las cinco puntas",
+  "viscosidad_pa_s": 1.81e-05,
+  "longitud_punta_2mm": 33.56637061435917,
+  "receptor_salida_4_4mm_longitud_fuera_camara_mm": 8,
+  "receptor_entrada_4_4mm_longitud_fuera_camara_mm": 0,
+  "velocidad_minima_supuesta_m_s": 0.3,
+  "ratio_max_min": 1.4312715215917646,
+  "presion_tubos_y_conexiones_pa": 6.2463663154031215,
+  "velocidades_punta_m_s": [
+    0.4293814564775293,
+    0.36537397268091354,
+    0.338680059987973,
+    0.31753892236628495,
+    0.3
+  ],
+  "presion_disponible_medida_pa": null,
+  "aerosol_simulado": false,
+  "ensayos_fisicos": 0,
+  "excluye": [
+    "Entrada de aire al depósito",
+    "Pérdida de cámara común",
+    "Codos, contracciones y expansiones",
+    "Gotas, humedad y fugas",
+    "Holgura e inserción adicional del tubo"
+  ],
+  "fuente_n1_sha256": "daf962196ddf55a39b579186214df7928415da8e543449fa678d5bd34a33f4b1"
+}

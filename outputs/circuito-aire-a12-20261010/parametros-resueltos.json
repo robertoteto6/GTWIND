@@ -1,0 +1,119 @@
+{
+  "revision": "A12-C3",
+  "mecanica": "C3-M12",
+  "unidades_cad": "mm",
+  "unidades_calculo": "SI",
+  "conversion_mm_m": 0.001,
+  "caudales_boquillas_m3_s": [
+    9.510931487439452e-07,
+    9.424777960769378e-07,
+    9.460297248516329e-07,
+    9.463651791647939e-07,
+    9.457258429162049e-07
+  ],
+  "clasificacion_caudales": "resultado_calculado_N4_impuesto",
+  "boquillas": [
+    {
+      "ramal": "T1",
+      "pieza": "boquilla_1_45",
+      "punta_cad_mm": [
+        53,
+        50,
+        135
+      ],
+      "punta_si_m": [
+        0.053,
+        0.05,
+        0.135
+      ],
+      "direccion": [
+        1,
+        0,
+        0
+      ],
+      "diametro_boca_m": 0.002
+    },
+    {
+      "ramal": "T2",
+      "pieza": "boquilla_2_25",
+      "punta_cad_mm": [
+        53,
+        110,
+        115
+      ],
+      "punta_si_m": [
+        0.053,
+        0.11,
+        0.115
+      ],
+      "direccion": [
+        1,
+        0,
+        0
+      ],
+      "diametro_boca_m": 0.002
+    },
+    {
+      "ramal": "T3",
+      "pieza": "boquilla_2_55",
+      "punta_cad_mm": [
+        53,
+        120,
+        145
+      ],
+      "punta_si_m": [
+        0.053,
+        0.12,
+        0.145
+      ],
+      "direccion": [
+        1,
+        0,
+        0
+      ],
+      "diametro_boca_m": 0.002
+    },
+    {
+      "ramal": "T4",
+      "pieza": "boquilla_2_80",
+      "punta_cad_mm": [
+        53,
+        129.5,
+        170
+      ],
+      "punta_si_m": [
+        0.053,
+        0.1295,
+        0.17
+      ],
+      "direccion": [
+        1,
+        0,
+        0
+      ],
+      "diametro_boca_m": 0.002
+    },
+    {
+      "ramal": "T5",
+      "pieza": "boquilla_3_45",
+      "punta_cad_mm": [
+        53,
+        190,
+        135
+      ],
+      "punta_si_m": [
+        0.053,
+        0.19,
+        0.135
+      ],
+      "direccion": [
+        1,
+        0,
+        0
+      ],
+      "diametro_boca_m": 0.002
+    }
+  ],
+  "diseno_seleccionado": null,
+  "validacion_fisica": false
+}

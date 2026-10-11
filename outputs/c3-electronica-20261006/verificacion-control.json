@@ -1,0 +1,9 @@
+{
+  "revision": "C3-E1",
+  "pruebas_host_superadas": true,
+  "resultado": "PASS C3: brief PG events in nine phases, idle/arming/acknowledgement and stale-output race\nPASS C3: supply loss in nine cycle positions, no-source start, recovery/acknowledgement\nPASS C3: normal/dry cycles, 10 repeats, cancellation, no/stale/noisy tach, latched fault, acknowledgement, polling gap, timer/counter rollover, boot-held button\n",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "alcance": "Lógica y modelo de escritura bajo exclusión mutua; sin ejecución de ISR, PWM ni watchdog sobre una placa.",
+  "reinicio_automatico": false,
+  "niebla_habilitada": false
+}

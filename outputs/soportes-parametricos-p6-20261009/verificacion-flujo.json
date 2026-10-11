@@ -1,0 +1,19 @@
+{
+  "revision": "C3-P6",
+  "resultado": "superado",
+  "piezas": 97,
+  "piezas_parametricas": 28,
+  "piezas_m12_preservadas": 69,
+  "servicios": 18,
+  "puertos": 6,
+  "operaciones_mantenimiento": 17,
+  "inserciones_tuercas": 4,
+  "fuentes_preservadas": true,
+  "registros_preservados": 15,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 136.57
+}

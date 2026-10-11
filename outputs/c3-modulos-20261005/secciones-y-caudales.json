@@ -1,0 +1,35 @@
+{
+  "revision": "C3-M6",
+  "seccion_entrada_mm": [
+    208,
+    110
+  ],
+  "seccion_visible_mm": [
+    225.0,
+    117.0
+  ],
+  "area_entrada_m2": 0.02288,
+  "area_visible_m2": 0.026325,
+  "objetivo_velocidad_seccion_visible": [
+    {
+      "velocidad_m_s": 0.2,
+      "caudal_ideal_m3_h": 18.954,
+      "velocidad_media_ideal_entrada_m_s": 0.2301
+    },
+    {
+      "velocidad_m_s": 0.3,
+      "caudal_ideal_m3_h": 28.431,
+      "velocidad_media_ideal_entrada_m_s": 0.3452
+    },
+    {
+      "velocidad_m_s": 0.4,
+      "caudal_ideal_m3_h": 37.908,
+      "velocidad_media_ideal_entrada_m_s": 0.4602
+    }
+  ],
+  "formula": "Q=A·v; balance volumétrico ideal, no simula uniformidad ni pérdidas",
+  "calculador_A3_describe": "Entrada nominal de 208×110; no la nueva sección visible de 225×117",
+  "flujo_real_validado": false,
+  "cfd_realizado": false,
+  "ensayos_fisicos": 0
+}

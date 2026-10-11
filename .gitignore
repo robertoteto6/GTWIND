@@ -3,8 +3,27 @@ __pycache__/
 *.py[cod]
 .venv*/
 node_modules/
-# Entregas y entradas históricas permanecen en disco. Véase guía de reproducción.
-/outputs/
 *.kicad_prl
 *-backups/
 ~*.lck
+
+# outputs/: se versionan las entregas vigentes y las entradas fijadas por huella.
+# Las referencias (M12/N4, E1/M11) van completas: nada las regenera y sus pruebas las comparan byte a byte.
+# De los estudios registrados queda fuera sólo lo que su acción regenera y pesa demasiado
+# (GitHub rechaza archivos de más de 100 MB).
+
+# Copias de paquetes anteriores que las acciones archivan al regenerar. Locales; se pueden vaciar.
+/outputs/historico/
+# Paquetes de estudios: duplican fuentes y entrega, que ya están en Git.
+/outputs/**/*.zip
+!/outputs/c3-entrada-boquillas-20261007/*.zip
+!/outputs/c3-niebla-20261007/*.zip
+!/outputs/c3-electronica-20261006/*.zip
+# Visores de candidatos con el modelo 3D incrustado (56–143 MB).
+/outputs/*/visor-conjunto.html
+/outputs/*/visor-boquillas.html
+# CFD A12/A13: superficies del dominio, mallas y campos. Diccionarios, registros e informes sí se versionan.
+/outputs/*/geometria/**/*.stl
+/outputs/*/casos/*/constant/
+/outputs/*/casos/*/[1-9]*/
+/outputs/*/casos/*/processor*/

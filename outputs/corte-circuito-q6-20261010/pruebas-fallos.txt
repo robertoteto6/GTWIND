@@ -1,0 +1,1 @@
+PASS Q6: untouched control passes; altered source, invalid JSON, missing tool, enabled WDI, swapped net, short timer, crowded same-net vias and unfinished route invalidate approvals

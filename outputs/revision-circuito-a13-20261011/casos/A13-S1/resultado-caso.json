@@ -1,0 +1,481 @@
+{
+  "variante": "S1",
+  "nombre": "Salida a todo el ancho",
+  "control": false,
+  "caso": "A13-S1",
+  "caudal_fan_m3_s": 0.007902231691691753,
+  "malla": {
+    "aprobado": true,
+    "regiones": 1,
+    "celdas": 730721,
+    "incidencias": [
+      "***Concave cells (using face planes) found, number of cells: 22589"
+    ],
+    "clasificacion": "comprobacion_numerica",
+    "validacion_fisica": false,
+    "incidencias_declaradas": [
+      "***Concave cells (using face planes) found, number of cells: 22589"
+    ],
+    "incidencias_no_admitidas": [],
+    "puertos": {
+      "entrada": "entrada",
+      "salida": "salida",
+      "paredes": "paredes",
+      "T1": "T1",
+      "T2": "T2",
+      "T3": "T3",
+      "T4": "T4",
+      "T5": "T5"
+    },
+    "continuidad_y_puertos": true
+  },
+  "solucion_reutilizada_por_huellas": true,
+  "integrales": {
+    "iteracion_final": 800.0,
+    "tiempo_fisico_s": null,
+    "caudales_frontera_m3_s": {
+      "entrada": -0.007897485932685,
+      "salida": 0.00790223169169,
+      "T1": -9.51093148744e-07,
+      "T2": -9.42477796077e-07,
+      "T3": -9.46029724852e-07,
+      "T4": -9.46365179165e-07,
+      "T5": -9.45725842916e-07
+    },
+    "error_balance": 1.780169677979639e-06,
+    "errores_caudal_boquilla": [
+      5.750955267558311e-14,
+      6.59472476627343e-14,
+      3.8813396940895473e-13,
+      2.1782575743145571e-13,
+      2.1660451210436804e-13
+    ],
+    "error_caudal_descarga": 2.219335826225688e-13,
+    "presion_estatica_descarga_pa": {
+      "media_ventana": -39.39372766931143,
+      "minimo_ventana": -39.606466428972,
+      "maximo_ventana": -39.23591291274,
+      "final": -39.3836270058
+    },
+    "deriva_presion": 0.009406409044165415,
+    "residuos_iniciales_max_ventana": {
+      "Ux": 0.00267077824142,
+      "Uy": 0.00664303135181,
+      "Uz": 0.00250938735709,
+      "p": 0.0146478395728,
+      "omega": 7.29524447415e-05,
+      "k": 0.00439694056458
+    },
+    "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+    "clasificacion": "resultado_calculado",
+    "aprobado": true
+  },
+  "diagnostico": {
+    "id": "A13-S1",
+    "iteracion": 800.0,
+    "secciones": [
+      {
+        "id": "subida",
+        "punto_m": [
+          0.01,
+          0.12,
+          0.086
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "area_m2": 0.003701011883094907,
+        "caudal_m3_s": 0.006867675000820982,
+        "velocidad_media_m_s": 1.8556208998383459,
+        "presion_estatica_media_pa": -8.489006042480469,
+        "fraccion_area_retroceso": 0.010267606005072594,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -2.747454415438772,
+        "desviacion_caudal_corte": -0.13091955933897548
+      },
+      {
+        "id": "colector_frontal",
+        "punto_m": [
+          0.008,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "area_m2": 0.002061548875644803,
+        "caudal_m3_s": 0.007063684682025737,
+        "velocidad_media_m_s": 3.4263969025795644,
+        "presion_estatica_media_pa": -27.787179946899414,
+        "fraccion_area_retroceso": 0.0,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -16.308381192998816,
+        "desviacion_caudal_corte": -0.10611521433212945
+      },
+      {
+        "id": "tras_panal",
+        "punto_m": [
+          0.0265,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02628999575972557,
+        "caudal_m3_s": 0.00810670048112215,
+        "velocidad_media_m_s": 0.30835685768884935,
+        "presion_estatica_media_pa": -28.368976593017578,
+        "fraccion_area_retroceso": 0.5491014122962952,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -21.88709889669989,
+        "desviacion_caudal_corte": 0.025874815799867168,
+        "reparto_tercios_altura": [
+          -0.09989406715225771,
+          0.03018299024384256,
+          1.069711076908415
+        ]
+      },
+      {
+        "id": "camara_065",
+        "punto_m": [
+          0.065,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.025377875193953514,
+        "caudal_m3_s": 0.0074157926443558795,
+        "velocidad_media_m_s": 0.2922148756615665,
+        "presion_estatica_media_pa": -28.298730850219727,
+        "fraccion_area_retroceso": 0.4384296238422394,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -24.161367448752678,
+        "desviacion_caudal_corte": -0.061557173506733065,
+        "reparto_tercios_altura": [
+          -0.13000062361265968,
+          -0.13426865723432316,
+          1.2642692808469829
+        ]
+      },
+      {
+        "id": "camara_100",
+        "punto_m": [
+          0.1,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02363663911819458,
+        "caudal_m3_s": 0.0074810118057667616,
+        "velocidad_media_m_s": 0.3165006568132677,
+        "presion_estatica_media_pa": -28.324886322021484,
+        "fraccion_area_retroceso": 0.45450571179389954,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -24.334789171890094,
+        "desviacion_caudal_corte": -0.05330391493935238,
+        "reparto_tercios_altura": [
+          -0.31392157950508154,
+          -0.03806222667152013,
+          1.3519838061766014
+        ]
+      },
+      {
+        "id": "camara_150",
+        "punto_m": [
+          0.15,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.0218354444950819,
+        "caudal_m3_s": 0.007546531434343634,
+        "velocidad_media_m_s": 0.34560924262583137,
+        "presion_estatica_media_pa": -28.318979263305664,
+        "fraccion_area_retroceso": 0.4389690160751343,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -24.764979298081162,
+        "desviacion_caudal_corte": -0.045012633294730486,
+        "reparto_tercios_altura": [
+          -0.43367576795814694,
+          0.04490158690071982,
+          1.388774181057427
+        ]
+      },
+      {
+        "id": "camara_200",
+        "punto_m": [
+          0.2,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02049964666366577,
+        "caudal_m3_s": 0.007582885924212867,
+        "velocidad_media_m_s": 0.3699032499742064,
+        "presion_estatica_media_pa": -28.339397430419922,
+        "fraccion_area_retroceso": 0.4507257342338562,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -25.072616638575347,
+        "desviacion_caudal_corte": -0.04041209875112117,
+        "reparto_tercios_altura": [
+          -0.460539394516712,
+          0.03363043770279292,
+          1.4269089568139193
+        ]
+      },
+      {
+        "id": "camara_250",
+        "punto_m": [
+          0.25,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02272796630859375,
+        "caudal_m3_s": 0.007772800959038586,
+        "velocidad_media_m_s": 0.34199280540554067,
+        "presion_estatica_media_pa": -28.194095611572266,
+        "fraccion_area_retroceso": 0.4679609537124634,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -25.45707204595381,
+        "desviacion_caudal_corte": -0.016379010095242785,
+        "reparto_tercios_altura": [
+          -0.3831723903498365,
+          0.021569114603657073,
+          1.3616032757461793
+        ]
+      },
+      {
+        "id": "camara_300",
+        "punto_m": [
+          0.3,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02407090738415718,
+        "caudal_m3_s": 0.00797703428294384,
+        "velocidad_media_m_s": 0.33139732356720825,
+        "presion_estatica_media_pa": -28.13681411743164,
+        "fraccion_area_retroceso": 0.38943663239479065,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -25.851418759476235,
+        "desviacion_caudal_corte": 0.009466008359477973,
+        "reparto_tercios_altura": [
+          -0.34795433243474194,
+          0.2215188412278528,
+          1.126435491206889
+        ]
+      },
+      {
+        "id": "antes_rejilla",
+        "punto_m": [
+          0.372,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.026324305683374405,
+        "caudal_m3_s": 0.007866084473093263,
+        "velocidad_media_m_s": 0.2988145088309483,
+        "presion_estatica_media_pa": -27.345375061035156,
+        "fraccion_area_retroceso": 0.20110160112380981,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -26.274440391963303,
+        "desviacion_caudal_corte": -0.004574305083524077
+      },
+      {
+        "id": "tras_rejilla",
+        "punto_m": [
+          0.382,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.022815577685832977,
+        "caudal_m3_s": 0.006883869143746792,
+        "velocidad_media_m_s": 0.30171794194898854,
+        "presion_estatica_media_pa": -28.442420959472656,
+        "fraccion_area_retroceso": 0.25906190276145935,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -27.84447765344752,
+        "desviacion_caudal_corte": -0.12887024674506153
+      },
+      {
+        "id": "descenso",
+        "punto_m": [
+          0.386,
+          0.12,
+          0.088
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "area_m2": 0.004386331886053085,
+        "caudal_m3_s": 0.007119238830746714,
+        "velocidad_media_m_s": 1.623050652729508,
+        "presion_estatica_media_pa": -34.21019744873047,
+        "fraccion_area_retroceso": 0.07261943072080612,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -29.956582020770945,
+        "desviacion_caudal_corte": -0.09908502958325838
+      },
+      {
+        "id": "colector",
+        "punto_m": [
+          0.372,
+          0.12,
+          0.075
+        ],
+        "normal": [
+          -1,
+          0,
+          0
+        ],
+        "area_m2": 0.004685420077294111,
+        "caudal_m3_s": 0.007215545062148821,
+        "velocidad_media_m_s": 1.5399996036888732,
+        "presion_estatica_media_pa": -36.378597259521484,
+        "fraccion_area_retroceso": 0.08942079544067383,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -31.737048177054145,
+        "desviacion_caudal_corte": -0.0868978101799901
+      },
+      {
+        "id": "garganta_superior",
+        "punto_m": [
+          0.32,
+          0.12,
+          0.06
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "area_m2": 0.009808670729398727,
+        "caudal_m3_s": 0.0077140437480879166,
+        "velocidad_media_m_s": 0.7864514938774776,
+        "presion_estatica_media_pa": -37.062744140625,
+        "fraccion_area_retroceso": 0.14683063328266144,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -34.483280217919955,
+        "desviacion_caudal_corte": -0.02381453125472055
+      },
+      {
+        "id": "garganta_inferior",
+        "punto_m": [
+          0.32,
+          0.12,
+          0.032
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "area_m2": 0.009837409481406212,
+        "caudal_m3_s": 0.007478711816521233,
+        "velocidad_media_m_s": 0.7602318304078755,
+        "presion_estatica_media_pa": -36.978553771972656,
+        "fraccion_area_retroceso": 0.16265420615673065,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -35.202570760377625,
+        "desviacion_caudal_corte": -0.05359497059745799
+      },
+      {
+        "id": "descarga",
+        "punto_m": [
+          0.385,
+          0.12,
+          0.016
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.004283611197024584,
+        "caudal_m3_s": 0.007076296323743635,
+        "velocidad_media_m_s": 1.6519464531839079,
+        "presion_estatica_media_pa": -39.29049301147461,
+        "fraccion_area_retroceso": 0.0,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -36.486894360683316,
+        "desviacion_caudal_corte": -0.10451925483487023
+      }
+    ],
+    "camara": {
+      "retroceso_medio_zona_coche": 0.4400046120087306,
+      "retroceso_maximo_zona_coche": 0.4679609537124634,
+      "tercio_inferior_medio_zona_coche": -0.3448773480628631,
+      "tercio_superior_medio_zona_coche": 1.3199958319746667
+    },
+    "clasificacion": "resultado_calculado",
+    "validacion_fisica": false
+  },
+  "estabilidad_camara": [
+    {
+      "iteracion": 600,
+      "retroceso_medio_zona_coche": 0.453399121761322,
+      "retroceso_maximo_zona_coche": 0.4742873013019562,
+      "tercio_inferior_medio_zona_coche": -0.3481053906397584,
+      "tercio_superior_medio_zona_coche": 1.3549142545791497
+    },
+    {
+      "iteracion": 700,
+      "retroceso_medio_zona_coche": 0.4355732351541519,
+      "retroceso_maximo_zona_coche": 0.4610004425048828,
+      "tercio_inferior_medio_zona_coche": -0.3616298957394268,
+      "tercio_superior_medio_zona_coche": 1.3289729928904543
+    },
+    {
+      "iteracion": 800,
+      "retroceso_medio_zona_coche": 0.4400046120087306,
+      "retroceso_maximo_zona_coche": 0.4679609537124634,
+      "tercio_inferior_medio_zona_coche": -0.3448773480628631,
+      "tercio_superior_medio_zona_coche": 1.3199958319746667
+    }
+  ]
+}

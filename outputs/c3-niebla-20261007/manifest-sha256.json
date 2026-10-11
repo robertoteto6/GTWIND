@@ -1,0 +1,121 @@
+{
+  "revision": "C3-N3",
+  "archivos": [
+    {
+      "ruta": "cad/analizar_niebla_n3.py",
+      "sha256": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504"
+    },
+    {
+      "ruta": "cad/analizar_reparto_c3.py",
+      "sha256": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117"
+    },
+    {
+      "ruta": "cad/empaquetar_niebla_n3.py",
+      "sha256": "828023161b0e51fe0252fbf526d080d9fa4b3b40b8be9473dcdd5d956c0d0f9e"
+    },
+    {
+      "ruta": "cad/niebla_n3.html",
+      "sha256": "c8b17376faaf0cf72e047ccd1941d58712ade8e008ec5160fc3f47288a0ac2bb"
+    },
+    {
+      "ruta": "cad/preparar_niebla_n3.py",
+      "sha256": "2be7427094b0bc863b9b59c0454a2a2466392fba4db5e95248273e84f0f7eb5a"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "docs/29-niebla-y-equilibrado-c3.md",
+      "sha256": "12e0d92f6b4a9478fd0cc218fd17b4e38ee2041f7d29b13e3947697cb8e5e397"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/boquilla_1_45.stl",
+      "sha256": "2da81f39690d8a2e49a54cc18cfe9505fe69688047316a9812908a24067560f0"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/boquilla_2_25.stl",
+      "sha256": "6a4c29ff74ee18c4e77462d05125411ed3b7c7619b23a73c048b454dad38118c"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/boquilla_2_55.stl",
+      "sha256": "ba080eadce3ceb40f999848ed3a4e0737f490feb1006f983db1ed63bda23f58c"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/boquilla_2_80.stl",
+      "sha256": "b8f9c198b16325a2f87178a3995eceaf6a8a72dc966b0ecf91df597b1237849d"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/catalogo.json",
+      "sha256": "5d86145b662129fb5260b0b4b1b8ce98e24434ee560fed6c40b04b7956834cf7"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/catalogo.json",
+      "sha256": "8f8e7819805d26f1b2ac4743cdc57aa2388bad6f3b7ac05b445d7bd319a572c4"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/comparacion-reparto.json",
+      "sha256": "9453b8fe71a0f4baf6f19610e6f2e52447a865fa784aef658023a9467dfc7668"
+    },
+    {
+      "ruta": "outputs/c3-integracion-20261006/verificacion-montaje.json",
+      "sha256": "42ec6f7e6caa0db6a2f6112af867f1f77eec3711693e937541beabeb74891d52"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/LEEME.md",
+      "sha256": "34559672b531cd0025b93d80b8576b6cae2baccc6578f08234bc3fdf023005c4"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/comparacion.csv",
+      "sha256": "ed2eddabc1ebe9014d6905547f14fa2e26771f94ddabd234b72d72156071441d"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/registro-ensayos.json",
+      "sha256": "ab446a255cc2906d8233f3b1a6c5a38599e8c5b8e921bdb2669090dea64b28b5"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/verificacion-visor.json",
+      "sha256": "1eb990c5572dbdc66f68ec76f5c52cc06df12c790663da5eea107e93b3be44a5"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/visor-390.png",
+      "sha256": "e3a958b074f6930d31db79d2496ee971f1b33978a4ba7c6f45f940d2c9592926"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/visor-niebla.html",
+      "sha256": "cf7b2e507b2b27d528ddab47845ec3451111188dcf77132c5fb1558e754824a0"
+    },
+    {
+      "ruta": "tests/niebla_n3_reproduccion_test.py",
+      "sha256": "8f518d89bf336fefe2c39ec2105cf6a3473184bd9a952422e1210768473c05dd"
+    },
+    {
+      "ruta": "tests/niebla_n3_test.py",
+      "sha256": "68b9cc9e0319de51374d29f41ce9c956a532fcacaf1f5b906dc4e2024af20ade"
+    },
+    {
+      "ruta": "tests/niebla_n3_visor_test.cjs",
+      "sha256": "cf1a6d6eb1079f2a8a65a9ce72cb5169ee084cc3e592dd70725a59b57c31ca51"
+    }
+  ]
+}

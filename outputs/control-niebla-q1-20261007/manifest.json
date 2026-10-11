@@ -1,0 +1,146 @@
+{
+  "revision": "C3-Q1",
+  "archivos": [
+    {
+      "ruta": "cad/analizar_niebla_n3.py",
+      "sha256": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504"
+    },
+    {
+      "ruta": "cad/analizar_reparto_c3.py",
+      "sha256": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117"
+    },
+    {
+      "ruta": "cad/control_niebla_q1.py",
+      "sha256": "a21c51835f29f3ea47a7e7fe1101996ff9cb7cd659c239faf1634f5c33e0ef11"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "47f44e96d4670c1dabfba67954c00886505e5d1457962c7b84193c57bef3489f"
+    },
+    {
+      "ruta": "cad/visor_control_niebla_q1.html",
+      "sha256": "ffa685583ba2cf204d1d25fb5ec2d522a7d1a21300b117598a4465281f0bd108"
+    },
+    {
+      "ruta": "data/atomizador-seeed-p3.json",
+      "sha256": "e187768470d1851b9c325915981c4a9054de2d3757c466310987f4739f3421e2"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "data/control-niebla-q1.json",
+      "sha256": "8d26eff75f8b489e7b54c14db4542285eaf89d6564e286a5f020d5445f479bd9"
+    },
+    {
+      "ruta": "data/fichas-control-niebla-q1.json",
+      "sha256": "b166f27dd6ac31eb45c36f9371ce9bc13cc8419bfb75a0c07900a30ab4e7e43c"
+    },
+    {
+      "ruta": "data/humedo-p3.json",
+      "sha256": "9a6604024878ccafb40ef501c844c787ab200adab8b5d7e0dee046a7706fd9a3"
+    },
+    {
+      "ruta": "data/proyecto-activo.json",
+      "sha256": "f1084f175cfe4cf51e0ae55a90a23d5ed1c7a225712e752dbcc48990fd51f419"
+    },
+    {
+      "ruta": "docs/34-control-electronica-y-niebla-c3-q1.md",
+      "sha256": "e7e620f840168771e1f530f8447cde1a56229e0a6ccbbf67598409ec2cba2572"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/recorridos.csv",
+      "sha256": "d664111d1b082c7ee2b0f5fe2be85a21fc81a09b1ffc7fa3eb85e2a9fbd6b385"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/LEEME.md",
+      "sha256": "e7e620f840168771e1f530f8447cde1a56229e0a6ccbbf67598409ec2cba2572"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/analisis-control-niebla.json",
+      "sha256": "2b869186d36ec89331fadde27c04a30b4aa54503e4b62e16163b30c0bf4d14bd"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/escenarios-electricos.csv",
+      "sha256": "c4b01f438ec45d51709e5045a18240c67db5b698ac4ab65a557e73e290512334"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/parametros-resueltos.json",
+      "sha256": "8d26eff75f8b489e7b54c14db4542285eaf89d6564e286a5f020d5445f479bd9"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/plantilla-ensayo-seco.json",
+      "sha256": "455eb9c46cb52fc98d32f1c5ee798a09ed8b28e72c3f74cbada2175cede0272d"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/verificacion-flujo.json",
+      "sha256": "47f8170b4385cc72e7819c22cc7ca47dd3b0bd39bde60ea231ba0e46c4abafb6"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/verificacion-reproduccion.json",
+      "sha256": "49f1de8e41c0efa2441d96534d5ca566e38893feae7e91e8757298cb8e41118c"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/verificacion-visor.json",
+      "sha256": "07a32613a64b2a396e03860971eef1d72c590b6c745891234713f3d48682cf9e"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/visor-control-niebla.html",
+      "sha256": "0b71c4de38c37b290317acdac1ff8189565e295231702b7d1c758a00e42b1586"
+    },
+    {
+      "ruta": "outputs/control-niebla-q1-20261007/vista-control-niebla.png",
+      "sha256": "d095e9bf9aa6cf52a46dc1c53574ffb97d9964317307dc134b7cbe5be48b29be"
+    },
+    {
+      "ruta": "tests/control_niebla_q1_test.py",
+      "sha256": "398149f817b30847adca2a1bdb86f84b5c8663fb2228089a0d3b65c704585832"
+    },
+    {
+      "ruta": "tests/control_niebla_q1_visor_test.cjs",
+      "sha256": "b67c82c361f6e46b0ee861f9307c0142969c2c9d1990d4ae45da52e600a91d6b"
+    }
+  ],
+  "fabricacion_liberada": false
+}

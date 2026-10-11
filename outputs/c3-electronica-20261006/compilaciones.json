@@ -1,0 +1,126 @@
+{
+  "revision": "C3-E1",
+  "arduino_cli": "arduino-cli  Version: 1.5.1 Commit: 01f3d4f2b Date: 2026-06-05T10:21:41Z",
+  "core_esp32": "3.3.11",
+  "perfiles": {
+    "nano": {
+      "fqbn": "esp32:esp32:nano_nora:PinNumbers=byGPIONumber",
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "opciones_sdk_efectivas": [
+        "#define CONFIG_IDF_TARGET_ARCH_XTENSA 1",
+        "#define CONFIG_IDF_TARGET_ARCH \"xtensa\"",
+        "#define CONFIG_IDF_INIT_VERSION \"5.5.5\"",
+        "#define CONFIG_IDF_TARGET_ESP32S3 1",
+        "#define CONFIG_SPIRAM_MODE_OCT 1"
+      ],
+      "sdk_seleccionado": "esp32s3-libs/3.3.11/qio_opi/include/sdkconfig.h",
+      "sdk_sha256": "9918badd7ca474090cc8bc86d1437163b4a793f58d4c6eaffba3923f1c5b0966",
+      "resultado": "Sketch uses 359434 bytes (11%) of program storage space. Maximum is 3145728 bytes.\nGlobal variables use 55308 bytes (16%) of dynamic memory, leaving 272372 bytes for local variables. Maximum is 327680 bytes.",
+      "artefactos": [
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/boot_app0.bin",
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/gtwind_c3_e1.ino.bin",
+          "sha256": "228d343049fae97309ba5ad014265957e5bcbaf7e62348945b74cc5be69a1bfa"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/gtwind_c3_e1.ino.bootloader.bin",
+          "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/gtwind_c3_e1.ino.elf",
+          "sha256": "67aef6ad327f6f58cfcabb1514862cafbedce8a83e6ab0ab203cfb0cdf101f03"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/gtwind_c3_e1.ino.map",
+          "sha256": "392152743d2e14956fa13b862f8c14920ba186165bfed1b7dd3aac5ed19b9066"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/gtwind_c3_e1.ino.merged.bin",
+          "sha256": "0ea1502ba8a4a073b6f757fdcf0464ea70e6726fb872fb7b87ee06d835823666"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/nano/gtwind_c3_e1.ino.partitions.bin",
+          "sha256": "a8ed437803d579ea4db97d60e6b2eac9fc8a8ffadf6cfdcd2493130b17144e40"
+        }
+      ],
+      "compilacion_superada": true
+    },
+    "n16r8": {
+      "fqbn": "esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi,PartitionScheme=app3M_fat9M_16MB,FlashMode=qio,CDCOnBoot=cdc",
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "opciones_sdk_efectivas": [
+        "#define CONFIG_IDF_TARGET_ARCH_XTENSA 1",
+        "#define CONFIG_IDF_TARGET_ARCH \"xtensa\"",
+        "#define CONFIG_IDF_INIT_VERSION \"5.5.5\"",
+        "#define CONFIG_IDF_TARGET_ESP32S3 1",
+        "#define CONFIG_SPIRAM_MODE_OCT 1"
+      ],
+      "sdk_seleccionado": "esp32s3-libs/3.3.11/qio_opi/include/sdkconfig.h",
+      "sdk_sha256": "9918badd7ca474090cc8bc86d1437163b4a793f58d4c6eaffba3923f1c5b0966",
+      "resultado": "Sketch uses 322191 bytes (10%) of program storage space. Maximum is 3145728 bytes.\nGlobal variables use 23252 bytes (7%) of dynamic memory, leaving 304428 bytes for local variables. Maximum is 327680 bytes.",
+      "artefactos": [
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/boot_app0.bin",
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/gtwind_c3_e1.ino.bin",
+          "sha256": "f528dfc73e9465967adf792e23dea37749b5145d93beab7f1c72d93128f8ee21"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/gtwind_c3_e1.ino.bootloader.bin",
+          "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/gtwind_c3_e1.ino.elf",
+          "sha256": "8da9053f28d441439f73b96e4f964a419ed4fbb0bba52f168e85f674eb1a1ee0"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/gtwind_c3_e1.ino.map",
+          "sha256": "6cc147424c46d064010ffd3e9be7942f7b6c12cdcb4edb6b28425be05669833e"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/gtwind_c3_e1.ino.merged.bin",
+          "sha256": "b5d6e1579882b0a3d202ff1f2e08d1268cc9823721ec4f4e8dc932930f27a8a4"
+        },
+        {
+          "archivo": "outputs/c3-electronica-20261006/firmware/n16r8/gtwind_c3_e1.ino.partitions.bin",
+          "sha256": "ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9"
+        }
+      ],
+      "compilacion_superada": true
+    }
+  },
+  "fuentes": [
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/perfil.h",
+      "sha256": "f91ada93b84be87b12b1093efcf196402bd7755dceb5239abf3c488b701027ef"
+    }
+  ],
+  "programa_cargado": false,
+  "niebla": false,
+  "wifi": false,
+  "bluetooth": false,
+  "alcance": "Compilación sin conexión física a placas; no valida controlador real, memoria montada ni watchdog físico"
+}

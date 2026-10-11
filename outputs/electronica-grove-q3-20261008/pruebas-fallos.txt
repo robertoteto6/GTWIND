@@ -1,0 +1,1 @@
+PASS Q3: altered source, invalid JSON and unavailable tool invalidate approvals; records retained

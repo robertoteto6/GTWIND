@@ -1,0 +1,13 @@
+{
+  "revision": "C3-P2",
+  "reconstruccion_desde_zip": true,
+  "step_volumen_reproducido": true,
+  "interfaces_recalculadas": true,
+  "referencias_preservadas": true,
+  "registro_cero_y_null_preservado": true,
+  "fuente_modificada_rechazada": true,
+  "salida_intacta_tras_rechazo": true,
+  "fallo_geometrico_sin_zip_ni_aprobacion_antigua": true,
+  "fabricacion_liberada": false,
+  "entrega_anterior_conservada_con_huella": true
+}

@@ -1,0 +1,19 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object blockMeshDict; }
+convertToMeters 1;
+vertices
+(
+(-0.003 -0.003 -0.003)
+(0.403 -0.003 -0.003)
+(0.403 0.243 -0.003)
+(-0.003 0.243 -0.003)
+(-0.003 -0.003 0.213)
+(0.403 -0.003 0.213)
+(0.403 0.243 0.213)
+(-0.003 0.243 0.213)
+);
+blocks (hex (0 1 2 3 4 5 6 7) (145 88 78) simpleGrading (1 1 1));
+edges ();
+defaultPatch { name exterior; type patch; }
+boundary ();
+mergePatchPairs ();

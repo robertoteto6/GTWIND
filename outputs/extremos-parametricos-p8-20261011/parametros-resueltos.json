@@ -1,0 +1,2140 @@
+{
+  "revision": "C3-P8",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "unidades": "mm",
+  "salida": "outputs/extremos-parametricos-p8-20261011",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "parametros": {
+    "tolerancia_exportacion_mm": 0.01,
+    "tolerancia_angular_rad": 0.05,
+    "margen_sonda_radial_mm": 0.08,
+    "paso_mantenimiento_mm": 0.25,
+    "limite_diferencia_simetrica_porcentaje": 2.5
+  },
+  "geometria": {
+    "piezas": [
+      {
+        "id": "conducto_entrada_1",
+        "suma": [
+          [
+            [
+              21,
+              104,
+              62
+            ],
+            [
+              4,
+              16,
+              24
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              20,
+              98,
+              62
+            ],
+            [
+              2,
+              19,
+              26
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              16,
+              75
+            ]
+          ],
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              107,
+              75
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "conducto_entrada_2",
+        "suma": [
+          [
+            [
+              21,
+              104,
+              62
+            ],
+            [
+              4,
+              120,
+              24
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              20,
+              98,
+              62
+            ],
+            [
+              2,
+              123,
+              26
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              120,
+              75
+            ]
+          ],
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              211,
+              75
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "plenum_entrada_1",
+        "suma": [
+          [
+            [
+              3,
+              120,
+              110
+            ],
+            [
+              0,
+              0,
+              90
+            ]
+          ],
+          [
+            [
+              22,
+              16,
+              110
+            ],
+            [
+              3,
+              0,
+              90
+            ]
+          ],
+          [
+            [
+              12,
+              104,
+              110
+            ],
+            [
+              13,
+              16,
+              90
+            ]
+          ]
+        ],
+        "patron_resta": {
+          "hueco": [
+            14,
+            8.7,
+            8.35
+          ],
+          "origen": [
+            12,
+            19,
+            93
+          ],
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        },
+        "suma_tardia": [
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              30,
+              188
+            ]
+          ],
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              95,
+              188
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              28.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              93.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_entrada_1",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              0,
+              0,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              29,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              94,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "plenum_entrada_2",
+        "suma": [
+          [
+            [
+              3,
+              120,
+              110
+            ],
+            [
+              0,
+              120,
+              90
+            ]
+          ],
+          [
+            [
+              22,
+              16,
+              110
+            ],
+            [
+              3,
+              224,
+              90
+            ]
+          ],
+          [
+            [
+              12,
+              104,
+              110
+            ],
+            [
+              13,
+              120,
+              90
+            ]
+          ]
+        ],
+        "patron_resta": {
+          "hueco": [
+            14,
+            8.7,
+            8.35
+          ],
+          "origen": [
+            12,
+            123,
+            93
+          ],
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        },
+        "suma_tardia": [
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              135,
+              188
+            ]
+          ],
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              200,
+              188
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              133.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              198.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_entrada_2",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              0,
+              120,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              134,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              199,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "pared_salida_1_1",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              110
+            ],
+            [
+              375,
+              0,
+              90
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              23,
+              128,
+              112
+            ],
+            [
+              375,
+              56,
+              89
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              30,
+              188
+            ]
+          ],
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              95,
+              188
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              56,
+              106
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              56,
+              176
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              28.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              93.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_salida_1",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              375,
+              0,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              29,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              94,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "pared_salida_1_2",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              110
+            ],
+            [
+              375,
+              120,
+              90
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              23,
+              128,
+              112
+            ],
+            [
+              375,
+              56,
+              89
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              135,
+              188
+            ]
+          ],
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              200,
+              188
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              176,
+              106
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              176,
+              176
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              133.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              198.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_salida_2",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              375,
+              120,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              134,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              199,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "rejilla_salida_vertical",
+        "suma": [
+          [
+            [
+              4,
+              128,
+              110
+            ],
+            [
+              375,
+              56,
+              90
+            ]
+          ]
+        ],
+        "patron_resta": {
+          "hueco": [
+            6,
+            120,
+            6
+          ],
+          "origen": [
+            374,
+            60,
+            94
+          ],
+          "paso": [
+            0,
+            0,
+            9
+          ],
+          "cuenta": [
+            1,
+            1,
+            11
+          ]
+        },
+        "suma_tardia": [
+          [
+            [
+              4,
+              8,
+              110
+            ],
+            [
+              375,
+              56,
+              90
+            ]
+          ],
+          [
+            [
+              4,
+              8,
+              110
+            ],
+            [
+              375,
+              176,
+              90
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "placa_ventilador",
+        "suma": [
+          [
+            [
+              126,
+              126,
+              4
+            ],
+            [
+              257,
+              57,
+              55
+            ]
+          ]
+        ],
+        "resta_cilindros": [
+          [
+            112,
+            6,
+            [
+              320,
+              120,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              267.5,
+              67.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              267.5,
+              172.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              372.5,
+              67.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              372.5,
+              172.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "cuello_colector_ventilador",
+        "suma": [
+          [
+            [
+              140,
+              134,
+              27
+            ],
+            [
+              253,
+              53,
+              59
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              134,
+              128,
+              26
+            ],
+            [
+              256,
+              56,
+              62
+            ]
+          ]
+        ],
+        "resta_cilindros": [
+          [
+            112,
+            5,
+            [
+              320,
+              120,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              253,
+              53,
+              72
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              253,
+              179,
+              72
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              385,
+              53,
+              72
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              385,
+              179,
+              72
+            ]
+          ]
+        ],
+        "resta_final_cilindros": [
+          [
+            7.4,
+            5,
+            [
+              267.5,
+              67.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            7.4,
+            5,
+            [
+              267.5,
+              172.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            7.4,
+            5,
+            [
+              372.5,
+              67.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            7.4,
+            5,
+            [
+              372.5,
+              172.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "caja_descarga_ventilador",
+        "suma": [
+          [
+            [
+              126,
+              126,
+              27
+            ],
+            [
+              257,
+              57,
+              3
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              123,
+              120,
+              26
+            ],
+            [
+              260,
+              60,
+              6
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              257,
+              57,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              257,
+              175,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              375,
+              57,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              375,
+              175,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "conducto_descarga",
+        "suma": [
+          [
+            [
+              14,
+              126,
+              27
+            ],
+            [
+              383,
+              57,
+              3
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              16,
+              120,
+              21
+            ],
+            [
+              382,
+              60,
+              6
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              12,
+              8,
+              9
+            ],
+            [
+              384,
+              57,
+              3
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              9
+            ],
+            [
+              384,
+              175,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "uniones": [
+      {
+        "grupo": "extremos_a_suelo",
+        "tipo": "ranura",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "extremo_entrada_1_1",
+            "pieza": "plenum_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_entrada_1_2",
+            "pieza": "plenum_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_entrada_2_1",
+            "pieza": "plenum_entrada_2",
+            "borde_mm": 240
+          },
+          {
+            "id": "extremo_entrada_2_2",
+            "pieza": "plenum_entrada_2",
+            "borde_mm": 240
+          },
+          {
+            "id": "extremo_salida_1_1",
+            "pieza": "pared_salida_1_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_salida_1_2",
+            "pieza": "pared_salida_1_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_salida_2_1",
+            "pieza": "pared_salida_1_2",
+            "borde_mm": 240
+          },
+          {
+            "id": "extremo_salida_2_2",
+            "pieza": "pared_salida_1_2",
+            "borde_mm": 240
+          }
+        ]
+      },
+      {
+        "grupo": "tapas_extremos",
+        "tipo": "ranura",
+        "eje_ranura": 0,
+        "fijaciones": [
+          {
+            "id": "tapa_entrada_1_1",
+            "pieza": "plenum_entrada_1",
+            "otra": "tapa_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_entrada_1_2",
+            "pieza": "plenum_entrada_1",
+            "otra": "tapa_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_entrada_2_1",
+            "pieza": "plenum_entrada_2",
+            "otra": "tapa_entrada_2",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_entrada_2_2",
+            "pieza": "plenum_entrada_2",
+            "otra": "tapa_entrada_2",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_salida_1_1",
+            "pieza": "pared_salida_1_1",
+            "otra": "tapa_salida_1",
+            "borde_mm": 400
+          },
+          {
+            "id": "tapa_salida_1_2",
+            "pieza": "pared_salida_1_1",
+            "otra": "tapa_salida_1",
+            "borde_mm": 400
+          },
+          {
+            "id": "tapa_salida_2_1",
+            "pieza": "pared_salida_1_2",
+            "otra": "tapa_salida_2",
+            "borde_mm": 400
+          },
+          {
+            "id": "tapa_salida_2_2",
+            "pieza": "pared_salida_1_2",
+            "otra": "tapa_salida_2",
+            "borde_mm": 400
+          }
+        ]
+      },
+      {
+        "grupo": "rejilla_a_salida",
+        "tipo": "ranura",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "rejilla_1_1",
+            "pieza": "pared_salida_1_1",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 64
+          },
+          {
+            "id": "rejilla_1_2",
+            "pieza": "pared_salida_1_1",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 64
+          },
+          {
+            "id": "rejilla_2_1",
+            "pieza": "pared_salida_1_2",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 176
+          },
+          {
+            "id": "rejilla_2_2",
+            "pieza": "pared_salida_1_2",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 176
+          }
+        ]
+      },
+      {
+        "grupo": "colector_a_suelo",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "colector_257_57",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 53
+          },
+          {
+            "id": "colector_257_183",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 187
+          },
+          {
+            "id": "colector_389_57",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 53
+          },
+          {
+            "id": "colector_389_183",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 187
+          }
+        ]
+      },
+      {
+        "grupo": "caja_fan_a_base",
+        "tipo": "axial",
+        "fondo_tuerca_mm": 6.2,
+        "taladro_inicio_mm": 2,
+        "taladro_longitud_mm": 14,
+        "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+        "fijaciones": [
+          {
+            "id": "caja_fan_261_61",
+            "pieza": "caja_descarga_ventilador"
+          },
+          {
+            "id": "caja_fan_261_179",
+            "pieza": "caja_descarga_ventilador"
+          },
+          {
+            "id": "caja_fan_379_61",
+            "pieza": "caja_descarga_ventilador"
+          },
+          {
+            "id": "caja_fan_379_179",
+            "pieza": "caja_descarga_ventilador"
+          }
+        ]
+      },
+      {
+        "grupo": "descarga_a_base",
+        "tipo": "axial",
+        "fondo_tuerca_mm": 6.2,
+        "taladro_inicio_mm": 2,
+        "taladro_longitud_mm": 11,
+        "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+        "fijaciones": [
+          {
+            "id": "descarga_61",
+            "pieza": "conducto_descarga"
+          },
+          {
+            "id": "descarga_179",
+            "pieza": "conducto_descarga"
+          }
+        ]
+      },
+      {
+        "grupo": "entrada_a_base",
+        "tipo": "axial",
+        "fondo_tuerca_mm": 6.2,
+        "taladro_inicio_mm": 1.7,
+        "taladro_longitud_mm": 10.3,
+        "fijaciones": [
+          {
+            "id": "entrada_1_25",
+            "pieza": "conducto_entrada_1"
+          },
+          {
+            "id": "entrada_1_111",
+            "pieza": "conducto_entrada_1"
+          },
+          {
+            "id": "entrada_2_129",
+            "pieza": "conducto_entrada_2"
+          },
+          {
+            "id": "entrada_2_215",
+            "pieza": "conducto_entrada_2"
+          }
+        ]
+      },
+      {
+        "grupo": "fan_a_placa",
+        "tipo": "cabeza",
+        "fijaciones": [
+          {
+            "id": "fan_267.5_67.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          },
+          {
+            "id": "fan_267.5_172.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          },
+          {
+            "id": "fan_372.5_67.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          },
+          {
+            "id": "fan_372.5_172.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          }
+        ]
+      }
+    ],
+    "pasos_aire": [
+      {
+        "id": "subida_entrada_1",
+        "piezas": [
+          "conducto_entrada_1"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            18,
+            98,
+            49
+          ],
+          [
+            4,
+            19,
+            26
+          ]
+        ]
+      },
+      {
+        "id": "subida_entrada_2",
+        "piezas": [
+          "conducto_entrada_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            18,
+            98,
+            49
+          ],
+          [
+            4,
+            123,
+            26
+          ]
+        ]
+      },
+      {
+        "id": "colector_frontal",
+        "piezas": [
+          "plenum_entrada_1",
+          "plenum_entrada_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            10,
+            208,
+            98
+          ],
+          [
+            3,
+            16,
+            90
+          ]
+        ]
+      },
+      {
+        "id": "panal_1",
+        "piezas": [
+          "plenum_entrada_1"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            12,
+            8.7,
+            8.35
+          ],
+          [
+            13,
+            19,
+            93
+          ]
+        ],
+        "patron": {
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        }
+      },
+      {
+        "id": "panal_2",
+        "piezas": [
+          "plenum_entrada_2"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            12,
+            8.7,
+            8.35
+          ],
+          [
+            13,
+            123,
+            93
+          ]
+        ],
+        "patron": {
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        }
+      },
+      {
+        "id": "rejilla",
+        "piezas": [
+          "rejilla_salida_vertical"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            4,
+            112,
+            6
+          ],
+          [
+            375,
+            64,
+            94
+          ]
+        ],
+        "patron": {
+          "paso": [
+            0,
+            0,
+            9
+          ],
+          "cuenta": [
+            1,
+            1,
+            11
+          ]
+        }
+      },
+      {
+        "id": "descenso_trasero",
+        "piezas": [
+          "pared_salida_1_1",
+          "pared_salida_1_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            19,
+            112,
+            98
+          ],
+          [
+            379,
+            64,
+            90
+          ]
+        ]
+      },
+      {
+        "id": "garganta_ventilador",
+        "piezas": [
+          "placa_ventilador",
+          "cuello_colector_ventilador"
+        ],
+        "eje": 2,
+        "diametro_mm": 112,
+        "longitud_mm": 7,
+        "origen_mm": [
+          320,
+          120,
+          55
+        ]
+      },
+      {
+        "id": "descarga",
+        "piezas": [
+          "caja_descarga_ventilador",
+          "conducto_descarga"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            137,
+            110,
+            21
+          ],
+          [
+            260,
+            65,
+            6
+          ]
+        ]
+      }
+    ],
+    "servicio": [
+      {
+        "id": "retirada_tapa_entrada_1",
+        "pieza": "tapa_entrada_1",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_entrada_1_1",
+          "tapa_entrada_1_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_entrada"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_tapa_entrada_2",
+        "pieza": "tapa_entrada_2",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_entrada_2_1",
+          "tapa_entrada_2_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_entrada"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_tapa_salida_1",
+        "pieza": "tapa_salida_1",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_salida_1_1",
+          "tapa_salida_1_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_salida"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_tapa_salida_2",
+        "pieza": "tapa_salida_2",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_salida_2_1",
+          "tapa_salida_2_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_salida"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_rejilla",
+        "pieza": "rejilla_salida_vertical",
+        "desplazamiento_mm": [
+          -15,
+          0,
+          0
+        ],
+        "tornillos_retirados": [
+          "rejilla_1_1",
+          "rejilla_1_2",
+          "rejilla_2_1",
+          "rejilla_2_2"
+        ],
+        "referencias_excluidas": [],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; cuatro tornillos de rejilla retirados. La rejilla entra 15 mm en la cámara."
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "cad/generar_compacta.py",
+      "sha256": "be3540948ad8ec290f332fbf60c153c4d1597a89f9306a8f75c1826a87db3b74"
+    },
+    {
+      "ruta": "cad/generar_conexiones_c3.py",
+      "sha256": "2fe22c7b10ef6d33b7ef14000fd3ccd49a8dd06833d4951fd3970de8bcc44c0b"
+    },
+    {
+      "ruta": "cad/generar_extremos_c3.py",
+      "sha256": "9f22f307d6f97f2e17ecc6543fb8cbd84c1b40d1f13698f829e13b5e306a5522"
+    },
+    {
+      "ruta": "cad/generar_integracion_c3.py",
+      "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+    },
+    {
+      "ruta": "cad/generar_montaje_c3.py",
+      "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+    },
+    {
+      "ruta": "cad/generar_servicios_c3.py",
+      "sha256": "411a01c4e1374cf7b478f4391c54a6039f86f3244b2ccd636da9d8152f444549"
+    },
+    {
+      "ruta": "cad/mastiles_parametricos_p7.py",
+      "sha256": "2fa633973e48724398443f8c26638f949c7c07e8abf4660bafa2c8f4359f83a6"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/soportes_parametricos_p6.py",
+      "sha256": "25ad8fb8e213400a85d36ac57549c49be6ce276b083cea8fc2bb4602a7592bf4"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    },
+    {
+      "ruta": "data/c3-conexiones.json",
+      "sha256": "332eda9d1e4e243bcd1c8dac8f51070b0242a7f7ae29be9db753b3edca709158"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/conjunto-parametrico-p4.json",
+      "sha256": "6f1cde14131555cacab026ead41e45d9e2ede1b5ad7ee2f1aaeca2aac4b3ca7b"
+    },
+    {
+      "ruta": "data/distribuidor-parametrico-p5.json",
+      "sha256": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25"
+    },
+    {
+      "ruta": "data/extremos-m12-referencia.json",
+      "sha256": "022323f7c07bb9fabee722e09c361c908ad85df2caff880f2a2bd9ffbbbde719"
+    },
+    {
+      "ruta": "data/mastiles-m12-referencia.json",
+      "sha256": "c75c99f7590b1810abc6b66219daccdfdc9f59396368f4c9d8ac87ac1ddf9936"
+    },
+    {
+      "ruta": "data/mastiles-parametricos-p7.json",
+      "sha256": "f6c347584c1e82acb16fbaa0d04e0aa49fc4baaadc80e88b01480bc53169ac18"
+    },
+    {
+      "ruta": "data/soportes-m12-referencia.json",
+      "sha256": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96"
+    },
+    {
+      "ruta": "data/soportes-parametricos-p6.json",
+      "sha256": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504"
+    }
+  ]
+}

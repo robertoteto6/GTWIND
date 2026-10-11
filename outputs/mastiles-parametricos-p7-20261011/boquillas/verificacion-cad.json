@@ -1,0 +1,76 @@
+{
+  "revision": "C3-P1",
+  "comprobaciones_superadas": true,
+  "boquillas": [
+    {
+      "ramal": "T1",
+      "step_valido": true,
+      "solidos": 1,
+      "stl_cerrado": true,
+      "hueco_libre": true,
+      "exceso_sonda_mm3": 0.0,
+      "sonda_mayor_detecta_pared": true,
+      "error_envolvente_mm": 7.152557373046875e-07,
+      "diferencia_simetrica_porcentaje": 1.2047397328423126,
+      "comparacion_mismo_interior": true,
+      "volumen_step_mm3": 610.4023791799897
+    },
+    {
+      "ramal": "T2",
+      "step_valido": true,
+      "solidos": 1,
+      "stl_cerrado": true,
+      "hueco_libre": true,
+      "exceso_sonda_mm3": 0.0,
+      "sonda_mayor_detecta_pared": true,
+      "error_envolvente_mm": 3.0994415283203125e-06,
+      "diferencia_simetrica_porcentaje": 1.2254816196887908,
+      "comparacion_mismo_interior": true,
+      "volumen_step_mm3": 602.6426453256505
+    },
+    {
+      "ramal": "T3",
+      "step_valido": true,
+      "solidos": 1,
+      "stl_cerrado": true,
+      "hueco_libre": true,
+      "exceso_sonda_mm3": 0.0,
+      "sonda_mayor_detecta_pared": true,
+      "error_envolvente_mm": 3.0994415283203125e-06,
+      "diferencia_simetrica_porcentaje": 1.2490678311288128,
+      "comparacion_mismo_interior": true,
+      "volumen_step_mm3": 594.0660973813217
+    },
+    {
+      "ramal": "T4",
+      "step_valido": true,
+      "solidos": 1,
+      "stl_cerrado": true,
+      "hueco_libre": true,
+      "exceso_sonda_mm3": 0.0,
+      "sonda_mayor_detecta_pared": true,
+      "error_envolvente_mm": 3.0994415283203125e-06,
+      "diferencia_simetrica_porcentaje": 1.2901843678287335,
+      "comparacion_mismo_interior": true,
+      "volumen_step_mm3": 579.669749046246
+    },
+    {
+      "ramal": "T5",
+      "step_valido": true,
+      "solidos": 1,
+      "stl_cerrado": true,
+      "hueco_libre": true,
+      "exceso_sonda_mm3": 0.0,
+      "sonda_mayor_detecta_pared": true,
+      "error_envolvente_mm": 3.0994415283203125e-06,
+      "diferencia_simetrica_porcentaje": 1.4185223500548525,
+      "comparacion_mismo_interior": true,
+      "volumen_step_mm3": 538.9311463108189
+    }
+  ],
+  "equivalencia_exacta_mallas": false,
+  "encaje_montaje_validado": false,
+  "limite_diferencia_simetrica_porcentaje": 2.5,
+  "fabricacion_liberada": false,
+  "ensayos_fisicos": 0
+}

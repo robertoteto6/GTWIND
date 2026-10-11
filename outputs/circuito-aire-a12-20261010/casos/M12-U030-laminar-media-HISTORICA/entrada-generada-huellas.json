@@ -1,0 +1,15 @@
+{
+  "0/U": "fc58d9a7b0667e7f71fe78e8df3828e748dcfcca16e581675985059c92d57aef",
+  "0/p": "f8ecd2c25f245c54fff4043c4294c28ea2f40365fce355a96238b5b092e68fb5",
+  "caso.json": "4f45b102a4243cc586bf9f8b4c577b29dbc61da28c173066744678ed2d527bb8",
+  "constant/momentumTransport": "6272eff51dda8a63de34f420cb2e3b60693a6b2546fde343def68038af2d59f0",
+  "constant/physicalProperties": "560237707d59f5f865a738b3a1fb2f5d04b2521628ddd830396e5b1005239a4e",
+  "constant/triSurface/circuito.stl": "5446203fa59cb882b20a7dc6152ffacd82db21c58ed94a5d8f9a165707e8593b",
+  "system/blockMeshDict": "d78b19bdee1d237468af711dce7836b0d49b01308e266e408d10d948f552fe21",
+  "system/controlDict": "18ed11051038238a5aa37d2688d1824253cd3650caefbe0a3e0056b45d5fbb77",
+  "system/decomposeParDict": "944522dc7cacc71d6e51b3c11df785694496036d2375e90a38c57278e74416eb",
+  "system/fvConstraints": "4f25cb013aa80008395542fa1256abd1b5d32a2ca301afd15dacfbb18daf7098",
+  "system/fvSchemes": "d56e59e0c76bbd20af868c5643b0b6913f2dc78b95c5064f28d2f101b16268a9",
+  "system/fvSolution": "802379cb003871117364b71308092752e889321e13c3b5c94a5a64d8e89f80f4",
+  "system/snappyHexMeshDict": "059ee8f45a0fe5127f95168ba4d9f6948552fd69a36c5993d56d9c61d1c2da3c"
+}

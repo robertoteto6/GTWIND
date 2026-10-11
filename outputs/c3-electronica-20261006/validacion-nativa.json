@@ -1,0 +1,32 @@
+[
+  {
+    "paso": "erc",
+    "codigo": 0,
+    "salida": "Fontconfig error: Cannot load default config file: File not found\nFound 0 violations\nSaved ERC Report to /Users/robertoteto6/Documents/GTWIND/outputs/c3-electronica-20261006/erc.json\n"
+  },
+  {
+    "paso": "erc-sistema",
+    "codigo": 0,
+    "salida": "Fontconfig error: Cannot load default config file: File not found\nFound 0 violations\nSaved ERC Report to /Users/robertoteto6/Documents/GTWIND/outputs/c3-electronica-20261006/erc-sistema.json\n"
+  },
+  {
+    "paso": "drc",
+    "codigo": 0,
+    "salida": "Fontconfig error: Cannot load default config file: File not found\nFound 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to /Users/robertoteto6/Documents/GTWIND/outputs/c3-electronica-20261006/drc.json\n"
+  },
+  {
+    "paso": "esquema-placa",
+    "codigo": 0,
+    "salida": "Fontconfig error: Cannot load default config file: File not found\nPlotted to '/Users/robertoteto6/Documents/GTWIND/outputs/c3-electronica-20261006/esquema-placa.pdf'.\nDone.\n"
+  },
+  {
+    "paso": "esquema-sistema",
+    "codigo": 0,
+    "salida": "Fontconfig error: Cannot load default config file: File not found\nPlotted to '/Users/robertoteto6/Documents/GTWIND/outputs/c3-electronica-20261006/esquema-sistema.pdf'.\nDone.\n"
+  },
+  {
+    "paso": "placa-cobre",
+    "codigo": 0,
+    "salida": "Plotted to '/Users/robertoteto6/Documents/GTWIND/outputs/c3-electronica-20261006/placa-cobre.svg'.\nDone.\n"
+  }
+]

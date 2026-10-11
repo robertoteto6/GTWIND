@@ -1,0 +1,16 @@
+{
+  "revision": "C3-P3",
+  "webgl_verificado": true,
+  "vistas": 3,
+  "puertos": 4,
+  "umbral_75mm_verificado": true,
+  "plano_visual_actualizado": true,
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "errores": [],
+  "solicitudes_red": []
+}

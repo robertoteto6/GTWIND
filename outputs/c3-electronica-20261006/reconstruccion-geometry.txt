@@ -1,0 +1,1 @@
+{"revision": "C3-M11", "stl": 97, "fijaciones": 155, "salida": "/Users/robertoteto6/Documents/GTWIND/outputs/c3-electromontaje-20261006"}

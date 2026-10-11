@@ -1,0 +1,36 @@
+{
+  "revisiones": [
+    "C3-E1",
+    "C3-M11"
+  ],
+  "fecha": "2026-10-07",
+  "placa_mm": [
+    85,
+    30
+  ],
+  "componentes_placa": 47,
+  "pads": 151,
+  "ERC_placa": 0,
+  "ERC_sistema": 0,
+  "DRC": 0,
+  "advertencias_nativas": 0,
+  "comprobaciones_ocultadas": [],
+  "piezas_m11": 97,
+  "piezas_m10_identicas": 89,
+  "pares_M3": 155,
+  "rutas_electricas": 12,
+  "tubos_conservados": 6,
+  "geometria_nominal_y_galga_libres": true,
+  "mantenimiento_rigido_estados_verificado": true,
+  "retirada_inicial_arnes_validada": false,
+  "flexion_mazos_verificada": false,
+  "firmware_cargado": false,
+  "ensayos_fisicos": 0,
+  "fabricacion_liberada": false,
+  "pendiente": [
+    "Medidas comerciales de cables/conectores y radio mínimo permitido",
+    "Desconexión inicial y flexión con las reservas propuestas",
+    "Arranque, transitorios, fusibles, brownout, disipación y tacómetro reales",
+    "Ventilación y sellado del depósito, aerosol y simulador"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "revision": "C3-P7",
+  "resultado": "superado",
+  "piezas": 97,
+  "piezas_parametricas": 31,
+  "piezas_m12_preservadas": 66,
+  "servicios": 18,
+  "puertos": 6,
+  "operaciones_mantenimiento": 20,
+  "inserciones_tuercas": 15,
+  "fuentes_preservadas": true,
+  "registros_preservados": 15,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 175.4
+}

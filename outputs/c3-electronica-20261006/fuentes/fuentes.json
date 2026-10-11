@@ -1,0 +1,16 @@
+[
+  {
+    "ruta": "outputs/c3-electronica-20261006/fuentes/nano-esquema-oficial.pdf",
+    "entrada": "data/fuentes/c3-e1/nano-esquema-oficial.pdf",
+    "url": "https://docs.arduino.cc/resources/schematics/ABX00083-schematics.pdf",
+    "consultado": "2026-10-07",
+    "sha256": "ff7a7c1d0a997a9701ef16c4b598fe253ea8c1237a6ba0d380c78a6148de296a"
+  },
+  {
+    "ruta": "outputs/c3-electronica-20261006/fuentes/nano-pinout-oficial.pdf",
+    "entrada": "data/fuentes/c3-e1/nano-pinout-oficial.pdf",
+    "url": "https://docs.arduino.cc/resources/pinouts/ABX00083-full-pinout.pdf",
+    "consultado": "2026-10-07",
+    "sha256": "2418c2a90c9099d20f3425647607ce0b2ba426a0f1ff04ced50416fc789dc47d"
+  }
+]

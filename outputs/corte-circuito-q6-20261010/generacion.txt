@@ -1,0 +1,1 @@
+Q6: 80 componentes, 260 pads; Q3 y E1 preservados

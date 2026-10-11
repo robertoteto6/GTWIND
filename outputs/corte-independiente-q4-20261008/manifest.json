@@ -1,0 +1,135 @@
+{
+  "revision": "C3-Q4",
+  "archivos": [
+    {
+      "ruta": "cad/corte_independiente_q4.py",
+      "sha256": "553359ea59a9232b70044726c7d9ee98a8c164505530602c12ce6bfa506dc49d"
+    },
+    {
+      "ruta": "cad/visor_corte_q4.html",
+      "sha256": "f59043143c0c5db651d616bf6dd7873c6544ea9d899bc8a9af6bfd8bdc269e49"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/corte-independiente-q4.json",
+      "sha256": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8"
+    },
+    {
+      "ruta": "data/electronica-grove-q3.json",
+      "sha256": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f"
+    },
+    {
+      "ruta": "data/fichas-corte-q4.json",
+      "sha256": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c"
+    },
+    {
+      "ruta": "data/fichas-grove-q3.json",
+      "sha256": "1a856c51e5c5224d1c7f2dcca7f86c34c80c8b295e5fd704a969fd58895055f9"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/tps3431.pdf",
+      "sha256": "99bf5dbfffe06e8f85d9a86cfb777a0151e85b4a103033bc025f4897a0bdc6f3"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "docs/36-electronica-grove-c3-q3.md",
+      "sha256": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a"
+    },
+    {
+      "ruta": "docs/37-corte-independiente-c3-q4.md",
+      "sha256": "c7b1ec108525451da5144dc5bfc54a70a606023bcd2bfdffc9eea2578e5d2658"
+    },
+    {
+      "ruta": "electronica/c3-q3/pads-redes.json",
+      "sha256": "7f49c7f472eb7042dd4480fcd33345b2f24c4c5a781553a4f12316dab55bc269"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/ajustes_grove.h",
+      "sha256": "4f225c9902be26c07cf5c12b8aae4eac6dff6968b149f6663a8fa46a2a71616b"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/gtwind_c3_q3.ino",
+      "sha256": "4d605f991db14aec81d107d77d3cee0dc98537bf4036143b6ca0188450d861bd"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/supervisor_grove.h",
+      "sha256": "33a73fb1defea1b7b34c8d93f69064df2aa3d8eba1fc94fad79ad87325228f10"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/LEEME.md",
+      "sha256": "c7b1ec108525451da5144dc5bfc54a70a606023bcd2bfdffc9eea2578e5d2658"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/analisis-corte.json",
+      "sha256": "2c935d46b5d77c90bff0698d904160b1f3ddab46366c0404dddc03102aaec901"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/identidad-q4.json",
+      "sha256": "e03b29fa5334f0775a42caafb15a5329902fbcc9fe42b726d9218ebfb377c9f5"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/matriz-permiso.csv",
+      "sha256": "3a2aabbe4eb8949127cf9439ca4e419d63b57d45bcd641f6575d3cd36519e16d"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/parametros-resueltos.json",
+      "sha256": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/plantilla-banco-seco.json",
+      "sha256": "b94798f6c0f67d18c34aae308eb290c8641d41dffad34511f44fb39eeca5432d"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/verificacion-fallos.json",
+      "sha256": "d0adeb618368811326bc042bbbb3e5fa05443ace6fe0f9e92e1ad3aff97cb774"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/verificacion-flujo.json",
+      "sha256": "57ceaae85cb1c126af595f12c6523361ea39a700fbced46163a7884e30f124b4"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/verificacion-modelo.json",
+      "sha256": "3bfbdc5349296ac3cda5f08fc920b1da34cb421e2dc253808f3e5d0fe9b9f596"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/verificacion-reproduccion.json",
+      "sha256": "5c8c7072a85dc19742066edc9a3ca4ff6c0244a51dd6fcf7bc0fe4871d00d45d"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/verificacion-visor.json",
+      "sha256": "c28b897160a31112458645118894666d91d0206043abc7617dbcd30c106d23a8"
+    },
+    {
+      "ruta": "outputs/corte-independiente-q4-20261008/visor-corte.html",
+      "sha256": "84d7548463051e729e6d06d579ded253f57cb34f5dc97d4aaf0b69fd43151419"
+    },
+    {
+      "ruta": "tests/corte_q4_fallos_test.py",
+      "sha256": "266841bb96e7000648aac9d8fe5640c1e5036fca08ee217bce17e3fa4cd155d0"
+    },
+    {
+      "ruta": "tests/corte_q4_test.py",
+      "sha256": "aba9d2ad74482c6e06b7625fb0cb2422a61ec40a8ee9be9cfcd602d63eb263d8"
+    },
+    {
+      "ruta": "tests/corte_q4_visor_test.cjs",
+      "sha256": "72138b92acbd480abe466eecabd075aea710d41095f95f85562b5edd251f19b4"
+    }
+  ],
+  "fabricacion_liberada": false,
+  "niebla": "OFF"
+}

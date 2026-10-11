@@ -1,0 +1,215 @@
+{
+  "revision": "C3-P7",
+  "geometria": "C3-P7",
+  "referencia": "C3-M12",
+  "colas_mm": [
+    1.8,
+    2.0,
+    2.2,
+    2.5,
+    3.2
+  ],
+  "longitud_cola_mm": 13,
+  "interior_entrada_mm": 4,
+  "longitud_entrada_mm": 30,
+  "escenarios": [
+    {
+      "perdidas": "sin_locales",
+      "objetivo": {
+        "presion_fuente_pa": 6.160005547563594,
+        "presion_distribuidor_pa": 2.6142440165782164,
+        "caudales_m3_s": [
+          9.5060970770886e-07,
+          9.424777960769378e-07,
+          9.463434115092711e-07,
+          9.467086848064079e-07,
+          9.472442590007448e-07
+        ],
+        "caudal_comun_m3_s": 4.733383859102222e-06,
+        "residuo_m3_s": 0.0,
+        "presiones_puntas_pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ramales": [
+          {
+            "id": "T1",
+            "caudal_l_min": 0.0570365824625316,
+            "velocidad_m_s": 0.3025884678660138,
+            "reynolds_salida": 40.12222778333884,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T2",
+            "caudal_l_min": 0.05654866776461627,
+            "velocidad_m_s": 0.3,
+            "reynolds_salida": 39.77900552486187,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T3",
+            "caudal_l_min": 0.05678060469055627,
+            "velocidad_m_s": 0.3012304636082963,
+            "reynolds_salida": 39.94216092043708,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T4",
+            "caudal_l_min": 0.056802521088384475,
+            "velocidad_m_s": 0.30134673370993387,
+            "reynolds_salida": 39.957577950488464,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T5",
+            "caudal_l_min": 0.05683465554004469,
+            "velocidad_m_s": 0.30151721227077627,
+            "reynolds_salida": 39.98018284253387,
+            "flujo_inverso": false
+          }
+        ],
+        "caudal_total_l_min": 0.2840030315461333,
+        "ratio_max_min": 1.0086282262200459,
+        "perdida_entrada_pa": 0.40906440122903787,
+        "perdida_comun_pa": 3.1366971297563406
+      }
+    },
+    {
+      "perdidas": "K2",
+      "objetivo": {
+        "presion_fuente_pa": 6.613758523332628,
+        "presion_distribuidor_pa": 2.7289940165782163,
+        "caudales_m3_s": [
+          9.510931487439452e-07,
+          9.424777960769378e-07,
+          9.460297248516329e-07,
+          9.463651791647939e-07,
+          9.457258429162049e-07
+        ],
+        "caudal_comun_m3_s": 4.731691691753515e-06,
+        "residuo_m3_s": 0.0,
+        "presiones_puntas_pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ramales": [
+          {
+            "id": "T1",
+            "caudal_l_min": 0.057065588924636715,
+            "velocidad_m_s": 0.3027423519268683,
+            "reynolds_salida": 40.142632299695244,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T2",
+            "caudal_l_min": 0.05654866776461627,
+            "velocidad_m_s": 0.3,
+            "reynolds_salida": 39.77900552486187,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T3",
+            "caudal_l_min": 0.05676178349109798,
+            "velocidad_m_s": 0.3011306140440061,
+            "reynolds_salida": 39.92892119920523,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T4",
+            "caudal_l_min": 0.056781910749887636,
+            "velocidad_m_s": 0.30123739246824827,
+            "reynolds_salida": 39.94307966429811,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T5",
+            "caudal_l_min": 0.056743550574972296,
+            "velocidad_m_s": 0.3010338854197267,
+            "reynolds_salida": 39.916095304273156,
+            "flujo_inverso": false
+          }
+        ],
+        "caudal_total_l_min": 0.2839015015052109,
+        "ratio_max_min": 1.0091411730895612,
+        "perdida_entrada_pa": 0.5790534484558634,
+        "perdida_comun_pa": 3.3057110582985483
+      }
+    },
+    {
+      "perdidas": "K8",
+      "objetivo": {
+        "presion_fuente_pa": 7.974851861289571,
+        "presion_distribuidor_pa": 3.0735893343931275,
+        "caudales_m3_s": [
+          9.522629688969231e-07,
+          9.425699330406487e-07,
+          9.454269394210763e-07,
+          9.456964748012051e-07,
+          9.424777960769377e-07
+        ],
+        "caudal_comun_m3_s": 4.728434112236791e-06,
+        "residuo_m3_s": 0.0,
+        "presiones_puntas_pa": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ramales": [
+          {
+            "id": "T1",
+            "caudal_l_min": 0.05713577813381539,
+            "velocidad_m_s": 0.3031147172466182,
+            "reynolds_salida": 40.192006706733906,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T2",
+            "caudal_l_min": 0.056554195982438916,
+            "velocidad_m_s": 0.3000293281064321,
+            "reynolds_salida": 39.782894334554534,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T3",
+            "caudal_l_min": 0.056725616365264575,
+            "velocidad_m_s": 0.3009387414822124,
+            "reynolds_salida": 39.903479533553025,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T4",
+            "caudal_l_min": 0.056741788488072306,
+            "velocidad_m_s": 0.3010245372583837,
+            "reynolds_salida": 39.91485576906745,
+            "flujo_inverso": false
+          },
+          {
+            "id": "T5",
+            "caudal_l_min": 0.05654866776461626,
+            "velocidad_m_s": 0.29999999999999993,
+            "reynolds_salida": 39.77900552486187,
+            "flujo_inverso": false
+          }
+        ],
+        "caudal_total_l_min": 0.28370604673420746,
+        "ratio_max_min": 1.0103823908220608,
+        "perdida_entrada_pa": 1.0882410556035258,
+        "perdida_comun_pa": 3.8130214712929185
+      }
+    }
+  ],
+  "presion_disponible_medida_pa": null,
+  "aerosol_simulado": false,
+  "perdidas_calibradas": false,
+  "nota": "Red de aire seco con rutas M12 conservadas y longitudes nominales. Codo analítico; pérdidas locales sintéticas.",
+  "fabricacion_liberada": false,
+  "cinco_boquillas_simultaneas": true
+}

@@ -1,0 +1,8 @@
+{
+  "python": "3.14.7",
+  "kicad": "10.0.6",
+  "sistema": "Darwin",
+  "firmware": "Ver compilaciones.json",
+  "cad": "Ver cad/requirements.txt",
+  "validacion_nativa_superada": true
+}

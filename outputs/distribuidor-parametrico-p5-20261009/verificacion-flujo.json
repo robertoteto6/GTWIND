@@ -1,0 +1,18 @@
+{
+  "revision": "C3-P5",
+  "resultado": "superado",
+  "piezas": 97,
+  "piezas_parametricas": 16,
+  "piezas_m12_preservadas": 81,
+  "servicios": 18,
+  "puertos": 6,
+  "operaciones_mantenimiento": 15,
+  "fuentes_preservadas": true,
+  "registros_preservados": 15,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 109.24
+}

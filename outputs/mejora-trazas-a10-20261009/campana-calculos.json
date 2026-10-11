@@ -1,0 +1,5041 @@
+{
+  "revision": "A10-C3",
+  "alternativas": [
+    {
+      "id": "REF",
+      "nombre": "Referencia actual",
+      "elevacion_t2_mm": 0,
+      "desplazamiento_coche_mm": 0,
+      "control": true
+    },
+    {
+      "id": "T2H10",
+      "nombre": "T2 elevada 10 mm",
+      "elevacion_t2_mm": 10,
+      "desplazamiento_coche_mm": 0,
+      "control": false
+    },
+    {
+      "id": "T2H20",
+      "nombre": "T2 elevada 20 mm",
+      "elevacion_t2_mm": 20,
+      "desplazamiento_coche_mm": 0,
+      "control": false
+    },
+    {
+      "id": "T2H40",
+      "nombre": "T2 elevada 40 mm",
+      "elevacion_t2_mm": 40,
+      "desplazamiento_coche_mm": 0,
+      "control": false
+    },
+    {
+      "id": "G20",
+      "nombre": "Coche 20 mm más atrás",
+      "elevacion_t2_mm": 0,
+      "desplazamiento_coche_mm": 20,
+      "control": false
+    },
+    {
+      "id": "T2H10G20",
+      "nombre": "T2 +10 mm y coche +20 mm",
+      "elevacion_t2_mm": 10,
+      "desplazamiento_coche_mm": 20,
+      "control": false
+    },
+    {
+      "id": "T2H20G20",
+      "nombre": "T2 +20 mm y coche +20 mm",
+      "elevacion_t2_mm": 20,
+      "desplazamiento_coche_mm": 20,
+      "control": false
+    },
+    {
+      "id": "CONTROL_ALTO",
+      "nombre": "Control: T2 elevada 60 mm",
+      "elevacion_t2_mm": 60,
+      "desplazamiento_coche_mm": 0,
+      "control": true
+    }
+  ],
+  "metodo": {
+    "velocidad_principal_m_s": 0.3,
+    "malla_principal": 32,
+    "radio_principal_mm": 12,
+    "duracion_s": 1.5,
+    "preparacion_s": 0.15,
+    "banda_seccion_mm": 15,
+    "edad_minima_cohorte_s": 1,
+    "divisiones_longitud": 10,
+    "sensibilidad_mallas": [
+      24,
+      48
+    ],
+    "sensibilidad_velocidades_m_s": [
+      0.2,
+      0.4
+    ],
+    "sensibilidad_radio_mm": 18
+  },
+  "casos": [
+    {
+      "id": "REF-principal",
+      "alternativa": "REF",
+      "grupo": "principal",
+      "nombre": "Referencia actual",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 29.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              25
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": false,
+      "separacion_puntas_morro_supuesta_mm": 2.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          115
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "T2H10-principal",
+      "alternativa": "T2H10",
+      "grupo": "principal",
+      "nombre": "T2 elevada 10 mm",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 29.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              35
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 2.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          125
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "T2H20-principal",
+      "alternativa": "T2H20",
+      "grupo": "principal",
+      "nombre": "T2 elevada 20 mm",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 29.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 2.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          135
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "T2H40-principal",
+      "alternativa": "T2H40",
+      "grupo": "principal",
+      "nombre": "T2 elevada 40 mm",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 29.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              65
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 2.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          155
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "G20-principal",
+      "alternativa": "G20",
+      "grupo": "principal",
+      "nombre": "Coche 20 mm más atrás",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 49.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              25
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 22.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          115
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "T2H10G20-principal",
+      "alternativa": "T2H10G20",
+      "grupo": "principal",
+      "nombre": "T2 +10 mm y coche +20 mm",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 49.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              35
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 22.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          125
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "T2H20G20-principal",
+      "alternativa": "T2H20G20",
+      "grupo": "principal",
+      "nombre": "T2 +20 mm y coche +20 mm",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 49.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 22.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          135
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    },
+    {
+      "id": "CONTROL_ALTO-principal",
+      "alternativa": "CONTROL_ALTO",
+      "grupo": "principal",
+      "nombre": "Control: T2 elevada 60 mm",
+      "settings": {
+        "chamber": [
+          349.0,
+          225.0,
+          117.0
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3027423519268683,
+        "rho": 1.2,
+        "mu": 1.81e-05,
+        "nx": 32,
+        "front": 29.5,
+        "offset": 0.0,
+        "base": 4.0,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 1.5,
+        "warmup": 0.15,
+        "nozzle": [
+          27.5,
+          42.5,
+          45
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 1,
+        "jets": [
+          {
+            "id": "T1",
+            "point": [
+              27.5,
+              42.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3027423519268683
+          },
+          {
+            "id": "T2",
+            "point": [
+              27.5,
+              102.5,
+              85
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3
+          },
+          {
+            "id": "T3",
+            "point": [
+              27.5,
+              112.5,
+              55
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3011306140440061
+          },
+          {
+            "id": "T4",
+            "point": [
+              27.5,
+              122.0,
+              80
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.30123739246824827
+          },
+          {
+            "id": "T5",
+            "point": [
+              27.5,
+              182.5,
+              45
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "diameter": 2,
+            "v": 0.3010338854197267
+          }
+        ]
+      },
+      "posiciones_propuestas": true,
+      "separacion_puntas_morro_supuesta_mm": 2.0,
+      "puntas_cad_mm": [
+        [
+          53.0,
+          50.0,
+          135
+        ],
+        [
+          53.0,
+          110.0,
+          175
+        ],
+        [
+          53.0,
+          120.0,
+          145
+        ],
+        [
+          53.0,
+          129.5,
+          170
+        ],
+        [
+          53.0,
+          190.0,
+          135
+        ]
+      ],
+      "encaje_cad_validado": false
+    }
+  ],
+  "registro_geometria": {
+    "revision": "A9-C3",
+    "mecanica": "C3-M12",
+    "origen_cad_mm": [
+      25.5,
+      7.5,
+      90
+    ],
+    "camara_mm": [
+      349.0,
+      225.0,
+      117.0
+    ],
+    "reserva_coche_cad_mm": [
+      [
+        55.0,
+        47.5,
+        94.0
+      ],
+      [
+        335.0,
+        192.5,
+        184.0
+      ]
+    ],
+    "envolvente_coche_supuesta_cad_mm": [
+      [
+        55.0,
+        57.8888888889,
+        94.0
+      ],
+      [
+        305.3333333333,
+        182.1111111111,
+        158.7222222222
+      ]
+    ],
+    "nozzles": [
+      {
+        "id": "T1",
+        "pieza": "boquilla_1_45",
+        "punta_cad_mm": [
+          53,
+          50,
+          135
+        ],
+        "punta_local_mm": [
+          27.5,
+          42.5,
+          45
+        ],
+        "direccion": [
+          1,
+          0,
+          0
+        ],
+        "interior_punta_mm": 2,
+        "interior_cola_mm": 1.8,
+        "dimensiones_stl_mm": [
+          18.200000762939453,
+          6.400001525878906,
+          38.0
+        ]
+      },
+      {
+        "id": "T2",
+        "pieza": "boquilla_2_25",
+        "punta_cad_mm": [
+          53,
+          110,
+          115
+        ],
+        "punta_local_mm": [
+          27.5,
+          102.5,
+          25
+        ],
+        "direccion": [
+          1,
+          0,
+          0
+        ],
+        "interior_punta_mm": 2,
+        "interior_cola_mm": 2.0,
+        "dimensiones_stl_mm": [
+          18.200000762939453,
+          6.399993896484375,
+          38.0
+        ]
+      },
+      {
+        "id": "T3",
+        "pieza": "boquilla_2_55",
+        "punta_cad_mm": [
+          53,
+          120,
+          145
+        ],
+        "punta_local_mm": [
+          27.5,
+          112.5,
+          55
+        ],
+        "direccion": [
+          1,
+          0,
+          0
+        ],
+        "interior_punta_mm": 2,
+        "interior_cola_mm": 2.2,
+        "dimensiones_stl_mm": [
+          18.200000762939453,
+          6.399993896484375,
+          38.0
+        ]
+      },
+      {
+        "id": "T4",
+        "pieza": "boquilla_2_80",
+        "punta_cad_mm": [
+          53,
+          129.5,
+          170
+        ],
+        "punta_local_mm": [
+          27.5,
+          122.0,
+          80
+        ],
+        "direccion": [
+          1,
+          0,
+          0
+        ],
+        "interior_punta_mm": 2,
+        "interior_cola_mm": 2.5,
+        "dimensiones_stl_mm": [
+          18.200000762939453,
+          6.399993896484375,
+          38.0
+        ]
+      },
+      {
+        "id": "T5",
+        "pieza": "boquilla_3_45",
+        "punta_cad_mm": [
+          53,
+          190,
+          135
+        ],
+        "punta_local_mm": [
+          27.5,
+          182.5,
+          45
+        ],
+        "direccion": [
+          1,
+          0,
+          0
+        ],
+        "interior_punta_mm": 2,
+        "interior_cola_mm": 3.2,
+        "dimensiones_stl_mm": [
+          18.200000762939453,
+          6.399993896484375,
+          38.0
+        ]
+      }
+    ],
+    "fuentes": [
+      {
+        "ruta": "data/c3-niebla-cad.json",
+        "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+      },
+      {
+        "ruta": "data/c3-electromontaje.json",
+        "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+      },
+      {
+        "ruta": "data/simulacion-humo-a6.json",
+        "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+        "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+        "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+      },
+      {
+        "ruta": "cad/flujo3d.js",
+        "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+        "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+        "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+        "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+        "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+      },
+      {
+        "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+        "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+      }
+    ],
+    "casos": [
+      {
+        "id": "A9-M12-sin_locales-U020-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.2,
+          "v": 0.3025884678660138,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3025884678660138
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3012304636082963
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30134673370993387
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30151721227077627
+            }
+          ]
+        },
+        "perdidas": "sin_locales",
+        "presion_fuente_supuesta_pa": 6.160005547563594,
+        "caudal_boquillas_m3_s": 4.733383859102222e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-sin_locales-U030-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.3,
+          "v": 0.3025884678660138,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3025884678660138
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3012304636082963
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30134673370993387
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30151721227077627
+            }
+          ]
+        },
+        "perdidas": "sin_locales",
+        "presion_fuente_supuesta_pa": 6.160005547563594,
+        "caudal_boquillas_m3_s": 4.733383859102222e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-sin_locales-U040-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.4,
+          "v": 0.3025884678660138,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3025884678660138
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3012304636082963
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30134673370993387
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30151721227077627
+            }
+          ]
+        },
+        "perdidas": "sin_locales",
+        "presion_fuente_supuesta_pa": 6.160005547563594,
+        "caudal_boquillas_m3_s": 4.733383859102222e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-sin_locales-U020-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.2,
+          "v": 0.3025884678660138,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3025884678660138
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3012304636082963
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30134673370993387
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30151721227077627
+            }
+          ]
+        },
+        "perdidas": "sin_locales",
+        "presion_fuente_supuesta_pa": 6.160005547563594,
+        "caudal_boquillas_m3_s": 4.733383859102222e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-sin_locales-U030-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.3,
+          "v": 0.3025884678660138,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3025884678660138
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3012304636082963
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30134673370993387
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30151721227077627
+            }
+          ]
+        },
+        "perdidas": "sin_locales",
+        "presion_fuente_supuesta_pa": 6.160005547563594,
+        "caudal_boquillas_m3_s": 4.733383859102222e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-sin_locales-U040-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.4,
+          "v": 0.3025884678660138,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3025884678660138
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3012304636082963
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30134673370993387
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30151721227077627
+            }
+          ]
+        },
+        "perdidas": "sin_locales",
+        "presion_fuente_supuesta_pa": 6.160005547563594,
+        "caudal_boquillas_m3_s": 4.733383859102222e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K2-U020-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.2,
+          "v": 0.3027423519268683,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3027423519268683
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3011306140440061
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30123739246824827
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010338854197267
+            }
+          ]
+        },
+        "perdidas": "K2",
+        "presion_fuente_supuesta_pa": 6.613758523332628,
+        "caudal_boquillas_m3_s": 4.731691691753515e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K2-U030-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.3,
+          "v": 0.3027423519268683,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3027423519268683
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3011306140440061
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30123739246824827
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010338854197267
+            }
+          ]
+        },
+        "perdidas": "K2",
+        "presion_fuente_supuesta_pa": 6.613758523332628,
+        "caudal_boquillas_m3_s": 4.731691691753515e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K2-U040-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.4,
+          "v": 0.3027423519268683,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3027423519268683
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3011306140440061
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30123739246824827
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010338854197267
+            }
+          ]
+        },
+        "perdidas": "K2",
+        "presion_fuente_supuesta_pa": 6.613758523332628,
+        "caudal_boquillas_m3_s": 4.731691691753515e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K2-U020-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.2,
+          "v": 0.3027423519268683,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3027423519268683
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3011306140440061
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30123739246824827
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010338854197267
+            }
+          ]
+        },
+        "perdidas": "K2",
+        "presion_fuente_supuesta_pa": 6.613758523332628,
+        "caudal_boquillas_m3_s": 4.731691691753515e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K2-U030-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.3,
+          "v": 0.3027423519268683,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3027423519268683
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3011306140440061
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30123739246824827
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010338854197267
+            }
+          ]
+        },
+        "perdidas": "K2",
+        "presion_fuente_supuesta_pa": 6.613758523332628,
+        "caudal_boquillas_m3_s": 4.731691691753515e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K2-U040-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.4,
+          "v": 0.3027423519268683,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3027423519268683
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3011306140440061
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.30123739246824827
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010338854197267
+            }
+          ]
+        },
+        "perdidas": "K2",
+        "presion_fuente_supuesta_pa": 6.613758523332628,
+        "caudal_boquillas_m3_s": 4.731691691753515e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K8-U020-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.2,
+          "v": 0.3031147172466182,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3031147172466182
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3000293281064321
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3009387414822124
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010245372583837
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.29999999999999993
+            }
+          ]
+        },
+        "perdidas": "K8",
+        "presion_fuente_supuesta_pa": 7.974851861289571,
+        "caudal_boquillas_m3_s": 4.728434112236791e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K8-U030-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.3,
+          "v": 0.3031147172466182,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3031147172466182
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3000293281064321
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3009387414822124
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010245372583837
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.29999999999999993
+            }
+          ]
+        },
+        "perdidas": "K8",
+        "presion_fuente_supuesta_pa": 7.974851861289571,
+        "caudal_boquillas_m3_s": 4.728434112236791e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K8-U040-VACIA",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.4,
+          "v": 0.3031147172466182,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": false,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3031147172466182
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3000293281064321
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3009387414822124
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010245372583837
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.29999999999999993
+            }
+          ]
+        },
+        "perdidas": "K8",
+        "presion_fuente_supuesta_pa": 7.974851861289571,
+        "caudal_boquillas_m3_s": 4.728434112236791e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K8-U020-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.2,
+          "v": 0.3031147172466182,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3031147172466182
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3000293281064321
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3009387414822124
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010245372583837
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.29999999999999993
+            }
+          ]
+        },
+        "perdidas": "K8",
+        "presion_fuente_supuesta_pa": 7.974851861289571,
+        "caudal_boquillas_m3_s": 4.728434112236791e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K8-U030-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.3,
+          "v": 0.3031147172466182,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3031147172466182
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3000293281064321
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3009387414822124
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010245372583837
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.29999999999999993
+            }
+          ]
+        },
+        "perdidas": "K8",
+        "presion_fuente_supuesta_pa": 7.974851861289571,
+        "caudal_boquillas_m3_s": 4.728434112236791e-06,
+        "medidas": null
+      },
+      {
+        "id": "A9-M12-K8-U040-COCHE",
+        "settings": {
+          "chamber": [
+            349.0,
+            225.0,
+            117.0
+          ],
+          "car": [
+            250.3333333333,
+            124.2222222222,
+            64.7222222222
+          ],
+          "u": 0.4,
+          "v": 0.3031147172466182,
+          "rho": 1.2,
+          "mu": 1.81e-05,
+          "nx": 32,
+          "front": 29.5,
+          "offset": 0.0,
+          "base": 4.0,
+          "yaw": 0,
+          "jetyaw": 0,
+          "jetpitch": 0,
+          "diameter": 2,
+          "droplet": 10,
+          "duration": 1.5,
+          "warmup": 0.15,
+          "nozzle": [
+            27.5,
+            42.5,
+            45
+          ],
+          "withCar": true,
+          "wing": true,
+          "profile": [
+            [
+              0,
+              0.27,
+              0.19,
+              0.3
+            ],
+            [
+              0.12,
+              0.44,
+              0.17,
+              0.38
+            ],
+            [
+              0.28,
+              0.46,
+              0.17,
+              0.43
+            ],
+            [
+              0.43,
+              0.46,
+              0.17,
+              0.94
+            ],
+            [
+              0.6,
+              0.46,
+              0.17,
+              0.96
+            ],
+            [
+              0.77,
+              0.48,
+              0.17,
+              0.58
+            ],
+            [
+              0.95,
+              0.46,
+              0.17,
+              0.48
+            ],
+            [
+              1,
+              0.39,
+              0.19,
+              0.44
+            ]
+          ],
+          "sourceRadiusMM": 12,
+          "dtScale": 1,
+          "jets": [
+            {
+              "id": "T1",
+              "point": [
+                27.5,
+                42.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3031147172466182
+            },
+            {
+              "id": "T2",
+              "point": [
+                27.5,
+                102.5,
+                25
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3000293281064321
+            },
+            {
+              "id": "T3",
+              "point": [
+                27.5,
+                112.5,
+                55
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3009387414822124
+            },
+            {
+              "id": "T4",
+              "point": [
+                27.5,
+                122.0,
+                80
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.3010245372583837
+            },
+            {
+              "id": "T5",
+              "point": [
+                27.5,
+                182.5,
+                45
+              ],
+              "direction": [
+                1,
+                0,
+                0
+              ],
+              "diameter": 2,
+              "v": 0.29999999999999993
+            }
+          ]
+        },
+        "perdidas": "K8",
+        "presion_fuente_supuesta_pa": 7.974851861289571,
+        "caudal_boquillas_m3_s": 4.728434112236791e-06,
+        "medidas": null
+      }
+    ],
+    "datos_nominales": "Geometría CAD M12",
+    "supuestos": {
+      "velocidades_camara_m_s": [
+        0.2,
+        0.3,
+        0.4
+      ],
+      "rho_kg_m3": 1.2,
+      "mu_pa_s": 1.81e-05,
+      "direccion_salidas": [
+        1,
+        0,
+        0
+      ]
+    },
+    "medidas": {
+      "velocidad_camara_m_s": null,
+      "presion_disponible_pa": null,
+      "dimensiones_miniatura_mm": null,
+      "distribucion_gotas_um": null
+    },
+    "niebla": "OFF",
+    "validacion_fisica": false,
+    "alcance": "Caja entre cristales y coche supuesto; sin obstáculos del montaje ni plenums. Cinco fuentes regularizadas. Caudales N4 impuestos con puntas a presión igual; no hay acoplamiento de retorno a la red ni predicción de visibilidad."
+  },
+  "medidas": {
+    "velocidad_camara_m_s": null,
+    "presion_disponible_pa": null,
+    "dimensiones_miniatura_mm": null,
+    "distribucion_gotas_um": null
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "cad/flujo3d_a9.js",
+      "sha256": "15ff33e1e4fbef551f175048a145a429166b317f2b00e7be7ec6639f825049cb"
+    },
+    {
+      "ruta": "cad/simulacion_m12_a9.py",
+      "sha256": "9b66f5c509d452411abecd1af803b097c19ad6f72160f8836a8ce2dbe1ba67f7"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "data/simulacion-m12-a9.json",
+      "sha256": "f39040237fdd7520b1fc878504678edb323fbf3727a34a7714efd182ccaf40b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    }
+  ],
+  "alcance": "Caja y coche supuestos; cinco fuentes N4 +X. Sólo se comparan posiciones propuestas; sin obstáculos completos, presión acoplada, chorro resuelto ni visibilidad."
+}

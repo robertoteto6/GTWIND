@@ -1,0 +1,13 @@
+{
+  "revision": "C3-Q1",
+  "resultado": "superado",
+  "escenarios_electricos": 16,
+  "escenarios_aire": 21,
+  "referencias_preservadas": true,
+  "registros_preservados": 14,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "resultado_fisico": "pendiente",
+  "niebla": "OFF",
+  "fabricacion_liberada": false
+}

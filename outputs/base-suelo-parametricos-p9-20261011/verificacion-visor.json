@@ -1,0 +1,13 @@
+{
+  "revision": "C3-P9",
+  "webgl_verificado": true,
+  "vistas": 10,
+  "anchos": [
+    320,
+    390,
+    768,
+    1360
+  ],
+  "errores": [],
+  "solicitudes_red": []
+}

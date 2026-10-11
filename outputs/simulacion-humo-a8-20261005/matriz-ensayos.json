@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "A8-M6-U020-VACIA",
+    "name": "Control cámara vacía · U=0.20 m/s",
+    "nozzleId": "ref_tubo_2_55",
+    "controlId": "A8-M6-U020-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.2,
+      "v": 0.2,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        55.0
+      ],
+      "withCar": false,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U020-3_45",
+    "name": "Lateral derecho · 45 mm · U=0.20 m/s",
+    "nozzleId": "ref_tubo_3_45",
+    "controlId": "A8-M6-U020-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.2,
+      "v": 0.2,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        182.5,
+        45.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U020-2_80",
+    "name": "Central · 80 mm · U=0.20 m/s",
+    "nozzleId": "ref_tubo_2_80",
+    "controlId": "A8-M6-U020-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.2,
+      "v": 0.2,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        80.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U020-2_55",
+    "name": "Central · 55 mm · U=0.20 m/s",
+    "nozzleId": "ref_tubo_2_55",
+    "controlId": "A8-M6-U020-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.2,
+      "v": 0.2,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        55.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U020-2_25",
+    "name": "Central · 25 mm · U=0.20 m/s",
+    "nozzleId": "ref_tubo_2_25",
+    "controlId": "A8-M6-U020-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.2,
+      "v": 0.2,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        25.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U020-1_45",
+    "name": "Lateral izquierdo · 45 mm · U=0.20 m/s",
+    "nozzleId": "ref_tubo_1_45",
+    "controlId": "A8-M6-U020-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.2,
+      "v": 0.2,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        42.5,
+        45.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U030-VACIA",
+    "name": "Control cámara vacía · U=0.30 m/s",
+    "nozzleId": "ref_tubo_2_55",
+    "controlId": "A8-M6-U030-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.3,
+      "v": 0.3,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        55.0
+      ],
+      "withCar": false,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U030-3_45",
+    "name": "Lateral derecho · 45 mm · U=0.30 m/s",
+    "nozzleId": "ref_tubo_3_45",
+    "controlId": "A8-M6-U030-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.3,
+      "v": 0.3,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        182.5,
+        45.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U030-2_80",
+    "name": "Central · 80 mm · U=0.30 m/s",
+    "nozzleId": "ref_tubo_2_80",
+    "controlId": "A8-M6-U030-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.3,
+      "v": 0.3,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        80.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U030-2_55",
+    "name": "Central · 55 mm · U=0.30 m/s",
+    "nozzleId": "ref_tubo_2_55",
+    "controlId": "A8-M6-U030-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.3,
+      "v": 0.3,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        55.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U030-2_25",
+    "name": "Central · 25 mm · U=0.30 m/s",
+    "nozzleId": "ref_tubo_2_25",
+    "controlId": "A8-M6-U030-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.3,
+      "v": 0.3,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        25.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U030-1_45",
+    "name": "Lateral izquierdo · 45 mm · U=0.30 m/s",
+    "nozzleId": "ref_tubo_1_45",
+    "controlId": "A8-M6-U030-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.3,
+      "v": 0.3,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        42.5,
+        45.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U040-VACIA",
+    "name": "Control cámara vacía · U=0.40 m/s",
+    "nozzleId": "ref_tubo_2_55",
+    "controlId": "A8-M6-U040-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.4,
+      "v": 0.4,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        55.0
+      ],
+      "withCar": false,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U040-3_45",
+    "name": "Lateral derecho · 45 mm · U=0.40 m/s",
+    "nozzleId": "ref_tubo_3_45",
+    "controlId": "A8-M6-U040-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.4,
+      "v": 0.4,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        182.5,
+        45.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U040-2_80",
+    "name": "Central · 80 mm · U=0.40 m/s",
+    "nozzleId": "ref_tubo_2_80",
+    "controlId": "A8-M6-U040-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.4,
+      "v": 0.4,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        80.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U040-2_55",
+    "name": "Central · 55 mm · U=0.40 m/s",
+    "nozzleId": "ref_tubo_2_55",
+    "controlId": "A8-M6-U040-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.4,
+      "v": 0.4,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        55.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U040-2_25",
+    "name": "Central · 25 mm · U=0.40 m/s",
+    "nozzleId": "ref_tubo_2_25",
+    "controlId": "A8-M6-U040-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.4,
+      "v": 0.4,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        112.5,
+        25.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  },
+  {
+    "id": "A8-M6-U040-1_45",
+    "name": "Lateral izquierdo · 45 mm · U=0.40 m/s",
+    "nozzleId": "ref_tubo_1_45",
+    "controlId": "A8-M6-U040-VACIA",
+    "settings": {
+      "chamber": [
+        349.0,
+        225.0,
+        117.0
+      ],
+      "car": [
+        250.3333333333,
+        124.2222222222,
+        64.7222222222
+      ],
+      "u": 0.4,
+      "v": 0.4,
+      "rho": 1.2,
+      "mu": 1.81e-05,
+      "nx": 48,
+      "front": 29.5,
+      "offset": 0.0,
+      "base": 4.0,
+      "yaw": 0,
+      "jetyaw": 0,
+      "jetpitch": 0,
+      "diameter": 2,
+      "droplet": 10,
+      "duration": 2,
+      "warmup": 0.3,
+      "nozzle": [
+        19.5,
+        42.5,
+        45.0
+      ],
+      "withCar": true,
+      "wing": true,
+      "profile": [
+        [
+          0,
+          0.27,
+          0.19,
+          0.3
+        ],
+        [
+          0.12,
+          0.44,
+          0.17,
+          0.38
+        ],
+        [
+          0.28,
+          0.46,
+          0.17,
+          0.43
+        ],
+        [
+          0.43,
+          0.46,
+          0.17,
+          0.94
+        ],
+        [
+          0.6,
+          0.46,
+          0.17,
+          0.96
+        ],
+        [
+          0.77,
+          0.48,
+          0.17,
+          0.58
+        ],
+        [
+          0.95,
+          0.46,
+          0.17,
+          0.48
+        ],
+        [
+          1,
+          0.39,
+          0.19,
+          0.44
+        ]
+      ],
+      "sourceRadiusMM": 12,
+      "dtScale": 1
+    },
+    "objetivo": "Comparar el recorrido con el control a igual U/V y una salida activa.",
+    "estado": "Propuesto; sin ensayo físico",
+    "physicalMeasurements": null
+  }
+]

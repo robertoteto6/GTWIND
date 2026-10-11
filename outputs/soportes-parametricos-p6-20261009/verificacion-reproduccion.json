@@ -1,0 +1,10 @@
+{
+  "revision": "C3-P6",
+  "reconstruccion_desde_zip": true,
+  "geometria_e_interfaces_recalculadas": true,
+  "calculo_identico": true,
+  "registro_cero_y_null_preservado": true,
+  "fallo_inyectado_sin_aprobaciones": true,
+  "entrega_anterior_archivada": true,
+  "fabricacion_liberada": false
+}

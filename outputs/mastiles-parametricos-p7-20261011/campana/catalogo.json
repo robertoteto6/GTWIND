@@ -1,0 +1,35 @@
+{
+  "revision": "C3-P2",
+  "referencia": "C3-M12",
+  "pieza": "campana_deposito",
+  "step": "campana_deposito.step",
+  "stl": "campana_deposito.stl",
+  "glb": "campana.glb",
+  "sha256_step": "6ddca06d7200fef2c25b29767e0012aebadf422f83b338b6af2d21795ebfb53b",
+  "sha256_stl": "8529117d89a96dc6884dcc3e169b57fb40ff6047fd42752edc1e6f1750e36857",
+  "sha256_glb": "5c9e7163b885b0d672e82cc3fb1695a68d5dae7221561ec25f383b999fe7dd2b",
+  "volumen_mm3": 27027.646148346692,
+  "limites_mundo_mm": [
+    [
+      30.0,
+      133.0,
+      72.0
+    ],
+    [
+      114.0,
+      240.0,
+      82.0
+    ]
+  ],
+  "dimensiones_mm": [
+    84.0,
+    107.0,
+    10.0
+  ],
+  "unidades_step": "mm",
+  "unidades_stl": "mm",
+  "unidades_glb": "m",
+  "coordenadas": "Mundo M12",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false
+}

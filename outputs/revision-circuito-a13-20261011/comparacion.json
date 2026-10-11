@@ -1,0 +1,222 @@
+{
+  "revision": "A13-C3",
+  "condicion": {
+    "velocidad_equivalente_m_s": 0.3,
+    "coche": "HISTORICA",
+    "modelo": "kOmegaSST",
+    "malla": "gruesa",
+    "iteraciones": 800,
+    "impulsion": "Caudal impuesto en la descarga y presión total ambiente en la entrada; sin zona de fuerza",
+    "clasificacion": "cribado comparativo en una sola malla"
+  },
+  "variantes": [
+    {
+      "id": "REF",
+      "nombre": "M12 registrado",
+      "control": true,
+      "presion_necesaria_pa": 71.52618646341087,
+      "oscilacion_ventana_pa": 2.6190639266039994,
+      "perdida_hasta_camara_pa": 21.83442804126742,
+      "perdida_camara_pa": 4.719066165102959,
+      "perdida_desde_rejilla_pa": 44.97269225704049,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.41276470323403675,
+        "retroceso_maximo_zona_coche": 0.4364931583404541,
+        "tercio_inferior_medio_zona_coche": -0.3957104655356039,
+        "tercio_superior_medio_zona_coche": 1.34346501046417
+      },
+      "camara_campos_guardados": [
+        {
+          "iteracion": 600,
+          "retroceso_medio_zona_coche": 0.4250003596146901,
+          "retroceso_maximo_zona_coche": 0.45334452390670776,
+          "tercio_inferior_medio_zona_coche": -0.3861026623568331,
+          "tercio_superior_medio_zona_coche": 1.3501427889356583
+        },
+        {
+          "iteracion": 700,
+          "retroceso_medio_zona_coche": 0.42182540396849316,
+          "retroceso_maximo_zona_coche": 0.4330214560031891,
+          "tercio_inferior_medio_zona_coche": -0.3956872512614115,
+          "tercio_superior_medio_zona_coche": 1.3500552185443768
+        },
+        {
+          "iteracion": 800,
+          "retroceso_medio_zona_coche": 0.41276470323403675,
+          "retroceso_maximo_zona_coche": 0.4364931583404541,
+          "tercio_inferior_medio_zona_coche": -0.3957104655356039,
+          "tercio_superior_medio_zona_coche": 1.34346501046417
+        }
+      ],
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 1.14242704460829,
+        "objetivo_alcanzable_a_regimen_nominal": false,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.2627561582960684
+      },
+      "clasificacion": "resultado_calculado"
+    },
+    {
+      "id": "E1",
+      "nombre": "Entrada frontal directa",
+      "control": false,
+      "presion_necesaria_pa": 51.400058005068,
+      "oscilacion_ventana_pa": 1.8264814130519937,
+      "perdida_hasta_camara_pa": 0.2120058858945653,
+      "perdida_camara_pa": 0.1668396568780832,
+      "perdida_desde_rejilla_pa": 51.021212462295345,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.06631723574052255,
+        "retroceso_maximo_zona_coche": 0.19281932711601257,
+        "tercio_inferior_medio_zona_coche": 0.2828897943600164,
+        "tercio_superior_medio_zona_coche": 0.3578278352134771
+      },
+      "camara_campos_guardados": [
+        {
+          "iteracion": 600,
+          "retroceso_medio_zona_coche": 0.06941206380724907,
+          "retroceso_maximo_zona_coche": 0.18578216433525085,
+          "tercio_inferior_medio_zona_coche": 0.28106117601500485,
+          "tercio_superior_medio_zona_coche": 0.3566153375846934
+        },
+        {
+          "iteracion": 700,
+          "retroceso_medio_zona_coche": 0.07157157578816016,
+          "retroceso_maximo_zona_coche": 0.1976623237133026,
+          "tercio_inferior_medio_zona_coche": 0.28312608901420316,
+          "tercio_superior_medio_zona_coche": 0.3542547500690086
+        },
+        {
+          "iteracion": 800,
+          "retroceso_medio_zona_coche": 0.06631723574052255,
+          "retroceso_maximo_zona_coche": 0.19281932711601257,
+          "tercio_inferior_medio_zona_coche": 0.2828897943600164,
+          "tercio_superior_medio_zona_coche": 0.3578278352134771
+        }
+      ],
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.9868770556527183,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.30417136527332395
+      },
+      "clasificacion": "resultado_calculado",
+      "presion_respecto_control": 0.7186187401639487,
+      "diferencia_presion_declarable": true,
+      "diferencia_retroceso_declarable": true
+    },
+    {
+      "id": "S1",
+      "nombre": "Salida a todo el ancho",
+      "control": false,
+      "presion_necesaria_pa": 39.39372766931143,
+      "oscilacion_ventana_pa": 0.3705535162320004,
+      "perdida_hasta_camara_pa": 21.88709889669989,
+      "perdida_camara_pa": 4.3873414952634135,
+      "perdida_desde_rejilla_pa": 13.119287277348128,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.4400046120087306,
+        "retroceso_maximo_zona_coche": 0.4679609537124634,
+        "tercio_inferior_medio_zona_coche": -0.3448773480628631,
+        "tercio_superior_medio_zona_coche": 1.3199958319746667
+      },
+      "camara_campos_guardados": [
+        {
+          "iteracion": 600,
+          "retroceso_medio_zona_coche": 0.453399121761322,
+          "retroceso_maximo_zona_coche": 0.4742873013019562,
+          "tercio_inferior_medio_zona_coche": -0.3481053906397584,
+          "tercio_superior_medio_zona_coche": 1.3549142545791497
+        },
+        {
+          "iteracion": 700,
+          "retroceso_medio_zona_coche": 0.4355732351541519,
+          "retroceso_maximo_zona_coche": 0.4610004425048828,
+          "tercio_inferior_medio_zona_coche": -0.3616298957394268,
+          "tercio_superior_medio_zona_coche": 1.3289729928904543
+        },
+        {
+          "iteracion": 800,
+          "retroceso_medio_zona_coche": 0.4400046120087306,
+          "retroceso_maximo_zona_coche": 0.4679609537124634,
+          "tercio_inferior_medio_zona_coche": -0.3448773480628631,
+          "tercio_superior_medio_zona_coche": 1.3199958319746667
+        }
+      ],
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.8792745920320187,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.34139476347324554
+      },
+      "clasificacion": "resultado_calculado",
+      "presion_respecto_control": 0.5507595136427865,
+      "diferencia_presion_declarable": true,
+      "diferencia_retroceso_declarable": false
+    },
+    {
+      "id": "E1S1",
+      "nombre": "Entrada frontal y salida ancha",
+      "control": false,
+      "presion_necesaria_pa": 14.17144134792,
+      "oscilacion_ventana_pa": 0.24594339261600062,
+      "perdida_hasta_camara_pa": 0.211968701180413,
+      "perdida_camara_pa": 0.14867845568235522,
+      "perdida_desde_rejilla_pa": 13.810794191057232,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.0636620291819175,
+        "retroceso_maximo_zona_coche": 0.18728408217430115,
+        "tercio_inferior_medio_zona_coche": 0.2853186155355325,
+        "tercio_superior_medio_zona_coche": 0.35956411139341465
+      },
+      "camara_campos_guardados": [
+        {
+          "iteracion": 600,
+          "retroceso_medio_zona_coche": 0.0682762935757637,
+          "retroceso_maximo_zona_coche": 0.19092123210430145,
+          "tercio_inferior_medio_zona_coche": 0.2840273818019225,
+          "tercio_superior_medio_zona_coche": 0.35798435611007595
+        },
+        {
+          "iteracion": 700,
+          "retroceso_medio_zona_coche": 0.06420864739144842,
+          "retroceso_maximo_zona_coche": 0.19323863089084625,
+          "tercio_inferior_medio_zona_coche": 0.28555004989707417,
+          "tercio_superior_medio_zona_coche": 0.35773779529922045
+        },
+        {
+          "iteracion": 800,
+          "retroceso_medio_zona_coche": 0.0636620291819175,
+          "retroceso_maximo_zona_coche": 0.18728408217430115,
+          "tercio_inferior_medio_zona_coche": 0.2853186155355325,
+          "tercio_superior_medio_zona_coche": 0.35956411139341465
+        }
+      ],
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.578922992755347,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5185141117752452
+      },
+      "clasificacion": "resultado_calculado",
+      "presion_respecto_control": 0.19812941313695487,
+      "diferencia_presion_declarable": true,
+      "diferencia_retroceso_declarable": true
+    }
+  ],
+  "diseno_seleccionado": null,
+  "criterio_diferencia": "mayor que 5 veces la oscilación observada en los campos guardados",
+  "clasificacion": "cribado comparativo; sin contraste de mallas ni validación física"
+}

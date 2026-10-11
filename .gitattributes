@@ -7,3 +7,5 @@
 *.md text eol=lf
 *.txt text eol=lf
 *.csv -text whitespace=cr-at-eol
+# Las entregas se guardan byte a byte: sus huellas están fijadas en data/ y en los manifiestos.
+/outputs/** -text

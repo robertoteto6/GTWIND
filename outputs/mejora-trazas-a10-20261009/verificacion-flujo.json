@@ -1,0 +1,17 @@
+{
+  "revision": "A10-C3",
+  "resultado": "superado",
+  "condiciones_calculadas": 23,
+  "finalistas": [
+    "G20",
+    "T2H10"
+  ],
+  "diseno_seleccionado": null,
+  "fuentes_y_registros_preservados": true,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "validacion_fisica": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0
+}

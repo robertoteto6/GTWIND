@@ -1,0 +1,127 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : checkMesh -allTopology -allGeometry
+Date   : Oct 11 2026
+Time   : 21:30:13
+Host   : "gtwind-cfd-a12"
+PID    : 46084
+I/O    : uncollated
+Case   : /home/ubuntu/gtwind-a12-native/ed2909779bd303f3/casos/A13-E1S1
+nProcs : 1
+sigFpe : Floating point exception trapping - not supported on this platform
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Enabling all (cell, face, edge, point) topology checks.
+
+Enabling all geometry checks.
+
+Time = 0s
+
+Mesh stats
+    points:           898135
+    faces:            2346552
+    internal faces:   2119733
+    cells:            726933
+    faces per cell:   6.14401189656
+    boundary patches: 8
+    point zones:      0
+    face zones:       0
+    cell zones:       0
+
+Overall number of cells of each type:
+    hexahedra:     676353
+    prisms:        9612
+    wedges:        0
+    pyramids:      0
+    tet wedges:    487
+    tetrahedra:    1
+    polyhedra:     40480
+    Breakdown of polyhedra by number of faces:
+        faces   number of cells
+            4   128
+            5   2141
+            6   7555
+            7   148
+            8   56
+            9   24414
+           10   14
+           11   27
+           12   3842
+           13   3
+           14   10
+           15   1626
+           18   516
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Topological cell zip-up check OK.
+    Face-face connectivity OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+                   Patch    Faces   Points                  Surface topology
+                 paredes   214421   219636  ok (non-closed singly connected)
+                 entrada     9696    12858  ok (non-closed singly connected)
+                  salida     2190     2346  ok (non-closed singly connected)
+                      T1      102      125  ok (non-closed singly connected)
+                      T2      102      126  ok (non-closed singly connected)
+                      T3      104      129  ok (non-closed singly connected)
+                      T4      102      125  ok (non-closed singly connected)
+                      T5      102      125  ok (non-closed singly connected)
+
+Checking geometry...
+    Overall domain bounding box (-0.000267551258008 0.00749021466988 0.00590588738305) (0.40001456839 0.232509769178 0.207002128586)
+    Patch bounding boxes
+                     paredes (-0.000124805760623 0.00749021466988 0.00590588738305) (0.4 0.232509769178 0.207002128586)
+                     entrada (-0.000267551258008 0.0189748707544 0.0928450120014) (0.0013532878183 0.219899993896 0.19591417606)
+                      salida (0.399994944629 0.024 0.006) (0.40001456839 0.216 0.03)
+                          T1 (0.0529944612452 0.0490605070583 0.134071804694) (0.053 0.0509906532053 0.135984343907)
+                          T2 (0.053 0.108988720245 0.113995463283) (0.053 0.110918027293 0.116079004257)
+                          T3 (0.0529942741576 0.118953603693 0.143942611033) (0.053 0.121046396317 0.146023885115)
+                          T4 (0.0529944576831 0.128560000875 0.169036759106) (0.053 0.130487170931 0.170944213518)
+                          T5 (0.052999999809 0.18900934737 0.134071831153) (0.053 0.19093949432 0.135984325665)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Max cell openness = 4.35978447508e-16 OK.
+    Max aspect ratio = 12.2453540207 OK.
+    Minimum face area = 4.16599057633e-10. Maximum face area = 4.36078229413e-05.  Face area magnitudes OK.
+    Min volume = 3.28595267732e-13. Max volume = 2.32040424996e-07.  Total volume = 0.0106374059366.  Cell volumes OK.
+    Mesh non-orthogonality Max: 64.9235367264 average: 8.19062855531
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 3.98472977365 OK.
+    Coupled point location match (average 0) OK.
+    Face tets OK.
+    Min/max edge length = 8.46745045996e-07 0.0117202976707 OK.
+   *There are 4114 faces with concave angles between consecutive edges. Max concave angle = 79.6573662703 degrees.
+    Face flatness (1 = flat, 0 = butterfly) : min = 0.203104801971  average = 0.999625027949
+   *There are 201 faces with ratio between projected and actual area < 0.8
+    Minimum ratio (minimum flatness, maximum warpage) = 0.203104801971
+    Cell determinant (wellposedness) : minimum: 0.0160773344023 average: 10.6778454106
+    Cell determinant check OK.
+ ***Concave cells (using face planes) found, number of cells: 19166
+    Face interpolation weight : minimum: 0.0668147752019 average: 0.476146102553
+    Face interpolation weight check OK.
+    Face volume ratio : minimum: 0.0134521759768 average: 0.887379146252
+    Face volume ratio check OK.
+
+Failed 1 mesh checks.
+
+End
+

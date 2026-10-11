@@ -1,0 +1,354 @@
+{
+  "proyecto": "GTWIND",
+  "revision": "A8-C3",
+  "ensayoA": "Malla 32",
+  "ensayoB": "Malla 48",
+  "changed": [
+    "nx"
+  ],
+  "sameTime": true,
+  "sameChamber": true,
+  "sourceSame": true,
+  "paired": true,
+  "reasons": [],
+  "cases": {
+    "a": {
+      "revision": "A8-C3",
+      "phase": "done",
+      "time": 0.18,
+      "grid": [
+        32,
+        21,
+        11
+      ],
+      "sourceRadiusMM": 12,
+      "settings": {
+        "chamber": [
+          349,
+          225,
+          117
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3,
+        "rho": 1.2,
+        "mu": 0.0000181,
+        "nx": 32,
+        "front": 29.5,
+        "offset": 0,
+        "base": 4,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 0.12,
+        "warmup": 0.06,
+        "nozzle": [
+          19.5,
+          112.5,
+          55
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 0.5
+      }
+    },
+    "b": {
+      "revision": "A8-C3",
+      "phase": "done",
+      "time": 0.18,
+      "grid": [
+        48,
+        31,
+        17
+      ],
+      "sourceRadiusMM": 12,
+      "settings": {
+        "chamber": [
+          349,
+          225,
+          117
+        ],
+        "car": [
+          250.3333333333,
+          124.2222222222,
+          64.7222222222
+        ],
+        "u": 0.3,
+        "v": 0.3,
+        "rho": 1.2,
+        "mu": 0.0000181,
+        "nx": 48,
+        "front": 29.5,
+        "offset": 0,
+        "base": 4,
+        "yaw": 0,
+        "jetyaw": 0,
+        "jetpitch": 0,
+        "diameter": 2,
+        "droplet": 10,
+        "duration": 0.12,
+        "warmup": 0.06,
+        "nozzle": [
+          19.5,
+          112.5,
+          55
+        ],
+        "withCar": true,
+        "wing": true,
+        "profile": [
+          [
+            0,
+            0.27,
+            0.19,
+            0.3
+          ],
+          [
+            0.12,
+            0.44,
+            0.17,
+            0.38
+          ],
+          [
+            0.28,
+            0.46,
+            0.17,
+            0.43
+          ],
+          [
+            0.43,
+            0.46,
+            0.17,
+            0.94
+          ],
+          [
+            0.6,
+            0.46,
+            0.17,
+            0.96
+          ],
+          [
+            0.77,
+            0.48,
+            0.17,
+            0.58
+          ],
+          [
+            0.95,
+            0.46,
+            0.17,
+            0.48
+          ],
+          [
+            1,
+            0.39,
+            0.19,
+            0.44
+          ]
+        ],
+        "sourceRadiusMM": 12,
+        "dtScale": 0.5
+      }
+    }
+  },
+  "loads": [
+    {
+      "a": 0.0006822916277457387,
+      "b": 0.000694103141214784,
+      "delta": 0.000011811513469045304,
+      "relativePercent": 1.7311532178798708
+    },
+    {
+      "a": -2.310282363636104e-19,
+      "b": -4.841852084742394e-19,
+      "delta": -2.53156972110629e-19,
+      "relativePercent": null
+    },
+    {
+      "a": 0.00014772066841001728,
+      "b": -0.00007525469331902469,
+      "delta": -0.00022297536172904197,
+      "relativePercent": -150.9439160606462
+    }
+  ],
+  "probes": [
+    {
+      "pointMM": [
+        87.25,
+        112.5,
+        99.45
+      ],
+      "a": {
+        "velocity": [
+          0.35755774974822996,
+          0,
+          0.026488200109452013
+        ],
+        "speed": 0.3585375421766265,
+        "pressure": 0.04495861465111375
+      },
+      "b": {
+        "velocity": [
+          0.34509898722171783,
+          0,
+          0.0261334770359099
+        ],
+        "speed": 0.346087083843708,
+        "pressure": 0.054283458087593314
+      },
+      "speedDelta": -0.012450458332918468
+    },
+    {
+      "pointMM": [
+        174.5,
+        112.5,
+        99.45
+      ],
+      "a": {
+        "velocity": [
+          0.44348474219441414,
+          0,
+          -0.013983702659606936
+        ],
+        "speed": 0.44370515040882524,
+        "pressure": -0.009580715256743135
+      },
+      "b": {
+        "velocity": [
+          0.45847524181008337,
+          0,
+          -0.011593523330520838
+        ],
+        "speed": 0.45862180185423995,
+        "pressure": -0.010134247504174715
+      },
+      "speedDelta": 0.014916651445414708
+    },
+    {
+      "pointMM": [
+        296.65,
+        112.5,
+        99.45
+      ],
+      "a": {
+        "velocity": [
+          0.3452792273461819,
+          6.385746647764435e-20,
+          -0.01563859962392599
+        ],
+        "speed": 0.3456332024487431,
+        "pressure": -0.004020082234637812
+      },
+      "b": {
+        "velocity": [
+          0.3610432940721512,
+          0,
+          -0.015368757788091901
+        ],
+        "speed": 0.36137025183379284,
+        "pressure": -0.0014112560276407756
+      },
+      "speedDelta": 0.015737049385049717
+    }
+  ],
+  "particles": [
+    {
+      "event": "depositedCar",
+      "countA": 0,
+      "countB": 0,
+      "emittedA": 21,
+      "emittedB": 21,
+      "percentA": 0,
+      "percentB": 0,
+      "deltaPercentagePoints": 0
+    },
+    {
+      "event": "depositedWall",
+      "countA": 0,
+      "countB": 0,
+      "emittedA": 21,
+      "emittedB": 21,
+      "percentA": 0,
+      "percentB": 0,
+      "deltaPercentagePoints": 0
+    },
+    {
+      "event": "exited",
+      "countA": 0,
+      "countB": 0,
+      "emittedA": 21,
+      "emittedB": 21,
+      "percentA": 0,
+      "percentB": 0,
+      "deltaPercentagePoints": 0
+    },
+    {
+      "event": "active",
+      "countA": 21,
+      "countB": 21,
+      "emittedA": 21,
+      "emittedB": 21,
+      "percentA": 100,
+      "percentB": 100,
+      "deltaPercentagePoints": 0
+    }
+  ],
+  "physicalValidation": false,
+  "meshConvergenceDemonstrated": false
+}

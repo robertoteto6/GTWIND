@@ -1,0 +1,5773 @@
+{
+  "revision": "C3-P7",
+  "comprobaciones_superadas": true,
+  "piezas": 97,
+  "piezas_parametricas": 31,
+  "referencias_impresas_preservadas": 66,
+  "solidos_step_recargados": 31,
+  "posiciones_step": [
+    {
+      "id": "n2_distribuidor",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          90.0,
+          51.5
+        ],
+        [
+          114.0,
+          132.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 36602.80526402824
+    },
+    {
+      "id": "n2_tapa",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          90.0,
+          69.0
+        ],
+        [
+          114.0,
+          132.0,
+          72.00000000000026
+        ]
+      ],
+      "volumen_mm3": 8504.991074205875
+    },
+    {
+      "id": "n2_reten_frontal",
+      "limites_mundo_mm": [
+        [
+          46.0,
+          84.0,
+          52.0
+        ],
+        [
+          110.0,
+          87.0,
+          70.5
+        ]
+      ],
+      "volumen_mm3": 2910.810887779037
+    },
+    {
+      "id": "n2_reten_entrada",
+      "limites_mundo_mm": [
+        [
+          89.5,
+          135.0,
+          52.0
+        ],
+        [
+          101.5,
+          138.0,
+          70.5
+        ]
+      ],
+      "volumen_mm3": 508.83109372925463
+    },
+    {
+      "id": "n2_cartucho_T1",
+      "limites_mundo_mm": [
+        [
+          47.0,
+          75.0,
+          59.0
+        ],
+        [
+          57.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 408.30651400176635
+    },
+    {
+      "id": "n2_cartucho_T2",
+      "limites_mundo_mm": [
+        [
+          59.0,
+          75.0,
+          59.0
+        ],
+        [
+          69.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 408.3065140017663
+    },
+    {
+      "id": "n2_cartucho_T3",
+      "limites_mundo_mm": [
+        [
+          71.0,
+          75.0,
+          59.0
+        ],
+        [
+          81.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 408.30651400176623
+    },
+    {
+      "id": "n2_cartucho_T4",
+      "limites_mundo_mm": [
+        [
+          83.0,
+          75.0,
+          59.0
+        ],
+        [
+          93.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 408.30651400176623
+    },
+    {
+      "id": "n2_cartucho_T5",
+      "limites_mundo_mm": [
+        [
+          95.0,
+          75.0,
+          59.0
+        ],
+        [
+          105.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 408.30651400176623
+    },
+    {
+      "id": "n2_cartucho_COMUN",
+      "limites_mundo_mm": [
+        [
+          90.5,
+          126.0,
+          59.0
+        ],
+        [
+          100.5,
+          147.0,
+          69.0
+        ]
+      ],
+      "volumen_mm3": 408.3065140017668
+    },
+    {
+      "id": "cuna_distribuidor",
+      "limites_mundo_mm": [
+        [
+          30.0,
+          88.0,
+          44.5
+        ],
+        [
+          126.0,
+          148.0,
+          86.0
+        ]
+      ],
+      "volumen_mm3": 34910.490002536055
+    },
+    {
+      "id": "marco_distribuidor",
+      "limites_mundo_mm": [
+        [
+          42.0,
+          90.0,
+          72.0
+        ],
+        [
+          116.0,
+          132.0,
+          75.00000000000026
+        ]
+      ],
+      "volumen_mm3": 3648.8417181891477
+    },
+    {
+      "id": "guia_tubo_1_45",
+      "limites_mundo_mm": [
+        [
+          34.0,
+          28.0,
+          125.99999999999999
+        ],
+        [
+          52.0,
+          56.00000000000063,
+          135.0
+        ]
+      ],
+      "volumen_mm3": 1452.8586292638852
+    },
+    {
+      "id": "tapa_guia_1_45",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          44.5,
+          133.0
+        ],
+        [
+          52.0,
+          56.00000000000063,
+          140.0
+        ]
+      ],
+      "volumen_mm3": 268.9906289212367
+    },
+    {
+      "id": "guia_tubo_2_25",
+      "limites_mundo_mm": [
+        [
+          34.0,
+          94.0,
+          106.0
+        ],
+        [
+          52.0,
+          116.00000000000064,
+          115.0
+        ]
+      ],
+      "volumen_mm3": 1260.858629263919
+    },
+    {
+      "id": "tapa_guia_2_25",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          104.5,
+          113.0
+        ],
+        [
+          52.0,
+          116.00000000000064,
+          120.0
+        ]
+      ],
+      "volumen_mm3": 268.99062892123675
+    },
+    {
+      "id": "guia_tubo_2_55",
+      "limites_mundo_mm": [
+        [
+          34.0,
+          98.0,
+          136.0
+        ],
+        [
+          52.0,
+          126.00000000000064,
+          145.0
+        ]
+      ],
+      "volumen_mm3": 1452.858629263489
+    },
+    {
+      "id": "tapa_guia_2_55",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          114.5,
+          143.0
+        ],
+        [
+          52.0,
+          126.00000000000064,
+          150.0
+        ]
+      ],
+      "volumen_mm3": 268.9906289212164
+    },
+    {
+      "id": "guia_tubo_2_80",
+      "limites_mundo_mm": [
+        [
+          34.0,
+          98.0,
+          161.0
+        ],
+        [
+          52.0,
+          135.50000000000063,
+          170.0
+        ]
+      ],
+      "volumen_mm3": 1756.858629263471
+    },
+    {
+      "id": "tapa_guia_2_80",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          124.0,
+          168.0
+        ],
+        [
+          52.0,
+          135.50000000000063,
+          175.0
+        ]
+      ],
+      "volumen_mm3": 268.9906289212163
+    },
+    {
+      "id": "guia_tubo_3_45",
+      "limites_mundo_mm": [
+        [
+          34.0,
+          168.0,
+          125.99999999999999
+        ],
+        [
+          52.0,
+          196.00000000000165,
+          135.0
+        ]
+      ],
+      "volumen_mm3": 1452.8586292637476
+    },
+    {
+      "id": "tapa_guia_3_45",
+      "limites_mundo_mm": [
+        [
+          44.0,
+          184.5,
+          133.0
+        ],
+        [
+          52.0,
+          196.00000000000063,
+          140.0
+        ]
+      ],
+      "volumen_mm3": 268.99062892121657
+    },
+    {
+      "id": "mastil_boquillas_1",
+      "limites_mundo_mm": [
+        [
+          27.0,
+          31.0,
+          90.0
+        ],
+        [
+          55.0,
+          60.0,
+          188.0
+        ]
+      ],
+      "volumen_mm3": 13895.106276541454
+    },
+    {
+      "id": "mastil_boquillas_2",
+      "limites_mundo_mm": [
+        [
+          27.0,
+          97.0,
+          90.0
+        ],
+        [
+          55.0,
+          130.0,
+          188.0
+        ]
+      ],
+      "volumen_mm3": 13927.167276473612
+    },
+    {
+      "id": "mastil_boquillas_3",
+      "limites_mundo_mm": [
+        [
+          27.0,
+          171.0,
+          90.0
+        ],
+        [
+          55.0,
+          200.0,
+          188.0
+        ]
+      ],
+      "volumen_mm3": 13895.106276540755
+    },
+    {
+      "id": "boquilla_1_45",
+      "limites_mundo_mm": [
+        [
+          34.8,
+          46.8,
+          100.0
+        ],
+        [
+          53.0,
+          53.2,
+          138.0
+        ]
+      ],
+      "volumen_mm3": 610.4023791799659
+    },
+    {
+      "id": "boquilla_2_25",
+      "limites_mundo_mm": [
+        [
+          34.8,
+          106.8,
+          80.0
+        ],
+        [
+          53.0,
+          113.2,
+          118.0
+        ]
+      ],
+      "volumen_mm3": 602.6426453256122
+    },
+    {
+      "id": "boquilla_2_55",
+      "limites_mundo_mm": [
+        [
+          34.8,
+          116.8,
+          110.0
+        ],
+        [
+          53.0,
+          123.2,
+          148.0
+        ]
+      ],
+      "volumen_mm3": 594.066097381299
+    },
+    {
+      "id": "boquilla_2_80",
+      "limites_mundo_mm": [
+        [
+          34.8,
+          126.3,
+          135.0
+        ],
+        [
+          53.0,
+          132.7,
+          173.0
+        ]
+      ],
+      "volumen_mm3": 579.6697490462258
+    },
+    {
+      "id": "boquilla_3_45",
+      "limites_mundo_mm": [
+        [
+          34.8,
+          186.8,
+          100.0
+        ],
+        [
+          53.0,
+          193.2,
+          138.0
+        ]
+      ],
+      "volumen_mm3": 538.9311463107982
+    },
+    {
+      "id": "campana_deposito",
+      "limites_mundo_mm": [
+        [
+          30.0,
+          133.0,
+          72.0
+        ],
+        [
+          114.0,
+          240.0,
+          82.0
+        ]
+      ],
+      "volumen_mm3": 27027.646148348984
+    }
+  ],
+  "fijaciones": 155,
+  "colisiones": [
+    {
+      "id": "apoyo_rueda_1",
+      "interferencias": []
+    },
+    {
+      "id": "apoyo_rueda_2",
+      "interferencias": []
+    },
+    {
+      "id": "apoyo_rueda_3",
+      "interferencias": []
+    },
+    {
+      "id": "apoyo_rueda_4",
+      "interferencias": []
+    },
+    {
+      "id": "bandeja_deposito",
+      "interferencias": []
+    },
+    {
+      "id": "bandeja_fusibles",
+      "interferencias": []
+    },
+    {
+      "id": "base_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "base_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "base_2_1",
+      "interferencias": []
+    },
+    {
+      "id": "base_2_2",
+      "interferencias": []
+    },
+    {
+      "id": "base_3_1",
+      "interferencias": []
+    },
+    {
+      "id": "base_3_2",
+      "interferencias": []
+    },
+    {
+      "id": "boquilla_1_45",
+      "interferencias": []
+    },
+    {
+      "id": "boquilla_2_25",
+      "interferencias": []
+    },
+    {
+      "id": "boquilla_2_55",
+      "interferencias": []
+    },
+    {
+      "id": "boquilla_2_80",
+      "interferencias": []
+    },
+    {
+      "id": "boquilla_3_45",
+      "interferencias": []
+    },
+    {
+      "id": "caja_control_seca",
+      "interferencias": []
+    },
+    {
+      "id": "caja_descarga_ventilador",
+      "interferencias": []
+    },
+    {
+      "id": "campana_deposito",
+      "interferencias": []
+    },
+    {
+      "id": "canal_luz_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "canal_luz_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "canal_luz_2_1",
+      "interferencias": []
+    },
+    {
+      "id": "canal_luz_2_2",
+      "interferencias": []
+    },
+    {
+      "id": "conducto_descarga",
+      "interferencias": []
+    },
+    {
+      "id": "conducto_entrada_1",
+      "interferencias": []
+    },
+    {
+      "id": "conducto_entrada_2",
+      "interferencias": []
+    },
+    {
+      "id": "cuello_colector_ventilador",
+      "interferencias": []
+    },
+    {
+      "id": "cuna_distribuidor",
+      "interferencias": []
+    },
+    {
+      "id": "guia_tubo_1_45",
+      "interferencias": []
+    },
+    {
+      "id": "guia_tubo_2_25",
+      "interferencias": []
+    },
+    {
+      "id": "guia_tubo_2_55",
+      "interferencias": []
+    },
+    {
+      "id": "guia_tubo_2_80",
+      "interferencias": []
+    },
+    {
+      "id": "guia_tubo_3_45",
+      "interferencias": []
+    },
+    {
+      "id": "marco_distribuidor",
+      "interferencias": []
+    },
+    {
+      "id": "mastil_boquillas_1",
+      "interferencias": []
+    },
+    {
+      "id": "mastil_boquillas_2",
+      "interferencias": []
+    },
+    {
+      "id": "mastil_boquillas_3",
+      "interferencias": []
+    },
+    {
+      "id": "n2_cartucho_COMUN",
+      "interferencias": []
+    },
+    {
+      "id": "n2_cartucho_T1",
+      "interferencias": []
+    },
+    {
+      "id": "n2_cartucho_T2",
+      "interferencias": []
+    },
+    {
+      "id": "n2_cartucho_T3",
+      "interferencias": []
+    },
+    {
+      "id": "n2_cartucho_T4",
+      "interferencias": []
+    },
+    {
+      "id": "n2_cartucho_T5",
+      "interferencias": []
+    },
+    {
+      "id": "n2_distribuidor",
+      "interferencias": []
+    },
+    {
+      "id": "n2_reten_entrada",
+      "interferencias": []
+    },
+    {
+      "id": "n2_reten_frontal",
+      "interferencias": []
+    },
+    {
+      "id": "n2_tapa",
+      "interferencias": []
+    },
+    {
+      "id": "pared_salida_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "pared_salida_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "peine_cables_frontal",
+      "interferencias": []
+    },
+    {
+      "id": "peine_cables_trasero",
+      "interferencias": []
+    },
+    {
+      "id": "placa_union_base_1",
+      "interferencias": []
+    },
+    {
+      "id": "placa_union_base_2",
+      "interferencias": []
+    },
+    {
+      "id": "placa_union_base_3",
+      "interferencias": []
+    },
+    {
+      "id": "placa_union_base_4",
+      "interferencias": []
+    },
+    {
+      "id": "placa_union_base_5",
+      "interferencias": []
+    },
+    {
+      "id": "placa_union_base_6",
+      "interferencias": []
+    },
+    {
+      "id": "placa_ventilador",
+      "interferencias": []
+    },
+    {
+      "id": "plenum_entrada_1",
+      "interferencias": []
+    },
+    {
+      "id": "plenum_entrada_2",
+      "interferencias": []
+    },
+    {
+      "id": "puente_suelo_central_1",
+      "interferencias": []
+    },
+    {
+      "id": "puente_suelo_central_2",
+      "interferencias": []
+    },
+    {
+      "id": "puente_suelo_lateral_1",
+      "interferencias": []
+    },
+    {
+      "id": "puente_suelo_lateral_2",
+      "interferencias": []
+    },
+    {
+      "id": "registro_caja",
+      "interferencias": []
+    },
+    {
+      "id": "registro_suelo",
+      "interferencias": []
+    },
+    {
+      "id": "rejilla_salida_vertical",
+      "interferencias": []
+    },
+    {
+      "id": "retenedor_led_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "retenedor_led_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "retenedor_led_2_1",
+      "interferencias": []
+    },
+    {
+      "id": "retenedor_led_2_2",
+      "interferencias": []
+    },
+    {
+      "id": "soporte_nano_desmontable",
+      "interferencias": []
+    },
+    {
+      "id": "suelo_camara_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "suelo_camara_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "suelo_camara_2_1",
+      "interferencias": []
+    },
+    {
+      "id": "suelo_camara_2_2",
+      "interferencias": []
+    },
+    {
+      "id": "suelo_camara_3_1",
+      "interferencias": []
+    },
+    {
+      "id": "suelo_camara_3_2",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_control",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_entrada_1",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_entrada_2",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_guia_1_45",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_guia_2_25",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_guia_2_55",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_guia_2_80",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_guia_3_45",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_peine_frontal",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_peine_trasero",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_salida_1",
+      "interferencias": []
+    },
+    {
+      "id": "tapa_salida_2",
+      "interferencias": []
+    },
+    {
+      "id": "zocalo_oculto_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "zocalo_oculto_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "zocalo_oculto_1_3",
+      "interferencias": []
+    },
+    {
+      "id": "zocalo_oculto_2_1",
+      "interferencias": []
+    },
+    {
+      "id": "zocalo_oculto_2_2",
+      "interferencias": []
+    },
+    {
+      "id": "zocalo_oculto_2_3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_cuna_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_cuna_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_cuna_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_cuna_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_marco_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_marco_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_marco_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m10_marco_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_3_45_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_3_45_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_3_45_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_3_45_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_2_80_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_2_80_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_2_80_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_2_80_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_2_55_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_2_55_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_2_55_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_2_55_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_2_25_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_2_25_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_2_25_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_2_25_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_1_45_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_guia_1_45_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_1_45_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_guia_1_45_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_reten_frontal_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_reten_frontal_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_reten_frontal_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_reten_frontal_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_reten_entrada_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_reten_entrada_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_tapa_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_tapa_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_tapa_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_n2_tapa_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_tapa",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_T1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_T2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_T3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_T4",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_T5",
+      "interferencias": []
+    },
+    {
+      "id": "ref_n2_junta_COMUN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_trasero_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_trasero_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_trasero_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_trasero_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_trasero_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_trasero_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_trasero_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_trasero_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_frontal_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_frontal_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_frontal_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_peine_frontal_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_frontal_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_frontal_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_frontal_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_peine_frontal_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_campana_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_deposito_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_caja_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_junta_extremo_salida",
+      "interferencias": []
+    },
+    {
+      "id": "ref_junta_extremo_entrada",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_rejilla_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_salida_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_tapa_entrada_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_salida_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_extremo_entrada_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_372.5_172.5_arandela",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_372.5_172.5_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_372.5_172.5_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_372.5_67.5_arandela",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_372.5_67.5_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_372.5_67.5_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_267.5_172.5_arandela",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_267.5_172.5_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_267.5_172.5_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_267.5_67.5_arandela",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_267.5_67.5_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_fan_267.5_67.5_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_2_215_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_2_215_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_2_129_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_2_129_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_1_111_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_1_111_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_1_25_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_entrada_1_25_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_descarga_179_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_descarga_179_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_descarga_61_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_descarga_61_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_379_179_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_379_179_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_379_61_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_379_61_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_261_179_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_261_179_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_261_61_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_caja_fan_261_61_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_389_183_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_389_183_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_389_57_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_389_57_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_257_183_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_257_183_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_257_57_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_colector_257_57_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_2_275_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_2_275_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_2_257_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_2_257_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_1_275_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_1_275_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_1_257_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_lateral_1_257_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_2_230_127_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_2_230_127_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_2_230_113_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_2_230_113_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_143_127_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_143_127_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_143_113_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_143_113_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_66_127_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_66_127_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_66_113_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_puente_1_66_113_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_3_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_3_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_3_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_3_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_suelo_base_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_6_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_6_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_6_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_6_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_5_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_5_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_5_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_5_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_4_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_4_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_4_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_4_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_3_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_3_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_3_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_3_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_base_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_ventilador",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TUERCA_6",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TORNILLO_6",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TUERCA_5",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TORNILLO_5",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TUERCA_4",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TORNILLO_4",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TUERCA_3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TORNILLO_3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TUERCA_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TORNILLO_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TUERCA_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_TORNILLO_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_HF4",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_HF3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_HF2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_HF1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_GROVE_RESERVA",
+      "interferencias": []
+    },
+    {
+      "id": "ref_deposito",
+      "interferencias": []
+    },
+    {
+      "id": "ref_led_1_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_led_1_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_led_2_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_led_2_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_panel_lateral_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_panel_lateral_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_panel_techo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_coche_reserva",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_3_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_3_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_3_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_1_3_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_3_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_3_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_3_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_zocalo_2_3_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_1_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_luz_2_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_3_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_3_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_3_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_mastil_3_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_1_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_1_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_1_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_1_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_1_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_2_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_2_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_2_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_reten_led_2_2_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_PCB_C3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_DCDC",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_QLED",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_ISOPWM",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_BUFMIST",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_UMIST",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_USUP",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_USUP3V3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_UBUF",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_UAND",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_QPWM",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_QFAN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_QEN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CBUF",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CINM",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_COUTM",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CPWM1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CPWM2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CTACH",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CSUP",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CBUF2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CAND",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CUSB",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RG",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RGPWM",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RSIG",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RGATE",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RPWMGATE",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RIN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RILIM",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RPWMIN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RSUPH",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RSUPL",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RPG",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_REN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RGEN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RGPEN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RFANH",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RFANL",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RDIS",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RTACH",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RTACHL",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RTACHS",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_BUFLED",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_CLED",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_RLEDIN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_R3H",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_COMP_R3L",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_NANO_PCB",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_NANO_COMPONENTES",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_SOCKET_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_SOCKET_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_USB_NANO",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_3_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_3_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_4_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_nano_4_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_3_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_3_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_4_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_suelo_4_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_1_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_1_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_2_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_2_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_3_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_3_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_4_tornillo",
+      "interferencias": []
+    },
+    {
+      "id": "ref_fijacion_m11_registro_caja_4_tuerca",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_HF5",
+      "interferencias": []
+    },
+    {
+      "id": "ref_conector_LED_1",
+      "interferencias": []
+    },
+    {
+      "id": "ref_conector_LED_2",
+      "interferencias": []
+    },
+    {
+      "id": "ref_conector_LED_3",
+      "interferencias": []
+    },
+    {
+      "id": "ref_conector_LED_4",
+      "interferencias": []
+    },
+    {
+      "id": "ref_conector_FAN",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_BUTTON",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_POT",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_POT_EJE",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_JACK12",
+      "interferencias": []
+    },
+    {
+      "id": "ref_control_DCTRL",
+      "interferencias": []
+    }
+  ],
+  "servicios": [
+    {
+      "id": "LED-1-1",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "LED-1-2",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "LED-2-1",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "LED-2-2",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "FAN",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "GROVE_ORIGINAL",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "MCU",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "GROVE_DRIVER",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "BUTTON",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "POT",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "ALIMENTACION",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "LED_INTERIOR",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "T1",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "T2",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "T3",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "T4",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "T5",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    },
+    {
+      "id": "COMUN",
+      "margen_radial_mm": 0.2,
+      "interferencias": []
+    }
+  ],
+  "sondas_boquillas": [
+    {
+      "id": "T1",
+      "cola_mm": 1.8,
+      "interferencias": []
+    },
+    {
+      "id": "T2",
+      "cola_mm": 2.0,
+      "interferencias": []
+    },
+    {
+      "id": "T3",
+      "cola_mm": 2.2,
+      "interferencias": []
+    },
+    {
+      "id": "T4",
+      "cola_mm": 2.5,
+      "interferencias": []
+    },
+    {
+      "id": "T5",
+      "cola_mm": 3.2,
+      "interferencias": []
+    }
+  ],
+  "captura_boquillas": [
+    {
+      "boquilla": "boquilla_1_45",
+      "desplazamiento_x_mm": -0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_1_45",
+          "volumen_interseccion_mm3": 1.7481
+        },
+        {
+          "pieza": "tapa_guia_1_45",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_1_45",
+      "desplazamiento_x_mm": 0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_1_45",
+          "volumen_interseccion_mm3": 1.8961
+        },
+        {
+          "pieza": "tapa_guia_1_45",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_2_25",
+      "desplazamiento_x_mm": -0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_2_25",
+          "volumen_interseccion_mm3": 1.7481
+        },
+        {
+          "pieza": "tapa_guia_2_25",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_2_25",
+      "desplazamiento_x_mm": 0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_2_25",
+          "volumen_interseccion_mm3": 1.8961
+        },
+        {
+          "pieza": "tapa_guia_2_25",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_2_55",
+      "desplazamiento_x_mm": -0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_2_55",
+          "volumen_interseccion_mm3": 1.7481
+        },
+        {
+          "pieza": "tapa_guia_2_55",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_2_55",
+      "desplazamiento_x_mm": 0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_2_55",
+          "volumen_interseccion_mm3": 1.8961
+        },
+        {
+          "pieza": "tapa_guia_2_55",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_2_80",
+      "desplazamiento_x_mm": -0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_2_80",
+          "volumen_interseccion_mm3": 1.7481
+        },
+        {
+          "pieza": "tapa_guia_2_80",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_2_80",
+      "desplazamiento_x_mm": 0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_2_80",
+          "volumen_interseccion_mm3": 1.8961
+        },
+        {
+          "pieza": "tapa_guia_2_80",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_3_45",
+      "desplazamiento_x_mm": -0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_3_45",
+          "volumen_interseccion_mm3": 1.7481
+        },
+        {
+          "pieza": "tapa_guia_3_45",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    },
+    {
+      "boquilla": "boquilla_3_45",
+      "desplazamiento_x_mm": 0.5,
+      "testigo_interferencia": [
+        {
+          "pieza": "guia_tubo_3_45",
+          "volumen_interseccion_mm3": 1.8961
+        },
+        {
+          "pieza": "tapa_guia_3_45",
+          "volumen_interseccion_mm3": 1.7481
+        }
+      ]
+    }
+  ],
+  "mantenimiento": [
+    {
+      "id": "tapa_guia_1_45",
+      "posiciones": 61,
+      "paso_mm": 0.25,
+      "desplazamiento_mm": [
+        0,
+        0,
+        15
+      ],
+      "interferencias": [],
+      "barrido_continuo": false,
+      "estado": "Guía y boquilla en banco; tornillo de tapa retirado. Desconexión inicial pendiente."
+    },
+    {
+      "id": "tapa_guia_2_25",
+      "posiciones": 61,
+      "paso_mm": 0.25,
+      "desplazamiento_mm": [
+        0,
+        0,
+        15
+      ],
+      "interferencias": [],
+      "barrido_continuo": false,
+      "estado": "Guía y boquilla en banco; tornillo de tapa retirado. Desconexión inicial pendiente."
+    },
+    {
+      "id": "tapa_guia_2_55",
+      "posiciones": 61,
+      "paso_mm": 0.25,
+      "desplazamiento_mm": [
+        0,
+        0,
+        15
+      ],
+      "interferencias": [],
+      "barrido_continuo": false,
+      "estado": "Guía y boquilla en banco; tornillo de tapa retirado. Desconexión inicial pendiente."
+    },
+    {
+      "id": "tapa_guia_2_80",
+      "posiciones": 61,
+      "paso_mm": 0.25,
+      "desplazamiento_mm": [
+        0,
+        0,
+        15
+      ],
+      "interferencias": [],
+      "barrido_continuo": false,
+      "estado": "Guía y boquilla en banco; tornillo de tapa retirado. Desconexión inicial pendiente."
+    },
+    {
+      "id": "tapa_guia_3_45",
+      "posiciones": 61,
+      "paso_mm": 0.25,
+      "desplazamiento_mm": [
+        0,
+        0,
+        15
+      ],
+      "interferencias": [],
+      "barrido_continuo": false,
+      "estado": "Guía y boquilla en banco; tornillo de tapa retirado. Desconexión inicial pendiente."
+    },
+    {
+      "id": "campana_deposito",
+      "desplazamiento_mm": [
+        0,
+        0,
+        20
+      ],
+      "posiciones": 81,
+      "paso_mm": 0.25,
+      "interferencias": [],
+      "obstaculos": [
+        "bandeja_deposito",
+        "bandeja_fusibles",
+        "base_1_1",
+        "base_1_2",
+        "base_2_1",
+        "base_2_2",
+        "base_3_1",
+        "base_3_2",
+        "caja_control_seca",
+        "caja_descarga_ventilador",
+        "conducto_descarga",
+        "conducto_entrada_1",
+        "conducto_entrada_2",
+        "cuello_colector_ventilador",
+        "cuna_distribuidor",
+        "marco_distribuidor",
+        "n2_cartucho_COMUN",
+        "n2_cartucho_T1",
+        "n2_cartucho_T2",
+        "n2_cartucho_T3",
+        "n2_cartucho_T4",
+        "n2_cartucho_T5",
+        "n2_distribuidor",
+        "n2_reten_entrada",
+        "n2_reten_frontal",
+        "n2_tapa",
+        "peine_cables_frontal",
+        "peine_cables_trasero",
+        "placa_union_base_1",
+        "placa_union_base_2",
+        "placa_union_base_3",
+        "placa_union_base_4",
+        "placa_union_base_5",
+        "placa_union_base_6",
+        "placa_ventilador",
+        "ref_conector_FAN",
+        "ref_conector_LED_1",
+        "ref_conector_LED_2",
+        "ref_conector_LED_3",
+        "ref_conector_LED_4",
+        "ref_control_BUTTON",
+        "ref_control_COMP_BUFLED",
+        "ref_control_COMP_BUFMIST",
+        "ref_control_COMP_CAND",
+        "ref_control_COMP_CBUF",
+        "ref_control_COMP_CBUF2",
+        "ref_control_COMP_CINM",
+        "ref_control_COMP_CLED",
+        "ref_control_COMP_COUTM",
+        "ref_control_COMP_CPWM1",
+        "ref_control_COMP_CPWM2",
+        "ref_control_COMP_CSUP",
+        "ref_control_COMP_CTACH",
+        "ref_control_COMP_CUSB",
+        "ref_control_COMP_DCDC",
+        "ref_control_COMP_ISOPWM",
+        "ref_control_COMP_QEN",
+        "ref_control_COMP_QFAN",
+        "ref_control_COMP_QLED",
+        "ref_control_COMP_QPWM",
+        "ref_control_COMP_R3H",
+        "ref_control_COMP_R3L",
+        "ref_control_COMP_RDIS",
+        "ref_control_COMP_REN",
+        "ref_control_COMP_RFANH",
+        "ref_control_COMP_RFANL",
+        "ref_control_COMP_RG",
+        "ref_control_COMP_RGATE",
+        "ref_control_COMP_RGEN",
+        "ref_control_COMP_RGPEN",
+        "ref_control_COMP_RGPWM",
+        "ref_control_COMP_RILIM",
+        "ref_control_COMP_RIN",
+        "ref_control_COMP_RLEDIN",
+        "ref_control_COMP_RPG",
+        "ref_control_COMP_RPWMGATE",
+        "ref_control_COMP_RPWMIN",
+        "ref_control_COMP_RSIG",
+        "ref_control_COMP_RSUPH",
+        "ref_control_COMP_RSUPL",
+        "ref_control_COMP_RTACH",
+        "ref_control_COMP_RTACHL",
+        "ref_control_COMP_RTACHS",
+        "ref_control_COMP_UAND",
+        "ref_control_COMP_UBUF",
+        "ref_control_COMP_UMIST",
+        "ref_control_COMP_USUP",
+        "ref_control_COMP_USUP3V3",
+        "ref_control_DCTRL",
+        "ref_control_GROVE_RESERVA",
+        "ref_control_HF1",
+        "ref_control_HF2",
+        "ref_control_HF3",
+        "ref_control_HF4",
+        "ref_control_HF5",
+        "ref_control_JACK12",
+        "ref_control_NANO_COMPONENTES",
+        "ref_control_NANO_PCB",
+        "ref_control_PCB_C3",
+        "ref_control_POT",
+        "ref_control_POT_EJE",
+        "ref_control_SOCKET_1",
+        "ref_control_SOCKET_2",
+        "ref_control_TORNILLO_1",
+        "ref_control_TORNILLO_2",
+        "ref_control_TORNILLO_3",
+        "ref_control_TORNILLO_4",
+        "ref_control_TORNILLO_5",
+        "ref_control_TORNILLO_6",
+        "ref_control_TUERCA_1",
+        "ref_control_TUERCA_2",
+        "ref_control_TUERCA_3",
+        "ref_control_TUERCA_4",
+        "ref_control_TUERCA_5",
+        "ref_control_TUERCA_6",
+        "ref_control_USB_NANO",
+        "ref_deposito",
+        "ref_fijacion_base_1_1_tornillo",
+        "ref_fijacion_base_1_1_tuerca",
+        "ref_fijacion_base_1_2_tornillo",
+        "ref_fijacion_base_1_2_tuerca",
+        "ref_fijacion_base_2_1_tornillo",
+        "ref_fijacion_base_2_1_tuerca",
+        "ref_fijacion_base_2_2_tornillo",
+        "ref_fijacion_base_2_2_tuerca",
+        "ref_fijacion_base_3_1_tornillo",
+        "ref_fijacion_base_3_1_tuerca",
+        "ref_fijacion_base_3_2_tornillo",
+        "ref_fijacion_base_3_2_tuerca",
+        "ref_fijacion_base_4_1_tornillo",
+        "ref_fijacion_base_4_1_tuerca",
+        "ref_fijacion_base_4_2_tornillo",
+        "ref_fijacion_base_4_2_tuerca",
+        "ref_fijacion_base_5_1_tornillo",
+        "ref_fijacion_base_5_1_tuerca",
+        "ref_fijacion_base_5_2_tornillo",
+        "ref_fijacion_base_5_2_tuerca",
+        "ref_fijacion_base_6_1_tornillo",
+        "ref_fijacion_base_6_1_tuerca",
+        "ref_fijacion_base_6_2_tornillo",
+        "ref_fijacion_base_6_2_tuerca",
+        "ref_fijacion_caja_1_1_tornillo",
+        "ref_fijacion_caja_1_1_tuerca",
+        "ref_fijacion_caja_1_2_tornillo",
+        "ref_fijacion_caja_1_2_tuerca",
+        "ref_fijacion_caja_2_1_tornillo",
+        "ref_fijacion_caja_2_1_tuerca",
+        "ref_fijacion_caja_2_2_tornillo",
+        "ref_fijacion_caja_2_2_tuerca",
+        "ref_fijacion_caja_fan_261_179_tornillo",
+        "ref_fijacion_caja_fan_261_179_tuerca",
+        "ref_fijacion_caja_fan_261_61_tornillo",
+        "ref_fijacion_caja_fan_261_61_tuerca",
+        "ref_fijacion_caja_fan_379_179_tornillo",
+        "ref_fijacion_caja_fan_379_179_tuerca",
+        "ref_fijacion_caja_fan_379_61_tornillo",
+        "ref_fijacion_caja_fan_379_61_tuerca",
+        "ref_fijacion_colector_257_183_tornillo",
+        "ref_fijacion_colector_257_183_tuerca",
+        "ref_fijacion_colector_257_57_tornillo",
+        "ref_fijacion_colector_257_57_tuerca",
+        "ref_fijacion_colector_389_183_tornillo",
+        "ref_fijacion_colector_389_183_tuerca",
+        "ref_fijacion_colector_389_57_tornillo",
+        "ref_fijacion_colector_389_57_tuerca",
+        "ref_fijacion_deposito_1_1_tornillo",
+        "ref_fijacion_deposito_1_1_tuerca",
+        "ref_fijacion_deposito_1_2_tornillo",
+        "ref_fijacion_deposito_1_2_tuerca",
+        "ref_fijacion_deposito_2_1_tornillo",
+        "ref_fijacion_deposito_2_1_tuerca",
+        "ref_fijacion_deposito_2_2_tornillo",
+        "ref_fijacion_deposito_2_2_tuerca",
+        "ref_fijacion_descarga_179_tornillo",
+        "ref_fijacion_descarga_179_tuerca",
+        "ref_fijacion_descarga_61_tornillo",
+        "ref_fijacion_descarga_61_tuerca",
+        "ref_fijacion_entrada_1_111_tornillo",
+        "ref_fijacion_entrada_1_111_tuerca",
+        "ref_fijacion_entrada_1_25_tornillo",
+        "ref_fijacion_entrada_1_25_tuerca",
+        "ref_fijacion_entrada_2_129_tornillo",
+        "ref_fijacion_entrada_2_129_tuerca",
+        "ref_fijacion_entrada_2_215_tornillo",
+        "ref_fijacion_entrada_2_215_tuerca",
+        "ref_fijacion_fan_267.5_172.5_arandela",
+        "ref_fijacion_fan_267.5_172.5_tornillo",
+        "ref_fijacion_fan_267.5_172.5_tuerca",
+        "ref_fijacion_fan_267.5_67.5_arandela",
+        "ref_fijacion_fan_267.5_67.5_tornillo",
+        "ref_fijacion_fan_267.5_67.5_tuerca",
+        "ref_fijacion_fan_372.5_172.5_arandela",
+        "ref_fijacion_fan_372.5_172.5_tornillo",
+        "ref_fijacion_fan_372.5_172.5_tuerca",
+        "ref_fijacion_fan_372.5_67.5_arandela",
+        "ref_fijacion_fan_372.5_67.5_tornillo",
+        "ref_fijacion_fan_372.5_67.5_tuerca",
+        "ref_fijacion_m10_cuna_1_tornillo",
+        "ref_fijacion_m10_cuna_1_tuerca",
+        "ref_fijacion_m10_cuna_2_tornillo",
+        "ref_fijacion_m10_cuna_2_tuerca",
+        "ref_fijacion_m10_marco_1_tornillo",
+        "ref_fijacion_m10_marco_1_tuerca",
+        "ref_fijacion_m10_marco_2_tornillo",
+        "ref_fijacion_m10_marco_2_tuerca",
+        "ref_fijacion_m11_nano_1_tornillo",
+        "ref_fijacion_m11_nano_1_tuerca",
+        "ref_fijacion_m11_nano_2_tornillo",
+        "ref_fijacion_m11_nano_2_tuerca",
+        "ref_fijacion_m11_nano_3_tornillo",
+        "ref_fijacion_m11_nano_3_tuerca",
+        "ref_fijacion_m11_nano_4_tornillo",
+        "ref_fijacion_m11_nano_4_tuerca",
+        "ref_fijacion_m11_registro_caja_1_tornillo",
+        "ref_fijacion_m11_registro_caja_1_tuerca",
+        "ref_fijacion_m11_registro_caja_2_tornillo",
+        "ref_fijacion_m11_registro_caja_2_tuerca",
+        "ref_fijacion_m11_registro_caja_3_tornillo",
+        "ref_fijacion_m11_registro_caja_3_tuerca",
+        "ref_fijacion_m11_registro_caja_4_tornillo",
+        "ref_fijacion_m11_registro_caja_4_tuerca",
+        "ref_fijacion_m11_registro_suelo_1_tornillo",
+        "ref_fijacion_m11_registro_suelo_1_tuerca",
+        "ref_fijacion_m11_registro_suelo_2_tornillo",
+        "ref_fijacion_m11_registro_suelo_2_tuerca",
+        "ref_fijacion_m11_registro_suelo_3_tornillo",
+        "ref_fijacion_m11_registro_suelo_3_tuerca",
+        "ref_fijacion_m11_registro_suelo_4_tornillo",
+        "ref_fijacion_m11_registro_suelo_4_tuerca",
+        "ref_fijacion_n2_reten_entrada_tornillo",
+        "ref_fijacion_n2_reten_entrada_tuerca",
+        "ref_fijacion_n2_reten_frontal_1_tornillo",
+        "ref_fijacion_n2_reten_frontal_1_tuerca",
+        "ref_fijacion_n2_reten_frontal_2_tornillo",
+        "ref_fijacion_n2_reten_frontal_2_tuerca",
+        "ref_fijacion_n2_tapa_1_tornillo",
+        "ref_fijacion_n2_tapa_1_tuerca",
+        "ref_fijacion_n2_tapa_2_tornillo",
+        "ref_fijacion_n2_tapa_2_tuerca",
+        "ref_fijacion_peine_frontal_1_tornillo",
+        "ref_fijacion_peine_frontal_1_tuerca",
+        "ref_fijacion_peine_frontal_2_tornillo",
+        "ref_fijacion_peine_frontal_2_tuerca",
+        "ref_fijacion_peine_trasero_1_tornillo",
+        "ref_fijacion_peine_trasero_1_tuerca",
+        "ref_fijacion_peine_trasero_2_tornillo",
+        "ref_fijacion_peine_trasero_2_tuerca",
+        "ref_fijacion_puente_1_143_113_tornillo",
+        "ref_fijacion_puente_1_143_113_tuerca",
+        "ref_fijacion_puente_1_143_127_tornillo",
+        "ref_fijacion_puente_1_143_127_tuerca",
+        "ref_fijacion_puente_1_66_113_tornillo",
+        "ref_fijacion_puente_1_66_113_tuerca",
+        "ref_fijacion_puente_1_66_127_tornillo",
+        "ref_fijacion_puente_1_66_127_tuerca",
+        "ref_fijacion_puente_2_230_113_tornillo",
+        "ref_fijacion_puente_2_230_113_tuerca",
+        "ref_fijacion_puente_2_230_127_tornillo",
+        "ref_fijacion_puente_2_230_127_tuerca",
+        "ref_fijacion_puente_lateral_1_257_tornillo",
+        "ref_fijacion_puente_lateral_1_257_tuerca",
+        "ref_fijacion_puente_lateral_1_275_tornillo",
+        "ref_fijacion_puente_lateral_1_275_tuerca",
+        "ref_fijacion_puente_lateral_2_257_tornillo",
+        "ref_fijacion_puente_lateral_2_257_tuerca",
+        "ref_fijacion_puente_lateral_2_275_tornillo",
+        "ref_fijacion_puente_lateral_2_275_tuerca",
+        "ref_fijacion_suelo_base_1_1_tornillo",
+        "ref_fijacion_suelo_base_1_1_tuerca",
+        "ref_fijacion_suelo_base_1_2_tornillo",
+        "ref_fijacion_suelo_base_1_2_tuerca",
+        "ref_fijacion_suelo_base_2_1_tornillo",
+        "ref_fijacion_suelo_base_2_1_tuerca",
+        "ref_fijacion_suelo_base_2_2_tornillo",
+        "ref_fijacion_suelo_base_2_2_tuerca",
+        "ref_fijacion_suelo_base_3_1_tornillo",
+        "ref_fijacion_suelo_base_3_1_tuerca",
+        "ref_fijacion_suelo_base_3_2_tornillo",
+        "ref_fijacion_suelo_base_3_2_tuerca",
+        "ref_fijacion_tapa_caja_1_1_tornillo",
+        "ref_fijacion_tapa_caja_1_1_tuerca",
+        "ref_fijacion_tapa_caja_1_2_tornillo",
+        "ref_fijacion_tapa_caja_1_2_tuerca",
+        "ref_fijacion_tapa_caja_2_1_tornillo",
+        "ref_fijacion_tapa_caja_2_1_tuerca",
+        "ref_fijacion_tapa_caja_2_2_tornillo",
+        "ref_fijacion_tapa_caja_2_2_tuerca",
+        "ref_fijacion_tapa_peine_frontal_1_tornillo",
+        "ref_fijacion_tapa_peine_frontal_1_tuerca",
+        "ref_fijacion_tapa_peine_frontal_2_tornillo",
+        "ref_fijacion_tapa_peine_frontal_2_tuerca",
+        "ref_fijacion_tapa_peine_trasero_1_tornillo",
+        "ref_fijacion_tapa_peine_trasero_1_tuerca",
+        "ref_fijacion_tapa_peine_trasero_2_tornillo",
+        "ref_fijacion_tapa_peine_trasero_2_tuerca",
+        "ref_n2_junta_COMUN",
+        "ref_n2_junta_T1",
+        "ref_n2_junta_T2",
+        "ref_n2_junta_T3",
+        "ref_n2_junta_T4",
+        "ref_n2_junta_T5",
+        "ref_n2_junta_tapa",
+        "ref_ventilador",
+        "registro_caja",
+        "registro_suelo",
+        "soporte_nano_desmontable",
+        "tapa_control",
+        "tapa_peine_frontal",
+        "tapa_peine_trasero"
+      ],
+      "tornilleria_retirada": [
+        "ref_fijacion_zocalo_1_1_1_tornillo",
+        "ref_fijacion_zocalo_1_1_1_tuerca",
+        "ref_fijacion_zocalo_1_1_2_tornillo",
+        "ref_fijacion_zocalo_1_1_2_tuerca",
+        "ref_fijacion_zocalo_1_2_1_tornillo",
+        "ref_fijacion_zocalo_1_2_1_tuerca",
+        "ref_fijacion_zocalo_1_2_2_tornillo",
+        "ref_fijacion_zocalo_1_2_2_tuerca",
+        "ref_fijacion_zocalo_1_3_1_tornillo",
+        "ref_fijacion_zocalo_1_3_1_tuerca",
+        "ref_fijacion_zocalo_1_3_2_tornillo",
+        "ref_fijacion_zocalo_1_3_2_tuerca",
+        "ref_fijacion_zocalo_2_1_1_tornillo",
+        "ref_fijacion_zocalo_2_1_1_tuerca",
+        "ref_fijacion_zocalo_2_1_2_tornillo",
+        "ref_fijacion_zocalo_2_1_2_tuerca",
+        "ref_fijacion_zocalo_2_2_1_tornillo",
+        "ref_fijacion_zocalo_2_2_1_tuerca",
+        "ref_fijacion_zocalo_2_2_2_tornillo",
+        "ref_fijacion_zocalo_2_2_2_tuerca",
+        "ref_fijacion_zocalo_2_3_1_tornillo",
+        "ref_fijacion_zocalo_2_3_1_tuerca",
+        "ref_fijacion_zocalo_2_3_2_tornillo",
+        "ref_fijacion_zocalo_2_3_2_tuerca",
+        "ref_fijacion_campana_1_1_tornillo",
+        "ref_fijacion_campana_1_1_tuerca",
+        "ref_fijacion_campana_1_2_tornillo",
+        "ref_fijacion_campana_1_2_tuerca",
+        "ref_fijacion_campana_2_1_tornillo",
+        "ref_fijacion_campana_2_1_tuerca",
+        "ref_fijacion_campana_2_2_tornillo",
+        "ref_fijacion_campana_2_2_tuerca"
+      ],
+      "estado": "Sin tensión; suelo completo, puentes, zócalos y enlaces retirados; cuatro pares propios fuera. Vaso, bandeja, base y electrónica permanecen.",
+      "barrido_continuo": false,
+      "retirada_inicial_enlaces_validada": false
+    }
+  ],
+  "modulo": {
+    "puertos": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "COMUN"
+    ],
+    "sonda_compartida_continua": true,
+    "diametro_sonda_mm": 3.04,
+    "margen_radial_mm": 0.08,
+    "interferencias_sonda": [],
+    "captura_cartuchos": [
+      {
+        "puerto": "T1",
+        "desplazamiento_mm": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "testigo_interferencia": [
+          {
+            "pieza": "n2_reten_frontal",
+            "volumen_interseccion_mm3": 21.1093
+          }
+        ],
+        "resistencia_validada": false
+      },
+      {
+        "puerto": "T2",
+        "desplazamiento_mm": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "testigo_interferencia": [
+          {
+            "pieza": "n2_reten_frontal",
+            "volumen_interseccion_mm3": 21.1093
+          }
+        ],
+        "resistencia_validada": false
+      },
+      {
+        "puerto": "T3",
+        "desplazamiento_mm": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "testigo_interferencia": [
+          {
+            "pieza": "n2_reten_frontal",
+            "volumen_interseccion_mm3": 21.1093
+          }
+        ],
+        "resistencia_validada": false
+      },
+      {
+        "puerto": "T4",
+        "desplazamiento_mm": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "testigo_interferencia": [
+          {
+            "pieza": "n2_reten_frontal",
+            "volumen_interseccion_mm3": 21.1093
+          }
+        ],
+        "resistencia_validada": false
+      },
+      {
+        "puerto": "T5",
+        "desplazamiento_mm": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "testigo_interferencia": [
+          {
+            "pieza": "n2_reten_frontal",
+            "volumen_interseccion_mm3": 21.1093
+          }
+        ],
+        "resistencia_validada": false
+      },
+      {
+        "puerto": "COMUN",
+        "desplazamiento_mm": [
+          0.0,
+          0.5,
+          0.0
+        ],
+        "testigo_interferencia": [
+          {
+            "pieza": "n2_reten_entrada",
+            "volumen_interseccion_mm3": 21.1093
+          }
+        ],
+        "resistencia_validada": false
+      }
+    ],
+    "testigos_pared": [
+      {
+        "puerto": "T1",
+        "diametro_testigo_mm": 3.6,
+        "pared_detectada": [
+          {
+            "pieza": "n2_cartucho_T1",
+            "volumen_interseccion_mm3": 2.1361
+          }
+        ]
+      },
+      {
+        "puerto": "T2",
+        "diametro_testigo_mm": 3.6,
+        "pared_detectada": [
+          {
+            "pieza": "n2_cartucho_T2",
+            "volumen_interseccion_mm3": 2.1361
+          }
+        ]
+      },
+      {
+        "puerto": "T3",
+        "diametro_testigo_mm": 3.6,
+        "pared_detectada": [
+          {
+            "pieza": "n2_cartucho_T3",
+            "volumen_interseccion_mm3": 2.1361
+          }
+        ]
+      },
+      {
+        "puerto": "T4",
+        "diametro_testigo_mm": 3.6,
+        "pared_detectada": [
+          {
+            "pieza": "n2_cartucho_T4",
+            "volumen_interseccion_mm3": 2.1361
+          }
+        ]
+      },
+      {
+        "puerto": "T5",
+        "diametro_testigo_mm": 3.6,
+        "pared_detectada": [
+          {
+            "pieza": "n2_cartucho_T5",
+            "volumen_interseccion_mm3": 2.1361
+          }
+        ]
+      },
+      {
+        "puerto": "COMUN",
+        "diametro_testigo_mm": 3.6,
+        "pared_detectada": [
+          {
+            "pieza": "n2_cartucho_COMUN",
+            "volumen_interseccion_mm3": 2.1361
+          }
+        ]
+      }
+    ],
+    "mantenimiento": [
+      {
+        "id": "n2_cartucho_T1",
+        "posiciones": 97,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -24,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; retenedor propio, juntas de puerto y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_cartucho_T2",
+        "posiciones": 97,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -24,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; retenedor propio, juntas de puerto y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_cartucho_T3",
+        "posiciones": 97,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -24,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; retenedor propio, juntas de puerto y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_cartucho_T4",
+        "posiciones": 97,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -24,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; retenedor propio, juntas de puerto y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_cartucho_T5",
+        "posiciones": 97,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -24,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; retenedor propio, juntas de puerto y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_cartucho_COMUN",
+        "posiciones": 97,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          24,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; retenedor propio, juntas de puerto y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_reten_frontal",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -8,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; marco, tornillos, juntas y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_reten_entrada",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          8,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; marco, tornillos, juntas y tubos retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "n2_tapa",
+        "posiciones": 81,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "interferencias": [],
+        "estado": "Módulo en banco; marco, tornillos, juntas y tubos retirados.",
+        "barrido_continuo": false
+      }
+    ],
+    "cavidades_tuerca": [
+      {
+        "id": "n2_reten_frontal_1",
+        "volumen_interseccion_mm3": 0.0,
+        "interferencias": []
+      },
+      {
+        "id": "n2_reten_frontal_2",
+        "volumen_interseccion_mm3": 0.0,
+        "interferencias": []
+      },
+      {
+        "id": "n2_reten_entrada",
+        "volumen_interseccion_mm3": 0.0,
+        "interferencias": []
+      },
+      {
+        "id": "n2_tapa_1",
+        "volumen_interseccion_mm3": 0.0,
+        "interferencias": []
+      },
+      {
+        "id": "n2_tapa_2",
+        "volumen_interseccion_mm3": 0.0,
+        "interferencias": []
+      }
+    ],
+    "sellado_validado": false,
+    "retencion_tubo_flexible_validada": false
+  },
+  "soportes": {
+    "guias": [
+      {
+        "id": "guia_tubo_1_45",
+        "diametro_sonda_mm": 4.4,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "acceso_tornillo_libre": true,
+        "testigo_captura_llave": [
+          {
+            "pieza": "guia_tubo_1_45",
+            "volumen_interseccion_mm3": 0.4
+          }
+        ]
+      },
+      {
+        "id": "guia_tubo_2_25",
+        "diametro_sonda_mm": 4.4,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "acceso_tornillo_libre": true,
+        "testigo_captura_llave": [
+          {
+            "pieza": "guia_tubo_2_25",
+            "volumen_interseccion_mm3": 0.4
+          }
+        ]
+      },
+      {
+        "id": "guia_tubo_2_55",
+        "diametro_sonda_mm": 4.4,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "acceso_tornillo_libre": true,
+        "testigo_captura_llave": [
+          {
+            "pieza": "guia_tubo_2_55",
+            "volumen_interseccion_mm3": 0.4
+          }
+        ]
+      },
+      {
+        "id": "guia_tubo_2_80",
+        "diametro_sonda_mm": 4.4,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "acceso_tornillo_libre": true,
+        "testigo_captura_llave": [
+          {
+            "pieza": "guia_tubo_2_80",
+            "volumen_interseccion_mm3": 0.4
+          }
+        ]
+      },
+      {
+        "id": "guia_tubo_3_45",
+        "diametro_sonda_mm": 4.4,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "acceso_tornillo_libre": true,
+        "testigo_captura_llave": [
+          {
+            "pieza": "guia_tubo_3_45",
+            "volumen_interseccion_mm3": 0.4
+          }
+        ]
+      }
+    ],
+    "fijaciones": [
+      {
+        "id": "guia_1_45",
+        "interferencias": []
+      },
+      {
+        "id": "tapa_guia_1_45",
+        "interferencias": []
+      },
+      {
+        "id": "guia_2_25",
+        "interferencias": []
+      },
+      {
+        "id": "tapa_guia_2_25",
+        "interferencias": []
+      },
+      {
+        "id": "guia_2_55",
+        "interferencias": []
+      },
+      {
+        "id": "tapa_guia_2_55",
+        "interferencias": []
+      },
+      {
+        "id": "guia_2_80",
+        "interferencias": []
+      },
+      {
+        "id": "tapa_guia_2_80",
+        "interferencias": []
+      },
+      {
+        "id": "guia_3_45",
+        "interferencias": []
+      },
+      {
+        "id": "tapa_guia_3_45",
+        "interferencias": []
+      },
+      {
+        "id": "m10_marco_1",
+        "interferencias": []
+      },
+      {
+        "id": "m10_marco_2",
+        "interferencias": []
+      },
+      {
+        "id": "m10_cuna_1",
+        "interferencias": []
+      },
+      {
+        "id": "m10_cuna_2",
+        "interferencias": []
+      }
+    ],
+    "mantenimiento": [
+      {
+        "id": "retirada_marco",
+        "posiciones": 81,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "interferencias": [],
+        "estado": "Conjunto cuna/distribuidor en banco; suelo, tubos, juntas y fijaciones retirados.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "retirada_distribuidor_de_cuna",
+        "posiciones": 121,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          0,
+          30
+        ],
+        "interferencias": [],
+        "estado": "Cuna en banco; marco, suelo, tubos, juntas y fijaciones retirados; distribuidor cerrado.",
+        "barrido_continuo": false
+      }
+    ],
+    "inserciones_tuercas": [
+      {
+        "id": "m10_marco_1",
+        "posiciones": 37,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0.0,
+          -9.0,
+          0.0
+        ],
+        "interferencias": [],
+        "estado": "Cuna en banco; todos los demás componentes y tornillos retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "m10_marco_2",
+        "posiciones": 37,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0.0,
+          8.999996185302734,
+          0.0
+        ],
+        "interferencias": [],
+        "estado": "Cuna en banco; todos los demás componentes y tornillos retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "m10_cuna_1",
+        "posiciones": 45,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          -11.0,
+          0.0,
+          0.0
+        ],
+        "interferencias": [],
+        "estado": "Cuna en banco; todos los demás componentes y tornillos retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "m10_cuna_2",
+        "posiciones": 45,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          11.0,
+          0.0,
+          0.0
+        ],
+        "interferencias": [],
+        "estado": "Cuna en banco; todos los demás componentes y tornillos retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      }
+    ],
+    "retirada_inicial_de_vitrina_validada": false,
+    "flexion_tubos_validada": false
+  },
+  "mastiles": {
+    "pasos": [
+      {
+        "id": "1_45",
+        "diametro_sonda_mm": 6.6,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "testigo_pared": [
+          {
+            "pieza": "mastil_boquillas_1",
+            "volumen_interseccion_mm3": 2.1675
+          }
+        ]
+      },
+      {
+        "id": "2_25",
+        "diametro_sonda_mm": 6.6,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "testigo_pared": [
+          {
+            "pieza": "mastil_boquillas_2",
+            "volumen_interseccion_mm3": 0.9161
+          }
+        ]
+      },
+      {
+        "id": "2_55",
+        "diametro_sonda_mm": 6.6,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "testigo_pared": [
+          {
+            "pieza": "mastil_boquillas_2",
+            "volumen_interseccion_mm3": 2.1675
+          }
+        ]
+      },
+      {
+        "id": "2_80",
+        "diametro_sonda_mm": 6.6,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "testigo_pared": [
+          {
+            "pieza": "mastil_boquillas_2",
+            "volumen_interseccion_mm3": 0.9663
+          }
+        ]
+      },
+      {
+        "id": "3_45",
+        "diametro_sonda_mm": 6.6,
+        "margen_radial_mm": 0.1,
+        "interferencias": [],
+        "pared_detectada": true,
+        "testigo_pared": [
+          {
+            "pieza": "mastil_boquillas_3",
+            "volumen_interseccion_mm3": 2.1675
+          }
+        ]
+      }
+    ],
+    "fijaciones": [
+      {
+        "id": "mastil_1_1",
+        "interferencias": []
+      },
+      {
+        "id": "mastil_1_2",
+        "interferencias": []
+      },
+      {
+        "id": "guia_1_45",
+        "interferencias": []
+      },
+      {
+        "id": "mastil_2_1",
+        "interferencias": []
+      },
+      {
+        "id": "mastil_2_2",
+        "interferencias": []
+      },
+      {
+        "id": "guia_2_25",
+        "interferencias": []
+      },
+      {
+        "id": "guia_2_55",
+        "interferencias": []
+      },
+      {
+        "id": "guia_2_80",
+        "interferencias": []
+      },
+      {
+        "id": "mastil_3_1",
+        "interferencias": []
+      },
+      {
+        "id": "mastil_3_2",
+        "interferencias": []
+      },
+      {
+        "id": "guia_3_45",
+        "interferencias": []
+      }
+    ],
+    "inserciones_tuercas": [
+      {
+        "id": "mastil_1_1",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -10.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "mastil_1_2",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          10.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "guia_1_45",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -8.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "mastil_2_1",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -10.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "mastil_2_2",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          9.999996185302734,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "guia_2_25",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -8.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "guia_2_55",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -8.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "guia_2_80",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -8.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "mastil_3_1",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -10.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "mastil_3_2",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          10.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      },
+      {
+        "id": "guia_3_45",
+        "posiciones": 33,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          -8.0,
+          0
+        ],
+        "interferencias": [],
+        "estado": "Mástil aislado en banco; tornillos, guías, suelo y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "barrido_continuo": false
+      }
+    ],
+    "mantenimiento": [
+      {
+        "id": "despegue_mastil_boquillas_1",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          0,
+          10
+        ],
+        "interferencias": [],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de pie retirados, tubos y cables desconectados. El mástil sube 10 mm con sus guías, tapas, boquillas y fijaciones. El acceso previo a los tornillos y la extracción completa de la vitrina no están validados.",
+        "barrido_continuo": false,
+        "componentes_moviles": [
+          "boquilla_1_45",
+          "guia_tubo_1_45",
+          "mastil_boquillas_1",
+          "ref_fijacion_guia_1_45_tornillo",
+          "ref_fijacion_guia_1_45_tuerca",
+          "ref_fijacion_mastil_1_1_tuerca",
+          "ref_fijacion_mastil_1_2_tuerca",
+          "ref_fijacion_tapa_guia_1_45_tornillo",
+          "ref_fijacion_tapa_guia_1_45_tuerca",
+          "tapa_guia_1_45"
+        ],
+        "componentes_retirados": [
+          "ref_fijacion_mastil_1_1_tornillo",
+          "ref_fijacion_mastil_1_2_tornillo"
+        ],
+        "obstaculos_comprobados": 499
+      },
+      {
+        "id": "despegue_mastil_boquillas_2",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          0,
+          10
+        ],
+        "interferencias": [],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de pie retirados, tubos y cables desconectados. El mástil sube 10 mm con sus guías, tapas, boquillas y fijaciones. El acceso previo a los tornillos y la extracción completa de la vitrina no están validados.",
+        "barrido_continuo": false,
+        "componentes_moviles": [
+          "boquilla_2_25",
+          "boquilla_2_55",
+          "boquilla_2_80",
+          "guia_tubo_2_25",
+          "guia_tubo_2_55",
+          "guia_tubo_2_80",
+          "mastil_boquillas_2",
+          "ref_fijacion_guia_2_25_tornillo",
+          "ref_fijacion_guia_2_25_tuerca",
+          "ref_fijacion_guia_2_55_tornillo",
+          "ref_fijacion_guia_2_55_tuerca",
+          "ref_fijacion_guia_2_80_tornillo",
+          "ref_fijacion_guia_2_80_tuerca",
+          "ref_fijacion_mastil_2_1_tuerca",
+          "ref_fijacion_mastil_2_2_tuerca",
+          "ref_fijacion_tapa_guia_2_25_tornillo",
+          "ref_fijacion_tapa_guia_2_25_tuerca",
+          "ref_fijacion_tapa_guia_2_55_tornillo",
+          "ref_fijacion_tapa_guia_2_55_tuerca",
+          "ref_fijacion_tapa_guia_2_80_tornillo",
+          "ref_fijacion_tapa_guia_2_80_tuerca",
+          "tapa_guia_2_25",
+          "tapa_guia_2_55",
+          "tapa_guia_2_80"
+        ],
+        "componentes_retirados": [
+          "ref_fijacion_mastil_2_1_tornillo",
+          "ref_fijacion_mastil_2_2_tornillo"
+        ],
+        "obstaculos_comprobados": 485
+      },
+      {
+        "id": "despegue_mastil_boquillas_3",
+        "posiciones": 41,
+        "paso_mm": 0.25,
+        "desplazamiento_mm": [
+          0,
+          0,
+          10
+        ],
+        "interferencias": [],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de pie retirados, tubos y cables desconectados. El mástil sube 10 mm con sus guías, tapas, boquillas y fijaciones. El acceso previo a los tornillos y la extracción completa de la vitrina no están validados.",
+        "barrido_continuo": false,
+        "componentes_moviles": [
+          "boquilla_3_45",
+          "guia_tubo_3_45",
+          "mastil_boquillas_3",
+          "ref_fijacion_guia_3_45_tornillo",
+          "ref_fijacion_guia_3_45_tuerca",
+          "ref_fijacion_mastil_3_1_tuerca",
+          "ref_fijacion_mastil_3_2_tuerca",
+          "ref_fijacion_tapa_guia_3_45_tornillo",
+          "ref_fijacion_tapa_guia_3_45_tuerca",
+          "tapa_guia_3_45"
+        ],
+        "componentes_retirados": [
+          "ref_fijacion_mastil_3_1_tornillo",
+          "ref_fijacion_mastil_3_2_tornillo"
+        ],
+        "obstaculos_comprobados": 499
+      }
+    ],
+    "acceso_previo_validado": false,
+    "extraccion_completa_validada": false,
+    "flexion_tubos_validada": false
+  },
+  "piezas_reconstruidas": [
+    {
+      "id": "n2_distribuidor",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 36602.80526402824,
+      "limites_mundo_mm": [
+        [
+          44.0,
+          90.0,
+          51.5
+        ],
+        [
+          114.0,
+          132.0,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0007377112493685248,
+      "diferencia_simetrica_m12_porcentaje": 0.02877824618725516
+    },
+    {
+      "id": "n2_tapa",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 8504.991074205813,
+      "limites_mundo_mm": [
+        [
+          43.9999999999999,
+          90.0,
+          69.0
+        ],
+        [
+          114.0,
+          132.0,
+          72.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0003704661416559081,
+      "diferencia_simetrica_m12_porcentaje": 0.006897497350276989
+    },
+    {
+      "id": "n2_reten_frontal",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 2910.8108877790605,
+      "limites_mundo_mm": [
+        [
+          46.0,
+          84.0,
+          52.0
+        ],
+        [
+          110.0,
+          87.0,
+          70.5
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0028838170598321825,
+      "diferencia_simetrica_m12_porcentaje": 0.08757701149784262
+    },
+    {
+      "id": "n2_reten_entrada",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 508.8310937292708,
+      "limites_mundo_mm": [
+        [
+          89.5,
+          135.0,
+          52.0
+        ],
+        [
+          101.5,
+          138.0,
+          70.5
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.004926807237533814,
+      "diferencia_simetrica_m12_porcentaje": 0.12192509845475365
+    },
+    {
+      "id": "n2_cartucho_T1",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 408.3065140017583,
+      "limites_mundo_mm": [
+        [
+          47.0,
+          75.0,
+          59.0
+        ],
+        [
+          57.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.012279201659353764,
+      "diferencia_simetrica_m12_porcentaje": 0.8488171882099323
+    },
+    {
+      "id": "n2_cartucho_T2",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 408.3065140017582,
+      "limites_mundo_mm": [
+        [
+          59.0,
+          75.0,
+          59.0
+        ],
+        [
+          69.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.01229361269110744,
+      "diferencia_simetrica_m12_porcentaje": 0.848806689494957
+    },
+    {
+      "id": "n2_cartucho_T3",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 408.3065140017582,
+      "limites_mundo_mm": [
+        [
+          71.0,
+          75.0,
+          59.0
+        ],
+        [
+          81.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.012308096783239263,
+      "diferencia_simetrica_m12_porcentaje": 0.8487958467629739
+    },
+    {
+      "id": "n2_cartucho_T4",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 408.3065140017582,
+      "limites_mundo_mm": [
+        [
+          83.0,
+          75.0,
+          59.0
+        ],
+        [
+          93.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.012308096783197496,
+      "diferencia_simetrica_m12_porcentaje": 0.8487958467632747
+    },
+    {
+      "id": "n2_cartucho_T5",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 408.3065140017582,
+      "limites_mundo_mm": [
+        [
+          95.0,
+          75.0,
+          59.0
+        ],
+        [
+          105.0,
+          96.0,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.012308096783197496,
+      "diferencia_simetrica_m12_porcentaje": 0.8487958601114166
+    },
+    {
+      "id": "n2_cartucho_COMUN",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 408.30651400175867,
+      "limites_mundo_mm": [
+        [
+          90.49999999999999,
+          126.0,
+          59.0
+        ],
+        [
+          100.49999999999999,
+          147.00000000000003,
+          69.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.012308164532789342,
+      "diferencia_simetrica_m12_porcentaje": 0.8487949977549062
+    },
+    {
+      "id": "cuna_distribuidor",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 34910.49000253622,
+      "limites_mundo_mm": [
+        [
+          30.0,
+          88.0,
+          44.5
+        ],
+        [
+          126.0,
+          148.0,
+          86.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0002107789832174769,
+      "diferencia_simetrica_m12_porcentaje": 0.008126280342953466
+    },
+    {
+      "id": "marco_distribuidor",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 3648.8417180965416,
+      "limites_mundo_mm": [
+        [
+          42.0,
+          90.0,
+          72.0
+        ],
+        [
+          116.0,
+          132.0,
+          75.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0007187849415053306,
+      "diferencia_simetrica_m12_porcentaje": 0.009720990429971953
+    },
+    {
+      "id": "guia_tubo_1_45",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 1452.858629263908,
+      "limites_mundo_mm": [
+        [
+          34.0,
+          28.0,
+          126.0
+        ],
+        [
+          52.0,
+          56.000000000000064,
+          135.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.003744553729556202,
+      "diferencia_simetrica_m12_porcentaje": 0.12258997972886589
+    },
+    {
+      "id": "tapa_guia_1_45",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 268.9906289212097,
+      "limites_mundo_mm": [
+        [
+          44.0,
+          44.5,
+          133.0
+        ],
+        [
+          52.0,
+          56.000000000000036,
+          140.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.006918594762407278,
+      "diferencia_simetrica_m12_porcentaje": 0.19175292699650523
+    },
+    {
+      "id": "guia_tubo_2_25",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 1260.858629263934,
+      "limites_mundo_mm": [
+        [
+          34.0,
+          94.0,
+          106.0
+        ],
+        [
+          52.0,
+          116.00000000000031,
+          115.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.004336839421151902,
+      "diferencia_simetrica_m12_porcentaje": 0.1412353273063845
+    },
+    {
+      "id": "tapa_guia_2_25",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 268.9906289212097,
+      "limites_mundo_mm": [
+        [
+          44.0,
+          104.5,
+          113.0
+        ],
+        [
+          52.0,
+          116.00000000000031,
+          120.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.006928544520143925,
+      "diferencia_simetrica_m12_porcentaje": 0.19172833693914787
+    },
+    {
+      "id": "guia_tubo_2_55",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 1452.8586292637176,
+      "limites_mundo_mm": [
+        [
+          34.0,
+          98.0,
+          136.0
+        ],
+        [
+          52.0,
+          126.00000000000007,
+          145.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0037501706374245885,
+      "diferencia_simetrica_m12_porcentaje": 0.12260468111775386
+    },
+    {
+      "id": "tapa_guia_2_55",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 268.99062892120463,
+      "limites_mundo_mm": [
+        [
+          44.0,
+          114.5,
+          143.0
+        ],
+        [
+          52.0,
+          126.00000000000003,
+          150.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.006920662937036227,
+      "diferencia_simetrica_m12_porcentaje": 0.1917634662281085
+    },
+    {
+      "id": "guia_tubo_2_80",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 1756.8586292636992,
+      "limites_mundo_mm": [
+        [
+          34.0,
+          98.0,
+          161.0
+        ],
+        [
+          52.0,
+          135.50000000000003,
+          170.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0030966328132799774,
+      "diferencia_simetrica_m12_porcentaje": 0.10141883909076962
+    },
+    {
+      "id": "tapa_guia_2_80",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 268.9906289212047,
+      "limites_mundo_mm": [
+        [
+          44.0,
+          124.0,
+          168.0
+        ],
+        [
+          52.0,
+          135.5,
+          175.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.006916141060485198,
+      "diferencia_simetrica_m12_porcentaje": 0.19181109576574712
+    },
+    {
+      "id": "guia_tubo_3_45",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 1452.8586292639684,
+      "limites_mundo_mm": [
+        [
+          34.0,
+          168.0,
+          126.0
+        ],
+        [
+          52.0,
+          196.00000000000145,
+          135.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0037457918553351825,
+      "diferencia_simetrica_m12_porcentaje": 0.12263116809725592
+    },
+    {
+      "id": "tapa_guia_3_45",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 268.9906289212051,
+      "limites_mundo_mm": [
+        [
+          44.0,
+          184.5,
+          133.0
+        ],
+        [
+          52.0,
+          196.00000000000145,
+          140.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.006911451841983182,
+      "diferencia_simetrica_m12_porcentaje": 0.1918319233034294
+    },
+    {
+      "id": "mastil_boquillas_1",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 13895.106276541472,
+      "limites_mundo_mm": [
+        [
+          27.0,
+          31.0,
+          90.0
+        ],
+        [
+          55.0,
+          60.0,
+          188.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.00024818338656809017,
+      "diferencia_simetrica_m12_porcentaje": 0.009564032725488432
+    },
+    {
+      "id": "mastil_boquillas_2",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 13927.167276473347,
+      "limites_mundo_mm": [
+        [
+          27.0,
+          97.0,
+          90.0
+        ],
+        [
+          55.0,
+          130.00000000000006,
+          188.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.0004695652916506002,
+      "diferencia_simetrica_m12_porcentaje": 0.018226336067276607
+    },
+    {
+      "id": "mastil_boquillas_3",
+      "solido_valido": true,
+      "step_recargado": true,
+      "volumen_mm3": 13895.106276540511,
+      "limites_mundo_mm": [
+        [
+          27.0,
+          171.0,
+          90.0
+        ],
+        [
+          55.0,
+          200.0,
+          188.0
+        ]
+      ],
+      "paridad_stl_porcentaje": 0.00024730306446805165,
+      "diferencia_simetrica_m12_porcentaje": 0.009564946401152572
+    }
+  ],
+  "boquillas": {
+    "revision": "C3-P1",
+    "comprobaciones_superadas": true,
+    "boquillas": [
+      {
+        "ramal": "T1",
+        "step_valido": true,
+        "solidos": 1,
+        "stl_cerrado": true,
+        "hueco_libre": true,
+        "exceso_sonda_mm3": 0.0,
+        "sonda_mayor_detecta_pared": true,
+        "error_envolvente_mm": 7.152557373046875e-07,
+        "diferencia_simetrica_porcentaje": 1.2047397328423126,
+        "comparacion_mismo_interior": true,
+        "volumen_step_mm3": 610.4023791799897
+      },
+      {
+        "ramal": "T2",
+        "step_valido": true,
+        "solidos": 1,
+        "stl_cerrado": true,
+        "hueco_libre": true,
+        "exceso_sonda_mm3": 0.0,
+        "sonda_mayor_detecta_pared": true,
+        "error_envolvente_mm": 3.0994415283203125e-06,
+        "diferencia_simetrica_porcentaje": 1.2254816196887908,
+        "comparacion_mismo_interior": true,
+        "volumen_step_mm3": 602.6426453256505
+      },
+      {
+        "ramal": "T3",
+        "step_valido": true,
+        "solidos": 1,
+        "stl_cerrado": true,
+        "hueco_libre": true,
+        "exceso_sonda_mm3": 0.0,
+        "sonda_mayor_detecta_pared": true,
+        "error_envolvente_mm": 3.0994415283203125e-06,
+        "diferencia_simetrica_porcentaje": 1.2490678311288128,
+        "comparacion_mismo_interior": true,
+        "volumen_step_mm3": 594.0660973813217
+      },
+      {
+        "ramal": "T4",
+        "step_valido": true,
+        "solidos": 1,
+        "stl_cerrado": true,
+        "hueco_libre": true,
+        "exceso_sonda_mm3": 0.0,
+        "sonda_mayor_detecta_pared": true,
+        "error_envolvente_mm": 3.0994415283203125e-06,
+        "diferencia_simetrica_porcentaje": 1.2901843678287335,
+        "comparacion_mismo_interior": true,
+        "volumen_step_mm3": 579.669749046246
+      },
+      {
+        "ramal": "T5",
+        "step_valido": true,
+        "solidos": 1,
+        "stl_cerrado": true,
+        "hueco_libre": true,
+        "exceso_sonda_mm3": 0.0,
+        "sonda_mayor_detecta_pared": true,
+        "error_envolvente_mm": 3.0994415283203125e-06,
+        "diferencia_simetrica_porcentaje": 1.4185223500548525,
+        "comparacion_mismo_interior": true,
+        "volumen_step_mm3": 538.9311463108189
+      }
+    ],
+    "equivalencia_exacta_mallas": false,
+    "encaje_montaje_validado": false,
+    "limite_diferencia_simetrica_porcentaje": 2.5,
+    "fabricacion_liberada": false,
+    "ensayos_fisicos": 0
+  },
+  "campana": {
+    "revision": "C3-P2",
+    "comprobaciones_superadas": true,
+    "solidos": 1,
+    "step_recargado_valido": true,
+    "stl_cerrado": true,
+    "paridad_glb": true,
+    "volumen_step_mm3": 27027.64614834894,
+    "error_volumen_stl_porcentaje": 0.0001139348161816045,
+    "dimensiones_mm": [
+      84.0,
+      107.0,
+      10.0
+    ],
+    "error_envolvente_mm": 0.0,
+    "diferencia_simetrica_porcentaje": 0.05276265580980579,
+    "limite_diferencia_simetrica_porcentaje": 0.5,
+    "comparacion_exacta": false,
+    "volumen_anadido_mm3": 8.275293217986777,
+    "volumen_retirado_mm3": 5.9839858473436225,
+    "piezas_m12_comprobadas": 96,
+    "referencias_fisicas_comprobadas": 414,
+    "interferencias_piezas": [],
+    "rutas_galga_radial_02mm": [
+      {
+        "id": "LED-1-1",
+        "interferencias": []
+      },
+      {
+        "id": "LED-1-2",
+        "interferencias": []
+      },
+      {
+        "id": "LED-2-1",
+        "interferencias": []
+      },
+      {
+        "id": "LED-2-2",
+        "interferencias": []
+      },
+      {
+        "id": "FAN",
+        "interferencias": []
+      },
+      {
+        "id": "GROVE_ORIGINAL",
+        "interferencias": []
+      },
+      {
+        "id": "MCU",
+        "interferencias": []
+      },
+      {
+        "id": "GROVE_DRIVER",
+        "interferencias": []
+      },
+      {
+        "id": "BUTTON",
+        "interferencias": []
+      },
+      {
+        "id": "POT",
+        "interferencias": []
+      },
+      {
+        "id": "ALIMENTACION",
+        "interferencias": []
+      },
+      {
+        "id": "LED_INTERIOR",
+        "interferencias": []
+      },
+      {
+        "id": "T1",
+        "interferencias": []
+      },
+      {
+        "id": "T2",
+        "interferencias": []
+      },
+      {
+        "id": "T3",
+        "interferencias": []
+      },
+      {
+        "id": "T4",
+        "interferencias": []
+      },
+      {
+        "id": "T5",
+        "interferencias": []
+      },
+      {
+        "id": "COMUN",
+        "interferencias": []
+      }
+    ],
+    "pasos": [
+      {
+        "id": "salida_lateral",
+        "interior_mm": 6.8,
+        "margen_radial_mm": 0.2,
+        "interseccion_sonda_mm3": 0.0,
+        "testigo_pared_mm3": 18.459709766687688
+      },
+      {
+        "id": "paso_seco",
+        "interior_mm": 6.8,
+        "margen_radial_mm": 0.2,
+        "interseccion_sonda_mm3": 0.0,
+        "testigo_pared_mm3": 21.676989309769944
+      },
+      {
+        "id": "transductor",
+        "interior_mm": 3.8,
+        "margen_radial_mm": 0.2,
+        "interseccion_sonda_mm3": 0.0,
+        "testigo_pared_mm3": 3.675663404700005
+      },
+      {
+        "id": "entrada_aire",
+        "interior_mm": 4,
+        "margen_radial_mm": 0.2,
+        "interseccion_sonda_mm3": 0.0,
+        "testigo_pared_mm3": 38.89895968047692
+      }
+    ],
+    "camara_interna_libre": true,
+    "interseccion_camara_mm3": 0.0,
+    "entrada_aire_interferencias": [],
+    "fijaciones_nominales_comprobadas": [
+      "campana_1_1",
+      "campana_1_2",
+      "campana_2_1",
+      "campana_2_2"
+    ],
+    "mantenimiento": {
+      "desplazamiento_mm": [
+        0,
+        0,
+        20
+      ],
+      "posiciones": 81,
+      "paso_mm": 0.25,
+      "interferencias": [],
+      "obstaculos": [
+        "bandeja_deposito",
+        "bandeja_fusibles",
+        "base_1_1",
+        "base_1_2",
+        "base_2_1",
+        "base_2_2",
+        "base_3_1",
+        "base_3_2",
+        "caja_control_seca",
+        "caja_descarga_ventilador",
+        "conducto_descarga",
+        "conducto_entrada_1",
+        "conducto_entrada_2",
+        "cuello_colector_ventilador",
+        "cuna_distribuidor",
+        "marco_distribuidor",
+        "n2_cartucho_COMUN",
+        "n2_cartucho_T1",
+        "n2_cartucho_T2",
+        "n2_cartucho_T3",
+        "n2_cartucho_T4",
+        "n2_cartucho_T5",
+        "n2_distribuidor",
+        "n2_reten_entrada",
+        "n2_reten_frontal",
+        "n2_tapa",
+        "peine_cables_frontal",
+        "peine_cables_trasero",
+        "placa_union_base_1",
+        "placa_union_base_2",
+        "placa_union_base_3",
+        "placa_union_base_4",
+        "placa_union_base_5",
+        "placa_union_base_6",
+        "placa_ventilador",
+        "ref_conector_FAN",
+        "ref_conector_LED_1",
+        "ref_conector_LED_2",
+        "ref_conector_LED_3",
+        "ref_conector_LED_4",
+        "ref_control_BUTTON",
+        "ref_control_COMP_BUFLED",
+        "ref_control_COMP_BUFMIST",
+        "ref_control_COMP_CAND",
+        "ref_control_COMP_CBUF",
+        "ref_control_COMP_CBUF2",
+        "ref_control_COMP_CINM",
+        "ref_control_COMP_CLED",
+        "ref_control_COMP_COUTM",
+        "ref_control_COMP_CPWM1",
+        "ref_control_COMP_CPWM2",
+        "ref_control_COMP_CSUP",
+        "ref_control_COMP_CTACH",
+        "ref_control_COMP_CUSB",
+        "ref_control_COMP_DCDC",
+        "ref_control_COMP_ISOPWM",
+        "ref_control_COMP_QEN",
+        "ref_control_COMP_QFAN",
+        "ref_control_COMP_QLED",
+        "ref_control_COMP_QPWM",
+        "ref_control_COMP_R3H",
+        "ref_control_COMP_R3L",
+        "ref_control_COMP_RDIS",
+        "ref_control_COMP_REN",
+        "ref_control_COMP_RFANH",
+        "ref_control_COMP_RFANL",
+        "ref_control_COMP_RG",
+        "ref_control_COMP_RGATE",
+        "ref_control_COMP_RGEN",
+        "ref_control_COMP_RGPEN",
+        "ref_control_COMP_RGPWM",
+        "ref_control_COMP_RILIM",
+        "ref_control_COMP_RIN",
+        "ref_control_COMP_RLEDIN",
+        "ref_control_COMP_RPG",
+        "ref_control_COMP_RPWMGATE",
+        "ref_control_COMP_RPWMIN",
+        "ref_control_COMP_RSIG",
+        "ref_control_COMP_RSUPH",
+        "ref_control_COMP_RSUPL",
+        "ref_control_COMP_RTACH",
+        "ref_control_COMP_RTACHL",
+        "ref_control_COMP_RTACHS",
+        "ref_control_COMP_UAND",
+        "ref_control_COMP_UBUF",
+        "ref_control_COMP_UMIST",
+        "ref_control_COMP_USUP",
+        "ref_control_COMP_USUP3V3",
+        "ref_control_DCTRL",
+        "ref_control_GROVE_RESERVA",
+        "ref_control_HF1",
+        "ref_control_HF2",
+        "ref_control_HF3",
+        "ref_control_HF4",
+        "ref_control_HF5",
+        "ref_control_JACK12",
+        "ref_control_NANO_COMPONENTES",
+        "ref_control_NANO_PCB",
+        "ref_control_PCB_C3",
+        "ref_control_POT",
+        "ref_control_POT_EJE",
+        "ref_control_SOCKET_1",
+        "ref_control_SOCKET_2",
+        "ref_control_TORNILLO_1",
+        "ref_control_TORNILLO_2",
+        "ref_control_TORNILLO_3",
+        "ref_control_TORNILLO_4",
+        "ref_control_TORNILLO_5",
+        "ref_control_TORNILLO_6",
+        "ref_control_TUERCA_1",
+        "ref_control_TUERCA_2",
+        "ref_control_TUERCA_3",
+        "ref_control_TUERCA_4",
+        "ref_control_TUERCA_5",
+        "ref_control_TUERCA_6",
+        "ref_control_USB_NANO",
+        "ref_deposito",
+        "ref_fijacion_base_1_1_tornillo",
+        "ref_fijacion_base_1_1_tuerca",
+        "ref_fijacion_base_1_2_tornillo",
+        "ref_fijacion_base_1_2_tuerca",
+        "ref_fijacion_base_2_1_tornillo",
+        "ref_fijacion_base_2_1_tuerca",
+        "ref_fijacion_base_2_2_tornillo",
+        "ref_fijacion_base_2_2_tuerca",
+        "ref_fijacion_base_3_1_tornillo",
+        "ref_fijacion_base_3_1_tuerca",
+        "ref_fijacion_base_3_2_tornillo",
+        "ref_fijacion_base_3_2_tuerca",
+        "ref_fijacion_base_4_1_tornillo",
+        "ref_fijacion_base_4_1_tuerca",
+        "ref_fijacion_base_4_2_tornillo",
+        "ref_fijacion_base_4_2_tuerca",
+        "ref_fijacion_base_5_1_tornillo",
+        "ref_fijacion_base_5_1_tuerca",
+        "ref_fijacion_base_5_2_tornillo",
+        "ref_fijacion_base_5_2_tuerca",
+        "ref_fijacion_base_6_1_tornillo",
+        "ref_fijacion_base_6_1_tuerca",
+        "ref_fijacion_base_6_2_tornillo",
+        "ref_fijacion_base_6_2_tuerca",
+        "ref_fijacion_caja_1_1_tornillo",
+        "ref_fijacion_caja_1_1_tuerca",
+        "ref_fijacion_caja_1_2_tornillo",
+        "ref_fijacion_caja_1_2_tuerca",
+        "ref_fijacion_caja_2_1_tornillo",
+        "ref_fijacion_caja_2_1_tuerca",
+        "ref_fijacion_caja_2_2_tornillo",
+        "ref_fijacion_caja_2_2_tuerca",
+        "ref_fijacion_caja_fan_261_179_tornillo",
+        "ref_fijacion_caja_fan_261_179_tuerca",
+        "ref_fijacion_caja_fan_261_61_tornillo",
+        "ref_fijacion_caja_fan_261_61_tuerca",
+        "ref_fijacion_caja_fan_379_179_tornillo",
+        "ref_fijacion_caja_fan_379_179_tuerca",
+        "ref_fijacion_caja_fan_379_61_tornillo",
+        "ref_fijacion_caja_fan_379_61_tuerca",
+        "ref_fijacion_colector_257_183_tornillo",
+        "ref_fijacion_colector_257_183_tuerca",
+        "ref_fijacion_colector_257_57_tornillo",
+        "ref_fijacion_colector_257_57_tuerca",
+        "ref_fijacion_colector_389_183_tornillo",
+        "ref_fijacion_colector_389_183_tuerca",
+        "ref_fijacion_colector_389_57_tornillo",
+        "ref_fijacion_colector_389_57_tuerca",
+        "ref_fijacion_deposito_1_1_tornillo",
+        "ref_fijacion_deposito_1_1_tuerca",
+        "ref_fijacion_deposito_1_2_tornillo",
+        "ref_fijacion_deposito_1_2_tuerca",
+        "ref_fijacion_deposito_2_1_tornillo",
+        "ref_fijacion_deposito_2_1_tuerca",
+        "ref_fijacion_deposito_2_2_tornillo",
+        "ref_fijacion_deposito_2_2_tuerca",
+        "ref_fijacion_descarga_179_tornillo",
+        "ref_fijacion_descarga_179_tuerca",
+        "ref_fijacion_descarga_61_tornillo",
+        "ref_fijacion_descarga_61_tuerca",
+        "ref_fijacion_entrada_1_111_tornillo",
+        "ref_fijacion_entrada_1_111_tuerca",
+        "ref_fijacion_entrada_1_25_tornillo",
+        "ref_fijacion_entrada_1_25_tuerca",
+        "ref_fijacion_entrada_2_129_tornillo",
+        "ref_fijacion_entrada_2_129_tuerca",
+        "ref_fijacion_entrada_2_215_tornillo",
+        "ref_fijacion_entrada_2_215_tuerca",
+        "ref_fijacion_fan_267.5_172.5_arandela",
+        "ref_fijacion_fan_267.5_172.5_tornillo",
+        "ref_fijacion_fan_267.5_172.5_tuerca",
+        "ref_fijacion_fan_267.5_67.5_arandela",
+        "ref_fijacion_fan_267.5_67.5_tornillo",
+        "ref_fijacion_fan_267.5_67.5_tuerca",
+        "ref_fijacion_fan_372.5_172.5_arandela",
+        "ref_fijacion_fan_372.5_172.5_tornillo",
+        "ref_fijacion_fan_372.5_172.5_tuerca",
+        "ref_fijacion_fan_372.5_67.5_arandela",
+        "ref_fijacion_fan_372.5_67.5_tornillo",
+        "ref_fijacion_fan_372.5_67.5_tuerca",
+        "ref_fijacion_m10_cuna_1_tornillo",
+        "ref_fijacion_m10_cuna_1_tuerca",
+        "ref_fijacion_m10_cuna_2_tornillo",
+        "ref_fijacion_m10_cuna_2_tuerca",
+        "ref_fijacion_m10_marco_1_tornillo",
+        "ref_fijacion_m10_marco_1_tuerca",
+        "ref_fijacion_m10_marco_2_tornillo",
+        "ref_fijacion_m10_marco_2_tuerca",
+        "ref_fijacion_m11_nano_1_tornillo",
+        "ref_fijacion_m11_nano_1_tuerca",
+        "ref_fijacion_m11_nano_2_tornillo",
+        "ref_fijacion_m11_nano_2_tuerca",
+        "ref_fijacion_m11_nano_3_tornillo",
+        "ref_fijacion_m11_nano_3_tuerca",
+        "ref_fijacion_m11_nano_4_tornillo",
+        "ref_fijacion_m11_nano_4_tuerca",
+        "ref_fijacion_m11_registro_caja_1_tornillo",
+        "ref_fijacion_m11_registro_caja_1_tuerca",
+        "ref_fijacion_m11_registro_caja_2_tornillo",
+        "ref_fijacion_m11_registro_caja_2_tuerca",
+        "ref_fijacion_m11_registro_caja_3_tornillo",
+        "ref_fijacion_m11_registro_caja_3_tuerca",
+        "ref_fijacion_m11_registro_caja_4_tornillo",
+        "ref_fijacion_m11_registro_caja_4_tuerca",
+        "ref_fijacion_m11_registro_suelo_1_tornillo",
+        "ref_fijacion_m11_registro_suelo_1_tuerca",
+        "ref_fijacion_m11_registro_suelo_2_tornillo",
+        "ref_fijacion_m11_registro_suelo_2_tuerca",
+        "ref_fijacion_m11_registro_suelo_3_tornillo",
+        "ref_fijacion_m11_registro_suelo_3_tuerca",
+        "ref_fijacion_m11_registro_suelo_4_tornillo",
+        "ref_fijacion_m11_registro_suelo_4_tuerca",
+        "ref_fijacion_n2_reten_entrada_tornillo",
+        "ref_fijacion_n2_reten_entrada_tuerca",
+        "ref_fijacion_n2_reten_frontal_1_tornillo",
+        "ref_fijacion_n2_reten_frontal_1_tuerca",
+        "ref_fijacion_n2_reten_frontal_2_tornillo",
+        "ref_fijacion_n2_reten_frontal_2_tuerca",
+        "ref_fijacion_n2_tapa_1_tornillo",
+        "ref_fijacion_n2_tapa_1_tuerca",
+        "ref_fijacion_n2_tapa_2_tornillo",
+        "ref_fijacion_n2_tapa_2_tuerca",
+        "ref_fijacion_peine_frontal_1_tornillo",
+        "ref_fijacion_peine_frontal_1_tuerca",
+        "ref_fijacion_peine_frontal_2_tornillo",
+        "ref_fijacion_peine_frontal_2_tuerca",
+        "ref_fijacion_peine_trasero_1_tornillo",
+        "ref_fijacion_peine_trasero_1_tuerca",
+        "ref_fijacion_peine_trasero_2_tornillo",
+        "ref_fijacion_peine_trasero_2_tuerca",
+        "ref_fijacion_puente_1_143_113_tornillo",
+        "ref_fijacion_puente_1_143_113_tuerca",
+        "ref_fijacion_puente_1_143_127_tornillo",
+        "ref_fijacion_puente_1_143_127_tuerca",
+        "ref_fijacion_puente_1_66_113_tornillo",
+        "ref_fijacion_puente_1_66_113_tuerca",
+        "ref_fijacion_puente_1_66_127_tornillo",
+        "ref_fijacion_puente_1_66_127_tuerca",
+        "ref_fijacion_puente_2_230_113_tornillo",
+        "ref_fijacion_puente_2_230_113_tuerca",
+        "ref_fijacion_puente_2_230_127_tornillo",
+        "ref_fijacion_puente_2_230_127_tuerca",
+        "ref_fijacion_puente_lateral_1_257_tornillo",
+        "ref_fijacion_puente_lateral_1_257_tuerca",
+        "ref_fijacion_puente_lateral_1_275_tornillo",
+        "ref_fijacion_puente_lateral_1_275_tuerca",
+        "ref_fijacion_puente_lateral_2_257_tornillo",
+        "ref_fijacion_puente_lateral_2_257_tuerca",
+        "ref_fijacion_puente_lateral_2_275_tornillo",
+        "ref_fijacion_puente_lateral_2_275_tuerca",
+        "ref_fijacion_suelo_base_1_1_tornillo",
+        "ref_fijacion_suelo_base_1_1_tuerca",
+        "ref_fijacion_suelo_base_1_2_tornillo",
+        "ref_fijacion_suelo_base_1_2_tuerca",
+        "ref_fijacion_suelo_base_2_1_tornillo",
+        "ref_fijacion_suelo_base_2_1_tuerca",
+        "ref_fijacion_suelo_base_2_2_tornillo",
+        "ref_fijacion_suelo_base_2_2_tuerca",
+        "ref_fijacion_suelo_base_3_1_tornillo",
+        "ref_fijacion_suelo_base_3_1_tuerca",
+        "ref_fijacion_suelo_base_3_2_tornillo",
+        "ref_fijacion_suelo_base_3_2_tuerca",
+        "ref_fijacion_tapa_caja_1_1_tornillo",
+        "ref_fijacion_tapa_caja_1_1_tuerca",
+        "ref_fijacion_tapa_caja_1_2_tornillo",
+        "ref_fijacion_tapa_caja_1_2_tuerca",
+        "ref_fijacion_tapa_caja_2_1_tornillo",
+        "ref_fijacion_tapa_caja_2_1_tuerca",
+        "ref_fijacion_tapa_caja_2_2_tornillo",
+        "ref_fijacion_tapa_caja_2_2_tuerca",
+        "ref_fijacion_tapa_peine_frontal_1_tornillo",
+        "ref_fijacion_tapa_peine_frontal_1_tuerca",
+        "ref_fijacion_tapa_peine_frontal_2_tornillo",
+        "ref_fijacion_tapa_peine_frontal_2_tuerca",
+        "ref_fijacion_tapa_peine_trasero_1_tornillo",
+        "ref_fijacion_tapa_peine_trasero_1_tuerca",
+        "ref_fijacion_tapa_peine_trasero_2_tornillo",
+        "ref_fijacion_tapa_peine_trasero_2_tuerca",
+        "ref_n2_junta_COMUN",
+        "ref_n2_junta_T1",
+        "ref_n2_junta_T2",
+        "ref_n2_junta_T3",
+        "ref_n2_junta_T4",
+        "ref_n2_junta_T5",
+        "ref_n2_junta_tapa",
+        "ref_ventilador",
+        "registro_caja",
+        "registro_suelo",
+        "soporte_nano_desmontable",
+        "tapa_control",
+        "tapa_peine_frontal",
+        "tapa_peine_trasero"
+      ],
+      "tornilleria_retirada": [
+        "ref_fijacion_zocalo_1_1_1_tornillo",
+        "ref_fijacion_zocalo_1_1_1_tuerca",
+        "ref_fijacion_zocalo_1_1_2_tornillo",
+        "ref_fijacion_zocalo_1_1_2_tuerca",
+        "ref_fijacion_zocalo_1_2_1_tornillo",
+        "ref_fijacion_zocalo_1_2_1_tuerca",
+        "ref_fijacion_zocalo_1_2_2_tornillo",
+        "ref_fijacion_zocalo_1_2_2_tuerca",
+        "ref_fijacion_zocalo_1_3_1_tornillo",
+        "ref_fijacion_zocalo_1_3_1_tuerca",
+        "ref_fijacion_zocalo_1_3_2_tornillo",
+        "ref_fijacion_zocalo_1_3_2_tuerca",
+        "ref_fijacion_zocalo_2_1_1_tornillo",
+        "ref_fijacion_zocalo_2_1_1_tuerca",
+        "ref_fijacion_zocalo_2_1_2_tornillo",
+        "ref_fijacion_zocalo_2_1_2_tuerca",
+        "ref_fijacion_zocalo_2_2_1_tornillo",
+        "ref_fijacion_zocalo_2_2_1_tuerca",
+        "ref_fijacion_zocalo_2_2_2_tornillo",
+        "ref_fijacion_zocalo_2_2_2_tuerca",
+        "ref_fijacion_zocalo_2_3_1_tornillo",
+        "ref_fijacion_zocalo_2_3_1_tuerca",
+        "ref_fijacion_zocalo_2_3_2_tornillo",
+        "ref_fijacion_zocalo_2_3_2_tuerca",
+        "ref_fijacion_campana_1_1_tornillo",
+        "ref_fijacion_campana_1_1_tuerca",
+        "ref_fijacion_campana_1_2_tornillo",
+        "ref_fijacion_campana_1_2_tuerca",
+        "ref_fijacion_campana_2_1_tornillo",
+        "ref_fijacion_campana_2_1_tuerca",
+        "ref_fijacion_campana_2_2_tornillo",
+        "ref_fijacion_campana_2_2_tuerca"
+      ],
+      "estado": "Sin tensión; suelo completo, puentes, zócalos y enlaces retirados; cuatro pares propios fuera. Vaso, bandeja, base y electrónica permanecen.",
+      "barrido_continuo": false,
+      "retirada_inicial_enlaces_validada": false
+    },
+    "encaje_nominal_comprobado": true,
+    "encaje_fisico_validado": false,
+    "sustituye_montaje": false,
+    "sellado_validado": false,
+    "nivel_agua_maximo_medido_mm": null,
+    "proteccion_salpicaduras_validada": false,
+    "fabricacion_liberada": false,
+    "ensayos_fisicos": 0
+  },
+  "paridad_glb_nodos": [
+    "apoyo_rueda_1",
+    "apoyo_rueda_2",
+    "apoyo_rueda_3",
+    "apoyo_rueda_4",
+    "bandeja_deposito",
+    "bandeja_fusibles",
+    "base_1_1",
+    "base_1_2",
+    "base_2_1",
+    "base_2_2",
+    "base_3_1",
+    "base_3_2",
+    "boquilla_1_45",
+    "boquilla_2_25",
+    "boquilla_2_55",
+    "boquilla_2_80",
+    "boquilla_3_45",
+    "caja_control_seca",
+    "caja_descarga_ventilador",
+    "campana_deposito",
+    "canal_luz_1_1",
+    "canal_luz_1_2",
+    "canal_luz_2_1",
+    "canal_luz_2_2",
+    "conducto_descarga",
+    "conducto_entrada_1",
+    "conducto_entrada_2",
+    "cuello_colector_ventilador",
+    "cuna_distribuidor",
+    "guia_tubo_1_45",
+    "guia_tubo_2_25",
+    "guia_tubo_2_55",
+    "guia_tubo_2_80",
+    "guia_tubo_3_45",
+    "marco_distribuidor",
+    "mastil_boquillas_1",
+    "mastil_boquillas_2",
+    "mastil_boquillas_3",
+    "n2_cartucho_COMUN",
+    "n2_cartucho_T1",
+    "n2_cartucho_T2",
+    "n2_cartucho_T3",
+    "n2_cartucho_T4",
+    "n2_cartucho_T5",
+    "n2_distribuidor",
+    "n2_reten_entrada",
+    "n2_reten_frontal",
+    "n2_tapa",
+    "pared_salida_1_1",
+    "pared_salida_1_2",
+    "peine_cables_frontal",
+    "peine_cables_trasero",
+    "placa_union_base_1",
+    "placa_union_base_2",
+    "placa_union_base_3",
+    "placa_union_base_4",
+    "placa_union_base_5",
+    "placa_union_base_6",
+    "placa_ventilador",
+    "plenum_entrada_1",
+    "plenum_entrada_2",
+    "puente_suelo_central_1",
+    "puente_suelo_central_2",
+    "puente_suelo_lateral_1",
+    "puente_suelo_lateral_2",
+    "ref_coche_reserva",
+    "ref_conector_FAN",
+    "ref_conector_LED_1",
+    "ref_conector_LED_2",
+    "ref_conector_LED_3",
+    "ref_conector_LED_4",
+    "ref_control_BUTTON",
+    "ref_control_COMP_BUFLED",
+    "ref_control_COMP_BUFMIST",
+    "ref_control_COMP_CAND",
+    "ref_control_COMP_CBUF",
+    "ref_control_COMP_CBUF2",
+    "ref_control_COMP_CINM",
+    "ref_control_COMP_CLED",
+    "ref_control_COMP_COUTM",
+    "ref_control_COMP_CPWM1",
+    "ref_control_COMP_CPWM2",
+    "ref_control_COMP_CSUP",
+    "ref_control_COMP_CTACH",
+    "ref_control_COMP_CUSB",
+    "ref_control_COMP_DCDC",
+    "ref_control_COMP_ISOPWM",
+    "ref_control_COMP_QEN",
+    "ref_control_COMP_QFAN",
+    "ref_control_COMP_QLED",
+    "ref_control_COMP_QPWM",
+    "ref_control_COMP_R3H",
+    "ref_control_COMP_R3L",
+    "ref_control_COMP_RDIS",
+    "ref_control_COMP_REN",
+    "ref_control_COMP_RFANH",
+    "ref_control_COMP_RFANL",
+    "ref_control_COMP_RG",
+    "ref_control_COMP_RGATE",
+    "ref_control_COMP_RGEN",
+    "ref_control_COMP_RGPEN",
+    "ref_control_COMP_RGPWM",
+    "ref_control_COMP_RILIM",
+    "ref_control_COMP_RIN",
+    "ref_control_COMP_RLEDIN",
+    "ref_control_COMP_RPG",
+    "ref_control_COMP_RPWMGATE",
+    "ref_control_COMP_RPWMIN",
+    "ref_control_COMP_RSIG",
+    "ref_control_COMP_RSUPH",
+    "ref_control_COMP_RSUPL",
+    "ref_control_COMP_RTACH",
+    "ref_control_COMP_RTACHL",
+    "ref_control_COMP_RTACHS",
+    "ref_control_COMP_UAND",
+    "ref_control_COMP_UBUF",
+    "ref_control_COMP_UMIST",
+    "ref_control_COMP_USUP",
+    "ref_control_COMP_USUP3V3",
+    "ref_control_DCTRL",
+    "ref_control_GROVE_RESERVA",
+    "ref_control_HF1",
+    "ref_control_HF2",
+    "ref_control_HF3",
+    "ref_control_HF4",
+    "ref_control_HF5",
+    "ref_control_JACK12",
+    "ref_control_NANO_COMPONENTES",
+    "ref_control_NANO_PCB",
+    "ref_control_PCB_C3",
+    "ref_control_POT",
+    "ref_control_POT_EJE",
+    "ref_control_SOCKET_1",
+    "ref_control_SOCKET_2",
+    "ref_control_TORNILLO_1",
+    "ref_control_TORNILLO_2",
+    "ref_control_TORNILLO_3",
+    "ref_control_TORNILLO_4",
+    "ref_control_TORNILLO_5",
+    "ref_control_TORNILLO_6",
+    "ref_control_TUERCA_1",
+    "ref_control_TUERCA_2",
+    "ref_control_TUERCA_3",
+    "ref_control_TUERCA_4",
+    "ref_control_TUERCA_5",
+    "ref_control_TUERCA_6",
+    "ref_control_USB_NANO",
+    "ref_deposito",
+    "ref_entrada_aire_N4",
+    "ref_fijacion_base_1_1_tornillo",
+    "ref_fijacion_base_1_1_tuerca",
+    "ref_fijacion_base_1_2_tornillo",
+    "ref_fijacion_base_1_2_tuerca",
+    "ref_fijacion_base_2_1_tornillo",
+    "ref_fijacion_base_2_1_tuerca",
+    "ref_fijacion_base_2_2_tornillo",
+    "ref_fijacion_base_2_2_tuerca",
+    "ref_fijacion_base_3_1_tornillo",
+    "ref_fijacion_base_3_1_tuerca",
+    "ref_fijacion_base_3_2_tornillo",
+    "ref_fijacion_base_3_2_tuerca",
+    "ref_fijacion_base_4_1_tornillo",
+    "ref_fijacion_base_4_1_tuerca",
+    "ref_fijacion_base_4_2_tornillo",
+    "ref_fijacion_base_4_2_tuerca",
+    "ref_fijacion_base_5_1_tornillo",
+    "ref_fijacion_base_5_1_tuerca",
+    "ref_fijacion_base_5_2_tornillo",
+    "ref_fijacion_base_5_2_tuerca",
+    "ref_fijacion_base_6_1_tornillo",
+    "ref_fijacion_base_6_1_tuerca",
+    "ref_fijacion_base_6_2_tornillo",
+    "ref_fijacion_base_6_2_tuerca",
+    "ref_fijacion_caja_1_1_tornillo",
+    "ref_fijacion_caja_1_1_tuerca",
+    "ref_fijacion_caja_1_2_tornillo",
+    "ref_fijacion_caja_1_2_tuerca",
+    "ref_fijacion_caja_2_1_tornillo",
+    "ref_fijacion_caja_2_1_tuerca",
+    "ref_fijacion_caja_2_2_tornillo",
+    "ref_fijacion_caja_2_2_tuerca",
+    "ref_fijacion_caja_fan_261_179_tornillo",
+    "ref_fijacion_caja_fan_261_179_tuerca",
+    "ref_fijacion_caja_fan_261_61_tornillo",
+    "ref_fijacion_caja_fan_261_61_tuerca",
+    "ref_fijacion_caja_fan_379_179_tornillo",
+    "ref_fijacion_caja_fan_379_179_tuerca",
+    "ref_fijacion_caja_fan_379_61_tornillo",
+    "ref_fijacion_caja_fan_379_61_tuerca",
+    "ref_fijacion_campana_1_1_tornillo",
+    "ref_fijacion_campana_1_1_tuerca",
+    "ref_fijacion_campana_1_2_tornillo",
+    "ref_fijacion_campana_1_2_tuerca",
+    "ref_fijacion_campana_2_1_tornillo",
+    "ref_fijacion_campana_2_1_tuerca",
+    "ref_fijacion_campana_2_2_tornillo",
+    "ref_fijacion_campana_2_2_tuerca",
+    "ref_fijacion_colector_257_183_tornillo",
+    "ref_fijacion_colector_257_183_tuerca",
+    "ref_fijacion_colector_257_57_tornillo",
+    "ref_fijacion_colector_257_57_tuerca",
+    "ref_fijacion_colector_389_183_tornillo",
+    "ref_fijacion_colector_389_183_tuerca",
+    "ref_fijacion_colector_389_57_tornillo",
+    "ref_fijacion_colector_389_57_tuerca",
+    "ref_fijacion_deposito_1_1_tornillo",
+    "ref_fijacion_deposito_1_1_tuerca",
+    "ref_fijacion_deposito_1_2_tornillo",
+    "ref_fijacion_deposito_1_2_tuerca",
+    "ref_fijacion_deposito_2_1_tornillo",
+    "ref_fijacion_deposito_2_1_tuerca",
+    "ref_fijacion_deposito_2_2_tornillo",
+    "ref_fijacion_deposito_2_2_tuerca",
+    "ref_fijacion_descarga_179_tornillo",
+    "ref_fijacion_descarga_179_tuerca",
+    "ref_fijacion_descarga_61_tornillo",
+    "ref_fijacion_descarga_61_tuerca",
+    "ref_fijacion_entrada_1_111_tornillo",
+    "ref_fijacion_entrada_1_111_tuerca",
+    "ref_fijacion_entrada_1_25_tornillo",
+    "ref_fijacion_entrada_1_25_tuerca",
+    "ref_fijacion_entrada_2_129_tornillo",
+    "ref_fijacion_entrada_2_129_tuerca",
+    "ref_fijacion_entrada_2_215_tornillo",
+    "ref_fijacion_entrada_2_215_tuerca",
+    "ref_fijacion_extremo_entrada_1_1_tornillo",
+    "ref_fijacion_extremo_entrada_1_1_tuerca",
+    "ref_fijacion_extremo_entrada_1_2_tornillo",
+    "ref_fijacion_extremo_entrada_1_2_tuerca",
+    "ref_fijacion_extremo_entrada_2_1_tornillo",
+    "ref_fijacion_extremo_entrada_2_1_tuerca",
+    "ref_fijacion_extremo_entrada_2_2_tornillo",
+    "ref_fijacion_extremo_entrada_2_2_tuerca",
+    "ref_fijacion_extremo_salida_1_1_tornillo",
+    "ref_fijacion_extremo_salida_1_1_tuerca",
+    "ref_fijacion_extremo_salida_1_2_tornillo",
+    "ref_fijacion_extremo_salida_1_2_tuerca",
+    "ref_fijacion_extremo_salida_2_1_tornillo",
+    "ref_fijacion_extremo_salida_2_1_tuerca",
+    "ref_fijacion_extremo_salida_2_2_tornillo",
+    "ref_fijacion_extremo_salida_2_2_tuerca",
+    "ref_fijacion_fan_267.5_172.5_arandela",
+    "ref_fijacion_fan_267.5_172.5_tornillo",
+    "ref_fijacion_fan_267.5_172.5_tuerca",
+    "ref_fijacion_fan_267.5_67.5_arandela",
+    "ref_fijacion_fan_267.5_67.5_tornillo",
+    "ref_fijacion_fan_267.5_67.5_tuerca",
+    "ref_fijacion_fan_372.5_172.5_arandela",
+    "ref_fijacion_fan_372.5_172.5_tornillo",
+    "ref_fijacion_fan_372.5_172.5_tuerca",
+    "ref_fijacion_fan_372.5_67.5_arandela",
+    "ref_fijacion_fan_372.5_67.5_tornillo",
+    "ref_fijacion_fan_372.5_67.5_tuerca",
+    "ref_fijacion_guia_1_45_tornillo",
+    "ref_fijacion_guia_1_45_tuerca",
+    "ref_fijacion_guia_2_25_tornillo",
+    "ref_fijacion_guia_2_25_tuerca",
+    "ref_fijacion_guia_2_55_tornillo",
+    "ref_fijacion_guia_2_55_tuerca",
+    "ref_fijacion_guia_2_80_tornillo",
+    "ref_fijacion_guia_2_80_tuerca",
+    "ref_fijacion_guia_3_45_tornillo",
+    "ref_fijacion_guia_3_45_tuerca",
+    "ref_fijacion_luz_1_1_1_tornillo",
+    "ref_fijacion_luz_1_1_1_tuerca",
+    "ref_fijacion_luz_1_1_2_tornillo",
+    "ref_fijacion_luz_1_1_2_tuerca",
+    "ref_fijacion_luz_1_2_1_tornillo",
+    "ref_fijacion_luz_1_2_1_tuerca",
+    "ref_fijacion_luz_1_2_2_tornillo",
+    "ref_fijacion_luz_1_2_2_tuerca",
+    "ref_fijacion_luz_2_1_1_tornillo",
+    "ref_fijacion_luz_2_1_1_tuerca",
+    "ref_fijacion_luz_2_1_2_tornillo",
+    "ref_fijacion_luz_2_1_2_tuerca",
+    "ref_fijacion_luz_2_2_1_tornillo",
+    "ref_fijacion_luz_2_2_1_tuerca",
+    "ref_fijacion_luz_2_2_2_tornillo",
+    "ref_fijacion_luz_2_2_2_tuerca",
+    "ref_fijacion_m10_cuna_1_tornillo",
+    "ref_fijacion_m10_cuna_1_tuerca",
+    "ref_fijacion_m10_cuna_2_tornillo",
+    "ref_fijacion_m10_cuna_2_tuerca",
+    "ref_fijacion_m10_marco_1_tornillo",
+    "ref_fijacion_m10_marco_1_tuerca",
+    "ref_fijacion_m10_marco_2_tornillo",
+    "ref_fijacion_m10_marco_2_tuerca",
+    "ref_fijacion_m11_nano_1_tornillo",
+    "ref_fijacion_m11_nano_1_tuerca",
+    "ref_fijacion_m11_nano_2_tornillo",
+    "ref_fijacion_m11_nano_2_tuerca",
+    "ref_fijacion_m11_nano_3_tornillo",
+    "ref_fijacion_m11_nano_3_tuerca",
+    "ref_fijacion_m11_nano_4_tornillo",
+    "ref_fijacion_m11_nano_4_tuerca",
+    "ref_fijacion_m11_registro_caja_1_tornillo",
+    "ref_fijacion_m11_registro_caja_1_tuerca",
+    "ref_fijacion_m11_registro_caja_2_tornillo",
+    "ref_fijacion_m11_registro_caja_2_tuerca",
+    "ref_fijacion_m11_registro_caja_3_tornillo",
+    "ref_fijacion_m11_registro_caja_3_tuerca",
+    "ref_fijacion_m11_registro_caja_4_tornillo",
+    "ref_fijacion_m11_registro_caja_4_tuerca",
+    "ref_fijacion_m11_registro_suelo_1_tornillo",
+    "ref_fijacion_m11_registro_suelo_1_tuerca",
+    "ref_fijacion_m11_registro_suelo_2_tornillo",
+    "ref_fijacion_m11_registro_suelo_2_tuerca",
+    "ref_fijacion_m11_registro_suelo_3_tornillo",
+    "ref_fijacion_m11_registro_suelo_3_tuerca",
+    "ref_fijacion_m11_registro_suelo_4_tornillo",
+    "ref_fijacion_m11_registro_suelo_4_tuerca",
+    "ref_fijacion_mastil_1_1_tornillo",
+    "ref_fijacion_mastil_1_1_tuerca",
+    "ref_fijacion_mastil_1_2_tornillo",
+    "ref_fijacion_mastil_1_2_tuerca",
+    "ref_fijacion_mastil_2_1_tornillo",
+    "ref_fijacion_mastil_2_1_tuerca",
+    "ref_fijacion_mastil_2_2_tornillo",
+    "ref_fijacion_mastil_2_2_tuerca",
+    "ref_fijacion_mastil_3_1_tornillo",
+    "ref_fijacion_mastil_3_1_tuerca",
+    "ref_fijacion_mastil_3_2_tornillo",
+    "ref_fijacion_mastil_3_2_tuerca",
+    "ref_fijacion_n2_reten_entrada_tornillo",
+    "ref_fijacion_n2_reten_entrada_tuerca",
+    "ref_fijacion_n2_reten_frontal_1_tornillo",
+    "ref_fijacion_n2_reten_frontal_1_tuerca",
+    "ref_fijacion_n2_reten_frontal_2_tornillo",
+    "ref_fijacion_n2_reten_frontal_2_tuerca",
+    "ref_fijacion_n2_tapa_1_tornillo",
+    "ref_fijacion_n2_tapa_1_tuerca",
+    "ref_fijacion_n2_tapa_2_tornillo",
+    "ref_fijacion_n2_tapa_2_tuerca",
+    "ref_fijacion_peine_frontal_1_tornillo",
+    "ref_fijacion_peine_frontal_1_tuerca",
+    "ref_fijacion_peine_frontal_2_tornillo",
+    "ref_fijacion_peine_frontal_2_tuerca",
+    "ref_fijacion_peine_trasero_1_tornillo",
+    "ref_fijacion_peine_trasero_1_tuerca",
+    "ref_fijacion_peine_trasero_2_tornillo",
+    "ref_fijacion_peine_trasero_2_tuerca",
+    "ref_fijacion_puente_1_143_113_tornillo",
+    "ref_fijacion_puente_1_143_113_tuerca",
+    "ref_fijacion_puente_1_143_127_tornillo",
+    "ref_fijacion_puente_1_143_127_tuerca",
+    "ref_fijacion_puente_1_66_113_tornillo",
+    "ref_fijacion_puente_1_66_113_tuerca",
+    "ref_fijacion_puente_1_66_127_tornillo",
+    "ref_fijacion_puente_1_66_127_tuerca",
+    "ref_fijacion_puente_2_230_113_tornillo",
+    "ref_fijacion_puente_2_230_113_tuerca",
+    "ref_fijacion_puente_2_230_127_tornillo",
+    "ref_fijacion_puente_2_230_127_tuerca",
+    "ref_fijacion_puente_lateral_1_257_tornillo",
+    "ref_fijacion_puente_lateral_1_257_tuerca",
+    "ref_fijacion_puente_lateral_1_275_tornillo",
+    "ref_fijacion_puente_lateral_1_275_tuerca",
+    "ref_fijacion_puente_lateral_2_257_tornillo",
+    "ref_fijacion_puente_lateral_2_257_tuerca",
+    "ref_fijacion_puente_lateral_2_275_tornillo",
+    "ref_fijacion_puente_lateral_2_275_tuerca",
+    "ref_fijacion_rejilla_1_1_tornillo",
+    "ref_fijacion_rejilla_1_1_tuerca",
+    "ref_fijacion_rejilla_1_2_tornillo",
+    "ref_fijacion_rejilla_1_2_tuerca",
+    "ref_fijacion_rejilla_2_1_tornillo",
+    "ref_fijacion_rejilla_2_1_tuerca",
+    "ref_fijacion_rejilla_2_2_tornillo",
+    "ref_fijacion_rejilla_2_2_tuerca",
+    "ref_fijacion_reten_led_1_1_1_tornillo",
+    "ref_fijacion_reten_led_1_1_1_tuerca",
+    "ref_fijacion_reten_led_1_1_2_tornillo",
+    "ref_fijacion_reten_led_1_1_2_tuerca",
+    "ref_fijacion_reten_led_1_2_1_tornillo",
+    "ref_fijacion_reten_led_1_2_1_tuerca",
+    "ref_fijacion_reten_led_1_2_2_tornillo",
+    "ref_fijacion_reten_led_1_2_2_tuerca",
+    "ref_fijacion_reten_led_2_1_1_tornillo",
+    "ref_fijacion_reten_led_2_1_1_tuerca",
+    "ref_fijacion_reten_led_2_1_2_tornillo",
+    "ref_fijacion_reten_led_2_1_2_tuerca",
+    "ref_fijacion_reten_led_2_2_1_tornillo",
+    "ref_fijacion_reten_led_2_2_1_tuerca",
+    "ref_fijacion_reten_led_2_2_2_tornillo",
+    "ref_fijacion_reten_led_2_2_2_tuerca",
+    "ref_fijacion_suelo_base_1_1_tornillo",
+    "ref_fijacion_suelo_base_1_1_tuerca",
+    "ref_fijacion_suelo_base_1_2_tornillo",
+    "ref_fijacion_suelo_base_1_2_tuerca",
+    "ref_fijacion_suelo_base_2_1_tornillo",
+    "ref_fijacion_suelo_base_2_1_tuerca",
+    "ref_fijacion_suelo_base_2_2_tornillo",
+    "ref_fijacion_suelo_base_2_2_tuerca",
+    "ref_fijacion_suelo_base_3_1_tornillo",
+    "ref_fijacion_suelo_base_3_1_tuerca",
+    "ref_fijacion_suelo_base_3_2_tornillo",
+    "ref_fijacion_suelo_base_3_2_tuerca",
+    "ref_fijacion_tapa_caja_1_1_tornillo",
+    "ref_fijacion_tapa_caja_1_1_tuerca",
+    "ref_fijacion_tapa_caja_1_2_tornillo",
+    "ref_fijacion_tapa_caja_1_2_tuerca",
+    "ref_fijacion_tapa_caja_2_1_tornillo",
+    "ref_fijacion_tapa_caja_2_1_tuerca",
+    "ref_fijacion_tapa_caja_2_2_tornillo",
+    "ref_fijacion_tapa_caja_2_2_tuerca",
+    "ref_fijacion_tapa_entrada_1_1_tornillo",
+    "ref_fijacion_tapa_entrada_1_1_tuerca",
+    "ref_fijacion_tapa_entrada_1_2_tornillo",
+    "ref_fijacion_tapa_entrada_1_2_tuerca",
+    "ref_fijacion_tapa_entrada_2_1_tornillo",
+    "ref_fijacion_tapa_entrada_2_1_tuerca",
+    "ref_fijacion_tapa_entrada_2_2_tornillo",
+    "ref_fijacion_tapa_entrada_2_2_tuerca",
+    "ref_fijacion_tapa_guia_1_45_tornillo",
+    "ref_fijacion_tapa_guia_1_45_tuerca",
+    "ref_fijacion_tapa_guia_2_25_tornillo",
+    "ref_fijacion_tapa_guia_2_25_tuerca",
+    "ref_fijacion_tapa_guia_2_55_tornillo",
+    "ref_fijacion_tapa_guia_2_55_tuerca",
+    "ref_fijacion_tapa_guia_2_80_tornillo",
+    "ref_fijacion_tapa_guia_2_80_tuerca",
+    "ref_fijacion_tapa_guia_3_45_tornillo",
+    "ref_fijacion_tapa_guia_3_45_tuerca",
+    "ref_fijacion_tapa_peine_frontal_1_tornillo",
+    "ref_fijacion_tapa_peine_frontal_1_tuerca",
+    "ref_fijacion_tapa_peine_frontal_2_tornillo",
+    "ref_fijacion_tapa_peine_frontal_2_tuerca",
+    "ref_fijacion_tapa_peine_trasero_1_tornillo",
+    "ref_fijacion_tapa_peine_trasero_1_tuerca",
+    "ref_fijacion_tapa_peine_trasero_2_tornillo",
+    "ref_fijacion_tapa_peine_trasero_2_tuerca",
+    "ref_fijacion_tapa_salida_1_1_tornillo",
+    "ref_fijacion_tapa_salida_1_1_tuerca",
+    "ref_fijacion_tapa_salida_1_2_tornillo",
+    "ref_fijacion_tapa_salida_1_2_tuerca",
+    "ref_fijacion_tapa_salida_2_1_tornillo",
+    "ref_fijacion_tapa_salida_2_1_tuerca",
+    "ref_fijacion_tapa_salida_2_2_tornillo",
+    "ref_fijacion_tapa_salida_2_2_tuerca",
+    "ref_fijacion_zocalo_1_1_1_tornillo",
+    "ref_fijacion_zocalo_1_1_1_tuerca",
+    "ref_fijacion_zocalo_1_1_2_tornillo",
+    "ref_fijacion_zocalo_1_1_2_tuerca",
+    "ref_fijacion_zocalo_1_2_1_tornillo",
+    "ref_fijacion_zocalo_1_2_1_tuerca",
+    "ref_fijacion_zocalo_1_2_2_tornillo",
+    "ref_fijacion_zocalo_1_2_2_tuerca",
+    "ref_fijacion_zocalo_1_3_1_tornillo",
+    "ref_fijacion_zocalo_1_3_1_tuerca",
+    "ref_fijacion_zocalo_1_3_2_tornillo",
+    "ref_fijacion_zocalo_1_3_2_tuerca",
+    "ref_fijacion_zocalo_2_1_1_tornillo",
+    "ref_fijacion_zocalo_2_1_1_tuerca",
+    "ref_fijacion_zocalo_2_1_2_tornillo",
+    "ref_fijacion_zocalo_2_1_2_tuerca",
+    "ref_fijacion_zocalo_2_2_1_tornillo",
+    "ref_fijacion_zocalo_2_2_1_tuerca",
+    "ref_fijacion_zocalo_2_2_2_tornillo",
+    "ref_fijacion_zocalo_2_2_2_tuerca",
+    "ref_fijacion_zocalo_2_3_1_tornillo",
+    "ref_fijacion_zocalo_2_3_1_tuerca",
+    "ref_fijacion_zocalo_2_3_2_tornillo",
+    "ref_fijacion_zocalo_2_3_2_tuerca",
+    "ref_junta_extremo_entrada",
+    "ref_junta_extremo_salida",
+    "ref_led_1_1",
+    "ref_led_1_2",
+    "ref_led_2_1",
+    "ref_led_2_2",
+    "ref_n2_junta_COMUN",
+    "ref_n2_junta_T1",
+    "ref_n2_junta_T2",
+    "ref_n2_junta_T3",
+    "ref_n2_junta_T4",
+    "ref_n2_junta_T5",
+    "ref_n2_junta_tapa",
+    "ref_organizacion_cable_frontal_1",
+    "ref_organizacion_cable_frontal_2",
+    "ref_organizacion_cable_frontal_3",
+    "ref_organizacion_cable_frontal_4",
+    "ref_organizacion_cable_trasero_1",
+    "ref_organizacion_cable_trasero_2",
+    "ref_organizacion_cable_trasero_3",
+    "ref_organizacion_cable_trasero_4",
+    "ref_panel_lateral_1",
+    "ref_panel_lateral_2",
+    "ref_panel_techo",
+    "ref_paso_cable_1_1",
+    "ref_paso_cable_1_2",
+    "ref_paso_cable_2_1",
+    "ref_paso_cable_2_2",
+    "ref_recorrido_ALIMENTACION",
+    "ref_recorrido_BUTTON",
+    "ref_recorrido_COMUN",
+    "ref_recorrido_FAN",
+    "ref_recorrido_GROVE_DRIVER",
+    "ref_recorrido_GROVE_ORIGINAL",
+    "ref_recorrido_LED-1-1",
+    "ref_recorrido_LED-1-2",
+    "ref_recorrido_LED-2-1",
+    "ref_recorrido_LED-2-2",
+    "ref_recorrido_LED_INTERIOR",
+    "ref_recorrido_MCU",
+    "ref_recorrido_POT",
+    "ref_recorrido_T1",
+    "ref_recorrido_T2",
+    "ref_recorrido_T3",
+    "ref_recorrido_T4",
+    "ref_recorrido_T5",
+    "ref_ventilador",
+    "registro_caja",
+    "registro_suelo",
+    "rejilla_salida_vertical",
+    "retenedor_led_1_1",
+    "retenedor_led_1_2",
+    "retenedor_led_2_1",
+    "retenedor_led_2_2",
+    "soporte_nano_desmontable",
+    "suelo_camara_1_1",
+    "suelo_camara_1_2",
+    "suelo_camara_2_1",
+    "suelo_camara_2_2",
+    "suelo_camara_3_1",
+    "suelo_camara_3_2",
+    "tapa_control",
+    "tapa_entrada_1",
+    "tapa_entrada_2",
+    "tapa_guia_1_45",
+    "tapa_guia_2_25",
+    "tapa_guia_2_55",
+    "tapa_guia_2_80",
+    "tapa_guia_3_45",
+    "tapa_peine_frontal",
+    "tapa_peine_trasero",
+    "tapa_salida_1",
+    "tapa_salida_2",
+    "zocalo_oculto_1_1",
+    "zocalo_oculto_1_2",
+    "zocalo_oculto_1_3",
+    "zocalo_oculto_2_1",
+    "zocalo_oculto_2_2",
+    "zocalo_oculto_2_3"
+  ],
+  "encaje_fisico_validado": false,
+  "tolerancias_fabricacion_validadas": false,
+  "desconexion_inicial_validada": false,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0
+}

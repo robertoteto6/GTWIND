@@ -1,0 +1,1 @@
+{"revision": "C3-E1", "componentes_placa": 47, "pads": 151, "fuentes_conservadas": true}

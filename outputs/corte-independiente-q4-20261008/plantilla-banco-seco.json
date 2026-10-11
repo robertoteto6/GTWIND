@@ -1,0 +1,100 @@
+{
+  "revision": "C3-Q4",
+  "estado": "SIN_EJECUTAR",
+  "niebla": "OFF",
+  "autorizacion_ejecucion": false,
+  "circuito_disponible": false,
+  "instrumentos": {
+    "modelo": null,
+    "calibracion": null,
+    "incertidumbre_ms": null
+  },
+  "requisito": "Carga seca e instrumentos; no usar atomizador como carga",
+  "criterio_total_permitido_ms": null,
+  "ensayos": [
+    {
+      "id": "B1",
+      "objetivo": "WDI fijo alto/bajo y abierto con petición alta",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    },
+    {
+      "id": "B2",
+      "objetivo": "Latido periódico procedente del trabajo supervisado",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    },
+    {
+      "id": "B3",
+      "objetivo": "/FAULT y rearme simultáneos; fallo que reaparece",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    },
+    {
+      "id": "B4",
+      "objetivo": "Pérdida y recuperación de rails, PG y reset; botón mantenido",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    },
+    {
+      "id": "B5",
+      "objetivo": "Pulso watchdog termina sin que el MCU lo lea; comprobar enclavamiento",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    },
+    {
+      "id": "B6",
+      "objetivo": "Petición alta bloquea rearme; recuperar latido no vuelve a alimentar",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    },
+    {
+      "id": "B7",
+      "objetivo": "Medir EN y tensión de carga durante corte y descarga",
+      "estado": "PENDIENTE",
+      "captura": null,
+      "tiempos_ms": {
+        "ultimo_flanco_a_WDO": null,
+        "WDO_a_EN_bajo": null,
+        "EN_bajo_a_descarga": null
+      },
+      "resultado": null
+    }
+  ]
+}

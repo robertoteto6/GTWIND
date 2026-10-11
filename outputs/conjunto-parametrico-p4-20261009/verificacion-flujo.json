@@ -1,0 +1,17 @@
+{
+  "revision": "C3-P4",
+  "resultado": "superado",
+  "piezas": 97,
+  "piezas_parametricas": 6,
+  "piezas_m12_preservadas": 91,
+  "servicios": 18,
+  "operaciones_mantenimiento": 6,
+  "fuentes_preservadas": true,
+  "registros_preservados": 15,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 81.27
+}

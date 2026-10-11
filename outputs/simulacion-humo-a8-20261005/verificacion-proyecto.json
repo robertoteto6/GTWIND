@@ -1,0 +1,12 @@
+{
+  "revision": "A8-C3",
+  "fecha": "2026-10-05",
+  "testsPassed": 4,
+  "tests": [
+    "Transformación de ida/vuelta conserva coche y punta en CAD",
+    "Reserva de montaje detecta giro que cabe en cámara pero rebasa reserva",
+    "Caudal de sección visible y equivalencia de entrada coinciden con balance CAD",
+    "Todos los casos propuestos cumplen parámetros del solver y conservan referencia"
+  ],
+  "validacion_fisica": false
+}

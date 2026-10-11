@@ -1,0 +1,171 @@
+{
+  "revision": "C3-Q6",
+  "naturaleza": "Circuito candidato del corte independiente Q4; esquema, modelo y placa de cuatro capas con DRC nativo; sin hardware",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "continua": [
+    "C3-Q3",
+    "C3-Q4",
+    "C3-Q5"
+  ],
+  "sustituye_referencia": false,
+  "ecuaciones": {
+    "VALIDO": "WDO_N AND PG_LOGICA AND GROVE_FAULT_N",
+    "PERMISO": "1G74: D=1, /PRE=1, /CLR=VALIDO, CLK=CLK_REARME",
+    "CLK_REARME": "CUALIFICADO AND REARME",
+    "REPOSO": "NOR(GROVE_REQ, REARME)",
+    "CUALIFICADO": "TPS3808: SENSE=VALIDO y /MR=REPOSO filtrado, ambos sostenidos durante el retardo CT",
+    "GROVE_EN": "PERMISO AND VALIDO AND GROVE_REQ"
+  },
+  "bloques_q4": {
+    "vigilante": "TPS3431 con CWD 10 kΩ a VDD, SET1 y EN altos; /WDO con pull-up y Schmitt",
+    "supervisor_rails_y_reset": "PG_RAW de los dos TPS3808 existentes (5 V y 3,3 V), ya acondicionado como PG_LOGICA",
+    "memoria": "SN74LVC1G74 con borrado asíncrono por VALIDO",
+    "cualificador": "Segundo TPS3808 como temporizador reiniciable; cubre estabilidad, petición baja, fallo alto, liberación del pulsador y dos flancos por duración",
+    "puerta_final": "SN74LVC1G11 con términos directos de memoria, validez y petición; sustituye la AND de Q3",
+    "rearme": "Pulsador propio a +3V3 limitado por 1 kΩ, filtro RC y Schmitt; independiente del botón de ciclo",
+    "wdi": "GPIO4/A3 por J7 con pull-down de 10 kΩ; salida deshabilitada en el firmware entregado"
+  },
+  "tiempos": {
+    "cualificacion_ms": {
+      "min": 552,
+      "typ": 1258,
+      "max": 1935
+    },
+    "clasificacion": "calculado: fórmula y fila de ficha TPS3808 con tolerancia de condensador supuesta",
+    "watchdog_timeout_ms": {
+      "min": 170,
+      "typ": 200,
+      "max": 230
+    },
+    "dos_flancos_por_duracion": {
+      "requisito_ms": 460,
+      "disponible_ms": 552,
+      "margen_ms": 92
+    }
+  },
+  "analisis_estatico": {
+    "pulso_clk": {
+      "minimo_calculado_us": 3.431,
+      "requerido_ficha_ns": 2.7,
+      "factor": 1270.8,
+      "superado": true,
+      "nota": "El pulso CLK dura al menos lo que /MR tarda en bajar a VIH; no incluye retardos de puerta ni los 150 ns típicos MR→RESET"
+    },
+    "mr_nivel_bajo": {
+      "fraccion_vdd_max": 0.1261,
+      "vil_fraccion_vdd": 0.3,
+      "superado": true
+    },
+    "recuperacion_clr": {
+      "minimo_ms": 552,
+      "requerido_ficha_ns": 1.2,
+      "nota": "CLK sólo puede subir tras una cualificación completa posterior a la liberación de /CLR"
+    },
+    "rearme_nivel": {
+      "pulsado_fraccion_vcc": 0.9091,
+      "pulsado_v_a_3v0": 2.727,
+      "vt_mas_max_v_a_3v0": 2.0,
+      "superado": true,
+      "constante_subida_ms": 1.1,
+      "constante_bajada_ms": 2.0
+    },
+    "en_logica_sin_alimentar": {
+      "cota_v": 0.10605,
+      "vil_en_tps2553_v": 0.66,
+      "superado": true,
+      "nota": "Cota estática con VCC lógica exactamente a 0 V; no valida rampas"
+    },
+    "sense_valido": {
+      "vol_max_v": 0.1,
+      "umbral_min_v": 0.3969,
+      "superado": true
+    },
+    "pulso_minimo_no_reiniciado": {
+      "mr_us": 14.96,
+      "sense_us_tipico": 20,
+      "nota": "Pulsos de petición/rearme o de invalidez más cortos pueden no reiniciar el temporizador; /CLR sí borra la memoria"
+    },
+    "medidas": null
+  },
+  "mapeo_entradas": [
+    "PG_LOGICA reúne rail lógico, rail de carga, PG, reset de supervisores y arranque del vigilante: son la misma señal PG_RAW de dos TPS3808.",
+    "La línea RST del MCU no llega a la placa; un reset del controlador se cubre con el pull-down de petición y el vigilante.",
+    "Petición indeterminada se resuelve como baja por RREQ: Q6 no la detecta ni borra el permiso (desviación declarada).",
+    "Rearme indeterminado se trata como pulsado: nunca cuenta como liberación."
+  ],
+  "desviaciones_declaradas": {
+    "recencia_latido": {
+      "rearme_admitido_ms_tras_ultimo_flanco": 66,
+      "contrato_ms": 50,
+      "en_adicional_ms": 159,
+      "corte_a_ms_del_ultimo_flanco": 230
+    },
+    "peticion_indeterminada": "resuelta como baja por RREQ; el permiso no se borra",
+    "simultaneidad": "petición y rearme en el mismo instante: el orden por debajo de la reacción del temporizador no está definido",
+    "pulsos_cortos": {
+      "mr_us": 14.96,
+      "sense_us_tipico": 20,
+      "nota": "Pulsos de petición/rearme o de invalidez más cortos pueden no reiniciar el temporizador; /CLR sí borra la memoria"
+    }
+  },
+  "corte_tras_ultimo_flanco_ms": [
+    170,
+    200,
+    230
+  ],
+  "puntos_de_medida": {
+    "WDI": "J7 pad 1",
+    "WDO_N": "USCH pin 6 / UVALID pin 1; /WDO sin acondicionar en RWDO pad 2",
+    "PERMISO": "TP1 (TPPERM)",
+    "CUALIFICADO": "RQ pad 2",
+    "GROVE_EN": "RGENLOW pad 1",
+    "GROVE_FAULT_N": "J6 pad 2",
+    "tension_carga": "J3 pad 2 (+5V_MIST)"
+  },
+  "placa": {
+    "capas_cobre": 4,
+    "planos_interiores": {
+      "GND": "In1.Cu",
+      "+3V3_LOGICA": "In2.Cu"
+    },
+    "segmentos": 2528,
+    "vias": 181,
+    "enlaces_sin_resolver": 0,
+    "DRC_nativo": {
+      "infracciones": 0,
+      "sin_conectar": 0,
+      "paridad": 0,
+      "exclusiones": 0,
+      "planos": {
+        "In1.Cu": 1,
+        "In2.Cu": 1
+      },
+      "segmentos": 2528,
+      "vias": 181
+    },
+    "fabricacion_liberada": false
+  },
+  "limites": [
+    "Esquema y modelo lógico: no acredita un corte físico ni tiempos instalados.",
+    "Placa ruteada con DRC nativo: comprueba reglas geométricas y paridad, no fabricabilidad, impedancias ni comportamiento térmico.",
+    "Planos interiores con unión maciza a pads pasantes: soldadura manual de conectores sin evaluar.",
+    "No cubre interruptor de potencia en cortocircuito, fallo del propio vigilante ni energía almacenada.",
+    "Rampas y alimentación parcial sin validar; la cota de EN vale sólo con la lógica exactamente a 0 V.",
+    "El reset del controlador no llega a la placa; depende del pull-down de petición y del vigilante.",
+    "Hilo WDI, pulsador de rearme y su recorrido en M12 sin comprobar."
+  ],
+  "medidas": {
+    "retardo_logica_ms": null,
+    "corte_interruptor_ms": null,
+    "descarga_carga_ms": null,
+    "tiempo_cualificacion_medido_s": null,
+    "pulso_clk_medido_us": null,
+    "tiempo_total_permitido_ms": null
+  },
+  "niebla": "OFF",
+  "banco_seco_habilitado": false,
+  "wdi_habilitado": false,
+  "fabricacion_liberada": false,
+  "ensayos_fisicos": 0
+}

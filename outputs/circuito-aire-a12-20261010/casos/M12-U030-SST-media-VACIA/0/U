@@ -1,0 +1,15 @@
+FoamFile
+{ version 2.0; format ascii; class volVectorField; object U; }
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (0 0 0);
+boundaryField
+{
+entrada { type pressureInletOutletVelocity; value uniform (0 0 0); }
+salida { type pressureInletOutletVelocity; value uniform (0 0 0); }
+T1 { type flowRateInletVelocity; volumetricFlowRate constant 9.510931487439452e-07; value uniform (0.303967743034 0 0); }
+T2 { type flowRateInletVelocity; volumetricFlowRate constant 9.424777960769378e-07; value uniform (0.301238157759 0 0); }
+T3 { type flowRateInletVelocity; volumetricFlowRate constant 9.460297248516329e-07; value uniform (0.302343203763 0 0); }
+T4 { type flowRateInletVelocity; volumetricFlowRate constant 9.463651791647939e-07; value uniform (0.302438365328 0 0); }
+T5 { type flowRateInletVelocity; volumetricFlowRate constant 9.457258429162049e-07; value uniform (0.302254869226 0 0); }
+paredes { type noSlip; }
+}

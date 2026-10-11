@@ -1,0 +1,199 @@
+{
+  "revision": "A13-C3",
+  "resultado": "aprobado",
+  "aprobado": true,
+  "error": null,
+  "variantes_aprobadas": 4,
+  "variantes_exigidas": 4,
+  "integrales": {
+    "REF": {
+      "iteracion_final": 800.0,
+      "tiempo_fisico_s": null,
+      "caudales_frontera_m3_s": {
+        "entrada": -0.007897504114168,
+        "salida": 0.00790223169169,
+        "T1": -9.51093148744e-07,
+        "T2": -9.42477796077e-07,
+        "T3": -9.46029724852e-07,
+        "T4": -9.46365179165e-07,
+        "T5": -9.45725842916e-07
+      },
+      "error_balance": 5.206339062556139e-07,
+      "errores_caudal_boquilla": [
+        5.750955267558311e-14,
+        6.59472476627343e-14,
+        3.8813396940895473e-13,
+        2.1782575743145571e-13,
+        2.1660451210436804e-13
+      ],
+      "error_caudal_descarga": 2.219335826225688e-13,
+      "presion_estatica_descarga_pa": {
+        "media_ventana": -71.52618646341087,
+        "minimo_ventana": -72.6544136934,
+        "maximo_ventana": -70.035349766796,
+        "final": -70.86423950682
+      },
+      "deriva_presion": 0.036616853995756905,
+      "residuos_iniciales_max_ventana": {
+        "Ux": 0.00399397437296,
+        "Uy": 0.0101396946237,
+        "Uz": 0.00388197438778,
+        "p": 0.019389251633,
+        "omega": 0.000103018223161,
+        "k": 0.00637740120929
+      },
+      "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+      "clasificacion": "resultado_calculado",
+      "aprobado": true
+    },
+    "E1": {
+      "iteracion_final": 800.0,
+      "tiempo_fisico_s": null,
+      "caudales_frontera_m3_s": {
+        "entrada": -0.007897502332227,
+        "salida": 0.00790223169169,
+        "T1": -9.51093148744e-07,
+        "T2": -9.42477796077e-07,
+        "T3": -9.46029724852e-07,
+        "T4": -9.46365179165e-07,
+        "T5": -9.45725842916e-07
+      },
+      "error_balance": 2.951354560969876e-07,
+      "errores_caudal_boquilla": [
+        5.750955267558311e-14,
+        6.59472476627343e-14,
+        3.8813396940895473e-13,
+        2.1782575743145571e-13,
+        2.1660451210436804e-13
+      ],
+      "error_caudal_descarga": 2.219335826225688e-13,
+      "presion_estatica_descarga_pa": {
+        "media_ventana": -51.400058005068,
+        "minimo_ventana": -52.376848152887995,
+        "maximo_ventana": -50.550366739836,
+        "final": -50.885985125724
+      },
+      "deriva_presion": 0.03553461774054621,
+      "residuos_iniciales_max_ventana": {
+        "Ux": 0.00480814322115,
+        "Uy": 0.00986226880334,
+        "Uz": 0.00601142189613,
+        "p": 0.0425002357131,
+        "omega": 8.97415787425e-05,
+        "k": 0.00559196228088
+      },
+      "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+      "clasificacion": "resultado_calculado",
+      "aprobado": true
+    },
+    "S1": {
+      "iteracion_final": 800.0,
+      "tiempo_fisico_s": null,
+      "caudales_frontera_m3_s": {
+        "entrada": -0.007897485932685,
+        "salida": 0.00790223169169,
+        "T1": -9.51093148744e-07,
+        "T2": -9.42477796077e-07,
+        "T3": -9.46029724852e-07,
+        "T4": -9.46365179165e-07,
+        "T5": -9.45725842916e-07
+      },
+      "error_balance": 1.780169677979639e-06,
+      "errores_caudal_boquilla": [
+        5.750955267558311e-14,
+        6.59472476627343e-14,
+        3.8813396940895473e-13,
+        2.1782575743145571e-13,
+        2.1660451210436804e-13
+      ],
+      "error_caudal_descarga": 2.219335826225688e-13,
+      "presion_estatica_descarga_pa": {
+        "media_ventana": -39.39372766931143,
+        "minimo_ventana": -39.606466428972,
+        "maximo_ventana": -39.23591291274,
+        "final": -39.3836270058
+      },
+      "deriva_presion": 0.009406409044165415,
+      "residuos_iniciales_max_ventana": {
+        "Ux": 0.00267077824142,
+        "Uy": 0.00664303135181,
+        "Uz": 0.00250938735709,
+        "p": 0.0146478395728,
+        "omega": 7.29524447415e-05,
+        "k": 0.00439694056458
+      },
+      "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+      "clasificacion": "resultado_calculado",
+      "aprobado": true
+    },
+    "E1S1": {
+      "iteracion_final": 800.0,
+      "tiempo_fisico_s": null,
+      "caudales_frontera_m3_s": {
+        "entrada": -0.007897500938691,
+        "salida": 0.00790223169169,
+        "T1": -9.51093148744e-07,
+        "T2": -9.42477796077e-07,
+        "T3": -9.46029724852e-07,
+        "T4": -9.46365179165e-07,
+        "T5": -9.45725842916e-07
+      },
+      "error_balance": 1.187883108214813e-07,
+      "errores_caudal_boquilla": [
+        5.750955267558311e-14,
+        6.59472476627343e-14,
+        3.8813396940895473e-13,
+        2.1782575743145571e-13,
+        2.1660451210436804e-13
+      ],
+      "error_caudal_descarga": 2.219335826225688e-13,
+      "presion_estatica_descarga_pa": {
+        "media_ventana": -14.17144134792,
+        "minimo_ventana": -14.300879069052,
+        "maximo_ventana": -14.054935676436,
+        "final": -14.232013342908
+      },
+      "deriva_presion": 0.01735486084851198,
+      "residuos_iniciales_max_ventana": {
+        "Ux": 0.00494565072373,
+        "Uy": 0.00902200820775,
+        "Uz": 0.00720709235726,
+        "p": 0.056685277468,
+        "omega": 6.50796874253e-05,
+        "k": 0.00521837880539
+      },
+      "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+      "clasificacion": "resultado_calculado",
+      "aprobado": true
+    }
+  },
+  "mallas": {
+    "REF": {
+      "celdas": 670688,
+      "incidencias_declaradas": [
+        "***Concave cells (using face planes) found, number of cells: 20443"
+      ]
+    },
+    "E1": {
+      "celdas": 667242,
+      "incidencias_declaradas": [
+        "***Concave cells (using face planes) found, number of cells: 17034"
+      ]
+    },
+    "S1": {
+      "celdas": 730721,
+      "incidencias_declaradas": [
+        "***Concave cells (using face planes) found, number of cells: 22589"
+      ]
+    },
+    "E1S1": {
+      "celdas": 726933,
+      "incidencias_declaradas": [
+        "***Concave cells (using face planes) found, number of cells: 19166"
+      ]
+    }
+  },
+  "validacion_fisica": false,
+  "diseno_seleccionado": null,
+  "cad_piezas_candidatas": false
+}

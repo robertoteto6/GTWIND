@@ -1,0 +1,70 @@
+[
+  {
+    "id": "A13-REF",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 0,
+    "variante": "REF",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "A13-E1",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 0,
+    "variante": "E1",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "A13-S1",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 0,
+    "variante": "S1",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  },
+  {
+    "id": "A13-E1S1",
+    "u": 0.3,
+    "modelo": "kOmegaSST",
+    "malla": 0,
+    "variante": "E1S1",
+    "caudal_principal_m3_s": 0.0078975,
+    "caudales_boquillas_m3_s": [
+      9.510931487439452e-07,
+      9.424777960769378e-07,
+      9.460297248516329e-07,
+      9.463651791647939e-07,
+      9.457258429162049e-07
+    ],
+    "caudal_fan_m3_s": 0.007902231691691753,
+    "medidas": null
+  }
+]

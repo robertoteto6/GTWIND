@@ -1,0 +1,86 @@
+{
+  "revision": "C3-Q6",
+  "resultado": "superado",
+  "alcance": "Esquemas, netlist, modelo de circuito, compilación y placa de cuatro capas con DRC nativo; sin hardware",
+  "pasos": [
+    {
+      "paso": "generacion",
+      "codigo": 0
+    },
+    {
+      "paso": "ruteo",
+      "codigo": 0
+    },
+    {
+      "paso": "normalizacion",
+      "codigo": 0
+    },
+    {
+      "paso": "contrato",
+      "codigo": 0
+    },
+    {
+      "paso": "erc",
+      "codigo": 0
+    },
+    {
+      "paso": "erc-sistema",
+      "codigo": 0
+    },
+    {
+      "paso": "drc",
+      "codigo": 0
+    },
+    {
+      "paso": "netlist-nativa",
+      "codigo": 0
+    },
+    {
+      "paso": "pruebas",
+      "codigo": 0
+    },
+    {
+      "paso": "compilacion",
+      "codigo": 0
+    },
+    {
+      "paso": "esquema-placa",
+      "codigo": 0
+    },
+    {
+      "paso": "esquema-sistema",
+      "codigo": 0
+    },
+    {
+      "paso": "placa-cobre",
+      "codigo": 0
+    },
+    {
+      "paso": "placa-planos",
+      "codigo": 0
+    },
+    {
+      "paso": "pruebas-fallos",
+      "codigo": 0
+    }
+  ],
+  "fuentes_preservadas": true,
+  "registros_preservados": 15,
+  "ERC_placa": 0,
+  "ERC_sistema": 0,
+  "exclusiones": 0,
+  "placa_ruteada": true,
+  "capas_cobre": 4,
+  "DRC_ejecutado": true,
+  "DRC": 0,
+  "sin_conectar": 0,
+  "paridad": 0,
+  "enlaces_sin_resolver": 0,
+  "hardware_construido": false,
+  "niebla": "OFF",
+  "banco_seco_habilitado": false,
+  "wdi_habilitado": false,
+  "fabricacion_liberada": false,
+  "reconstruccion_desde_zip": true,
+  "inyeccion_de_fallos": true
+}

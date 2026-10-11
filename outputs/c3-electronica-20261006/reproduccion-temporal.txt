@@ -1,0 +1,12 @@
+C3 reconstruction: prepare
+C3 reconstruction: route
+C3 reconstruction: canonical
+C3 reconstruction: contract
+C3 reconstruction: native-and-control
+C3 reconstruction: geometry
+C3 reconstruction: assembly
+C3 reconstruction: firmware
+C3 reconstruction: documentation
+C3 reconstruction: viewer
+C3 reconstruction: browser
+PASS: E1/M11 reconstructed with native checks, both firmware profiles and offline browser

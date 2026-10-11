@@ -1,0 +1,12 @@
+{
+  "revision": "C3-P3",
+  "comprobaciones_superadas": true,
+  "puertos": 4,
+  "rutas": 6,
+  "conversion_mm_m": true,
+  "escenarios_umbral_entrada": 3,
+  "completitud_fisica": "pendiente",
+  "encaje_fisico_validado": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF"
+}

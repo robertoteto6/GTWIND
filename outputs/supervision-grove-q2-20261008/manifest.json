@@ -1,0 +1,102 @@
+{
+  "revision": "C3-Q2",
+  "archivos": [
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "47f44e96d4670c1dabfba67954c00886505e5d1457962c7b84193c57bef3489f"
+    },
+    {
+      "ruta": "cad/supervision_grove_q2.py",
+      "sha256": "cf3aa882bf75fe7741b9e311556a62095dda1974c07c8cb6d90883b9719b8ca2"
+    },
+    {
+      "ruta": "cad/visor_supervision_q2.html",
+      "sha256": "2c2b094f16c77312a40e41221198ded96b725c766193a9c8a74d50c3c1bdbd86"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/control-niebla-q1.json",
+      "sha256": "8d26eff75f8b489e7b54c14db4542285eaf89d6564e286a5f020d5445f479bd9"
+    },
+    {
+      "ruta": "data/ficha-supervision-q2.json",
+      "sha256": "8c941c3d7f71b97782212a7d0317b16e022dd95937dfbe356c3784f61e325bd2"
+    },
+    {
+      "ruta": "data/humedo-p3.json",
+      "sha256": "9a6604024878ccafb40ef501c844c787ab200adab8b5d7e0dee046a7706fd9a3"
+    },
+    {
+      "ruta": "data/proyecto-activo.json",
+      "sha256": "f1084f175cfe4cf51e0ae55a90a23d5ed1c7a225712e752dbcc48990fd51f419"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "docs/35-supervision-grove-c3-q2.md",
+      "sha256": "1d0c89f33f85423e62bc3287561abccf2d7454a88cf1897e90be8a2338d13fea"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/LEEME.md",
+      "sha256": "1d0c89f33f85423e62bc3287561abccf2d7454a88cf1897e90be8a2338d13fea"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/analisis-supervision.json",
+      "sha256": "ca806590a2f73bd0b14f4b7f573f684ddd196975983ff1dbef59c22f19807a2e"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/parametros-resueltos.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/verificacion-flujo.json",
+      "sha256": "c9c1fb96b843f4a7d54dd7ff7b6fed62311d4dae5bb9e9b6d85b5d563f327c94"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/verificacion-modelo.json",
+      "sha256": "2ffb9695163068006e9dfa6af6985ed36aba65ac8404285c57fd1df2dfb81f34"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/verificacion-reproduccion.json",
+      "sha256": "a2c927dc58b5e40d4fcb552cadb1d96381699c721505f2f3945b5b1fb847bdfd"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/verificacion-visor.json",
+      "sha256": "b99af8601b628116313005fd26e8d76fc813cfd37fe945ae11d6549802587f73"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/visor-supervision.html",
+      "sha256": "2f2a675c983d9c0816a079bf868b0ef900edb2be8b9dde6579b20b2ee16a2bb0"
+    },
+    {
+      "ruta": "outputs/supervision-grove-q2-20261008/vista-supervision.png",
+      "sha256": "204405c01e98f82cf2c0db721cd55f84343266012004ccada7a557f59b2eb54c"
+    },
+    {
+      "ruta": "tests/supervision_grove_q2_test.py",
+      "sha256": "b2ee06937125546b5953bf5233be97b0a8428d59375d924f79ba99cfca4f2f1f"
+    },
+    {
+      "ruta": "tests/supervision_grove_q2_visor_test.cjs",
+      "sha256": "b4c6bd605810e29b9259732598076e38bcb136b5f9379e9c7448fb7a67e5378f"
+    }
+  ],
+  "fabricacion_liberada": false
+}

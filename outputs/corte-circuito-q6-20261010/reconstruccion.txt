@@ -1,0 +1,1 @@
+{"revision": "C3-Q6", "resultado": "superado", "paquete": "outputs/corte-circuito-q6-20261010/corte-circuito-c3-q6.zip", "reconstruccion": false, "placa_ruteada": true, "DRC": 0, "niebla": "OFF"}

@@ -1,0 +1,235 @@
+{
+  "revision": "C3-Q6",
+  "capas_cobre": 4,
+  "planos_interiores": {
+    "GND": "In1.Cu",
+    "+3V3_LOGICA": "In2.Cu"
+  },
+  "rejilla_mm": 0.1,
+  "pista_mm": 0.18,
+  "pista_12v_mm": 0.5,
+  "separacion_objetivo_mm": 0.15,
+  "via_mm": [
+    0.6,
+    0.3
+  ],
+  "pads": 260,
+  "segmentos": 2528,
+  "vias": 181,
+  "pendientes_primera_pasada": 8,
+  "retiradas_y_reruteos": 93,
+  "retiradas_max": 600,
+  "enlaces": [
+    {
+      "net": "+3V3_LOGICA",
+      "plano_interior": true,
+      "capa": "In2.Cu",
+      "pads_smd_con_via": 43,
+      "vias_al_plano": 31,
+      "pads_pasantes": 1
+    },
+    {
+      "net": "GND",
+      "plano_interior": true,
+      "capa": "In1.Cu",
+      "pads_smd_con_via": 61,
+      "vias_al_plano": 47,
+      "pads_pasantes": 6
+    },
+    {
+      "net": "+12V_LED",
+      "enlaces": 1
+    },
+    {
+      "net": "+12V_BUCK",
+      "enlaces": 1
+    },
+    {
+      "net": "+12V_FAN",
+      "enlaces": 3
+    },
+    {
+      "net": "+12V_FAN_PRE_CORTE",
+      "enlaces": 2
+    },
+    {
+      "net": "WDO_N",
+      "enlaces": 1
+    },
+    {
+      "net": "CUAL_CT",
+      "enlaces": 1
+    },
+    {
+      "net": "WD_CWD",
+      "enlaces": 1
+    },
+    {
+      "net": "REARME_RAW",
+      "enlaces": 2
+    },
+    {
+      "net": "REARME_ALIM",
+      "enlaces": 1
+    },
+    {
+      "net": "SENSE_3V3",
+      "enlaces": 2
+    },
+    {
+      "net": "PERMISO",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_FAULT_N",
+      "enlaces": 3
+    },
+    {
+      "net": "REPOSO",
+      "enlaces": 1
+    },
+    {
+      "net": "REARME",
+      "enlaces": 2
+    },
+    {
+      "net": "CLK_REARME",
+      "enlaces": 1
+    },
+    {
+      "net": "WDO_RAW_N",
+      "enlaces": 2
+    },
+    {
+      "net": "CUAL_MR_N",
+      "enlaces": 2
+    },
+    {
+      "net": "FAN_PERMISO",
+      "enlaces": 2
+    },
+    {
+      "net": "VALIDO",
+      "enlaces": 3
+    },
+    {
+      "net": "CUALIFICADO",
+      "enlaces": 2
+    },
+    {
+      "net": "REARME_FILT",
+      "enlaces": 2
+    },
+    {
+      "net": "WDI",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_REQ",
+      "enlaces": 3
+    },
+    {
+      "net": "PG_LOGICA",
+      "enlaces": 3
+    },
+    {
+      "net": "MIST_MANDO",
+      "enlaces": 2
+    },
+    {
+      "net": "MIST_ILIM",
+      "enlaces": 1
+    },
+    {
+      "net": "TACH_FILTRADO",
+      "enlaces": 2
+    },
+    {
+      "net": "MIST_SIG",
+      "enlaces": 2
+    },
+    {
+      "net": "FAN_GATE_N",
+      "enlaces": 2
+    },
+    {
+      "net": "FAN_GATE_P",
+      "enlaces": 2
+    },
+    {
+      "net": "PWM_GATE",
+      "enlaces": 2
+    },
+    {
+      "net": "BUCK_SENSE",
+      "enlaces": 2
+    },
+    {
+      "net": "LED_GATE",
+      "enlaces": 2
+    },
+    {
+      "net": "FAN_PERMISO_AND",
+      "enlaces": 1
+    },
+    {
+      "net": "FAN_GATE_RETORNO",
+      "enlaces": 1
+    },
+    {
+      "net": "LED_BUFFER",
+      "enlaces": 1
+    },
+    {
+      "net": "+5V_MIST",
+      "enlaces": 4
+    },
+    {
+      "net": "PG_RAW",
+      "enlaces": 3
+    },
+    {
+      "net": "PWM_SALIDA_AISLADOR",
+      "enlaces": 1
+    },
+    {
+      "net": "PWM_FAN",
+      "enlaces": 1
+    },
+    {
+      "net": "LED_NEG_CONMUTADO",
+      "enlaces": 1
+    },
+    {
+      "net": "TACH_RAW",
+      "enlaces": 3
+    },
+    {
+      "net": "TACH_LOGICA",
+      "enlaces": 1
+    },
+    {
+      "net": "GROVE_EN",
+      "enlaces": 2
+    },
+    {
+      "net": "GROVE_FAULT_RAW_N",
+      "enlaces": 2
+    },
+    {
+      "net": "LED_MANDO",
+      "enlaces": 2
+    },
+    {
+      "net": "PWM_MANDO_INVERTIDO",
+      "enlaces": 2
+    },
+    {
+      "net": "+5V_BUCK",
+      "enlaces": 8
+    }
+  ],
+  "fallos": [],
+  "ruteada": true,
+  "validacion_nativa_pendiente": true
+}

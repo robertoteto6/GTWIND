@@ -1,0 +1,13 @@
+{
+  "aprobado": true,
+  "unidades_STL": "mm",
+  "unidades_malla": "m",
+  "factor_lectura_OpenFOAM": 0.001,
+  "error_max_posicion_m": 7.629394532804312e-09,
+  "tolerancia_representacion_m": 1e-07,
+  "caras_comparadas": 233658,
+  "geometria_fisica_conservada": true,
+  "nueva_comprobacion_malla_obligatoria": true,
+  "fuente_anterior_sha256": "66c4ff61b8addea072d58bc3aae1767ffd4b781af66c350469f1be2a113cddad",
+  "fuente_actual_sha256": "5446203fa59cb882b20a7dc6152ffacd82db21c58ed94a5d8f9a165707e8593b"
+}
