@@ -43,7 +43,7 @@ Con la cámara de 400 × 150 mm, el cociente de la envolvente frontal del coche 
 
 La reducción de ancho podría permitir posteriormente carcasas de aproximadamente 380 o 340 mm, sin prometer ahora esa compactación. Para coches más largos o altos se recalculan márgenes y paso libre: la escala por sí sola no garantiza que todas las miniaturas quepan. Un suplemento de altura de 30 mm permite comparar cámaras de 150 y 180 mm; aumenta la altura total y se debe cotizar.
 
-La [base de 14 coches 1:18 y su efecto en C1](03-base-coches-1-18.md) permite seleccionar la miniatura y recalcular márgenes, sección y caudal. El 296 GTB y el Huracán Performante mantienen por estimación 80 mm de estela dentro de los 400 mm; un Sián necesitaría aproximadamente 417 mm para conservar 60 mm delante y 80 mm detrás. No se reserva una cámara universal: se medirán el coche elegido, su ala y retrovisores y se ajustarán cámara, apoyo y boquillas. La [hoja editable](../outputs/coches-1-18-20261003/base-coches-1-18.xlsx) deja el coste C1 pendiente hasta cotizar sus componentes; las cifras B0 se identifican como históricas.
+La [base de 14 coches 1:18 y su efecto en C1](03-base-coches-1-18.md) permite seleccionar la miniatura y recalcular márgenes, sección y caudal. El 296 GTB y el Huracán Performante mantienen por estimación 80 mm de estela dentro de los 400 mm; un Sián necesitaría aproximadamente 417 mm para conservar 60 mm delante y 80 mm detrás. No se reserva una cámara universal: se medirán el coche elegido, su ala y retrovisores y se ajustarán cámara, apoyo y boquillas. La [hoja editable](../data/coches-1-18.xlsx) deja el coste C1 pendiente hasta cotizar sus componentes; las cifras B0 se identifican como históricas.
 
 ## Recorrido del aire
 

@@ -14,7 +14,7 @@ Como comparación histórica, un coche de 49,99 € reduciría el banco **B0 de 
 
 ## Archivos y uso
 
-- [Hoja editable: catálogo, aerodinámica e impacto](../outputs/coches-1-18-20261003/base-coches-1-18.xlsx).
+- [Hoja editable: catálogo, aerodinámica e impacto](../data/coches-1-18.xlsx).
 - [CSV](../data/coches-1-18.csv), [JSON](../data/coches-1-18.json) y [base SQLite](../data/coches-1-18.sqlite): mismos 14 registros, con identificador estable y fuentes.
 - [Guía de datos y cálculos](../data/README.md).
 

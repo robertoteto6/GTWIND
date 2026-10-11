@@ -95,7 +95,7 @@ Consulta: 3 de octubre de 2026. Contiene 14 candidatos, 39 referencias de fuente
 - `coches-1-18.csv`: tabla de 14 filas, separador coma y UTF-8 con BOM. Elegir estos ajustes al importar en Excel en español.
 - `coches-1-18.json`: registros completos, fuentes, metadatos y supuestos del proyecto.
 - `coches-1-18.sqlite`: tablas `coches`, `fuentes` y `metadatos`; `id` identifica de forma estable cada modelo.
-- La hoja Excel editable (pestañas Impacto, Catalogo y Aerodinamica) formaba parte de la entrega `outputs/coches-1-18-20261003`, retirada el 11 de octubre de 2026.
+- [coches-1-18.xlsx](coches-1-18.xlsx): hoja Excel editable con las pestañas Impacto, Catalogo y Aerodinamica. Antes estaba en `outputs/coches-1-18-20261003/base-coches-1-18.xlsx`.
 - [Análisis del proyecto](../docs/03-base-coches-1-18.md): selección, limitaciones y efecto en cabina, aire y presupuesto.
 
 Los formatos son una misma fotografía inicial. Editar Excel no actualiza automáticamente JSON, CSV o SQLite. Al actualizar, conservar los ID, documentar fecha y fuente, y sincronizar explícitamente las copias necesarias. Añadir nuevas filas requiere ampliar las tablas y rangos de cálculo del Excel; el archivo actual calcula los 14 candidatos.
@@ -115,8 +115,6 @@ Los formatos son una misma fotografía inicial. Editar Excel no actualiza autom�
 La disponibilidad describe la ficha consultada. «Añadir al carrito» no garantiza existencias futuras ni entrega. El precio del Solido agotado no se considera una oferta disponible. No se han aplicado descuentos ni convertido divisas. La base no contiene compras realizadas.
 
 ## Fórmulas del Excel
-
-La hoja se retiró con su entrega; estas son las fórmulas que aplicaba sobre los datos que siguen aquí.
 
 En Impacto, C5 fija la escala 18; C6:C20 contienen cabina, margen, velocidades, viscosidad y referencias de presupuesto B0 histórico. C18 = presupuesto B0 − coche incluido en B0. C21 es el coste del resto de C1, excluyendo coche: queda vacío hasta cotizarlo. El presupuesto actual de ensayos es flexible; 250 € es solo referencia histórica. En Catalogo M:O se introducen las medidas físicas completas, incluyendo espejos y ala.
 

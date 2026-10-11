@@ -141,7 +141,7 @@ La propuesta C1 y el banco B0 son antecedentes; C2-D1 es la anterior vitrina com
 
 ## Base de coches 1:18
 
-La [investigación de 14 miniaturas y su efecto en GTWIND](docs/03-base-coches-1-18.md) compara fabricante, referencia, precio, disponibilidad, dimensiones y aerodinámica publicada del vehículo real. La [hoja editable](outputs/coches-1-18-20261003/base-coches-1-18.xlsx) recalcula espacio, estela, ocupación de sección, Reynolds y coste. La base también está en [CSV](data/coches-1-18.csv), [JSON](data/coches-1-18.json) y [SQLite](data/coches-1-18.sqlite), con [guía de datos](data/README.md).
+La [investigación de 14 miniaturas y su efecto en GTWIND](docs/03-base-coches-1-18.md) compara fabricante, referencia, precio, disponibilidad, dimensiones y aerodinámica publicada del vehículo real. La [hoja editable](data/coches-1-18.xlsx) recalcula espacio, estela, ocupación de sección, Reynolds y coste. La base también está en [CSV](data/coches-1-18.csv), [JSON](data/coches-1-18.json) y [SQLite](data/coches-1-18.sqlite), con [guía de datos](data/README.md).
 
 El 296 GTB y el Huracán Performante permiten conservar por estimación los 80 mm de estela en la cámara de 400 mm; otros coches necesitarían ajustar su largo. Cada C1 se dimensionará para el modelo elegido tras medirlo. La comparación de costes usa B0 como referencia histórica y deja el total C1 pendiente de cotización. Las prestaciones aerodinámicas del vehículo real no se atribuyen a su miniatura.
 
