@@ -1,0 +1,22 @@
+{
+  "estado": "borrador incompleto aplazado; no comprobado",
+  "motivo": "Prioridad del usuario: aire y trazas antes de parametrizar",
+  "archivos": [
+    {
+      "ruta": "borradores/parametrizacion-mastiles-p7-20261009/LEEME.md",
+      "sha256": "279bc911db90d97107e546f6d34fe2c340b03b046990d2eb39b003a3b2a6d75b"
+    },
+    {
+      "ruta": "borradores/parametrizacion-mastiles-p7-20261009/cad/mastiles_parametricos_p7.py",
+      "sha256": "63338262f72c7f737be66d903f51e79014548819e5859471f82b5849506e2c4a"
+    },
+    {
+      "ruta": "borradores/parametrizacion-mastiles-p7-20261009/data/mastiles-m12-referencia.json",
+      "sha256": "0a8c888f87c85bf4142d3de142f337a3a44f81fe51ceedb3050d01d20eebeaf0"
+    },
+    {
+      "ruta": "borradores/parametrizacion-mastiles-p7-20261009/data/mastiles-parametricos-p7.json",
+      "sha256": "214a5c908fc94c03de80bd7e1c4df07f59fb1cd8128e16025ea91a9c3ec2c52f"
+    }
+  ]
+}

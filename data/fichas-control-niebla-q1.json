@@ -1,0 +1,35 @@
+{
+  "consulta": "2026-10-07",
+  "tipo": "Datos de fabricante; no medidas del conjunto",
+  "grove": {
+    "referencia": "Seeed 101020090",
+    "url": "https://wiki.seeedstudio.com/Grove-Water_Atomization/",
+    "tension_nominal_v": 5,
+    "potencia_maxima_w": 2,
+    "rizado_maximo_vpp": 0.1,
+    "rango_tension_admisible_v": null
+  },
+  "buck": {
+    "referencia": "TRACO TSR 1-2450",
+    "url": "https://www.tracopower.com/tsr1-datasheet",
+    "documento": "TSR 1 Series, 7 febrero 2024, página 2",
+    "tension_nominal_v": 5,
+    "ajuste_maximo_fraccion": 0.02,
+    "regulacion_linea_maxima_fraccion": 0.002,
+    "regulacion_carga_maxima_fraccion": 0.004,
+    "rizado_tipico_vpp": 0.05,
+    "rizado_maximo_vpp": null,
+    "condiciones": "Entrada nominal, carga resistiva completa, +25 °C tras calentamiento salvo indicación distinta; regulación de carga 10–100 %."
+  },
+  "interruptor": {
+    "referencia": "TPS2553DBVR-1",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "documento": "SLVS841F, tablas 7.5 y ecuación 1",
+    "ecuacion_minimo": [25230, 1.016],
+    "ecuacion_nominal": [23950, 0.977],
+    "ecuacion_maximo": [22980, 0.94],
+    "unidades_ecuaciones": "R en kΩ, resultado en mA; incluye proceso/temperatura, añadir tolerancia del resistor",
+    "tabla_49_9k_menos40_a125c_a": [0.475, 0.52, 0.565],
+    "nota": "Tabla de características y envolvente por ecuaciones se conservan separadas. No usar R_on al limitar corriente."
+  }
+}

@@ -1,0 +1,680 @@
+{
+  "revision": "C3-Q6",
+  "fecha": "2026-10-10",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "continua_candidatos": [
+    "C3-Q3",
+    "C3-Q4",
+    "C3-Q5"
+  ],
+  "sustituye_referencia": false,
+  "salida": "outputs/corte-circuito-q6-20261010",
+  "eda": "electronica/c3-q6",
+  "firmware": "firmware/gtwind_c3_q5",
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "habilitar_banco_seco": false,
+  "habilitar_wdi": false,
+  "gpio_wdi": {
+    "gpio": 4,
+    "etiqueta_nano": "A3",
+    "header": "JP1",
+    "posicion": 7,
+    "clasificacion_posicion": "Derivada de la secuencia A0-A3 ya usada en Q3 (A1 = JP1 posición 5); contrastar con el pinout oficial antes de cablear"
+  },
+  "temporizador": {
+    "componente": "TPS3808G01",
+    "condensador_ct_nf": 220,
+    "tolerancia_condensador_supuesta": {
+      "min": -0.27,
+      "max": 0.1
+    },
+    "clasificacion_tolerancia": "Supuesto: X7R 10 % con deriva térmica 15 % y envejecimiento; referencia comercial sin elegir",
+    "fila_ficha_180nf_s": {
+      "min": 0.62,
+      "typ": 1.03,
+      "max": 1.44
+    }
+  },
+  "filtro_mr": {
+    "resistencia_ohm": 10000,
+    "tolerancia_resistencia": 0.01,
+    "condensador_nf": 1,
+    "tolerancia_condensador": 0.05
+  },
+  "filtro_rearme": {
+    "serie_ohm": 10000,
+    "bajada_ohm": 10000,
+    "fuente_ohm": 1000,
+    "condensador_nf": 100
+  },
+  "componentes": [
+    {
+      "id": "UWD",
+      "kind": "VSON-8-DRB",
+      "value": "TPS3431SDRBR",
+      "at": [
+        49.3,
+        21.0
+      ],
+      "pines": 9,
+      "referencia": "TI TPS3431 (DRB)",
+      "especificacion": "Vigilante: CWD 10 kΩ a VDD y SET1 alto (170/200/230 ms); EN fijo alto; ENOUT sin conectar; sufijo de pedido sin confirmar"
+    },
+    {
+      "id": "UQ",
+      "kind": "SOT-23-6",
+      "value": "TPS3808G01DBVR",
+      "at": [
+        51.2,
+        14.5
+      ],
+      "pines": 6,
+      "referencia": "TI TPS3808G01DBVR",
+      "especificacion": "Temporizador de cualificación: SENSE = VALIDO, /MR = reposo filtrado, CT 220 nF"
+    },
+    {
+      "id": "USCH",
+      "kind": "SOT-23-6",
+      "value": "SN74LVC2G17DBVR",
+      "at": [
+        64.7,
+        14.5
+      ],
+      "pines": 6,
+      "referencia": "TI SN74LVC2G17DBVR",
+      "especificacion": "Schmitt: canal 1 /WDO, canal 2 pulsador de rearme"
+    },
+    {
+      "id": "UVALID",
+      "kind": "SOT-23-6",
+      "value": "SN74LVC1G11DBVR",
+      "at": [
+        69.2,
+        14.5
+      ],
+      "pines": 6,
+      "referencia": "TI SN74LVC1G11DBVR",
+      "especificacion": "VALIDO = /WDO AND PG AND /FAULT"
+    },
+    {
+      "id": "ULATCH",
+      "kind": "SM8-DCT",
+      "value": "SN74LVC1G74DCTR",
+      "at": [
+        63,
+        19.6
+      ],
+      "pines": 8,
+      "referencia": "TI SN74LVC1G74DCTR",
+      "especificacion": "Memoria de permiso: D y /PRE altos, /CLR = VALIDO, CLK = pulso de rearme cualificado"
+    },
+    {
+      "id": "UIDLE",
+      "kind": "SOT-23-5",
+      "value": "SN74LVC1G02DBVR",
+      "at": [
+        62.9,
+        27.3
+      ],
+      "pines": 5,
+      "referencia": "TI SN74LVC1G02DBVR",
+      "especificacion": "REPOSO = NOR(petición, rearme)"
+    },
+    {
+      "id": "UCLK",
+      "kind": "SOT-23-5",
+      "value": "SN74LVC1G08DBVR",
+      "at": [
+        67.3,
+        27.3
+      ],
+      "pines": 5,
+      "referencia": "TI SN74LVC1G08DBVR",
+      "especificacion": "CLK = CUALIFICADO AND rearme"
+    },
+    {
+      "id": "RCWD",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        49.3,
+        18.0
+      ]
+    },
+    {
+      "id": "RWDO",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        54.5,
+        18.0
+      ]
+    },
+    {
+      "id": "RWDI",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        42.1,
+        13.2
+      ]
+    },
+    {
+      "id": "RQ",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        59.5,
+        15.4
+      ]
+    },
+    {
+      "id": "RMR",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        54.5,
+        23.6
+      ]
+    },
+    {
+      "id": "RARMSRC",
+      "kind": "R-0805",
+      "value": "1k 1%",
+      "at": [
+        38.5,
+        24.0
+      ]
+    },
+    {
+      "id": "RARMLOW",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        38.5,
+        22.0
+      ]
+    },
+    {
+      "id": "RARMS",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        38.5,
+        20.0
+      ]
+    },
+    {
+      "id": "CWDD",
+      "kind": "C-0805",
+      "value": "100n",
+      "at": [
+        49.3,
+        24.0
+      ]
+    },
+    {
+      "id": "CQD",
+      "kind": "C-0805",
+      "value": "100n",
+      "at": [
+        55.7,
+        13.2
+      ]
+    },
+    {
+      "id": "CQT",
+      "kind": "C-0805",
+      "value": "220n X7R 10%",
+      "at": [
+        55.7,
+        15.4
+      ]
+    },
+    {
+      "id": "CSCH",
+      "kind": "C-0805",
+      "value": "100n",
+      "at": [
+        59.5,
+        13.2
+      ]
+    },
+    {
+      "id": "CLAT",
+      "kind": "C-0805",
+      "value": "100n",
+      "at": [
+        63,
+        23.0
+      ]
+    },
+    {
+      "id": "CLOG",
+      "kind": "C-0805",
+      "value": "100n",
+      "at": [
+        71.7,
+        27.3
+      ]
+    },
+    {
+      "id": "CMR",
+      "kind": "C-0805",
+      "value": "1n C0G 5%",
+      "at": [
+        42.1,
+        15.4
+      ]
+    },
+    {
+      "id": "CARM",
+      "kind": "C-0805",
+      "value": "100n",
+      "at": [
+        38.5,
+        18.0
+      ]
+    },
+    {
+      "id": "TPPERM",
+      "kind": "TP-1mm",
+      "value": "PERMISO",
+      "at": [
+        70.8,
+        22.0
+      ]
+    }
+  ],
+  "sustituciones": [
+    {
+      "id_anterior": "GROVEAND",
+      "id": "UEN",
+      "kind": "SOT-23-6",
+      "value": "SN74LVC1G11DBVR",
+      "pines": 6,
+      "referencia": "TI SN74LVC1G11DBVR",
+      "especificacion": "EN = PERMISO AND VALIDO AND petición; sustituye la AND de dos entradas de Q3"
+    }
+  ],
+  "puertos": {
+    "JCORTE": {
+      "ref": "J7",
+      "at": [
+        32.5,
+        27
+      ],
+      "vertical": false,
+      "nets": [
+        "WDI",
+        "REARME_ALIM",
+        "REARME_RAW"
+      ],
+      "correspondencia": [
+        "MCU:A3",
+        "BREARME:1",
+        "BREARME:2"
+      ]
+    }
+  },
+  "redes": {
+    "WDI": [
+      "MCU:A3",
+      "UWD:6",
+      "RWDI:1"
+    ],
+    "WD_CWD": [
+      "UWD:2",
+      "RCWD:1"
+    ],
+    "WDO_RAW_N": [
+      "UWD:7",
+      "RWDO:2",
+      "USCH:1"
+    ],
+    "WDO_N": [
+      "USCH:6",
+      "UVALID:1"
+    ],
+    "VALIDO": [
+      "UVALID:4",
+      "ULATCH:6",
+      "UEN:3",
+      "UQ:5"
+    ],
+    "PERMISO": [
+      "ULATCH:5",
+      "UEN:1",
+      "TPPERM:1"
+    ],
+    "REARME_ALIM": [
+      "RARMSRC:2",
+      "BREARME:1"
+    ],
+    "REARME_RAW": [
+      "BREARME:2",
+      "RARMLOW:1",
+      "RARMS:1"
+    ],
+    "REARME_FILT": [
+      "RARMS:2",
+      "CARM:1",
+      "USCH:3"
+    ],
+    "REARME": [
+      "USCH:4",
+      "UIDLE:2",
+      "UCLK:2"
+    ],
+    "REPOSO": [
+      "UIDLE:4",
+      "RMR:1"
+    ],
+    "CUAL_MR_N": [
+      "RMR:2",
+      "CMR:1",
+      "UQ:3"
+    ],
+    "CUAL_CT": [
+      "UQ:4",
+      "CQT:1"
+    ],
+    "CUALIFICADO": [
+      "UQ:1",
+      "RQ:2",
+      "UCLK:1"
+    ],
+    "CLK_REARME": [
+      "UCLK:4",
+      "ULATCH:1"
+    ]
+  },
+  "ampliaciones": {
+    "+3V3_LOGICA": [
+      "UWD:1",
+      "UWD:3",
+      "UWD:5",
+      "RCWD:2",
+      "RWDO:1",
+      "USCH:5",
+      "UVALID:5",
+      "ULATCH:8",
+      "ULATCH:2",
+      "ULATCH:7",
+      "UQ:6",
+      "RQ:1",
+      "UIDLE:5",
+      "UCLK:5",
+      "UEN:5",
+      "RARMSRC:1",
+      "CWDD:1",
+      "CQD:1",
+      "CSCH:1",
+      "CLAT:1",
+      "CLOG:1"
+    ],
+    "GND": [
+      "UWD:4",
+      "UWD:9",
+      "USCH:2",
+      "UVALID:2",
+      "ULATCH:4",
+      "UQ:2",
+      "UIDLE:3",
+      "UCLK:3",
+      "UEN:2",
+      "RWDI:2",
+      "RARMLOW:2",
+      "CARM:2",
+      "CMR:2",
+      "CQT:2",
+      "CWDD:2",
+      "CQD:2",
+      "CSCH:2",
+      "CLAT:2",
+      "CLOG:2"
+    ],
+    "PG_LOGICA": [
+      "UVALID:3"
+    ],
+    "GROVE_FAULT_N": [
+      "UVALID:6"
+    ],
+    "GROVE_REQ": [
+      "UEN:6",
+      "UIDLE:1"
+    ],
+    "GROVE_EN": [
+      "UEN:4"
+    ]
+  },
+  "terminales_nc": [
+    "UWD:8",
+    "ULATCH:3"
+  ],
+  "medidas": {
+    "retardo_logica_ms": null,
+    "corte_interruptor_ms": null,
+    "descarga_carga_ms": null,
+    "tiempo_cualificacion_medido_s": null,
+    "pulso_clk_medido_us": null,
+    "tiempo_total_permitido_ms": null
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/compilar_control_c3.py",
+      "sha256": "517ed71278154529b7301ae850fc4c95633f68ec72c6792eede13dd9cf9fd7d7"
+    },
+    {
+      "ruta": "cad/corte_independiente_q4.py",
+      "sha256": "553359ea59a9232b70044726c7d9ee98a8c164505530602c12ce6bfa506dc49d"
+    },
+    {
+      "ruta": "cad/huellas_q6/SM8-DCT.kicad_mod",
+      "sha256": "3751634722acf5d082ff420585d36df4b923f3df49e76c94521a46f2fb9590f5"
+    },
+    {
+      "ruta": "cad/huellas_q6/TP-1mm.kicad_mod",
+      "sha256": "590f8bf23a6f3aab0484b88b08518909c34420873699be185fce25f1e62a8116"
+    },
+    {
+      "ruta": "cad/huellas_q6/VSON-8-DRB.kicad_mod",
+      "sha256": "d3a3c2322ae75d69ded92a624bda1325b4a09ec4fbe1a740b94c6641a21af6dd"
+    },
+    {
+      "ruta": "cad/normalizar_electronica_c3.py",
+      "sha256": "050a6c45b82eb009e5b220cdd1df057422cf79f78156dbda79c28a13263197a4"
+    },
+    {
+      "ruta": "cad/preparar_contrato_electrico_c3.py",
+      "sha256": "7458068ee6685d854fe1908035d0a594e172809dcd50e9201f3b37bc7ecbf917"
+    },
+    {
+      "ruta": "cad/preparar_electronica_c3.py",
+      "sha256": "2fc9f9ee9702b3c65e33b2d63254ddec1f000d47a4f43d5896b09d59d87f353f"
+    },
+    {
+      "ruta": "cad/preparar_grove_q3.py",
+      "sha256": "d79db391585b00ded2d1533c239fdded42f989cbc1b850a1ea03f36565b49d3b"
+    },
+    {
+      "ruta": "cad/preparar_placa_arnes_c2.py",
+      "sha256": "025e89515f7f6bb0e0cb671a79a112075fab4e92680cc813148abcbcec3a62c5"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "cad/rutear_electronica_c3.py",
+      "sha256": "c9386069a45f082ad70461816f75f9f1253d5129f9c17610a87f6ba580040ec2"
+    },
+    {
+      "ruta": "cad/supervision_grove_q2.py",
+      "sha256": "cf3aa882bf75fe7741b9e311556a62095dda1974c07c8cb6d90883b9719b8ca2"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/control-coordinado-q5.json",
+      "sha256": "fc4036cc604f98c3bd0e4de1e4ce0d89337362badcdaa5a8898442bcb29f940e"
+    },
+    {
+      "ruta": "data/corte-independiente-q4.json",
+      "sha256": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8"
+    },
+    {
+      "ruta": "data/electronica-grove-q3.json",
+      "sha256": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f"
+    },
+    {
+      "ruta": "data/fichas-corte-q4.json",
+      "sha256": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c"
+    },
+    {
+      "ruta": "data/fichas-corte-q6.json",
+      "sha256": "9e44c1da56704544567dab46247ae6a2a46f25fa164bd1a8ad72acb0de32e7fb"
+    },
+    {
+      "ruta": "data/fichas-grove-q3.json",
+      "sha256": "1a856c51e5c5224d1c7f2dcca7f86c34c80c8b295e5fd704a969fd58895055f9"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/tps3431.pdf",
+      "sha256": "99bf5dbfffe06e8f85d9a86cfb777a0151e85b4a103033bc025f4897a0bdc6f3"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc1g02.pdf",
+      "sha256": "38895735614b7fee3e6ccee1c02026dc1256ff83da5375cdcc4022ad84460d0f"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc1g11.pdf",
+      "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc2g17.pdf",
+      "sha256": "624dbe55679d2fed4123b0d7708cd0d295efcc78de395e71a0caf5cd13cbc216"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/tps3808.pdf",
+      "sha256": "74d889c0f68af88032f1633c26381817cc03e10d9fd3b4c177a044ad3ed86eed"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "electronica/c3-e1/colocacion.json",
+      "sha256": "955565eed187f3be94766783716fe48d1a445ce215a859a74a0698290957792f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/perfil.h",
+      "sha256": "f91ada93b84be87b12b1093efcf196402bd7755dceb5239abf3c488b701027ef"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/README.md",
+      "sha256": "eb050d33a8e8034ac783d4d20ebc9935325f574f1c0d108ba8a754d20c55b9ca"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/ajustes_q5.h",
+      "sha256": "97808246642bc2ad228dfab49d300c055db4e06a508c53bccf17899b2e3dc92f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/control.h",
+      "sha256": "d1493254660d363c8b75bb81a6830b1e6e1362f68ede39416ae6262e4f7f7381"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/coordinador.h",
+      "sha256": "950ec300806f1c8274edbc1dd7984059c178a079744a1dbe7e8c8a03fa688b53"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/gtwind_c3_q5.ino",
+      "sha256": "aba3b13ab88cc8844891e31d1f6f01eac3e47e711d6ae7d624570863397e1cf4"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/latido.h",
+      "sha256": "e94c587dbad248418e63eba06c7a77eb12316943aa82031a4d83e5d976487426"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/perfil.h",
+      "sha256": "1b5840c9e510f2d44fddeed24bf043b35d847bf6d10b6b8d798977d584ed898a"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/C-0805.kicad_mod",
+      "sha256": "99fff2e6692af4126feb9f9ebdfd454834bf414b13d04be0d075dffc23cfbd02"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/R-0805.kicad_mod",
+      "sha256": "34ef5a7238e8aa2622071b1ded0ce1aaaf9fd5fd2fa2d5e9914f8ee250ac3f7c"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOIC-8.kicad_mod",
+      "sha256": "c11287038ffba034da8faed0c90c4ef9d7d34bb728d370c841215c275677dcaf"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-5.kicad_mod",
+      "sha256": "559f4c60fd9a2f3b575b5c4efb9bcb51863ea2c8e3837c27504059c8fa704827"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-6.kicad_mod",
+      "sha256": "fa43b3b798136815af9733d3fe45e1547111765e49c0274d86c8ea7942f8e63b"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23.kicad_mod",
+      "sha256": "db5b998f0d36708205a4b8edc0db1501deb0246a81b52e9cb036cfd58b7570d3"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TO-220.kicad_mod",
+      "sha256": "d736a000415c944a7f1f47f396c126a4b78c9a96d6f81223ba1df51c9352f2af"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TSR-1.kicad_mod",
+      "sha256": "c2ef3bce5e591cd4ca4d1afbbc107ed98fb273d4b69d78f4389f4fc13536dc67"
+    }
+  ],
+  "puntos_de_medida": {
+    "WDI": "J7 pad 1",
+    "WDO_N": "USCH pin 6 / UVALID pin 1; /WDO sin acondicionar en RWDO pad 2",
+    "PERMISO": "TP1 (TPPERM)",
+    "CUALIFICADO": "RQ pad 2",
+    "GROVE_EN": "RGENLOW pad 1",
+    "GROVE_FAULT_N": "J6 pad 2",
+    "tension_carga": "J3 pad 2 (+5V_MIST)"
+  }
+}

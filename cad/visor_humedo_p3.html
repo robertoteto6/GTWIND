@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GTWIND · Módulo húmedo C3-P3</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef1f5;color:#243447;font:16px system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:24px}h1{font-size:26px;margin:0 0 8px}h2{font-size:20px;margin-top:28px}p{line-height:1.5}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}button,select{font:inherit;padding:9px;border:1px solid #bcc5d0;border-radius:6px;background:white;color:#243447;max-width:100%}label{display:flex;align-items:center;gap:8px;max-width:100%;flex-wrap:wrap}input[type=range]{width:220px;max-width:100%}canvas{display:block;width:100%;height:520px;background:#e8ecf1;border-radius:8px;touch-action:none}output{display:block;line-height:1.5;margin-top:12px}.notice{padding:14px;background:#fff5dc;border-radius:8px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px;border-bottom:1px solid #cad2dd}li{line-height:1.6;overflow-wrap:anywhere}a{color:#126378}@media(max-width:600px){main{padding:14px}canvas{height:380px}h1{font-size:22px}}
+</style></head><body><main>
+<h1>GTWIND · Módulo húmedo C3-P3</h1>
+<p>Estudio independiente sobre M12/N4 · Electrónica C3-E1 · Niebla OFF · Fabricación no liberada</p>
+<p class="notice">El plano azul es una cota geométrica ajustable, no agua medida ni un nivel de llenado autorizado. El vaso ámbar muestra su envolvente exterior nominal. Capacidad útil y rango operativo: pendientes.</p>
+<nav><label>Vista <select id="mode"><option value="cut">Corte de la campana</option><option value="whole">Campana completa</option><option value="routes">Tubos y puntos bajos</option></select></label>
+<label>Puerto <select id="port"><option value="all">Todos los puertos</option><option value="entrada_aire">Entrada de aire</option><option value="salida_lateral">Salida común de aerosol</option><option value="paso_seco">Paso seco T5</option><option value="transductor">Cable del transductor</option></select></label>
+<button type="button" id="reset">Vista inicial</button><input id="glass" type="checkbox" hidden></nav>
+<label>Plano de estudio Z · mm <input id="level" type="range" min="__MIN__" max="__MAX__" value="__INITIAL__" step="0.1"><span id="level-value"></span></label>
+<canvas id="model" aria-label="Referencias nominales del módulo húmedo, plano de estudio y puertos"></canvas>
+<output id="status" aria-live="polite"></output>
+<p>Azul verdoso: campana o tubos nominales. Ámbar: reserva del vaso. Rojo: pasos interiores seleccionados o marcadores de mínimos del eje. Los marcadores no representan gotas.</p>
+<div class="scroll"><table><thead><tr><th>Puerto</th><th>Proyección Z · mm</th><th>Plano de estudio</th><th>Distancia al borde inferior · mm</th></tr></thead><tbody id="port-rows"></tbody></table></div>
+<p>La entrada tiene borde inferior nominal Z=75 mm. Comparar alturas no demuestra contacto con agua ni protección contra salpicaduras. En los pasos verticales se muestra la longitud de perforación nominal, incluidas sus prolongaciones.</p>
+<h2>Transductor y mecha</h2>
+<p>Según <a href="https://wiki.seeedstudio.com/Grove-Water_Atomization/">Seeed</a>, la cara con cavidad va hacia abajo, recibe agua por la cara inferior y mantiene la superior fuera del agua. El ejemplo usa papel para aportar agua por capilaridad. Material, apoyo y dimensiones de la mecha GTWIND: pendientes. Se conserva el driver y cable originales de C3-E1.</p>
+<details><summary>Medidas necesarias para soporte, cable y deflector</summary><ul>__MEASURES__</ul></details>
+<p>No se modela un transductor de tamaño supuesto. El soporte, el deflector, el sellado y el posible atajo entre entrada y salida quedan pendientes de sus cotas y posición.</p>
+<h2>Condensado y mantenimiento</h2>
+<div class="scroll"><table><thead><tr><th>Ruta</th><th>Mínimo del eje · mm</th><th>Extremos de servicio nominales</th></tr></thead><tbody>__ROUTES__</tbody></table></div>
+<p>Las cotas proceden de curvas nominales muestreadas. Comba instalada, acumulación real y vaciado permanecen sin medir. Con el conjunto sin tensión y los módulos accesibles, se prevé desconectar y vaciar/limpiar en banco; la desconexión inicial no está validada. La bandeja no vacía los tubos y un drenaje abierto modificaría la aspiración.</p>
+<p><a href="LEEME.md">Guía y resultados</a> · <a href="analisis-humedo.json">Análisis completo</a> · <a href="verificacion-estudio.json">Comprobaciones digitales</a></p>
+</main><script>
+'use strict';
+const study=__DATA__;
+function updateLevel(){
+ const z=Number(document.getElementById('level').value);
+ document.getElementById('level-value').textContent=z.toFixed(1);
+ document.getElementById('status').textContent=`Plano de estudio Z=${z.toFixed(1)} mm. Rango exterior nominal ${study.rango_planos_mm.map(v=>v.toFixed(1)).join('–')} mm; nivel operativo pendiente.`;
+ const labels={por_debajo:'Por debajo',en_borde_inferior:'En borde inferior',en_borde_superior:'En borde superior',por_encima:'Por encima',interseca_intervalo_z:'Dentro del intervalo Z'};
+ document.getElementById('port-rows').replaceChildren(...study.puertos.map(p=>{
+  const [lo,hi]=p.intervalo_z_mm;
+  const relation=Math.abs(z-lo)<1e-8?'en_borde_inferior':Math.abs(z-hi)<1e-8?'en_borde_superior':z<lo?'por_debajo':z>hi?'por_encima':'interseca_intervalo_z';
+  const row=document.createElement('tr');row.dataset.port=p.id;row.dataset.relation=relation;
+  for(const value of [p.nombre,`${lo.toFixed(1)}–${hi.toFixed(1)}`,labels[relation],(lo-z).toFixed(1)]){const cell=document.createElement('td');cell.textContent=value;row.appendChild(cell);}
+  return row;
+ }));
+}
+updateLevel();
+__RENDERER__
+</script></body></html>

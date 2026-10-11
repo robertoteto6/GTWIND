@@ -36,6 +36,8 @@ def main():
         assert result.returncode == 0, result.stdout + result.stderr
         assert record.read_bytes() == saved
         reproduced = work / config['salida']
+        status = subprocess.run([sys.executable, 'gtwind.py', 'estado'], cwd=work, capture_output=True, text=True)
+        assert status.returncode == 0, status.stdout + status.stderr
         catalog = json.loads((reproduced / 'catalogo.json').read_text())
         assert (reproduced / 'comparacion-aire.json').read_bytes() == calculated
         for original, regenerated in zip(expected['piezas'], catalog['piezas']):

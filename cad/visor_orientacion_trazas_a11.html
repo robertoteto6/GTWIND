@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTWIND · Orientar T2 para seguir el coche</title><style>
+:root{color-scheme:dark;--bg:#101618;--card:#1b2326;--muted:#b1c2c4;--accent:#bde8a4}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#eff4f2;font:15px/1.6 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:28px}
+h1{font-size:clamp(28px,4vw,43px);font-weight:550;line-height:1.2;margin:8px 0}h2{font-size:19px;font-weight:550;margin:0 0 12px}
+p{color:var(--muted);margin:8px 0}header{margin-bottom:22px}.eyebrow{color:var(--accent);letter-spacing:.1em;font-size:12px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:310px minmax(0,1fr);gap:18px}.card{background:var(--card);border:1px solid #354347;padding:20px;border-radius:12px;min-width:0}
+label{display:block;color:var(--muted);font-size:13px;margin:14px 0}select{display:block;width:100%;padding:9px;margin-top:7px;background:var(--bg);color:#eff4f2;border:1px solid #516164;border-radius:6px;font:inherit}
+button{background:#273438;color:#eff4f2;border:1px solid #516164;padding:8px 13px;border-radius:6px;cursor:pointer;font:inherit}
+canvas{display:block;width:100%;height:370px;background:#101719;border-radius:7px}.toolbar,.legend{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.legend{font-size:13px}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}input{width:100%;accent-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{border-top:1px solid #516164;padding-top:10px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:25px;font-weight:500}
+.below{margin-top:18px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:9px 7px;border-bottom:1px solid #3a484c;text-align:left}th{font-weight:450;color:var(--muted)}tr.selected{background:#283b35}
+a{color:var(--accent)}.pill{display:inline-block;color:var(--accent);border:1px solid #516164;border-radius:20px;padding:4px 12px;font-size:12px;margin:10px 0}.notice{font-size:13px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}canvas{height:300px}}@media(max-width:430px){main{padding:14px}.card{padding:14px}.stats{grid-template-columns:1fr 1fr}canvas{height:270px}}
+</style></head><body><main>
+<header><div class="eyebrow">GTWIND · Revisión de diseño A11-C3</div><h1>Orientar T2 para seguir el coche</h1><p>Comparar inclinación y altura de la salida central baja, manteniendo cinco boquillas simultáneas.</p><span class="pill">Propuestas digitales · Niebla OFF</span></header>
+<div class="grid"><aside class="card"><h2>Comparar una propuesta</h2>
+<label>Distribución<select id="layout"></select></label><label>Condición calculada<select id="condition"></select></label>
+<p id="proposal"></p><p class="notice">Todas las opciones mostradas tienen un cálculo nuevo. Las posiciones propuestas aún no tienen CAD ni encaje comprobados.</p>
+<p class="notice">Se mantienen caudales N4. T2 tiene la orientación propuesta; las otras cuatro salidas conservan +X. Tubos y pérdidas pendientes.</p>
+<button id="download">Descargar esta condición</button>
+</aside><section class="card"><h2 id="title"></h2><canvas id="canvas" aria-label="Trayectorias numéricas sobre coche supuesto"></canvas>
+<div class="legend" id="legend"></div><div class="toolbar"><button data-view="side">Lateral</button><button data-view="top">Planta</button><button data-view="iso">Perspectiva</button></div>
+<label>Tiempo calculado · <span id="time-label"></span><input id="time" type="range" min="0" max="1.65" value="1.65" step="0.01"></label>
+<div class="stats"><div class="stat"><span>T2: contactos con coche</span><strong id="contacts"></strong><span>de 54 muestras numéricas</span></div><div class="stat"><span>T2: llegan a zona trasera</span><strong id="rear"></strong><span>de 18 muestras con igual ventana</span></div><div class="stat"><span>T2: tramos próximos</span><strong id="near"></strong><span>de 10 tramos del cuerpo supuesto</span></div></div>
+<p class="notice" id="status"></p></section></div>
+<section class="card below"><h2>Comparación principal · 0,30 m/s · malla 32 · radio 12 mm</h2><div class="scroll"><table><thead><tr><th>Propuesta</th><th>Contactos T2 / 54</th><th>Llegan detrás / 18</th><th>Tramos próximos / 10</th><th>Separación del morro</th></tr></thead><tbody id="comparison"></tbody></table></div>
+<p class="notice">Proximidad: muestras exteriores a ≤15 mm de la sección YZ del cuerpo supuesto; excluye ruedas, espejos y ala. La cohorte incluye las muestras que contactaron antes del fin. No expresa niebla visible, masa depositada ni densidad.</p></section>
+<section class="card below"><h2>Decisión de diseño</h2><p id="decision"></p><p>La miniatura y el aire real siguen sin medir. El cálculo no resuelve el chorro de Ø2 mm ni todos los obstáculos de la vitrina. La comparación de mallas y radios expresa sensibilidad; no demuestra convergencia.</p>
+<p><a href="comparacion-diseno.md">Informe de comparación</a> · <a href="decision-diseno.json">Decisión y límites</a> · <a href="resultados-comparacion.json">Todos los cálculos</a> · <a href="LEEME.md">Fuentes y reproducción</a></p></section>
+<p class="notice">M12/N4 y C3-E1 siguen vigentes. A8/M6 y A9/M12 conservan sus fuentes y resultados. Fabricación sin liberar; cero ensayos físicos añadidos.</p>
+</main><script>
+'use strict';const DATA=__DATA__,$=id=>document.getElementById(id),colors=['#9eddf7','#f7c778','#d1ec97','#c4aff6','#f298ba'];
+let view='side',current=null;
+function variants(){return DATA.resultados.results.filter(r=>r.alternativa===$('layout').value)}
+function conditions(){const rows=variants();$('condition').replaceChildren(...rows.map(r=>{const o=document.createElement('option');o.value=r.id;o.textContent=(r.grupo==='principal'?'Principal':'Sensibilidad')+' · U '+r.settings.u+' · nx '+r.settings.nx+' · radio '+r.settings.sourceRadiusMM+' mm';return o}));display()}
+function display(){current=variants().find(r=>r.id===$('condition').value);const p=DATA.campana.alternativas.find(p=>p.id===current.alternativa),t=current.summary.sources[1];
+ $('title').textContent=p.nombre;$('proposal').textContent='T2: '+p.elevacion_t2_mm+' mm más alta, inclinación '+p.inclinacion_t2_grados+'°. Separación supuesta puntas–morro: '+current.separacion_puntas_morro_supuesta_mm+' mm.';
+ $('contacts').textContent=t.muestras.car;$('rear').textContent=t.llegan_zona_trasera;$('near').textContent=t.tramos_proximos.length;
+ $('status').textContent=current.metrics.grid.join(' × ')+' celdas · '+current.metrics.particles.emitted+' muestras · error de balance '+current.metrics.massRelativeError.toExponential(2)+'. '+current.metrics.geometryWarnings.join(' ');
+ $('time').value=current.metrics.time;for(const tr of $('comparison').children)tr.classList.toggle('selected',tr.dataset.id===current.alternativa);draw();}
+function draw(){if(!current)return;const canvas=$('canvas'),ctx=canvas.getContext('2d'),w=canvas.clientWidth,h=canvas.clientHeight,dpr=devicePixelRatio||1;canvas.width=w*dpr;canvas.height=h*dpr;ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
+ const s=current.settings,[L,W,H]=s.chamber,t=Number($('time').value);$('time-label').textContent=t.toFixed(2)+' s';
+ const raw=p=>view==='side'?[p[0],-p[2]]:view==='top'?[p[0],-p[1]]:[p[0]+.52*p[1],.27*p[0]-.23*p[1]-1.1*p[2]];
+ const corners=[[0,0,0],[L,0,0],[L,W,0],[0,W,0],[0,0,H],[L,0,H],[L,W,H],[0,W,H]],projected=corners.map(raw),lo=[0,1].map(a=>Math.min(...projected.map(p=>p[a]))),hi=[0,1].map(a=>Math.max(...projected.map(p=>p[a]))),scale=Math.min((w-50)/(hi[0]-lo[0]),(h-50)/(hi[1]-lo[1]));
+ const project=p=>raw(p).map((v,a)=>25+((a?h:w)-50-(hi[a]-lo[a])*scale)/2+(v-lo[a])*scale);
+ const line=(pts,color,width=1)=>{if(!pts.length)return;ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();pts.forEach((p,i)=>{const q=project(p);i?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.stroke()};
+ for(const [a,b] of [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]])line([corners[a],corners[b]],'#40575d');
+ const centre=s.chamber[1]/2+s.offset;
+ for(const sign of [-1,1])for(const col of [2,3])line(s.profile.map(r=>[s.front+r[0]*s.car[0],centre+sign*r[1]*s.car[1],s.base+r[col]*s.car[2]]),'#c0c8bd',1.5);
+ for(const r of s.profile)line([[s.front+r[0]*s.car[0],centre-r[1]*s.car[1],s.base+r[3]*s.car[2]],[s.front+r[0]*s.car[0],centre+r[1]*s.car[1],s.base+r[3]*s.car[2]]],'#526063');
+ for(const tr of current.traces)line(tr.trail_mm.filter((p,i)=>tr.t_s[i]<=t),colors[Number(tr.nozzleId.slice(1))-1],1.1);
+ ctx.font='12px system-ui';for(const [i,j] of s.jets.entries()){const q=project(j.point);ctx.fillStyle=colors[i];ctx.beginPath();ctx.arc(...q,4,0,Math.PI*2);ctx.fill();ctx.fillText(j.id,q[0]-12,q[1]-9);line([j.point,j.point.map((v,a)=>v+20*j.direction[a])],colors[i],2)}
+ ctx.fillStyle='#a9bec3';ctx.fillText('Carrocería supuesta · trazas calculadas',14,h-10);
+}
+for(const p of DATA.campana.alternativas){const o=document.createElement('option');o.value=p.id;o.textContent=p.nombre;$('layout').append(o)}
+for(const r of DATA.resultados.results.filter(r=>r.grupo==='principal')){const tr=document.createElement('tr'),t=r.summary.sources[1];tr.dataset.id=r.alternativa;for(const value of [r.nombre,t.muestras.car,t.llegan_zona_trasera,t.tramos_proximos.length,r.separacion_puntas_morro_supuesta_mm+' mm']){const td=document.createElement('td');td.textContent=value;tr.append(td)}$('comparison').append(tr)}
+$('decision').textContent='Se aplaza la parametrización adicional. Candidatos para estudiar: '+DATA.decision.candidatos_a_estudiar.map(id=>DATA.campana.alternativas.find(p=>p.id===id).nombre).join(' y ')+'. No hay un diseño definitivo seleccionado.';
+$('legend').innerHTML=colors.map((c,i)=>'<span><i style="background:'+c+'"></i>T'+(i+1)+'</span>').join('');
+$('layout').onchange=conditions;$('condition').onchange=display;$('time').oninput=draw;
+for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>{view=b.dataset.view;draw()};
+$('download').onclick=()=>{const blob=new Blob([JSON.stringify({revision:'A11-C3',referencia:'C3-M12',medidas:DATA.campana.medidas,fuentes:DATA.campana.fuentes,validacion_fisica:false,niebla:'OFF',...current},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=current.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+conditions();new ResizeObserver(draw).observe($('canvas'));window.A11_STATE=()=>({revision:'A11-C3',current,decision:DATA.decision});
+</script></body></html>

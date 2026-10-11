@@ -1,0 +1,76 @@
+{
+  "revision": "A9-C3",
+  "fecha": "2026-10-09",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "salida": "outputs/simulacion-m12-a9-20261009",
+  "sustituye_montaje": false,
+  "niebla_habilitada": false,
+  "fabricacion_liberada": false,
+  "supuestos": {
+    "velocidades_camara_m_s": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "rho_kg_m3": 1.2,
+    "mu_pa_s": 1.81e-05,
+    "direccion_salidas": [
+      1,
+      0,
+      0
+    ]
+  },
+  "medidas": {
+    "velocidad_camara_m_s": null,
+    "presion_disponible_pa": null,
+    "dimensiones_miniatura_mm": null,
+    "distribucion_gotas_um": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    }
+  ]
+}

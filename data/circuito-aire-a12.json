@@ -1,0 +1,136 @@
+{
+  "revision": "A12-C3",
+  "fecha": "2026-10-10",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "salida": "outputs/circuito-aire-a12-20261010",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "validacion_fisica": false,
+  "diseno_seleccionado": null,
+  "miniatura": "data/miniatura-maisto-31391.json",
+  "medidas": {
+    "velocidad_camara_m_s": null,
+    "presion_disponible_pa": null,
+    "dimensiones_miniatura_mm": null,
+    "distribucion_gotas_um": null,
+    "curva_ventilador_instalado": null
+  },
+  "entorno": {
+    "motor": "OpenFOAM Foundation",
+    "version": 14,
+    "ubuntu": "24.04",
+    "arquitectura": "arm64",
+    "maquina": "gtwind-cfd-a12",
+    "cpu": 6,
+    "memoria_gb": 12,
+    "disco_gb": 40,
+    "fuentes": [
+      "https://openfoam.org/download/14-ubuntu/",
+      "https://openfoam.org/download/14-macos/"
+    ]
+  },
+  "fisica": {
+    "rho_kg_m3": 1.2,
+    "mu_pa_s": 1.81e-05,
+    "velocidades_equivalentes_m_s": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "modelo_principal": "kOmegaSST",
+    "contraste": "laminar",
+    "intensidad_turbulencia_supuesta": 0.01,
+    "longitud_turbulencia_m": 0.008,
+    "caudales_boquillas": "N4/K2 impuestos, T1–T5; sin retorno de presión a la red",
+    "ventilador": "Impulsión ideal hacia -Z, flujo impuesto; sin palas, remolino o curva inventados",
+    "trazador": {
+      "duracion_s": 1.5,
+      "difusividad_laminar_m2_s": 1e-09,
+      "schmidt_turbulento_supuesto": 0.7,
+      "campos": [
+        "trazaT1",
+        "trazaT2",
+        "trazaT3",
+        "trazaT4",
+        "trazaT5"
+      ],
+      "aerosol_simulado": false,
+      "visibilidad_predicha": false
+    }
+  },
+  "mallas": {
+    "pasos_base_mm": [
+      5.6,
+      4.0,
+      2.8
+    ],
+    "nombres": [
+      "gruesa",
+      "media",
+      "fina"
+    ],
+    "nivel_puntas": 5,
+    "nivel_enderezador_rejilla": 2,
+    "max_celdas": 5000000,
+    "celdas_min_paso": 4,
+    "celdas_min_diametro_punta": 8,
+    "capas_pared": 0,
+    "incidencias_checkmesh_declaradas": [
+      "Concave cells"
+    ]
+  },
+  "criterios": {
+    "error_conducto_max": 0.05,
+    "error_balance_max": 0.001,
+    "error_caudal_individual_max": 0.001,
+    "diferencia_mallas_max": 0.05,
+    "deriva_integrales_max": 0.01,
+    "ventana_estabilizacion": 200,
+    "iteraciones_max": 4000,
+    "residuo_max": 1e-05,
+    "courant_max": 0.5
+  },
+  "cierres_ideales": [
+    "Circuito seco delimitado por los volúmenes de paso nominales de M12; juntas sin fuga, sin cambiar STL originales.",
+    "Cubierta de vidrio y juntas nominales incluidas; huecos de montaje fuera del volumen funcional quedan cerrados idealmente.",
+    "Interior de cada boquilla excluido aguas arriba de su boca Ø2; N4 representa esa red. Cada boca es un puerto de caudal impuesto.",
+    "Depósito, mecha, transductor y producción/transporte de gotas fuera del dominio; no se modela la ventilación húmeda.",
+    "El alojamiento del ventilador conserva un paso nominal Ø112 derivado de la placa CAD; no representa la apertura medida del rotor."
+  ],
+  "fuentes": [
+    {
+      "ruta": "data/miniatura-maisto-31391.json",
+      "sha256": "d2fc2003223b36785e679ceeaa989052b1f3cd42f5dc642d1d6bdc81be142c9e"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    }
+  ]
+}

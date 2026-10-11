@@ -1,10 +1,14 @@
 # Aerodinámica y pruebas del proyecto — GTWIND A8-C3
 
+**Prioridad de diseño del 9 de octubre de 2026:** [A10-C3](../42-mejora-aire-y-trazas-a10.md) compara altura de T2 y posición del coche supuesto antes de continuar la parametrización. Ocho alternativas y 23 cálculos con sensibilidad; posiciones propuestas sin CAD ni visibilidad validados. [Abrir comparador A10](../../outputs/mejora-trazas-a10-20261009/visor-comparacion.html). A8/M6 y A9/M12 conservan sus fuentes y resultados.
+
+**Continuación del 9 de octubre de 2026:** [A9-C3](../38-flujo-m12-cinco-boquillas-a9.md) crea un estudio independiente para cámara y puntas M12 con las cinco salidas juntas, controles y sensibilidad. [Abrir A9](../../outputs/simulacion-m12-a9-20261009/visor-m12.html). La documentación A8 que sigue conserva su referencia M6; sus resultados y registros no se han trasladado a M12.
+
 5 de octubre de 2026. [Abrir simulador A8](../../outputs/simulacion-humo-a8-20261005/simulador-humo.html) · [Configuración](../../data/simulacion-humo-a8.json) · [Enlace CAD M6](../../outputs/simulacion-humo-a8-20261005/enlace-proyecto.json) · [Matriz](../../outputs/simulacion-humo-a8-20261005/matriz-ensayos.csv) · [Plantilla física](../../outputs/simulacion-humo-a8-20261005/registro-ensayos.csv).
 
 A8 registra directamente la cámara, reserva y salidas del montaje de referencia **C3-M6** y añade un **cuaderno de pruebas reales**. Conserva medidas y repeticiones, compara velocidades previstas y observadas y prepara cálculos con U/V medidas. Ayuda a documentar cambios de boquilla, suministro, colocación y futuros ajustes del control; no convierte el caudal ideal a PWM/RPM. No hay ensayos físicos precargados, y registrar medidas no valida automáticamente el modelo.
 
-La mecánica vigente es [C3-M11](../28-electronica-compacta-c3.md), que conserva las cinco boquillas y tubos M10: puntas centrales Y=110/120/129,5 y X=53. El estudio [C3-N3](../29-niebla-y-equilibrado-c3.md) usa esas posiciones para comparar reparto y preparar pruebas de cinco salidas. A8 conserva las condiciones y medidas M6 y calcula una salida activa; N3 no adapta su solver ni traslada medidas entre montajes. Las referencias [M10](../../outputs/c3-integracion-20261006/referencia-aerodinamica-m10.json) y [M9](../../outputs/c3-distribucion-20261006/referencia-aerodinamica-m9.json) permanecen separadas.
+La mecánica vigente es [C3-M12/N4](../30-entrada-aire-y-boquillas-c3.md), continuación de M11 con entrada de aire y colas candidatas: puntas centrales Y=110/120/129,5 y X=53. El estudio [C3-N3](../29-niebla-y-equilibrado-c3.md) usa esas posiciones para comparar reparto y preparar pruebas de cinco salidas; N4 recalcula la red para M12. A8 conserva las condiciones y medidas M6 y calcula una salida activa; N3 no adapta su solver ni traslada medidas entre montajes. Las referencias [M10](../../outputs/c3-integracion-20261006/referencia-aerodinamica-m10.json) y [M9](../../outputs/c3-distribucion-20261006/referencia-aerodinamica-m9.json) permanecen separadas.
 
 ## Referencias del montaje
 
@@ -77,3 +81,11 @@ Python estándar; navegador de pruebas Playwright/Chrome mediante `GTWIND_NODE_P
 [Cuaderno SINTÉTICO de prueba](../../outputs/simulacion-humo-a8-20261005/ejemplo-cuaderno-SINTETICO.json) · [CSV sintético](../../outputs/simulacion-humo-a8-20261005/ejemplo-cuaderno-SINTETICO.csv) · [Cálculo con medidas SINTÉTICAS](../../outputs/simulacion-humo-a8-20261005/ejemplo-resultado-medidas-SINTETICAS.json). Verifican intercambio; **no son ensayos físicos y no se precargan**.
 
 [Enlace A7](historico-a7-c3.md) · [Inspección A6](historico-a6-c3.md) · [Repetibilidad A5](historico-a5-c3.md) · [Método físico A4](historico-a4-c3.md).
+
+## Diagnóstico A12-C3
+
+A12 estudia el circuito completo M12; A8 conserva su geometría histórica M6. [Guía A12](../45-circuito-aire-a12.md). La aprobación depende del registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, fabricación sin liberar y niebla OFF.
+
+## Revisión candidata A13-C3
+
+A13 compara el circuito M12 de A12 con una entrada frontal directa, una salida a todo el ancho y ambas, en una sola malla y con el mismo cálculo. [Guía A13](../47-revision-circuito-aire-a13.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.

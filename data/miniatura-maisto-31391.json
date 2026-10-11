@@ -1,0 +1,99 @@
+{
+  "esquema": 1,
+  "id": "GT18-006",
+  "fabricante": "Maisto",
+  "referencia": "31391",
+  "modelo": "Lamborghini Huracán Performante",
+  "escala": 18,
+  "fecha_consulta": "2026-10-10",
+  "unidades": "mm",
+  "dimensiones_exactas_mm": null,
+  "dimensiones_medidas_mm": null,
+  "ancho_incluye_espejos": null,
+  "geometria_local_medida_mm": {
+    "parabrisas": null,
+    "techo": null,
+    "ala": null,
+    "bajos": null
+  },
+  "estimacion_historica": {
+    "dimensiones_mm": [
+      250.3333333333,
+      124.2222222222,
+      64.7222222222
+    ],
+    "clasificacion": "supuesto",
+    "origen": "Coche real 4506 × 2236 (con espejos) × 1165 mm dividido entre 18; no mide la réplica",
+    "fuente_proyecto": "data/simulacion-humo-a6.json"
+  },
+  "dimensiones_publicadas": [
+    {
+      "id": "TARGET",
+      "dimensiones_mm": [
+        241.3,
+        127,
+        63.5
+      ],
+      "valores_originales": [
+        9.5,
+        5,
+        2.5
+      ],
+      "unidad_original": "in",
+      "factor_a_mm": 25.4,
+      "clasificacion": "comercial_aproximado",
+      "ancho_incluye_espejos": null,
+      "fuente": "https://www.target.com/p/-/A-76196025",
+      "publicador": "Target Plus / Diecast Models Wholesale",
+      "fecha_consulta": "2026-10-10",
+      "alcance": "Dimensiones aproximadas del modelo; se distinguen de las dimensiones de envío",
+      "aceptadas_como_exactas": false
+    },
+    {
+      "id": "LIMA",
+      "dimensiones_mm": [
+        250,
+        95,
+        65
+      ],
+      "valores_originales": [
+        25,
+        9.5,
+        6.5
+      ],
+      "unidad_original": "cm",
+      "factor_a_mm": 10,
+      "clasificacion": "comercial_aproximado",
+      "ancho_incluye_espejos": null,
+      "fuente": "https://www.limahobbies.com.br/miniatura-carro-lamborgini-huracan-performante-1-18-special-edition-verde-maisto-31391/p",
+      "publicador": "Lima Hobbies",
+      "fecha_consulta": "2026-10-10",
+      "alcance": "Tamaño declarado aproximado; ancho sin alcance de espejos especificado",
+      "aceptadas_como_exactas": false
+    }
+  ],
+  "estado": "Fuentes discrepantes; sin medidas exactas verificadas",
+  "regla_uso": "La estimación histórica es el control. Las fichas se usan separadamente como sensibilidad, nunca como mediciones ni mezclando sus ejes.",
+  "clasificacion_por_campo": {
+    "esquema": "metadato",
+    "id": "identificador_proyecto",
+    "fabricante": "identificacion_comercial",
+    "referencia": "identificacion_comercial",
+    "modelo": "identificacion_comercial",
+    "escala": "nominal_comercial",
+    "fecha_consulta": "metadato_consulta",
+    "unidades": "unidad_de_normalizacion",
+    "dimensiones_exactas_mm": "desconocido",
+    "dimensiones_medidas_mm": "desconocido",
+    "ancho_incluye_espejos": "desconocido",
+    "geometria_local_medida_mm": "desconocido_en_todos_los_campos",
+    "estimacion_historica": "supuesto",
+    "dimensiones_publicadas": "comercial_aproximado_segun_ficha",
+    "estado": "evaluacion_de_fuentes",
+    "regla_uso": "criterio_de_estudio"
+  },
+  "fuentes_identidad": [
+    "TARGET",
+    "LIMA"
+  ]
+}

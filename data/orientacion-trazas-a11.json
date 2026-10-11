@@ -1,0 +1,164 @@
+{
+  "revision": "A11-C3",
+  "fecha": "2026-10-09",
+  "mecanica_referencia": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "salida": "outputs/orientacion-trazas-a11-20261009",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "objetivo": "Comparar orientación de T2 con cinco fuentes simultáneas y disco emisor normal a cada dirección",
+  "medidas": {
+    "velocidad_camara_m_s": null,
+    "presion_disponible_pa": null,
+    "dimensiones_miniatura_mm": null,
+    "distribucion_gotas_um": null
+  },
+  "metodo": {
+    "velocidad_principal_m_s": 0.3,
+    "malla_principal": 32,
+    "radio_principal_mm": 12,
+    "duracion_s": 1.5,
+    "preparacion_s": 0.15,
+    "banda_seccion_mm": 15,
+    "edad_minima_cohorte_s": 1,
+    "divisiones_longitud": 10,
+    "sensibilidad_mallas": [
+      24,
+      48
+    ],
+    "sensibilidad_velocidades_m_s": [
+      0.2,
+      0.4
+    ],
+    "sensibilidad_radio_mm": 18
+  },
+  "alternativas": [
+    {
+      "id": "REF",
+      "nombre": "Referencia M12: T2 horizontal",
+      "elevacion_t2_mm": 0,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": 0,
+      "control": true
+    },
+    {
+      "id": "H10",
+      "nombre": "Control A10: T2 +10 mm horizontal",
+      "elevacion_t2_mm": 10,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": 0,
+      "control": true
+    },
+    {
+      "id": "P5",
+      "nombre": "T2 orientada +5°",
+      "elevacion_t2_mm": 0,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": 5,
+      "control": false
+    },
+    {
+      "id": "P10",
+      "nombre": "T2 orientada +10°",
+      "elevacion_t2_mm": 0,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": 10,
+      "control": false
+    },
+    {
+      "id": "P15",
+      "nombre": "T2 orientada +15°",
+      "elevacion_t2_mm": 0,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": 15,
+      "control": false
+    },
+    {
+      "id": "H10P5",
+      "nombre": "T2 +10 mm orientada +5°",
+      "elevacion_t2_mm": 10,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": 5,
+      "control": false
+    },
+    {
+      "id": "H10M5",
+      "nombre": "T2 +10 mm orientada −5°",
+      "elevacion_t2_mm": 10,
+      "desplazamiento_coche_mm": 0,
+      "inclinacion_t2_grados": -5,
+      "control": false
+    }
+  ],
+  "fuentes": [
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "cad/flujo3d_a9.js",
+      "sha256": "15ff33e1e4fbef551f175048a145a429166b317f2b00e7be7ec6639f825049cb"
+    },
+    {
+      "ruta": "cad/simulacion_m12_a9.py",
+      "sha256": "9b66f5c509d452411abecd1af803b097c19ad6f72160f8836a8ce2dbe1ba67f7"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "data/simulacion-m12-a9.json",
+      "sha256": "f39040237fdd7520b1fc878504678edb323fbf3727a34a7714efd182ccaf40b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "data/mejora-trazas-a10.json",
+      "sha256": "61b10d7be6c596be4597828b6f7412975f7be4068bb0018da010d883f0a44fc5"
+    },
+    {
+      "ruta": "cad/calcular_mejora_trazas_a10.cjs",
+      "sha256": "386eb6e935ea374361144f5901e01906ff89e9ba79dfec035ee5cfd466ba74fa"
+    },
+    {
+      "ruta": "cad/mejora_trazas_a10.py",
+      "sha256": "aa327553a0fa85bd932669f8080864487d40b87ec1bea57cddff79eb21b4abf9"
+    }
+  ]
+}

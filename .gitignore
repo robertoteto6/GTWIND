@@ -8,3 +8,4 @@ node_modules/
 /outputs/
 *.kicad_prl
 *-backups/
+~*.lck

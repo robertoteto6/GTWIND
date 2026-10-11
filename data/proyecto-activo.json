@@ -75,5 +75,160 @@
       "sha256": "a53a9404b285583f5f0bd9831399054f4551c750b1a24bfded96815a9d6696c5"
     }
   ],
-  "fabricacion_liberada": false
+  "fabricacion_liberada": false,
+  "piloto_campana": {
+    "revision": "C3-P2",
+    "configuracion": "data/cad-campana-p2.json",
+    "sustituye_montaje": false,
+    "geometria_referencia": "data/campana-m12-referencia.json"
+  },
+  "estudio_humedo": {
+    "revision": "C3-P3",
+    "configuracion": "data/humedo-p3.json",
+    "sustituye_montaje": false
+  },
+  "electronica_grove_candidata": {
+    "revision": "C3-Q3",
+    "configuracion": "data/electronica-grove-q3.json",
+    "sustituye_referencia": false,
+    "salida": "outputs/electronica-grove-q3-20261008"
+  },
+  "corte_independiente_candidato": {
+    "revision": "C3-Q4",
+    "configuracion": "data/corte-independiente-q4.json",
+    "sustituye_referencia": false,
+    "salida": "outputs/corte-independiente-q4-20261008"
+  },
+  "simulador_m12": {
+    "revision": "A9-C3",
+    "geometria": "C3-M12",
+    "configuracion": "data/simulacion-m12-a9.json",
+    "salida": "outputs/simulacion-m12-a9-20261009",
+    "compatible_con_montaje_vigente": true,
+    "alcance": "Caja registrada y coche supuesto; cinco fuentes N4 impuestas",
+    "validacion_fisica": false,
+    "sustituye_montaje": false
+  },
+  "conjunto_parametrico_candidato": {
+    "revision": "C3-P4",
+    "configuracion": "data/conjunto-parametrico-p4.json",
+    "salida": "outputs/conjunto-parametrico-p4-20261009",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 6,
+    "piezas_referencia_m12": 91
+  },
+  "distribuidor_parametrico_candidato": {
+    "revision": "C3-P5",
+    "configuracion": "data/distribuidor-parametrico-p5.json",
+    "salida": "outputs/distribuidor-parametrico-p5-20261009",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 16,
+    "piezas_referencia_m12": 81
+  },
+  "soportes_parametricos_candidato": {
+    "revision": "C3-P6",
+    "configuracion": "data/soportes-parametricos-p6.json",
+    "salida": "outputs/soportes-parametricos-p6-20261009",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 28,
+    "piezas_referencia_m12": 69
+  },
+  "estudio_mejora_trazas": {
+    "revision": "A10-C3",
+    "configuracion": "data/mejora-trazas-a10.json",
+    "salida": "outputs/mejora-trazas-a10-20261009",
+    "sustituye_montaje": false,
+    "prioridad_usuario": "aire y trazas alrededor del coche",
+    "parametrizacion_adicional_aplazada": false,
+    "validacion_fisica": false
+  },
+  "fecha_actualizacion": "2026-10-11",
+  "estudio_orientacion_trazas": {
+    "revision": "A11-C3",
+    "configuracion": "data/orientacion-trazas-a11.json",
+    "salida": "outputs/orientacion-trazas-a11-20261009",
+    "sustituye_montaje": false,
+    "geometria_referencia": "C3-M12",
+    "cinco_boquillas_simultaneas": true,
+    "validacion_fisica": false,
+    "encaje_cad_validado": false,
+    "diseno_seleccionado": null
+  },
+  "control_coordinado_candidato": {
+    "revision": "C3-Q5",
+    "configuracion": "data/control-coordinado-q5.json",
+    "salida": "outputs/control-coordinado-q5-20261009",
+    "sustituye_referencia": false,
+    "firmware": "firmware/gtwind_c3_q5",
+    "circuito_q4_implementado": false,
+    "banco_seco_habilitado": false,
+    "wdi_habilitado": false
+  },
+  "estudio_circuito_aire": {
+    "revision": "A12-C3",
+    "configuracion": "data/circuito-aire-a12.json",
+    "salida": "outputs/circuito-aire-a12-20261010",
+    "geometria_referencia": "C3-M12",
+    "sustituye_montaje": false,
+    "validacion_fisica": false,
+    "cinco_boquillas_simultaneas": true,
+    "diseno_seleccionado": null,
+    "estado": "Diagnóstico independiente; aprobación condicionada a comprobaciones CFD"
+  },
+  "circuito_corte_candidato": {
+    "revision": "C3-Q6",
+    "configuracion": "data/corte-circuito-q6.json",
+    "salida": "outputs/corte-circuito-q6-20261010",
+    "sustituye_referencia": false,
+    "eda": "electronica/c3-q6",
+    "firmware": "firmware/gtwind_c3_q5",
+    "placa_ruteada": true,
+    "banco_seco_habilitado": false,
+    "wdi_habilitado": false,
+    "hardware_construido": false,
+    "capas_cobre": 4,
+    "drc_nativo_superado": true
+  },
+  "estudio_revision_circuito": {
+    "revision": "A13-C3",
+    "configuracion": "data/revision-circuito-a13.json",
+    "salida": "outputs/revision-circuito-a13-20261011",
+    "geometria_referencia": "C3-M12",
+    "estudio_base": "A12-C3",
+    "sustituye_montaje": false,
+    "validacion_fisica": false,
+    "cinco_boquillas_simultaneas": true,
+    "diseno_seleccionado": null,
+    "cad_piezas_candidatas": false,
+    "estado": "Cribado comparativo en una malla; variantes de paso sin piezas diseñadas"
+  },
+  "mastiles_parametricos_candidato": {
+    "revision": "C3-P7",
+    "configuracion": "data/mastiles-parametricos-p7.json",
+    "salida": "outputs/mastiles-parametricos-p7-20261011",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 31,
+    "piezas_referencia_m12": 66
+  },
+  "extremos_parametricos_candidato": {
+    "revision": "C3-P8",
+    "configuracion": "data/extremos-parametricos-p8.json",
+    "salida": "outputs/extremos-parametricos-p8-20261011",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 46,
+    "piezas_referencia_m12": 51,
+    "tuercas_sin_trayectoria_m12": 6
+  },
+  "base_suelo_parametricos_candidato": {
+    "revision": "C3-P9",
+    "configuracion": "data/base-suelo-parametricos-p9.json",
+    "salida": "outputs/base-suelo-parametricos-p9-20261011",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 58,
+    "piezas_referencia_m12": 39,
+    "tuercas_sin_trayectoria_m12": 4,
+    "resaltes_sin_union_m12": 4,
+    "apoyos_reducidos_m12": 2,
+    "huecos_heredados_m12": 6
+  }
 }

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTWIND · Electrónica y niebla</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#101617;color:#e1e9e8}*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:36px 24px 60px}h1{font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.15;margin:12px 0}h2{font-size:1.4rem;margin:0 0 16px}h3{font-size:1rem;margin:0 0 10px}p{max-width:85ch}small,.muted{color:#a9bab6}.eyebrow{font-size:.8rem;letter-spacing:.14em;color:#72d6b9}.tags,.controls{display:flex;flex-wrap:wrap;gap:12px}.tag{background:#233532;border:1px solid #49665b;padding:5px 12px;border-radius:22px;font-size:.85rem}.tag.warn{border-color:#806e40;color:#f0cf88;background:#312b20}.panel{border:1px solid #334543;background:#182323;border-radius:14px;padding:24px;margin-top:24px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#101b1b;border:1px solid #334843;border-radius:10px;padding:18px}.value{font-size:1.8rem;color:#85dfc1;display:block}.controls{align-items:end;margin:12px 0 20px}label{display:block;font-size:.9rem}select{display:block;max-width:100%;font:inherit;background:#101b1b;color:#edf7f4;border:1px solid #63877b;border-radius:6px;padding:8px;margin-top:5px}a{color:#8bd8f3}table{width:100%;border-collapse:collapse;font-size:.93rem}th,td{padding:12px 10px;text-align:left;border-bottom:1px solid #384946}th{color:#bdd8ce}.scroll{overflow-x:auto}svg{width:100%;height:auto;display:block}.note{border-left:3px solid #d7b877;padding:8px 14px;background:#29271e}.links{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}.barlabel{fill:#cdded7;font-size:14px}.bars{fill:#81cfb6}.axis{stroke:#47655b;stroke-width:1}footer{margin-top:28px;font-size:.85rem;color:#a9bab6}
+@media(max-width:700px){main{padding:24px 14px}.panel{padding:18px 14px}.cards{grid-template-columns:1fr}.value{font-size:1.5rem}th,td{padding:10px 7px}.controls label{width:100%}select{width:100%}}
+</style>
+<main>
+<header><div class="eyebrow">GTWIND / ESTUDIO C3-Q1 / M12 + E1</div><h1>Electrónica y niebla</h1>
+<p>Un mismo informe para la alimentación del atomizador, las cinco salidas y las medidas que faltan. Los cálculos muestran condiciones de estudio; el funcionamiento real queda pendiente.</p>
+<div class="tags"><span class="tag">Cinco boquillas simultáneas</span><span class="tag warn">Niebla OFF</span><span class="tag warn">Fabricación no liberada</span></div></header>
+<section class="panel"><h2>Alimentación del atomizador</h2>
+<p>El cálculo usa el mazo de alimentación <strong>Grove Driver</strong> del montaje. El cable original entre driver y transductor se conserva.</p>
+<div class="controls"><label>Tensión del convertidor<select id="voltage"></select></label><label>Temperatura del cobre<select id="temp"></select></label><label>Reserva de servicio<select id="reserve"></select></label><label>Interruptor de protección<select id="switch"><option value="max_ficha">Resistencia máxima de ficha</option><option value="tipico_25c">Resistencia típica a 25 °C · sensibilidad</option></select></label></div>
+<div class="cards"><div class="card"><h3>Tensión calculada en Grove</h3><span class="value" id="groveV"></span><small>Rango admisible del módulo: desconocido</small></div><div class="card"><h3>Corriente calculada</h3><span class="value" id="current"></span><small>Modelo de 2 W constantes + reserva</small></div><div class="card"><h3>Margen hasta el límite inferior</h3><span class="value" id="margin"></span><small>El pico real de arranque está sin medir</small></div></div>
+<p class="muted" id="wire"></p><p class="note">Faltan resistencias de contactos y placa, rizado y transitorios. Estos valores no certifican tensión suficiente ni arranque. La protección puede bloquear la rama mientras el controlador sigue viendo alimentación válida.</p></section>
+<section class="panel"><h2>Aire portador en M12</h2><p>Entrada Ø4 × 30 mm y colas de boquilla Ø1,8 / 2,0 / 2,2 / 2,5 / 3,2 mm. La presión disponible aún no está medida; las pérdidas locales son supuestos de sensibilidad.</p>
+<div class="controls"><label>Pérdidas locales supuestas<select id="losses"><option value="K2">K2 · comparación central</option><option value="sin_locales">Sin pérdidas locales</option><option value="K8">K8 · sensibilidad elevada</option></select></label><label>Diferencia de presión hipotética<select id="pressure"></select></label></div>
+<svg id="flow" viewBox="0 0 600 240" role="img" aria-label="Caudal calculado en las cinco boquillas"></svg>
+<div class="cards"><div class="card"><h3>Caudal total calculado</h3><span class="value" id="total"></span></div><div class="card"><h3>Reparto mayor / menor</h3><span class="value" id="ratio"></span></div><div class="card"><h3>Presión de comparación</h3><span class="value" id="target"></span><small>Para salida mínima supuesta de 0,30 m/s</small></div></div>
+<p class="note">Aire seco calculado. No predice aerosol, visibilidad ni depósito de agua. Un ventilador que gira no confirma caudal suficiente en los tubos.</p></section>
+<section class="panel"><h2>Qué detecta el control actual</h2><div class="scroll"><table><thead><tr><th>Situación</th><th>Detección E1</th><th>Estado</th></tr></thead><tbody id="faults"></tbody></table></div>
+<p>La próxima propuesta eléctrica debe estudiar lectura del fallo y corte controlado de la rama Grove. Requiere una revisión de esquema, pines, alimentación y tiempos; este estudio no incorpora esa modificación.</p></section>
+<section class="panel"><h2>Orden de las comprobaciones pendientes</h2>
+<ol><li>Banco seco: comprobar polaridad, tensiones y continuidad del arnés antes de alimentar. N16R8 únicamente con su alimentación USB prevista.</li><li>Caracterizar la rama de 5 V con carga de banco: tensión en Grove, rizado y respuesta a carga. Identificar si el bloqueo procede de la protección o del convertidor.</li><li>Comprobar el ciclo E1 sin atomización: arranque, cancelación, giro, fallo de alimentación y reconocimiento sin reinicio automático.</li><li>Medir presión exterior–puntas y velocidad en T1–T5 con las cinco salidas abiertas. Contrastar el reparto y comprobar fugas.</li><li>Completar medidas de vaso, transductor, mecha y cable. Las pruebas húmedas necesitan condiciones físicas comprobadas y autorización específica.</li></ol>
+<p class="muted">La plantilla está sin ejecutar y conserva las lecturas desconocidas como null. No es un registro de ensayo ni una autorización para energizar.</p>
+<div class="links"><a href="plantilla-ensayo-seco.json" download>Plantilla de medidas vacía</a><a href="analisis-control-niebla.json">Resultados completos</a><a href="escenarios-electricos.csv">Comparación eléctrica</a><a href="LEEME.md">Guía y límites</a></div></section>
+<footer>Fuentes editables Python + JSON, referencias fijadas con SHA-256. M12/N4 y E1 continúan vigentes. El simulador A8 conserva M6. Este visor abre sin conexión y no controla ningún dispositivo.</footer>
+</main>
+<script>
+const report=/*__REPORT__*/;
+const el=id=>document.getElementById(id),fmt=(v,n=3)=>v===null||v===undefined?'Desconocido':v.toLocaleString('es-ES',{minimumFractionDigits:n,maximumFractionDigits:n});
+function options(id,values,label,selected){const s=el(id);for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=label(v);s.append(o)}s.value=String(selected)}
+const rows=report.electrica.escenarios,unique=k=>[...new Set(rows.map(r=>r[k]))];
+options('voltage',unique('buck_v'),v=>fmt(v)+' V',Math.min(...unique('buck_v')));
+options('temp',unique('temperatura_c'),v=>v+' °C',Math.max(...unique('temperatura_c')));
+options('reserve',unique('reserva_servicio_mm'),v=>v+' mm',Math.max(...unique('reserva_servicio_mm')));
+options('pressure',report.supuestos.presiones_exploratorias_pa,v=>v+' Pa · supuesto',6);
+function electric(){const r=rows.find(r=>r.buck_v===Number(el('voltage').value)&&r.temperatura_c===Number(el('temp').value)&&r.reserva_servicio_mm===Number(el('reserve').value)&&r.R_on_tipo===el('switch').value);const m=r.modelo_antes_limite;
+el('groveV').textContent=r.valido_antes_limite?fmt(m.tension_v)+' V':'Modelo fuera de margen';el('current').textContent=m?fmt(m.corriente_a*1000,1)+' mA':'Sin solución';el('margin').textContent=fmt(r.margen_limite_minimo_a===null?null:r.margen_limite_minimo_a*1000,1)+' mA';
+el('wire').textContent='Recorrido nominal de alimentación: '+fmt(report.electrica.longitud_eje_mm,2)+' mm + '+r.reserva_servicio_mm+' mm de reserva propuesta. Ida y retorno de cobre: '+fmt(r.resistencia_cable_ida_vuelta_ohm*1000,2)+' mΩ.'}
+function air(){const loss=el('losses').value,s=report.aire.barrido.find(r=>r.perdidas===loss&&r.presion_fuente_pa===Number(el('pressure').value)),target=report.aire.objetivos.find(r=>r.perdidas===loss);
+el('total').textContent=fmt(s.caudal_total_l_min)+' L/min';el('ratio').textContent=s.ratio_max_min===null?'Sin flujo':fmt(s.ratio_max_min)+'×';el('target').textContent=fmt(target.presion_fuente_pa)+' Pa';
+const svg=el('flow');svg.replaceChildren();const create=(tag,attributes,text)=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attributes))n.setAttribute(k,v);if(text)n.textContent=text;svg.append(n)};
+const max=Math.max(.001,...report.aire.barrido.flatMap(r=>r.ramales.map(b=>b.caudal_l_min)));
+for(let i=0;i<5;i++){const b=s.ramales[i],y=12+i*43;create('text',{x:8,y:y+21,class:'barlabel'},b.id);create('rect',{x:45,y,width:370*b.caudal_l_min/max,height:28,rx:4,class:'bars'});create('text',{x:430,y:y+21,class:'barlabel'},fmt(b.caudal_l_min)+' L/min')}
+}
+for(const r of report.cobertura_fallos){const tr=document.createElement('tr');for(const k of ['fallo','deteccion','estado']){const td=document.createElement('td');td.textContent=r[k];tr.append(td)}el('faults').append(tr)}
+for(const id of ['voltage','temp','reserve','switch'])el(id).addEventListener('change',electric);
+for(const id of ['losses','pressure'])el(id).addEventListener('change',air);electric();air();
+</script>
+</html>

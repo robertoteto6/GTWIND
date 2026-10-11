@@ -1,0 +1,88 @@
+{
+  "revision": "C3-M12",
+  "clase": "Referencia nominal digital, sin medidas físicas",
+  "geometria": {
+    "pie_dimensiones_mm": [
+      28,
+      20,
+      6
+    ],
+    "pie_x_mm": 27,
+    "pie_z_mm": 90,
+    "poste_dimensiones_mm": [
+      5,
+      24,
+      92
+    ],
+    "poste_x_mm": 28,
+    "poste_z_mm": 96,
+    "orejeta_dimensiones_mm": [
+      7,
+      6,
+      12
+    ],
+    "orejeta_x_mm": 27,
+    "paso_x_mm": 38,
+    "paso_diametro_mm": 6.8,
+    "paso_z_mm": 75,
+    "paso_longitud_mm": 23,
+    "mastiles": [
+      {
+        "id": "mastil_boquillas_1",
+        "indice": 1,
+        "y_mm": 50,
+        "guias": [
+          {
+            "sufijo": "1_45",
+            "y_mm": 50,
+            "z_mm": 135,
+            "anclaje_y_mm": 34,
+            "borde_mastil_y_mm": 31
+          }
+        ]
+      },
+      {
+        "id": "mastil_boquillas_2",
+        "indice": 2,
+        "y_mm": 120,
+        "guias": [
+          {
+            "sufijo": "2_25",
+            "y_mm": 110,
+            "z_mm": 115,
+            "anclaje_y_mm": 100,
+            "borde_mastil_y_mm": 97
+          },
+          {
+            "sufijo": "2_55",
+            "y_mm": 120,
+            "z_mm": 145,
+            "anclaje_y_mm": 104,
+            "borde_mastil_y_mm": 101
+          },
+          {
+            "sufijo": "2_80",
+            "y_mm": 129.5,
+            "z_mm": 170,
+            "anclaje_y_mm": 104,
+            "borde_mastil_y_mm": 101
+          }
+        ]
+      },
+      {
+        "id": "mastil_boquillas_3",
+        "indice": 3,
+        "y_mm": 190,
+        "guias": [
+          {
+            "sufijo": "3_45",
+            "y_mm": 190,
+            "z_mm": 135,
+            "anclaje_y_mm": 174,
+            "borde_mastil_y_mm": 171
+          }
+        ]
+      }
+    ]
+  }
+}

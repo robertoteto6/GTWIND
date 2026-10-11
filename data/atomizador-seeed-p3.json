@@ -1,0 +1,13 @@
+{
+  "referencia": "Seeed Grove Water Atomization 101020090",
+  "url": "https://wiki.seeedstudio.com/Grove-Water_Atomization/",
+  "consulta": "2026-10-07",
+  "seccion": "A little demo, paso 2 y nota de orientación",
+  "tipo": "Resumen de instrucciones del fabricante; no mediciones",
+  "orientacion": "Cara con cavidad hacia abajo; la cara inferior recibe agua y la superior permanece fuera del agua.",
+  "alimentacion_agua": "El ejemplo utiliza papel como medio capilar entre agua y transductor. Material, forma y retención de la mecha GTWIND por definir.",
+  "cable": "Conservar driver y cable originales según C3-E1; longitud y extremos reales por medir.",
+  "dimensiones_transductor_mm": null,
+  "posicion_instalada_mm": null,
+  "rango_nivel_operativo_mm": null
+}

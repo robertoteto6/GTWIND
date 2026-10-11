@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "GTWIND_C3") (type "KiCad") (uri "${KIPRJMOD}/GTWIND_C3.kicad_sym") (options "") (descr "PCB")) (lib (name "GTWIND_SYS") (type "KiCad") (uri "${KIPRJMOD}/GTWIND_SYS.kicad_sym") (options "") (descr "External system")))

@@ -1,0 +1,981 @@
+{
+ "pasos_aire": [
+  {
+   "id": "subida_entrada_1",
+   "piezas": [
+    "conducto_entrada_1"
+   ],
+   "eje": "Z",
+   "aberturas": 1,
+   "seccion_nominal_mm2": 1764.0,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "subida_entrada_2",
+   "piezas": [
+    "conducto_entrada_2"
+   ],
+   "eje": "Z",
+   "aberturas": 1,
+   "seccion_nominal_mm2": 1764.0,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "colector_frontal",
+   "piezas": [
+    "plenum_entrada_1",
+    "plenum_entrada_2"
+   ],
+   "eje": "Z",
+   "aberturas": 1,
+   "seccion_nominal_mm2": 2080.0,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "panal_1",
+   "piezas": [
+    "plenum_entrada_1"
+   ],
+   "eje": "X",
+   "aberturas": 110,
+   "seccion_nominal_mm2": 7990.95,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "panal_2",
+   "piezas": [
+    "plenum_entrada_2"
+   ],
+   "eje": "X",
+   "aberturas": 110,
+   "seccion_nominal_mm2": 7990.95,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "rejilla",
+   "piezas": [
+    "rejilla_salida_vertical"
+   ],
+   "eje": "X",
+   "aberturas": 11,
+   "seccion_nominal_mm2": 7392.0,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "descenso_trasero",
+   "piezas": [
+    "pared_salida_1_1",
+    "pared_salida_1_2"
+   ],
+   "eje": "Z",
+   "aberturas": 1,
+   "seccion_nominal_mm2": 2128.0,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "garganta_ventilador",
+   "piezas": [
+    "placa_ventilador",
+    "cuello_colector_ventilador"
+   ],
+   "eje": "Z",
+   "aberturas": 1,
+   "seccion_nominal_mm2": 9852.035,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  },
+  {
+   "id": "descarga",
+   "piezas": [
+    "caja_descarga_ventilador",
+    "conducto_descarga"
+   ],
+   "eje": "X",
+   "aberturas": 1,
+   "seccion_nominal_mm2": 2310.0,
+   "margen_sonda_mm": 0.1,
+   "interferencias": [],
+   "pared_detectada": true
+  }
+ ],
+ "fijaciones": [
+  {
+   "id": "extremo_entrada_1_1",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_entrada_1_2",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_entrada_2_1",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_entrada_2_2",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_salida_1_1",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_salida_1_2",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_salida_2_1",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "extremo_salida_2_2",
+   "grupo": "extremos_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_entrada_1_1",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_entrada_1_2",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_entrada_2_1",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_entrada_2_2",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_salida_1_1",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_salida_1_2",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_salida_2_1",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "tapa_salida_2_2",
+   "grupo": "tapas_extremos",
+   "interferencias": []
+  },
+  {
+   "id": "rejilla_1_1",
+   "grupo": "rejilla_a_salida",
+   "interferencias": []
+  },
+  {
+   "id": "rejilla_1_2",
+   "grupo": "rejilla_a_salida",
+   "interferencias": []
+  },
+  {
+   "id": "rejilla_2_1",
+   "grupo": "rejilla_a_salida",
+   "interferencias": []
+  },
+  {
+   "id": "rejilla_2_2",
+   "grupo": "rejilla_a_salida",
+   "interferencias": []
+  },
+  {
+   "id": "colector_257_57",
+   "grupo": "colector_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "colector_257_183",
+   "grupo": "colector_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "colector_389_57",
+   "grupo": "colector_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "colector_389_183",
+   "grupo": "colector_a_suelo",
+   "interferencias": []
+  },
+  {
+   "id": "caja_fan_261_61",
+   "grupo": "caja_fan_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "caja_fan_261_179",
+   "grupo": "caja_fan_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "caja_fan_379_61",
+   "grupo": "caja_fan_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "caja_fan_379_179",
+   "grupo": "caja_fan_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "descarga_61",
+   "grupo": "descarga_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "descarga_179",
+   "grupo": "descarga_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "entrada_1_25",
+   "grupo": "entrada_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "entrada_1_111",
+   "grupo": "entrada_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "entrada_2_129",
+   "grupo": "entrada_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "entrada_2_215",
+   "grupo": "entrada_a_base",
+   "interferencias": []
+  },
+  {
+   "id": "fan_267.5_67.5",
+   "grupo": "fan_a_placa",
+   "interferencias": []
+  },
+  {
+   "id": "fan_267.5_172.5",
+   "grupo": "fan_a_placa",
+   "interferencias": []
+  },
+  {
+   "id": "fan_372.5_67.5",
+   "grupo": "fan_a_placa",
+   "interferencias": []
+  },
+  {
+   "id": "fan_372.5_172.5",
+   "grupo": "fan_a_placa",
+   "interferencias": []
+  }
+ ],
+ "inserciones_tuercas": [
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "plenum_entrada_1",
+   "resultado": "libre",
+   "id": "extremo_entrada_1_1",
+   "posiciones": 53,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -13.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "plenum_entrada_1",
+   "resultado": "libre",
+   "id": "extremo_entrada_1_2",
+   "posiciones": 53,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -13.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "plenum_entrada_2",
+   "resultado": "libre",
+   "id": "extremo_entrada_2_1",
+   "posiciones": 53,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    13.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "plenum_entrada_2",
+   "resultado": "libre",
+   "id": "extremo_entrada_2_2",
+   "posiciones": 53,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    13.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "pared_salida_1_1",
+   "resultado": "libre",
+   "id": "extremo_salida_1_1",
+   "posiciones": 101,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -25.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "pared_salida_1_1",
+   "resultado": "libre",
+   "id": "extremo_salida_1_2",
+   "posiciones": 101,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -25.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "pared_salida_1_2",
+   "resultado": "libre",
+   "id": "extremo_salida_2_1",
+   "posiciones": 101,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    25.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "extremos_a_suelo",
+   "pieza": "pared_salida_1_2",
+   "resultado": "libre",
+   "id": "extremo_salida_2_2",
+   "posiciones": 101,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    25.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "plenum_entrada_1",
+   "resultado": "libre",
+   "id": "tapa_entrada_1_1",
+   "posiciones": 51,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    -12.5,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "plenum_entrada_1",
+   "resultado": "libre",
+   "id": "tapa_entrada_1_2",
+   "posiciones": 51,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    -12.5,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "plenum_entrada_2",
+   "resultado": "libre",
+   "id": "tapa_entrada_2_1",
+   "posiciones": 51,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    -12.5,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "plenum_entrada_2",
+   "resultado": "libre",
+   "id": "tapa_entrada_2_2",
+   "posiciones": 51,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    -12.5,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "pared_salida_1_1",
+   "resultado": "libre",
+   "id": "tapa_salida_1_1",
+   "posiciones": 45,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.0,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "pared_salida_1_1",
+   "resultado": "libre",
+   "id": "tapa_salida_1_2",
+   "posiciones": 45,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.0,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "pared_salida_1_2",
+   "resultado": "libre",
+   "id": "tapa_salida_2_1",
+   "posiciones": 45,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.0,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "tapas_extremos",
+   "pieza": "pared_salida_1_2",
+   "resultado": "libre",
+   "id": "tapa_salida_2_2",
+   "posiciones": 45,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.0,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "rejilla_a_salida",
+   "pieza": "pared_salida_1_1",
+   "resultado": "libre",
+   "id": "rejilla_1_1",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "rejilla_a_salida",
+   "pieza": "pared_salida_1_1",
+   "resultado": "libre",
+   "id": "rejilla_1_2",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "rejilla_a_salida",
+   "pieza": "pared_salida_1_2",
+   "resultado": "libre",
+   "id": "rejilla_2_1",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "rejilla_a_salida",
+   "pieza": "pared_salida_1_2",
+   "resultado": "libre",
+   "id": "rejilla_2_2",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "colector_a_suelo",
+   "pieza": "cuello_colector_ventilador",
+   "resultado": "libre",
+   "id": "colector_257_57",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "colector_a_suelo",
+   "pieza": "cuello_colector_ventilador",
+   "resultado": "libre",
+   "id": "colector_257_183",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "colector_a_suelo",
+   "pieza": "cuello_colector_ventilador",
+   "resultado": "libre",
+   "id": "colector_389_57",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "colector_a_suelo",
+   "pieza": "cuello_colector_ventilador",
+   "resultado": "libre",
+   "id": "colector_389_183",
+   "posiciones": 37,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "caja_fan_a_base",
+   "pieza": "caja_descarga_ventilador",
+   "resultado": "bloqueada",
+   "id": "caja_fan_261_61",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    11.2
+   ],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false,
+   "interferencias": [],
+   "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+   "bloqueo_desde_mm": 3.7333,
+   "interferencia_maxima_mm3": 29.6139
+  },
+  {
+   "grupo": "caja_fan_a_base",
+   "pieza": "caja_descarga_ventilador",
+   "resultado": "bloqueada",
+   "id": "caja_fan_261_179",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    11.2
+   ],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false,
+   "interferencias": [],
+   "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+   "bloqueo_desde_mm": 3.7333,
+   "interferencia_maxima_mm3": 29.6139
+  },
+  {
+   "grupo": "caja_fan_a_base",
+   "pieza": "caja_descarga_ventilador",
+   "resultado": "bloqueada",
+   "id": "caja_fan_379_61",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    11.2
+   ],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false,
+   "interferencias": [],
+   "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+   "bloqueo_desde_mm": 3.7333,
+   "interferencia_maxima_mm3": 17.4302
+  },
+  {
+   "grupo": "caja_fan_a_base",
+   "pieza": "caja_descarga_ventilador",
+   "resultado": "bloqueada",
+   "id": "caja_fan_379_179",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    11.2
+   ],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false,
+   "interferencias": [],
+   "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+   "bloqueo_desde_mm": 3.7333,
+   "interferencia_maxima_mm3": 17.4302
+  },
+  {
+   "grupo": "descarga_a_base",
+   "pieza": "conducto_descarga",
+   "resultado": "bloqueada",
+   "id": "descarga_61",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    11.2
+   ],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false,
+   "interferencias": [],
+   "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+   "bloqueo_desde_mm": 3.7333,
+   "interferencia_maxima_mm3": 17.4302
+  },
+  {
+   "grupo": "descarga_a_base",
+   "pieza": "conducto_descarga",
+   "resultado": "bloqueada",
+   "id": "descarga_179",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    11.2
+   ],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false,
+   "interferencias": [],
+   "incidencia_m12": "Sin trayectoria de carga: la pared de la propia pieza cubre parte del alojamiento hexagonal",
+   "bloqueo_desde_mm": 3.7333,
+   "interferencia_maxima_mm3": 17.4302
+  },
+  {
+   "grupo": "entrada_a_base",
+   "pieza": "conducto_entrada_1",
+   "resultado": "libre",
+   "id": "entrada_1_25",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.2,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "entrada_a_base",
+   "pieza": "conducto_entrada_1",
+   "resultado": "libre",
+   "id": "entrada_1_111",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.2,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "entrada_a_base",
+   "pieza": "conducto_entrada_2",
+   "resultado": "libre",
+   "id": "entrada_2_129",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.2,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  },
+  {
+   "grupo": "entrada_a_base",
+   "pieza": "conducto_entrada_2",
+   "resultado": "libre",
+   "id": "entrada_2_215",
+   "posiciones": 46,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    11.2,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+   "barrido_continuo": false
+  }
+ ],
+ "mantenimiento": [
+  {
+   "id": "retirada_tapa_entrada_1",
+   "posiciones": 81,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    20.0
+   ],
+   "interferencias": [],
+   "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared.",
+   "barrido_continuo": false,
+   "componentes_retirados": [
+    "ref_fijacion_tapa_entrada_1_1_tornillo",
+    "ref_fijacion_tapa_entrada_1_2_tornillo",
+    "ref_junta_extremo_entrada"
+   ],
+   "obstaculos_comprobados": 507
+  },
+  {
+   "id": "retirada_tapa_entrada_2",
+   "posiciones": 81,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    20.0
+   ],
+   "interferencias": [],
+   "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared.",
+   "barrido_continuo": false,
+   "componentes_retirados": [
+    "ref_fijacion_tapa_entrada_2_1_tornillo",
+    "ref_fijacion_tapa_entrada_2_2_tornillo",
+    "ref_junta_extremo_entrada"
+   ],
+   "obstaculos_comprobados": 507
+  },
+  {
+   "id": "retirada_tapa_salida_1",
+   "posiciones": 81,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    20.0
+   ],
+   "interferencias": [],
+   "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared.",
+   "barrido_continuo": false,
+   "componentes_retirados": [
+    "ref_fijacion_tapa_salida_1_1_tornillo",
+    "ref_fijacion_tapa_salida_1_2_tornillo",
+    "ref_junta_extremo_salida"
+   ],
+   "obstaculos_comprobados": 507
+  },
+  {
+   "id": "retirada_tapa_salida_2",
+   "posiciones": 81,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    0.0,
+    0.0,
+    20.0
+   ],
+   "interferencias": [],
+   "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared.",
+   "barrido_continuo": false,
+   "componentes_retirados": [
+    "ref_fijacion_tapa_salida_2_1_tornillo",
+    "ref_fijacion_tapa_salida_2_2_tornillo",
+    "ref_junta_extremo_salida"
+   ],
+   "obstaculos_comprobados": 507
+  },
+  {
+   "id": "retirada_rejilla",
+   "posiciones": 61,
+   "paso_mm": 0.25,
+   "desplazamiento_mm": [
+    -15.0,
+    0.0,
+    0.0
+   ],
+   "interferencias": [],
+   "estado": "Montaje nominal con vidrio y reserva del coche presentes; cuatro tornillos de rejilla retirados. La rejilla entra 15 mm en la cámara.",
+   "barrido_continuo": false,
+   "componentes_retirados": [
+    "ref_fijacion_rejilla_1_1_tornillo",
+    "ref_fijacion_rejilla_1_2_tornillo",
+    "ref_fijacion_rejilla_2_1_tornillo",
+    "ref_fijacion_rejilla_2_2_tornillo"
+   ],
+   "obstaculos_comprobados": 506
+  }
+ ],
+ "tuercas_sin_trayectoria_m12": [
+  "caja_fan_261_61",
+  "caja_fan_261_179",
+  "caja_fan_379_61",
+  "caja_fan_379_179",
+  "descarga_61",
+  "descarga_179"
+ ],
+ "sellado_validado": false,
+ "acceso_herramienta_validado": false,
+ "caudal_y_perdidas_validados": false
+}

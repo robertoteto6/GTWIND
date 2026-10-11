@@ -1,0 +1,165 @@
+{
+  "revision": "C3-M12",
+  "unidades": "mm",
+  "cuerpo": {
+    "dimensiones_mm": [
+      80,
+      80,
+      10
+    ],
+    "origen_mm": [
+      30,
+      133,
+      72
+    ]
+  },
+  "camara": {
+    "dimensiones_mm": [
+      74,
+      74,
+      8
+    ],
+    "origen_mm": [
+      33,
+      136,
+      71
+    ]
+  },
+  "pasos_iniciales": [
+    {
+      "diametro_mm": 6.3,
+      "longitud_mm": 12,
+      "origen_mm": [
+        85,
+        173,
+        71
+      ]
+    },
+    {
+      "diametro_mm": 5.3,
+      "longitud_mm": 12,
+      "origen_mm": [
+        57,
+        173,
+        71
+      ]
+    },
+    {
+      "diametro_mm": 3.2,
+      "longitud_mm": 12,
+      "origen_mm": [
+        70,
+        156,
+        71
+      ]
+    }
+  ],
+  "aporte_m9": {
+    "cilindros": [
+      {
+        "diametro_mm": 6.5,
+        "longitud_mm": 3,
+        "origen_mm": [
+          85,
+          173,
+          79
+        ]
+      },
+      {
+        "diametro_mm": 10,
+        "longitud_mm": 10,
+        "origen_mm": [
+          36,
+          190,
+          72
+        ]
+      }
+    ],
+    "caja": {
+      "dimensiones_mm": [
+        4,
+        14,
+        10
+      ],
+      "origen_mm": [
+        110,
+        166,
+        72
+      ]
+    },
+    "cortes": [
+      {
+        "diametro_mm": 6.8,
+        "longitud_mm": 14,
+        "origen_mm": [
+          102,
+          173,
+          77
+        ],
+        "direccion": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "diametro_mm": 5,
+        "longitud_mm": 12,
+        "origen_mm": [
+          36,
+          190,
+          71
+        ]
+      }
+    ]
+  },
+  "aporte_m10": {
+    "cilindros": [
+      {
+        "diametro_mm": 10,
+        "longitud_mm": 10,
+        "origen_mm": [
+          36,
+          190,
+          72
+        ]
+      },
+      {
+        "diametro_mm": 12.8,
+        "longitud_mm": 10,
+        "origen_mm": [
+          38,
+          190,
+          72
+        ]
+      }
+    ],
+    "corte": {
+      "diametro_mm": 6.8,
+      "longitud_mm": 12,
+      "origen_mm": [
+        38,
+        190,
+        71
+      ]
+    }
+  },
+  "aporte_m11": {
+    "corte": {
+      "diametro_mm": 3.8,
+      "longitud_mm": 12,
+      "origen_mm": [
+        70,
+        156,
+        72
+      ]
+    }
+  },
+  "fijacion": {
+    "interior_mm": 3.6,
+    "exterior_asiento_mm": 6.5,
+    "profundidad_asiento_mm": 1.7,
+    "extension_superior_mm": 0.15
+  },
+  "procedencia": "Reconstrucción nominal de M6 → M9 → M10 → M11 → M12. Cotas de fuentes conservadas, no medidas físicas."
+}

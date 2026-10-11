@@ -1,0 +1,28 @@
+{
+  "revision": "C3-P8",
+  "resultado": "superado",
+  "piezas": 97,
+  "piezas_parametricas": 46,
+  "piezas_m12_preservadas": 51,
+  "servicios": 18,
+  "puertos": 6,
+  "pasos_aire": 9,
+  "operaciones_mantenimiento": 25,
+  "inserciones_tuercas": 43,
+  "tuercas_sin_trayectoria_m12": [
+    "caja_fan_261_61",
+    "caja_fan_261_179",
+    "caja_fan_379_61",
+    "caja_fan_379_179",
+    "descarga_61",
+    "descarga_179"
+  ],
+  "fuentes_preservadas": true,
+  "registros_preservados": 15,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 257.67
+}

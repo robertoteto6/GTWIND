@@ -1,0 +1,183 @@
+{
+  "revision": "C3-P5",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "unidades": "mm",
+  "salida": "outputs/distribuidor-parametrico-p5-20261009",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "parametros": {
+    "tolerancia_exportacion_mm": 0.01,
+    "tolerancia_angular_rad": 0.05,
+    "margen_sonda_radial_mm": 0.08,
+    "paso_mantenimiento_mm": 0.25,
+    "limite_diferencia_simetrica_porcentaje": 2.5
+  },
+  "geometria": {
+    "cuerpo": {
+      "dimensiones_mm": [
+        70,
+        42,
+        17.5
+      ],
+      "origen_mm": [
+        44,
+        90,
+        51.5
+      ]
+    },
+    "tapa": {
+      "dimensiones_mm": [
+        70,
+        42,
+        3
+      ],
+      "origen_mm": [
+        44,
+        90,
+        69
+      ]
+    },
+    "camara": {
+      "dimensiones_mm": [
+        54,
+        22,
+        10
+      ],
+      "origen_mm": [
+        50,
+        104,
+        60
+      ]
+    },
+    "reten_frontal": {
+      "dimensiones_mm": [
+        64,
+        3,
+        18.5
+      ],
+      "origen_mm": [
+        46,
+        84,
+        52
+      ]
+    },
+    "reten_entrada": {
+      "dimensiones_mm": [
+        12,
+        3,
+        18.5
+      ],
+      "origen_mm": [
+        89.5,
+        135,
+        52
+      ]
+    },
+    "junta_exterior": {
+      "dimensiones_mm": [
+        58,
+        26,
+        1
+      ],
+      "origen_mm": [
+        48,
+        102,
+        68.5
+      ]
+    },
+    "junta_interior": {
+      "dimensiones_mm": [
+        54,
+        22,
+        1.2
+      ],
+      "origen_mm": [
+        50,
+        104,
+        68.4
+      ]
+    },
+    "cartucho": {
+      "exterior_inserto_mm": 6.4,
+      "exterior_brida_mm": 10,
+      "exterior_espiga_mm": 4.4,
+      "interior_inserto_mm": 4,
+      "interior_espiga_mm": 3.2,
+      "longitud_inserto_mm": 13,
+      "longitud_brida_mm": 2,
+      "longitud_espiga_mm": 8
+    },
+    "pilotos_marco": [
+      {
+        "origen_mm": [
+          46,
+          94,
+          44
+        ],
+        "diametro_mm": 3.6,
+        "longitud_mm": 31
+      },
+      {
+        "origen_mm": [
+          110,
+          128,
+          44
+        ],
+        "diametro_mm": 3.6,
+        "longitud_mm": 31
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-conexiones.json",
+      "sha256": "332eda9d1e4e243bcd1c8dac8f51070b0242a7f7ae29be9db753b3edca709158"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/conjunto-parametrico-p4.json",
+      "sha256": "6f1cde14131555cacab026ead41e45d9e2ede1b5ad7ee2f1aaeca2aac4b3ca7b"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/generar_conexiones_c3.py",
+      "sha256": "2fe22c7b10ef6d33b7ef14000fd3ccd49a8dd06833d4951fd3970de8bcc44c0b"
+    },
+    {
+      "ruta": "cad/generar_integracion_c3.py",
+      "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+    },
+    {
+      "ruta": "cad/generar_extremos_c3.py",
+      "sha256": "9f22f307d6f97f2e17ecc6543fb8cbd84c1b40d1f13698f829e13b5e306a5522"
+    },
+    {
+      "ruta": "cad/generar_montaje_c3.py",
+      "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    }
+  ]
+}

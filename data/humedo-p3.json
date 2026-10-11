@@ -1,0 +1,65 @@
+{
+  "revision": "C3-P3",
+  "referencia": "C3-M12",
+  "unidades": "mm",
+  "salida": "outputs/modulo-humedo-p3-20261007",
+  "parametros": {
+    "plano_estudio_z_mm": 75
+  },
+  "medidas": {
+    "vaso_diametro_interior_mm": null,
+    "vaso_fondo_interior_z_mm": null,
+    "vaso_borde_z_mm": null,
+    "vaso_pico_envolvente_mm": null,
+    "nivel_agua_minimo_z_mm": null,
+    "nivel_agua_maximo_z_mm": null,
+    "transductor_diametro_mm": null,
+    "transductor_espesor_mm": null,
+    "transductor_posicion_mm": null,
+    "mecha_diametro_mm": null,
+    "mecha_longitud_mm": null,
+    "cable_original_longitud_mm": null,
+    "cable_radio_minimo_mm": null,
+    "comba_maxima_tubo_mm": null,
+    "condensado_acumulado_ml": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/atomizador-seeed-p3.json",
+      "sha256": "e187768470d1851b9c325915981c4a9054de2d3757c466310987f4739f3421e2"
+    },
+    {
+      "ruta": "data/campana-m12-referencia.json",
+      "sha256": "07d5ed453e1fb5d6b1129cca10af1d31e89185840a5240965bdf5dd65d9c66ff"
+    },
+    {
+      "ruta": "data/cad-campana-p2.json",
+      "sha256": "1b4664d9bd29ec63e612b01e4fc8fa752fb087f0bef1b5333f158aef216f635a"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/inspeccion-condensado.json",
+      "sha256": "aa71105f7c7e7f0e1c8edfdb5d83042c28dd65ec44f00411813be56932b46c7b"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    }
+  ],
+  "estado": "Estudio digital independiente; datos físicos pendientes; no sustituye M12."
+}

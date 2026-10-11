@@ -1,0 +1,132 @@
+{
+  "revision": "C3-Q6",
+  "naturaleza": "Medición digital del relleno guardado; no acredita fabricabilidad",
+  "fuentes": {
+    "electronica/c3-q6/gtwind-c3-q6.kicad_pcb": "5b6fa54bfea88dab787deb12f5bc1d1a4f8c1175a37589e8515af5ed5f19ffb3",
+    "electronica/c3-q6/pads-redes.json": "5e31db5b366ab5dff06f3df5979a56c39febacb4e45e98bafdb6b4ae0856177d"
+  },
+  "metodo": {
+    "pixel_mm": 0.02,
+    "tope_mm": 2.0,
+    "radio_isla_via_mm": 0.3,
+    "definicion": "Corredor de cobre más ancho que aún une cada terminal con el cuerpo principal del plano"
+  },
+  "placa_mm": [
+    85.0,
+    30.0
+  ],
+  "planos": [
+    {
+      "capa": "In1.Cu",
+      "red": "GND",
+      "cobre_mm2": 2270.5,
+      "vias": 47,
+      "pads_pasantes_union_maciza": [
+        "DCDC:2",
+        "JFAN:1",
+        "JMCU:1",
+        "JMIST:1",
+        "JPOWER:1",
+        "QLED:S"
+      ],
+      "cuello_minimo_mm": 1.544,
+      "terminales_en_el_tope": 49,
+      "mas_estrechos": [
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            30.0,
+            16.5
+          ],
+          "cuello_mm": 1.544
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            47.5,
+            3.8
+          ],
+          "cuello_mm": 1.807
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            26.3,
+            23.0
+          ],
+          "cuello_mm": 1.809
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            61.8,
+            29.1
+          ],
+          "cuello_mm": 1.92
+        },
+        {
+          "terminal": "JPOWER:1",
+          "xy_mm": [
+            3,
+            15.0
+          ],
+          "cuello_mm": 2.0
+        }
+      ]
+    },
+    {
+      "capa": "In2.Cu",
+      "red": "+3V3_LOGICA",
+      "cobre_mm2": 2241.4,
+      "vias": 31,
+      "pads_pasantes_union_maciza": [
+        "JMCU:2"
+      ],
+      "cuello_minimo_mm": 1.621,
+      "terminales_en_el_tope": 21,
+      "mas_estrechos": [
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            64.9,
+            17.9
+          ],
+          "cuello_mm": 1.621
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            64.0,
+            27.2
+          ],
+          "cuello_mm": 1.72
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            61.0,
+            23.0
+          ],
+          "cuello_mm": 1.9
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            62.7,
+            19.3
+          ],
+          "cuello_mm": 1.9
+        },
+        {
+          "terminal": "vía",
+          "xy_mm": [
+            64.7,
+            16.7
+          ],
+          "cuello_mm": 1.9
+        }
+      ]
+    }
+  ],
+  "fabricacion_liberada": false
+}

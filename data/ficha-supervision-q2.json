@@ -1,0 +1,28 @@
+{
+  "consulta": "2026-10-08",
+  "tipo": "DATOS_FABRICANTE_NO_MEDIDOS",
+  "referencia": "TPS2553DBVR-1",
+  "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+  "documento": "SLVS841F, revisión F agosto 2016, apartados 7.3, 7.5, 9.3.1–9.3.6",
+  "en_activo_alto": true,
+  "fault_drenador_abierto_activo_bajo": true,
+  "en_vil_max_v": 0.66,
+  "en_vih_min_v": 1.1,
+  "en_fuga_max_abs_ua": 0.5,
+  "retardo_fault_sobrecorriente_ms": [
+    5,
+    7.5,
+    10
+  ],
+  "retardo_fault_tension_inversa_ms": [
+    2,
+    4,
+    6
+  ],
+  "fault_termico_sin_filtro": true,
+  "bloqueo_sobrecorriente_y_tension_inversa": true,
+  "termico_puede_reactivar_al_enfriarse": true,
+  "rearme": "Cambiar EN o cortar/restaurar entrada. FAULT puede desactivarse al deshabilitar.",
+  "pulso_en_bajo_minimo_validado_gtwind_ms": null,
+  "nota": "Los tiempos de EN/OUT publicados usan CL=1 µF y RL=100 Ω; no caracterizan Grove instalado. La lectura FAULT alta tras corte no demuestra eliminación de la causa."
+}

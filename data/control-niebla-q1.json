@@ -1,0 +1,88 @@
+{
+  "revision": "C3-Q1",
+  "mecanica": "C3-M12",
+  "electronica": "C3-E1",
+  "salida": "outputs/control-niebla-q1-20261007",
+  "supuestos": {
+    "seccion_cobre_mm2": 0.33,
+    "resistividad_20c_ohm_mm2_m": 0.0175,
+    "coeficiente_cobre_k": 0.00393,
+    "reserva_servicio_mm": 25,
+    "reserva_buffer_a": 0.002,
+    "temperaturas_c": [
+      20,
+      60
+    ],
+    "presiones_exploratorias_pa": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "fuentes": [
+    {
+      "ruta": "data/atomizador-seeed-p3.json",
+      "sha256": "e187768470d1851b9c325915981c4a9054de2d3757c466310987f4739f3421e2"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "data/fichas-control-niebla-q1.json",
+      "sha256": "b166f27dd6ac31eb45c36f9371ce9bc13cc8419bfb75a0c07900a30ab4e7e43c"
+    },
+    {
+      "ruta": "data/humedo-p3.json",
+      "sha256": "9a6604024878ccafb40ef501c844c787ab200adab8b5d7e0dee046a7706fd9a3"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/recorridos.csv",
+      "sha256": "d664111d1b082c7ee2b0f5fe2be85a21fc81a09b1ffc7fa3eb85e2a9fbd6b385"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    }
+  ]
+}

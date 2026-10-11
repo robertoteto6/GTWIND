@@ -1,0 +1,95 @@
+{
+  "revision": "C3-Q4",
+  "fecha": "2026-10-08",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "continua_candidato": "C3-Q3",
+  "sustituye_referencia": false,
+  "salida": "outputs/corte-independiente-q4-20261008",
+  "niebla_habilitada": false,
+  "habilitar_banco_seco": false,
+  "watchdog": {
+    "componente": "TPS3431",
+    "configuracion": "CWD 10 kohm a VDD; EN y SET1 activos fijos, no controlados por MCU",
+    "timeout_ms": {
+      "min": 170,
+      "typ": 200,
+      "max": 230
+    },
+    "pulso_fallo_ms": {
+      "min": 170,
+      "typ": 200,
+      "max": 230
+    }
+  },
+  "supuestos_ms": {
+    "estabilidad": 100,
+    "peticion_baja_rearme": 20,
+    "fallo_alto_rearme": 20,
+    "periodo_latido_max": 50
+  },
+  "gpio_wdi": null,
+  "supervisor_rails": null,
+  "cualificador_rearme": null,
+  "medidas_instaladas": {
+    "retardo_logica_ms": null,
+    "corte_interruptor_ms": null,
+    "descarga_carga_ms": null,
+    "pulso_capturable_min_ms": null,
+    "tiempo_total_permitido_ms": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/electronica-grove-q3.json",
+      "sha256": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f"
+    },
+    {
+      "ruta": "data/fichas-grove-q3.json",
+      "sha256": "1a856c51e5c5224d1c7f2dcca7f86c34c80c8b295e5fd704a969fd58895055f9"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "docs/36-electronica-grove-c3-q3.md",
+      "sha256": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/supervisor_grove.h",
+      "sha256": "33a73fb1defea1b7b34c8d93f69064df2aa3d8eba1fc94fad79ad87325228f10"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/gtwind_c3_q3.ino",
+      "sha256": "4d605f991db14aec81d107d77d3cee0dc98537bf4036143b6ca0188450d861bd"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/ajustes_grove.h",
+      "sha256": "4f225c9902be26c07cf5c12b8aae4eac6dff6968b149f6663a8fa46a2a71616b"
+    },
+    {
+      "ruta": "electronica/c3-q3/pads-redes.json",
+      "sha256": "7f49c7f472eb7042dd4480fcd33345b2f24c4c5a781553a4f12316dab55bc269"
+    },
+    {
+      "ruta": "data/fichas-corte-q4.json",
+      "sha256": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/tps3431.pdf",
+      "sha256": "99bf5dbfffe06e8f85d9a86cfb777a0151e85b4a103033bc025f4897a0bdc6f3"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    }
+  ]
+}

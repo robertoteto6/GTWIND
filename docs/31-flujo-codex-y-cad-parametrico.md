@@ -37,7 +37,7 @@ python3 gtwind.py piloto --navegador
 
 Admite `GTWIND_NODE`, `GTWIND_NODE_PACKAGES` (carpeta node_modules) y `GTWIND_CHROME`. No instala navegadores. Sin `--navegador`, el informe marca expresamente la interfaz como no comprobada.
 
-Para comprobar además que la entrega se reproduce en una carpeta vacía, usar `python3 gtwind.py piloto --navegador --reproducir`. Se valida el manifiesto, se comparan volúmenes STEP y el cálculo, se conserva un registro temporal con cero y se comprueba que una fuente alterada se rechaza sin sobrescribir salidas. Cada ejecución elimina informes anteriores de este piloto antes de generar; no conserva aprobaciones antiguas para parámetros nuevos.
+Para comprobar además que la entrega se reproduce en una carpeta vacía, usar `python3 gtwind.py piloto --navegador --reproducir`. Se valida el manifiesto, se comparan volúmenes STEP y el cálculo, se conserva un registro temporal con cero y se comprueba que una fuente alterada se rechaza sin sobrescribir salidas. Cada ejecución conserva el ZIP anterior con su SHA-256 en `outputs/historico/` y elimina informes anteriores de este piloto antes de generar; no conserva aprobaciones antiguas para parámetros nuevos.
 
 `python3 gtwind.py verificar-m12` ejecuta la comprobación de reconstrucción existente desde el ZIP M12 en una carpeta temporal; actualiza su informe de reconstrucción, pero no cambia piezas ni registros físicos.
 
@@ -49,7 +49,7 @@ Para comprobar además que la entrega se reproduce en una carpeta vacía, usar `
 - Conservación de referencias y registros con nombre `registro` en JSON/CSV bajo `outputs/`.
 - Regeneración y prueba de variantes sin escribir medidas ficticias en las entregas.
 
-Faltan encaje en el montaje completo, juntas, flexión, fabricación, diámetro impreso, presión instalada y niebla. P1 conserva fabricación no liberada y no habilita firmware. Tras una comparación aceptable, el siguiente incremento puede migrar la campana y comprobar las interfaces del conjunto.
+Faltan encaje en el montaje completo de las boquillas, juntas, flexión, fabricación, diámetro impreso, presión instalada y niebla. P1 conserva fabricación no liberada y no habilita firmware. El siguiente incremento se desarrolla como [C3-P2, campana paramétrica](32-campana-parametrica-c3-p2.md): comprueba las interfaces nominales de esa pieza sin integrar P1 ni sustituir M12.
 
 ### Resultado de esta entrega
 

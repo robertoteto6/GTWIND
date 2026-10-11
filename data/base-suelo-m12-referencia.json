@@ -1,0 +1,1604 @@
+{
+  "revision": "C3-M12",
+  "clase": "Referencia nominal digital, sin medidas físicas",
+  "geometria": {
+    "despiece": {
+      "exterior_mm": [
+        400,
+        240
+      ],
+      "modulos": [
+        3,
+        2
+      ],
+      "holgura_mm": 0.4,
+      "altura_recorte_mm": 220
+    },
+    "cuerpos": [
+      {
+        "id": "base",
+        "etapas": [
+          {
+            "revision": "C3-D1",
+            "nota": "Bandeja de 3 mm con toma frontal, descarga trasera y tres pasos de pared.",
+            "suma": [
+              [
+                [
+                  400,
+                  240,
+                  86
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  394,
+                  234,
+                  85
+                ],
+                [
+                  3,
+                  3,
+                  3
+                ]
+              ],
+              [
+                [
+                  5,
+                  202,
+                  50
+                ],
+                [
+                  -1,
+                  19,
+                  25
+                ]
+              ],
+              [
+                [
+                  5,
+                  120,
+                  21
+                ],
+                [
+                  396,
+                  60,
+                  6
+                ]
+              ]
+            ],
+            "resta_cilindros": [
+              [
+                16.2,
+                6,
+                [
+                  163,
+                  -1,
+                  50
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              [
+                8.3,
+                6,
+                [
+                  211,
+                  -1,
+                  35
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              [
+                8.3,
+                6,
+                [
+                  211,
+                  -1,
+                  55
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M1",
+            "nota": "Seis asientos en voladizo para el suelo y taladros de placas, descarga y toma.",
+            "suma": [
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  59.6667,
+                  3,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  59.6667,
+                  223,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  193,
+                  3,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  193,
+                  223,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  326.3333,
+                  3,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  326.3333,
+                  223,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base",
+              "suelo_a_base",
+              "caja_fan_a_base",
+              "descarga_a_base",
+              "entrada_a_base"
+            ]
+          },
+          {
+            "revision": "C3-M6",
+            "nota": "Anclajes de la caja de control y de la bandeja del depósito.",
+            "uniones": [
+              "caja_a_base",
+              "deposito_a_base"
+            ]
+          },
+          {
+            "revision": "C3-M12",
+            "nota": "Ranura del tubo de entrada de aire al depósito.",
+            "resta": [
+              [
+                [
+                  8.4,
+                  6.2,
+                  17.4
+                ],
+                [
+                  85.8,
+                  234,
+                  72.8
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "suelo_camara",
+        "etapas": [
+          {
+            "revision": "C3-D1",
+            "nota": "Losa de 4 mm con subida frontal, bajada trasera y cinco taladros de servicio de D1.",
+            "suma": [
+              [
+                [
+                  400,
+                  240,
+                  4
+                ],
+                [
+                  0,
+                  0,
+                  86
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  18,
+                  208,
+                  6
+                ],
+                [
+                  4,
+                  16,
+                  85
+                ]
+              ],
+              [
+                [
+                  18,
+                  128,
+                  6
+                ],
+                [
+                  375,
+                  56,
+                  85
+                ]
+              ]
+            ],
+            "resta_cilindros": [
+              [
+                6.3,
+                6,
+                [
+                  32,
+                  50,
+                  85
+                ]
+              ],
+              [
+                6.3,
+                6,
+                [
+                  32,
+                  120,
+                  85
+                ]
+              ],
+              [
+                6.3,
+                6,
+                [
+                  32,
+                  190,
+                  85
+                ]
+              ],
+              [
+                5.3,
+                6,
+                [
+                  200,
+                  12,
+                  85
+                ]
+              ],
+              [
+                5.3,
+                6,
+                [
+                  200,
+                  228,
+                  85
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M1",
+            "nota": "Dos apoyos junto a la bajada trasera y tornillos a base, puentes y colector.",
+            "suma": [
+              [
+                [
+                  8,
+                  10,
+                  4
+                ],
+                [
+                  385,
+                  52,
+                  86
+                ]
+              ],
+              [
+                [
+                  8,
+                  10,
+                  4
+                ],
+                [
+                  385,
+                  178,
+                  86
+                ]
+              ]
+            ],
+            "uniones": [
+              "suelo_a_base",
+              "puentes_suelo",
+              "colector_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M3",
+            "nota": "Ranuras del vidrio y seis cajeados pasantes para los zócalos ocultos.",
+            "resta": [
+              [
+                [
+                  349.2,
+                  3.8,
+                  3.2
+                ],
+                [
+                  25.4,
+                  4.1,
+                  87
+                ]
+              ],
+              [
+                [
+                  349.2,
+                  3.8,
+                  3.2
+                ],
+                [
+                  25.4,
+                  232.1,
+                  87
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  25.4,
+                  2.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  127.5333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  136.2333,
+                  2.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  269.5667,
+                  2.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  25.4,
+                  229.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  127.5333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  136.2333,
+                  229.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  269.5667,
+                  229.8,
+                  85.9
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M4",
+            "uniones": [
+              "extremos_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Cuatro pasos de cable y tornillos de canales de luz y mástiles.",
+            "resta_cilindros": [
+              [
+                4.5,
+                6,
+                [
+                  38,
+                  19.75,
+                  85
+                ]
+              ],
+              [
+                4.5,
+                6,
+                [
+                  271,
+                  19.75,
+                  85
+                ]
+              ],
+              [
+                4.5,
+                6,
+                [
+                  38,
+                  220.25,
+                  85
+                ]
+              ],
+              [
+                4.5,
+                6,
+                [
+                  271,
+                  220.25,
+                  85
+                ]
+              ]
+            ],
+            "uniones": [
+              "luces_a_suelo",
+              "mastiles_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M7",
+            "nota": "Ocho cajeados ciegos para los pies de los canales de luz.",
+            "resta": [
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  75.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  96.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  308.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  329.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  75.8,
+                  205.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  96.8,
+                  205.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  308.8,
+                  205.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  329.8,
+                  205.3,
+                  86.9
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M8",
+            "nota": "Tornillos de los peines y avellanado del peine de tubos retirado en M9.",
+            "uniones": [
+              "peines_a_suelo"
+            ],
+            "avellanados_heredados": [
+              {
+                "origen_mm": [
+                  36,
+                  114,
+                  90
+                ],
+                "direccion": [
+                  0,
+                  0,
+                  -1
+                ],
+                "longitud_mm": 25
+              }
+            ]
+          },
+          {
+            "revision": "C3-M10",
+            "nota": "Rellenos de los pasos de M9, cinco pasos de tubo de 6,8 mm y tornillos de la cuna.",
+            "suma_cilindros": [
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  50,
+                  86
+                ]
+              ],
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  114,
+                  86
+                ]
+              ],
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  120,
+                  86
+                ]
+              ],
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  190,
+                  86
+                ]
+              ]
+            ],
+            "resta_cilindros": [
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  50,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  110,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  120,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  129.5,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  190,
+                  85
+                ]
+              ]
+            ],
+            "uniones": [
+              "cuna_a_suelo"
+            ]
+          }
+        ]
+      }
+    ],
+    "locales": [
+      {
+        "pieza": "suelo_camara_2_1",
+        "etapas": [
+          {
+            "revision": "C3-M11",
+            "nota": "Abertura del registro de servicio.",
+            "resta": [
+              [
+                [
+                  86,
+                  40,
+                  4.2
+                ],
+                [
+                  139,
+                  65,
+                  85.9
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M11",
+            "nota": "Cuatro resaltes bajo el suelo con alojamiento de tuerca.",
+            "suma": [
+              [
+                [
+                  8.4,
+                  8.4,
+                  8
+                ],
+                [
+                  138.8,
+                  64.8,
+                  78
+                ]
+              ],
+              [
+                [
+                  8.4,
+                  8.4,
+                  8
+                ],
+                [
+                  216.8,
+                  64.8,
+                  78
+                ]
+              ],
+              [
+                [
+                  8.4,
+                  8.4,
+                  8
+                ],
+                [
+                  138.8,
+                  96.8,
+                  78
+                ]
+              ],
+              [
+                [
+                  8.4,
+                  8.4,
+                  8
+                ],
+                [
+                  216.8,
+                  96.8,
+                  78
+                ]
+              ]
+            ],
+            "uniones": [
+              "registro_suelo"
+            ]
+          }
+        ]
+      }
+    ],
+    "uniones": [
+      {
+        "grupo": "uniones_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "suelo_a_base",
+        "cuerpo": "base",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "suelo_base_1_1",
+            "pieza": "base_1_1",
+            "borde_mm": 17
+          },
+          {
+            "id": "suelo_base_1_2",
+            "pieza": "base_1_2",
+            "borde_mm": 223
+          },
+          {
+            "id": "suelo_base_2_1",
+            "pieza": "base_2_1",
+            "borde_mm": 17
+          },
+          {
+            "id": "suelo_base_2_2",
+            "pieza": "base_2_2",
+            "borde_mm": 223
+          },
+          {
+            "id": "suelo_base_3_1",
+            "pieza": "base_3_1",
+            "borde_mm": 17
+          },
+          {
+            "id": "suelo_base_3_2",
+            "pieza": "base_3_2",
+            "borde_mm": 223
+          }
+        ]
+      },
+      {
+        "grupo": "caja_fan_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "descarga_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "entrada_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "caja_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "deposito_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "suelo_a_base",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado",
+        "incidencias_apoyo_m12": {
+          "suelo_base_2_1": "El taladro de servicio Ø5,3 de D1 en X=200 retira el cono de apoyo del lado interior; el cajeado del zócalo de M3 retira el exterior.",
+          "suelo_base_2_2": "El taladro de servicio Ø5,3 de D1 en X=200 retira el cono de apoyo del lado interior; el cajeado del zócalo de M3 retira el exterior."
+        }
+      },
+      {
+        "grupo": "puentes_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "colector_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "zocalos_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "extremos_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "luces_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "mastiles_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado",
+        "sin_asiento": [
+          "mastil_2_1",
+          "mastil_2_2"
+        ]
+      },
+      {
+        "grupo": "peines_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "cuna_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "registro_suelo",
+        "cuerpo": "suelo_camara_2_1",
+        "tipo": "ranura",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "incidencia_m12": "El resalte mide 8,4 mm y la ranura de carga termina a 4,1 mm del eje: una piel de 0,1 mm la cierra.",
+        "fijaciones": [
+          {
+            "id": "m11_registro_suelo_1",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 65
+          },
+          {
+            "id": "m11_registro_suelo_2",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 65
+          },
+          {
+            "id": "m11_registro_suelo_3",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 105
+          },
+          {
+            "id": "m11_registro_suelo_4",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 105
+          }
+        ]
+      }
+    ],
+    "resaltes": [
+      {
+        "id": "asiento_suelo_1_1",
+        "pieza": "base_1_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            59.6667,
+            3,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_1_2",
+        "pieza": "base_1_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            59.6667,
+            223,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_2_1",
+        "pieza": "base_2_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            193,
+            3,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_2_2",
+        "pieza": "base_2_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            193,
+            223,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_3_1",
+        "pieza": "base_3_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            326.3333,
+            3,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_3_2",
+        "pieza": "base_3_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            326.3333,
+            223,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_bajada_1",
+        "pieza": "suelo_camara_3_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 56
+        },
+        "caja": [
+          [
+            8,
+            6,
+            4
+          ],
+          [
+            385,
+            56,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_bajada_2",
+        "pieza": "suelo_camara_3_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 184
+        },
+        "caja": [
+          [
+            8,
+            6,
+            4
+          ],
+          [
+            385,
+            178,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "resalte_registro_1",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            8.4,
+            8.4,
+            8
+          ],
+          [
+            138.8,
+            64.8,
+            78
+          ]
+        ],
+        "incidencia_m12": "El resalte sólo comparte con la losa un labio en L de 0,2 mm de ancho alrededor de la abertura del registro."
+      },
+      {
+        "id": "resalte_registro_2",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            8.4,
+            8.4,
+            8
+          ],
+          [
+            216.8,
+            64.8,
+            78
+          ]
+        ],
+        "incidencia_m12": "El resalte sólo comparte con la losa un labio en L de 0,2 mm de ancho alrededor de la abertura del registro."
+      },
+      {
+        "id": "resalte_registro_3",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            8.4,
+            8.4,
+            8
+          ],
+          [
+            138.8,
+            96.8,
+            78
+          ]
+        ],
+        "incidencia_m12": "El resalte sólo comparte con la losa un labio en L de 0,2 mm de ancho alrededor de la abertura del registro."
+      },
+      {
+        "id": "resalte_registro_4",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            8.4,
+            8.4,
+            8
+          ],
+          [
+            216.8,
+            96.8,
+            78
+          ]
+        ],
+        "incidencia_m12": "El resalte sólo comparte con la losa un labio en L de 0,2 mm de ancho alrededor de la abertura del registro."
+      }
+    ],
+    "pasos_servicio": {
+      "z_mm": [
+        85.5,
+        90.5
+      ],
+      "testigo_z_mm": 87.5
+    },
+    "aberturas": [
+      {
+        "id": "toma_ambiente",
+        "piezas": [
+          "base_1_1",
+          "base_1_2"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            3,
+            202,
+            50
+          ],
+          [
+            0,
+            19,
+            25
+          ]
+        ]
+      },
+      {
+        "id": "descarga_ambiente",
+        "piezas": [
+          "base_3_1",
+          "base_3_2"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            3,
+            120,
+            21
+          ],
+          [
+            397,
+            60,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "paso_pared_16",
+        "piezas": [
+          "base_2_1"
+        ],
+        "eje": 1,
+        "diametro_mm": 16.2,
+        "longitud_mm": 3,
+        "origen_mm": [
+          163,
+          0,
+          50
+        ]
+      },
+      {
+        "id": "paso_pared_8_inferior",
+        "piezas": [
+          "base_2_1"
+        ],
+        "eje": 1,
+        "diametro_mm": 8.3,
+        "longitud_mm": 3,
+        "origen_mm": [
+          211,
+          0,
+          35
+        ]
+      },
+      {
+        "id": "paso_pared_8_superior",
+        "piezas": [
+          "base_2_1"
+        ],
+        "eje": 1,
+        "diametro_mm": 8.3,
+        "longitud_mm": 3,
+        "origen_mm": [
+          211,
+          0,
+          55
+        ]
+      },
+      {
+        "id": "ranura_entrada_deposito",
+        "piezas": [
+          "base_1_2"
+        ],
+        "eje": 1,
+        "abertura": [
+          [
+            8.4,
+            3,
+            13.2
+          ],
+          [
+            85.8,
+            237,
+            72.8
+          ]
+        ]
+      },
+      {
+        "id": "subida_frontal",
+        "piezas": [
+          "suelo_camara_1_1",
+          "suelo_camara_1_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            18,
+            208,
+            4
+          ],
+          [
+            4,
+            16,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "bajada_trasera",
+        "piezas": [
+          "suelo_camara_3_1",
+          "suelo_camara_3_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            10,
+            128,
+            4
+          ],
+          [
+            375,
+            56,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "bajada_trasera_entre_apoyos",
+        "piezas": [
+          "suelo_camara_3_1",
+          "suelo_camara_3_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            8,
+            116,
+            4
+          ],
+          [
+            385,
+            62,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "registro_servicio",
+        "piezas": [
+          "suelo_camara_2_1"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            86,
+            40,
+            4
+          ],
+          [
+            139,
+            65,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "ranura_vidrio_1",
+        "piezas": [
+          "suelo_camara_1_1",
+          "suelo_camara_2_1",
+          "suelo_camara_3_1"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            349.2,
+            3.8,
+            3
+          ],
+          [
+            25.4,
+            4.1,
+            87
+          ]
+        ]
+      },
+      {
+        "id": "ranura_vidrio_2",
+        "piezas": [
+          "suelo_camara_1_2",
+          "suelo_camara_2_2",
+          "suelo_camara_3_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            349.2,
+            3.8,
+            3
+          ],
+          [
+            25.4,
+            232.1,
+            87
+          ]
+        ]
+      }
+    ],
+    "huecos_heredados": [
+      {
+        "id": "taladro_d1_32_50",
+        "origen": "C3-D1",
+        "centro_xy_mm": [
+          32,
+          50
+        ],
+        "diametro_mm": 6.3,
+        "testigo": {
+          "centro_mm": [
+            30,
+            50,
+            87.5
+          ],
+          "diametro_mm": 1,
+          "altura_mm": 1
+        },
+        "nota": "Paso de tubo de D1; M10 lo rellena en parte al cerrar el paso de M9 contiguo."
+      },
+      {
+        "id": "taladro_d1_32_120",
+        "origen": "C3-D1",
+        "centro_xy_mm": [
+          32,
+          120
+        ],
+        "diametro_mm": 6.3,
+        "testigo": {
+          "centro_mm": [
+            30,
+            120,
+            87.5
+          ],
+          "diametro_mm": 1,
+          "altura_mm": 1
+        },
+        "nota": "Paso de tubo de D1; M10 lo rellena en parte al cerrar el paso de M9 contiguo."
+      },
+      {
+        "id": "taladro_d1_32_190",
+        "origen": "C3-D1",
+        "centro_xy_mm": [
+          32,
+          190
+        ],
+        "diametro_mm": 6.3,
+        "testigo": {
+          "centro_mm": [
+            30,
+            190,
+            87.5
+          ],
+          "diametro_mm": 1,
+          "altura_mm": 1
+        },
+        "nota": "Paso de tubo de D1; M10 lo rellena en parte al cerrar el paso de M9 contiguo."
+      },
+      {
+        "id": "taladro_d1_200_12",
+        "origen": "C3-D1",
+        "centro_xy_mm": [
+          200,
+          12
+        ],
+        "diametro_mm": 5.3,
+        "testigo": {
+          "centro_mm": [
+            200,
+            13.9,
+            86.5
+          ],
+          "diametro_mm": 1,
+          "altura_mm": 1
+        },
+        "nota": "Paso de LED de D1, a 1 mm del tornillo central del suelo a la base."
+      },
+      {
+        "id": "taladro_d1_200_228",
+        "origen": "C3-D1",
+        "centro_xy_mm": [
+          200,
+          228
+        ],
+        "diametro_mm": 5.3,
+        "testigo": {
+          "centro_mm": [
+            200,
+            226.1,
+            86.5
+          ],
+          "diametro_mm": 1,
+          "altura_mm": 1
+        },
+        "nota": "Paso de LED de D1, a 1 mm del tornillo central del suelo a la base."
+      },
+      {
+        "id": "avellanado_m8_36_114",
+        "origen": "C3-M8",
+        "centro_xy_mm": [
+          36,
+          114
+        ],
+        "diametro_mm": 6.5,
+        "testigo": {
+          "centro_mm": [
+            34.75,
+            116.5,
+            89.75
+          ],
+          "diametro_mm": 0.3,
+          "altura_mm": 0.2
+        },
+        "nota": "Avellanado del peine de tubos retirado en M9; el relleno de M10 deja su corona."
+      }
+    ],
+    "servicio": [
+      {
+        "id": "retirada_registro_suelo",
+        "pieza": "registro_suelo",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "m11_registro_suelo_1",
+          "m11_registro_suelo_2",
+          "m11_registro_suelo_3",
+          "m11_registro_suelo_4"
+        ],
+        "referencias_excluidas": [
+          "ref_coche_reserva"
+        ],
+        "estado": "Montaje nominal con vidrio presente y coche retirado; cuatro tornillos del registro retirados. Tuercas alojadas en los resaltes del suelo."
+      }
+    ],
+    "cubierta": {
+      "id": "despegue_cubierta",
+      "componentes": [
+        "ref_panel_lateral_1",
+        "ref_panel_lateral_2",
+        "ref_panel_techo"
+      ],
+      "desplazamiento_mm": [
+        0,
+        0,
+        10
+      ],
+      "estado": "Montaje nominal completo con reserva del coche presente. La cubierta en U sube 10 mm como un cuerpo pegado y sale de sus ranuras de 3 mm. Sin adhesivo, juntas comprimidas ni rozamiento."
+    }
+  }
+}

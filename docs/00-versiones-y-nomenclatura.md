@@ -8,7 +8,47 @@ La electrónica vigente **C3-E1** usa Nano ESP32 definitivo y ESP32-S3 N16R8 de 
 
 El antecedente **C3-R1** estudia nueve recorridos curvos sobre M8 sin cambiar piezas. Cuatro candidatos LED quedan nominalmente libres; cinco candidatos de tubo tienen interferencias. No sustituye M8 ni cierra el arnés o sus conexiones. Consulta la [guía de recorridos](23-recorridos-cables-y-tubos-c3.md).
 
-## Cómo leer los códigos
+## Estudios y candidatos registrados
+
+Del más reciente al más antiguo. Ninguno sustituye la referencia vigente. `python3 gtwind.py --help` lista la acción que reproduce cada uno; `python3 gtwind.py estado` comprueba sus huellas y permisos.
+
+**C3-P9** migra los seis módulos de la base y los seis del suelo de la cámara, reconstruidos como dos cuerpos con sus etapas D1–M12 y partidos al final. 58 sólidos paramétricos y 39 mallas M12. Recalcula montaje y servicios y añade nueve pasos de servicio, doce aberturas, 94 asientos, el apoyo de 88 avellanados, diez trayectorias de tuerca, doce uniones de resalte y dos operaciones. Declara tres defectos de M12: el registro del suelo de M11 sin unión ni entrada de tuerca, dos apoyos de tornillo reducidos por taladros de D1 y seis huecos heredados en el suelo. No sustituye M12/E1 ni libera fabricación. [Guía P9](50-base-y-suelo-parametricos-c3-p9.md).
+
+**C3-P8** migra las quince piezas impresas de entrada y salida de aire: conductos de subida, plenum con panal, paredes, tapas, rejilla, placa, cuello, caja y conducto de descarga. 46 sólidos paramétricos y 51 mallas M12. Recalcula montaje y servicios y añade nueve pasos de aire con sonda y testigo, 38 asientos, 34 trayectorias de tuerca y cinco retiradas. Declara un defecto heredado de M1: seis tuercas de la caja y el conducto de descarga no tienen trayectoria de carga. No sustituye M12/E1 ni libera fabricación. [Guía P8](49-extremos-parametricos-c3-p8.md).
+
+**C3-P7** retoma el borrador aplazado y migra los tres mástiles de boquillas: 31 sólidos paramétricos y 66 mallas M12. Recalcula montaje, 18 servicios y seis puertos; añade cinco pasos de tubo, once trayectorias de tuerca y tres despegues de mástil con vidrio y reserva del coche presentes. No sustituye M12/E1 ni libera fabricación. [Guía P7](48-mastiles-parametricos-c3-p7.md).
+
+**A13-C3** compara el circuito seco M12 de A12 con tres revisiones candidatas: entrada frontal directa, salida a todo el ancho y ambas. Mismo dominio, malla gruesa y numérica de A12, con caudal impuesto en la descarga; cuatro variantes dentro de criterio. Mide presión necesaria y reparto en la cámara y lista las piezas M12 que cada variante afectaría. Volúmenes de paso sin piezas diseñadas ni encaje; una malla, sin contraste ni validación física; diseño sin seleccionar. No sustituye M12/N4, E1 ni la campaña A12. [Guía A13](47-revision-circuito-aire-a13.md).
+
+**C3-Q6** resuelve en esquema los bloques de corte que Q4 dejó pendientes: vigilante, memoria, temporizador de cualificación, puerta final y rearme físico, con WDI en GPIO4. Dos esquemas pasan ERC y la netlist nativa coincide con la declarada; el modelo de circuito no concede lo que el contrato Q4 niega, con cuatro desviaciones declaradas. Placa de cuatro capas (planos interiores de GND y 3,3 V) ruteada, con DRC nativo y paridad sin incidencias; firmware Q5 sin cambios, sin hardware. Niebla, carga seca y WDI OFF; no sustituye E1/Q3. [Guía Q6](46-circuito-corte-c3-q6.md).
+
+**A12-C3** diagnostica el circuito completo de aire de M12, con impulsión ideal, cinco fuentes N4/K2 y sensibilidades de coche y malla. Estudio independiente con OpenFOAM Foundation 14; aprobación condicionada a continuidad, balances, contraste analítico y convergencia. Dimensiones exactas de Maisto 31391 desconocidas. Sondas temporales del 10 de octubre corrigen la divergencia de la solución, pero dejan sin resultado aprobado la campaña: quedan por decidir el modo de imponer el caudal y el criterio de residuos. No sustituye M12/N4 ni E1; fabricación sin liberar y niebla OFF. [Guía A12](45-circuito-aire-a12.md).
+
+**A11-C3** estudia inclinación de T2 con siete distribuciones y 27 cálculos, incluidos referencia, control H10 y dos candidatos bajo las mismas sensibilidades. Mantiene cinco fuentes N4 y un disco emisor normal a cada dirección. Orientaciones propuestas, sin CAD, selección definitiva ni validación física. A8/A9/A10 se conservan. [Guía A11](43-orientacion-trazas-a11.md).
+
+**C3-Q5** coordina ventilador y ventana seca en un solo ciclo y prepara WDI tras trabajo completado. Firmware independiente que pasa pruebas de fallos y compila en ambos perfiles; no implementa el circuito Q4 ni modifica placa o arnés. Niebla, carga seca y WDI OFF; no sustituye E1/Q3. [Guía Q5](44-control-coordinado-c3-q5.md).
+
+**A10-C3** compara posiciones propuestas de T2 y del coche supuesto para mejorar aire y trazas antes de continuar la migración CAD. Ocho alternativas y 23 cálculos actuales con sensibilidad; cinco fuentes N4 simultáneas. No selecciona automáticamente un diseño ni valida encaje, miniatura o visibilidad. El borrador P7 quedó entonces aplazado; se completó el 11 de octubre como C3-P7. [Guía A10](42-mejora-aire-y-trazas-a10.md).
+
+**C3-P6** migra cuna y marco del distribuidor, cinco guías y cinco tapas: 28 sólidos paramétricos y 69 mallas M12. Recalcula montaje, 18 servicios y seis puertos; añade retirada local de marco/distribuidor y cuatro trayectorias de tuerca en banco. No sustituye M12/E1 ni libera fabricación. [Guía P6](41-soportes-parametricos-c3-p6.md).
+
+**C3-P5** amplía el conjunto candidato P4 con diez piezas paramétricas del distribuidor: cuerpo, tapa, dos retenedores y seis cartuchos. Reúne 16 sólidos STEP analíticos y conserva 81 mallas M12; comprueba coexistencia, 18 servicios, seis puertos y 15 operaciones de mantenimiento en estados declarados. No sustituye M12/E1 ni libera fabricación. [Guía P5](40-distribuidor-parametrico-c3-p5.md).
+
+**C3-P4** reúne simultáneamente las cinco boquillas P1 y la campana P2 en un candidato completo con 91 piezas M12 conservadas. Se comprueban montaje, 18 servicios y mantenimiento en estados declarados. Seis sólidos analíticos en STEP; el resto sigue como mallas de referencia. No sustituye M12/E1 ni libera fabricación. [Guía P4](39-conjunto-parametrico-c3-p4.md).
+
+**A9-C3** registra de nuevo cámara y cinco puntas M12, impone caudales secos N4 y calcula cinco fuentes simultáneas con controles y sensibilidad de malla. Es una caja simplificada con coche supuesto, sin CFD completo del montaje ni validación física. A8 conserva M6 y sus registros. [Guía A9](38-flujo-m12-cinco-boquillas-a9.md).
+
+**C3-Q4** especifica vigilante y memoria externos para el caso MCU detenido de Q3. Es un contrato de bloques comprobable con visor y preparación de banco; circuito, cualificador de rearme y supervisor de rails pendientes. Conserva Q3 íntegro y M12/E1 vigentes, sin habilitar banco ni niebla. [Guía Q4](37-corte-independiente-c3-q4.md).
+
+**C3-Q3** concreta el contrato Q2 en una placa y dos esquemas candidatos independientes, GPIO9/2 y firmware de supervisión. Niebla y prueba seca deshabilitadas; sin sustitución de E1 ni integración de los dos hilos nuevos en M12. [Guía Q3](36-electronica-grove-c3-q3.md).
+
+**C3-Q2** continúa Q1 con un contrato lógico candidato de supervisión Grove: detección, corte y rearme manual, con alimentación parcial y eventos de fallo modelados. No implementa circuito ni firmware; GPIO y componentes siguen por determinar. M12/E1 permanecen vigentes. [Guía Q2](35-supervision-grove-c3-q2.md).
+
+**C3-Q1** es un estudio independiente de alimentación Grove, aire seco M12 y cobertura de fallos E1. Entrega visor y preparación de ensayos, sin modificar referencias eléctricas/mecánicas ni habilitar niebla. [Guía Q1](34-control-electronica-y-niebla-c3-q1.md).
+
+**C3-P3** identifica un estudio independiente del módulo húmedo sobre M12: cotas, puertos, interfaz transductor/mecha y condensado nominal. No añade piezas ni sustituye M12; capacidad y nivel operativo permanecen desconocidos. [Guía P3](33-modulo-humedo-c3-p3.md).
+
+**C3-P1 / C3-P2** identifican candidatos paramétricos independientes. P1 reconstruye cinco boquillas; P2 reconstruye la campana y comprueba sus interfaces nominales en M12. Conservan la referencia vigente M12/N4 y no son revisiones de montaje. [Guía P1](31-flujo-codex-y-cad-parametrico.md) · [Guía P2](32-campana-parametrica-c3-p2.md).
 
 **C3-N4** identifica el desarrollo CAD de las propuestas N3, integrado como **C3-M12**. Sus registros y cálculos con entrada de 30 mm son independientes de N3. [Guía N4/M12](30-entrada-aire-y-boquillas-c3.md).
 
@@ -18,6 +58,8 @@ El antecedente **C3-R1** estudia nueve recorridos curvos sobre M8 sin cambiar pi
 
 **C3-N2** desarrolla un módulo candidato de conexiones desmontables: diez STL con seis cartuchos de brida y cinco pares M3. Se comprueba espacio en M9 retirando distribuidor y tubos anteriores; su integración con anclajes y rutas anchas se entrega en M10. Se conserva como antecedente independiente; ventilación y sellado pendientes. [Guía N2](26-conexiones-desmontables-c3.md).
 
+## Cómo leer los códigos
+
 | Código | Significado en este proyecto | Estado y relación |
 | --- | --- | --- |
 | **B0** | Banco de pruebas inicial | Histórico; sirve como referencia para ensayos y costes. |
@@ -25,9 +67,11 @@ El antecedente **C3-R1** estudia nueve recorridos curvos sobre M8 sin cambiar pi
 | **C2** | Generación anterior de vitrina completa, de unos 66 cm | Antecedente mecánico sustituido por C3; varias decisiones eléctricas siguen como referencia. |
 | **C3** | Generación compacta de la vitrina completa | Objetivo actual, con exterior de 400 × 240 × 210 mm. |
 | **D1 / D2** | Revisiones mecánicas base y cambios de piezas dentro de C2 o C3, según el documento | No indican electrónica. C3-D1 es la base dimensional; su montaje evolucionó en C3-M1–M12. |
+| **Q1–Q6** | Estudios y candidatos de control y electrónica C3 | Q1–Q2 estudian la rama Grove; Q3 es la placa candidata; Q4 el contrato de corte; Q5 el firmware coordinado; Q6 el circuito de corte en esquema y placa de cuatro capas. Ninguno sustituye C3-E1. |
 | **C2-E1–E6 / C3-E1** | Revisiones eléctricas, con numeración local por familia | C3-E1 es la referencia vigente ESP32-S3; E6 se conserva como antecedente AVR. |
 | **M1, M2…** | Incrementos mecánicos | El contexto importa: C2-M1 actualiza la caja de control; C3-M1–M12 revisan el montaje de la vitrina compacta. |
-| **A1–A8** | Estudios de aerodinámica y simulación | A8 registra cámara, salidas y reserva de M6 y conserva pruebas con medidas y antecedentes M5. Cada cálculo declara su geometría; no incluye automáticamente las piezas nuevas ni sustituye ensayos físicos. |
+| **P1–P9** | Candidatos CAD paramétricos C3 y estudio del módulo húmedo | P1 boquillas, P2 campana, P3 estudio húmedo sin piezas, P4–P9 conjuntos que integran distribuidor, soportes, guías, mástiles, extremos de aire, base y suelo con las mallas M12 restantes. Ninguno sustituye C3-M12. |
+| **A1–A13** | Estudios de aerodinámica y simulación | A8 conserva M6. A9 registra cámara y salidas M12; A10 y A11 comparan posiciones y orientación propuestas sobre esa caja y coche supuesto, con cinco fuentes N4 simultáneas; A12 diagnostica el circuito completo de aire y A13 compara sobre él revisiones candidatas de entrada y salida. Cada cálculo declara su geometría y alcance; no sustituye ensayos físicos. |
 | **R1** | Estudio de recorridos y conexiones C3 | C3-R1 analiza candidatos sobre M8; no es una revisión de piezas ni una liberación eléctrica. |
 | **N1** | Estudio de alimentación y reparto de niebla C3 | C3-N1 compara resistencias de aire sobre rutas M9; sin transporte de aerosol simulado, presión disponible medida ni geometría alternativa comprobada. |
 | **N2** | Módulo candidato de interfaces de niebla C3 | Antecedente independiente de cartuchos; integración de rutas y anclajes en M10. |
@@ -65,6 +109,26 @@ Para reconstruir el montaje vigente, usa las referencias y paquetes indicados en
 ## Documentos principales
 
 - [Resumen y estado del proyecto](../README.md).
+- [Base y suelo paramétricos C3-P9](50-base-y-suelo-parametricos-c3-p9.md).
+- [Extremos de aire paramétricos C3-P8](49-extremos-parametricos-c3-p8.md).
+- [Mástiles paramétricos C3-P7](48-mastiles-parametricos-c3-p7.md).
+- [Revisión candidata del circuito de aire A13](47-revision-circuito-aire-a13.md).
+- [Circuito de corte C3-Q6](46-circuito-corte-c3-q6.md).
+- [Circuito completo de aire A12](45-circuito-aire-a12.md).
+- [Control coordinado C3-Q5](44-control-coordinado-c3-q5.md).
+- [Orientación de T2 A11](43-orientacion-trazas-a11.md).
+- [Mejora de aire y trazas antes del CAD A10](42-mejora-aire-y-trazas-a10.md).
+- [Soportes y guías paramétricos C3-P6](41-soportes-parametricos-c3-p6.md).
+- [Distribuidor paramétrico C3-P5](40-distribuidor-parametrico-c3-p5.md).
+- [Conjunto paramétrico C3-P4](39-conjunto-parametrico-c3-p4.md).
+- [Flujo M12 con cinco salidas A9](38-flujo-m12-cinco-boquillas-a9.md).
+- [Corte independiente C3-Q4](37-corte-independiente-c3-q4.md).
+- [Supervisión eléctrica Grove C3-Q3](36-electronica-grove-c3-q3.md).
+- [Supervisión Grove C3-Q2](35-supervision-grove-c3-q2.md).
+- [Electrónica y niebla C3-Q1](34-control-electronica-y-niebla-c3-q1.md).
+- [Módulo húmedo C3-P3](33-modulo-humedo-c3-p3.md).
+- [Campana paramétrica C3-P2](32-campana-parametrica-c3-p2.md).
+- [Flujo de trabajo y piloto C3-P1](31-flujo-codex-y-cad-parametrico.md).
 - [Base dimensional C3-D1](14-vitrina-40cm.md).
 - [Entrada y boquillas C3-M12/N4](30-entrada-aire-y-boquillas-c3.md).
 - [Electrónica y montaje C3-E1/M11](28-electronica-compacta-c3.md).

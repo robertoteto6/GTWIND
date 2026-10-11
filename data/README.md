@@ -1,4 +1,48 @@
-# Base de miniaturas 1:18 — GTWIND
+# Datos de GTWIND
+
+`proyecto-activo.json` es el registro de referencias vigentes y estudios; cada estudio tiene su configuración aquí con sus fuentes fijadas por SHA-256. Los `*-referencia.json` conservan cotas extraídas de M12, los `ficha*.json` datos de fabricante y `fuentes/` sus PDF. La base de miniaturas 1:18 se describe desde [Catálogo de investigación inicial](#catálogo-de-investigación-inicial). Las secciones van de la revisión más reciente a la más antigua.
+
+
+## Circuito de corte · C3-Q6
+
+`python3 gtwind.py corte-circuito --reproducir` genera esquemas y placa de cuatro capas, comprueba ERC, DRC, netlist, modelo frente a Q4 y compilación. Configuración en `data/corte-circuito-q6.json`, datos de fabricante en `data/fichas-corte-q6.json` y fichas con huella en `data/fuentes/c3-q6/`. `data/c3-electronica-q6-resuelta.json` es un resultado generado. [Guía Q6](../docs/46-circuito-corte-c3-q6.md). Fabricación sin liberar; niebla, carga seca y WDI OFF.
+
+## Continuación de diseño y control · A11 / Q5
+
+`python3 gtwind.py orientacion-trazas --navegador --reproducir` compara orientación/altura de T2 en 27 condiciones con cinco fuentes simultáneas. Configuración en `data/orientacion-trazas-a11.json`; solver nuevo conserva A8/A9/A10. [Guía A11](../docs/43-orientacion-trazas-a11.md).
+
+`python3 gtwind.py control-coordinado --reproducir` comprueba la secuencia común ventilador/carga seca y latido ligado al trabajo completado. Configuración en `data/control-coordinado-q5.json`; firmware candidato Q5, niebla/carga seca/WDI OFF. Recompila Nano y N16R8 con herramientas existentes, sin circuito Q4 implementado. [Guía Q5](../docs/44-control-coordinado-c3-q5.md).
+
+M12/N4 y C3-E1 permanecen vigentes, sin fabricación liberada ni nuevas medidas físicas.
+
+## Mejora de aire y trazas A10
+
+[mejora-trazas-a10.json](mejora-trazas-a10.json) fija ocho propuestas de posición, criterios de proximidad y una campaña de 23 cálculos con sensibilidad. Conserva las medidas desconocidas como `null`, las cinco fuentes N4 y M12/E1 vigentes. Las propuestas no son piezas CAD comprobadas. [Guía A10](../docs/42-mejora-aire-y-trazas-a10.md).
+
+## Flujo simultáneo A9-C3 sobre M12
+
+El estudio independiente [simulacion-m12-a9.json](simulacion-m12-a9.json) fija fuentes M12/N4 para cinco salidas simultáneas, conserva medidas desconocidas y declara supuestos. [Guía A9](../docs/38-flujo-m12-cinco-boquillas-a9.md). La configuración A8 conserva M6.
+
+## Corte independiente candidato C3-Q4
+
+`corte-independiente-q4.json` fija referencias Q3, supuestos y medidas instaladas desconocidas. `fichas-corte-q4.json` atribuye tiempos del vigilante y memoria candidata; PDFs conservados con huellas en `fuentes/c3-q4/`. Es un contrato sin circuito implementado, GPIO nuevo ni permiso de carga. [Guía Q4](../docs/37-corte-independiente-c3-q4.md). M12/E1 vigentes; niebla OFF.
+
+## Candidato eléctrico Grove C3-Q3
+
+`python3 gtwind.py electronica-grove --reproducir` genera una placa y dos esquemas nativos, comprueba ERC/DRC y compila los perfiles Nano/N16R8. Fuentes independientes, niebla y prueba seca OFF; M12/E1 conservados. [Guía Q3](../docs/36-electronica-grove-c3-q3.md). `data/electronica-grove-q3.json` fija fuentes y supuestos; las medidas permanecen desconocidas.
+
+
+## Supervisión Grove C3-Q2
+
+`supervision-grove-q2.json` fija tiempos supuestos y fuentes del contrato lógico candidato. `ficha-supervision-q2.json` conserva datos TI atribuidos, separados de las medidas instaladas desconocidas. GPIO y componentes nuevos permanecen `null`; EN sólo se modela para carga seca. [Guía Q2](../docs/35-supervision-grove-c3-q2.md).
+
+## Electrónica y niebla C3-Q1
+
+`control-niebla-q1.json` fija fuentes y supuestos del estudio conjunto E1/M12; `fichas-control-niebla-q1.json` conserva cifras de fabricante atribuidas y consultadas. Salidas propias, sin lecturas ficticias ni habilitación de niebla. [Guía Q1](../docs/34-control-electronica-y-niebla-c3-q1.md).
+
+## Estudio del módulo húmedo C3-P3
+
+`data/humedo-p3.json` y `cad/humedo_p3.py` separan referencias nominales, supuestos, medidas pendientes y resultados. `python3 gtwind.py humedo --navegador --reproducir` genera análisis, visor sin red y ZIP reproducible independiente. No calcula capacidad útil ni fija nivel operativo; conserva M12/E1, P1/P2, registros y niebla OFF. [Guía P3](../docs/33-modulo-humedo-c3-p3.md).
 
 ## Montaje vigente C3-M12 / N4
 
@@ -162,6 +206,14 @@ La salida `outputs/c2-sujeciones-20261004` conserva catálogo/transformaciones, 
 
 Los generadores fijan los detalles geométricos de cada revisión y el catálogo registra las posiciones reales. Cambios globales de configuración requieren revisar generador y comprobaciones. Extremos, luces, juntas, arnés, impresión y ensayos físicos permanecen pendientes; E6 sigue seco.
 
+## Distribuidor paramétrico candidato C3-P5
+
+[distribuidor-parametrico-p5.json](distribuidor-parametrico-p5.json) fija cotas y fuentes históricas del módulo conservado en M12. Integra diez nuevas piezas analíticas con P1/P2: 16 sólidos en total, 81 mallas conservadas, 18 servicios y seis puertos. Los diámetros de boquilla se heredan mediante `cad/proyecto.py`; todas las autorizaciones permanecen OFF. [Guía P5](../docs/40-distribuidor-parametrico-c3-p5.md).
+
+## Conjunto paramétrico candidato C3-P4
+
+[conjunto-parametrico-p4.json](conjunto-parametrico-p4.json) fija las fuentes P1/P2 y M12 para integrar simultáneamente seis piezas analíticas. Hereda los diámetros de `cad-parametrico.json` mediante `cad/proyecto.py`; las otras 91 piezas siguen como mallas de referencia. Mantiene 18 servicios, seis operaciones de mantenimiento y permisos OFF. [Guía P4](../docs/39-conjunto-parametrico-c3-p4.md).
+
 ## Antecedente C3-M3 sin marcos
 
 `c3-minimal.json` conserva 400 × 240 × 210 mm, sin postes ni bridas en el vidrio. Vidrio candidato de 3 mm: dos laterales 349 × 120 y techo 349 × 231, unidos como cubierta en U. Los seis zócalos quedan bajo Z=90 y añaden doce M3×8 al montaje inferior M1: 58 tornillos/tuercas nuevos desde D1 y cuatro arandelas. Se exportan 69 piezas y dos muestras separadas. No mezclar suelos ni cortes de revisiones anteriores.
@@ -187,3 +239,27 @@ La cámara libre entre cristales es 349 × 225 × 117 mm. La cámara nominal con
 ## Antecedente C3-M8: organización interior
 
 [c3-organizacion.json](c3-organizacion.json) toma M7 como fuente y mantiene exterior 400×240×210 mm y vidrio sin marcos. Tres peines partidos, tres tapas, 13 referencias locales sin redes/conexiones asignadas. 79 piezas, siete muestras y 138 pares desde D1; añade cuatro M3×16, dos M3×25 y seis M3×10. Conserva 66 piezas M7 byte a byte. Los peines se retiran del suelo y se abren en banco. Arnés, conectores, radios de curva, aislamiento, alivio de tracción y piezas reales pendientes. [Guía M8](../docs/22-organizacion-interior-vitrina-40cm.md).
+
+## Soportes paramétricos candidatos C3-P6
+
+[soportes-parametricos-p6.json](soportes-parametricos-p6.json) conserva las cotas de [soportes-m12-referencia.json](soportes-m12-referencia.json) y fuentes históricas fijadas por SHA-256. Añade cuna, marco, cinco guías y cinco tapas al candidato P5: 28 sólidos y 69 mallas M12. Las cotas son nominales; las medidas físicas siguen pendientes. [Guía P6](../docs/41-soportes-parametricos-c3-p6.md). No sustituye M12/E1 y conserva permisos OFF.
+
+## Mástiles paramétricos candidatos C3-P7
+
+[mastiles-parametricos-p7.json](mastiles-parametricos-p7.json) conserva las cotas de [mastiles-m12-referencia.json](mastiles-m12-referencia.json) y fuentes históricas fijadas por SHA-256. Añade los tres mástiles de boquillas al candidato P6: 31 sólidos y 66 mallas M12. Las cotas son nominales; las medidas físicas siguen pendientes. [Guía P7](../docs/48-mastiles-parametricos-c3-p7.md). No sustituye M12/E1 y conserva permisos OFF.
+
+## Extremos de aire paramétricos candidatos C3-P8
+
+[extremos-parametricos-p8.json](extremos-parametricos-p8.json) conserva las cotas de [extremos-m12-referencia.json](extremos-m12-referencia.json) y fuentes históricas fijadas por SHA-256. Declara quince piezas de entrada y salida de aire como cajas, patrones y alojamientos, sus 38 fijaciones, nueve pasos de aire y cinco retiradas: 46 sólidos y 51 mallas M12. Dos grupos de fijación llevan una incidencia heredada de M12. Las cotas son nominales; las medidas físicas siguen pendientes. [Guía P8](../docs/49-extremos-parametricos-c3-p8.md). No sustituye M12/E1 y conserva permisos OFF.
+
+## Base y suelo paramétricos candidatos C3-P9
+
+[base-suelo-parametricos-p9.json](base-suelo-parametricos-p9.json) conserva las cotas de [base-suelo-m12-referencia.json](base-suelo-m12-referencia.json) y fuentes históricas fijadas por SHA-256. Declara base y suelo como dos cuerpos con sus etapas D1–M12, el despiece en seis módulos, 17 grupos de unión, doce resaltes, doce aberturas, seis huecos heredados y dos operaciones: 58 sólidos y 39 mallas M12. Un grupo de fijación, cuatro resaltes y dos apoyos de tornillo llevan una incidencia heredada de M12. Las cotas son nominales; las medidas físicas siguen pendientes. [Guía P9](../docs/50-base-y-suelo-parametricos-c3-p9.md). No sustituye M12/E1 y conserva permisos OFF.
+
+## Diagnóstico A12-C3
+
+Circuito A12 y ficha de Maisto 31391 con dimensiones comerciales discrepantes. [Guía A12](../docs/45-circuito-aire-a12.md). La aprobación depende del registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, fabricación sin liberar y niebla OFF.
+
+## Revisión candidata A13-C3
+
+[revision-circuito-a13.json](revision-circuito-a13.json) declara las cuatro variantes (envolventes de paso, recortes y elementos en mm), la condición de cribado y sus criterios; hereda física, malla y numérica de `circuito-aire-a12.json`, fijado por huella, y toma del proyecto las dos cifras nominales del ventilador. Medidas reales en `null`. [Guía A13](../docs/47-revision-circuito-aire-a13.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.

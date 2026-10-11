@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTWIND · Corte independiente Q4</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#e6edf3;background:#111820;color-scheme:dark}body{max-width:1100px;margin:auto;padding:24px}h1{font-size:clamp(24px,5vw,38px);margin:10px 0}p{line-height:1.6;color:#b8c7d5}label{display:block;margin-bottom:8px}select{width:100%;padding:12px;font:inherit}select,button{background:#1c2a37;color:inherit;border:1px solid #54697e;border-radius:6px}button{padding:10px 16px;cursor:pointer}input{width:100%;margin:16px 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.card{background:#1b2632;border:1px solid #405568;border-radius:8px;padding:18px}.card strong{display:block;font-size:24px;margin-top:8px}.off{color:#71dbad}.on{color:#ffca79}.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#18232e;padding:18px;border-radius:8px}.flow span{padding:10px;border:1px solid #60788e;border-radius:6px}small{color:#a9bdce}#table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid #3b4b59}.current{background:#304b5e}ul{padding-left:22px;line-height:1.6}a{color:#8dceff}#note{min-height:48px}@media(max-width:600px){body{padding:16px}.cards{grid-template-columns:1fr}.card strong{font-size:20px}}
+</style>
+<body>
+<small>C3-M12 / C3-E1 · Candidato independiente C3-Q4</small>
+<h1>El corte debe sobrevivir al bloqueo del controlador</h1>
+<p>Contrato de protección externa, con memoria de fallo y rearme físico. Circuito pendiente; niebla OFF. Los escenarios son cálculos lógicos, con cero ensayos físicos.</p>
+<div class="flow" aria-label="Propuesta de bloques"><span>Trabajo supervisado → WDI</span>→<span>Vigilante externo</span>→<span>Memoria de corte</span>→<span>Permiso EN</span><span>Rearme físico cualificado ↗</span></div>
+<p>Los bloques de cualificación y alimentación aún requieren diseño. Dos componentes candidatos por sí solos no implementan todo el contrato.</p>
+<label for="scenario">Escenario</label><select id="scenario"></select><p id="description"></p>
+<label for="step">Paso <output id="position"></output></label><input id="step" type="range" min="0" value="0"><button id="next">Siguiente paso</button>
+<div class="cards"><div class="card">EN requerido Q4<strong id="enable"></strong></div><div class="card">Memoria externa<strong id="latch"></strong></div><div class="card">Salida del vigilante<strong id="watchdog"></strong></div></div>
+<p id="note"></p><p>Puerta estática Q3 con esas entradas: <b id="q3"></b>. Esta comparación no ejecuta firmware Q3 ni estima su tiempo de reinicio.</p>
+<div id="table-wrap"><table><thead><tr><th>ms</th><th>WDI</th><th>Petición</th><th>Rearme</th><th>/FAULT</th><th>/WDO</th><th>Memoria</th><th>EN</th></tr></thead><tbody id="trace"></tbody></table></div>
+<h2>Tiempo y evidencia</h2><p id="timing"></p><p>Tiempo de corte instalado y desaparición de tensión: desconocidos. El tiempo del vigilante no incluye lógica, interruptor ni descarga.</p>
+<h2>Trabajo pendiente</h2><ul id="pending"></ul><h2>Límites</h2><ul id="limits"></ul>
+<p><a href="LEEME.md">Guía completa</a> · <a href="analisis-corte.json">Análisis</a> · <a href="matriz-permiso.csv">Matriz de permiso</a> · <a href="plantilla-banco-seco.json">Ensayos secos sin ejecutar</a></p>
+<script>
+const report=/*__REPORT__*/;
+const el=id=>document.getElementById(id),value=v=>v===null?'?':v?'ALTO':'BAJO';
+report.escenarios.forEach((s,i)=>{const o=document.createElement('option');o.value=i;o.textContent=s.descripcion;el('scenario').append(o)});
+for(const [id,items] of [['pending',report.pendientes],['limits',report.limites]])for(const text of items){const li=document.createElement('li');li.textContent=text;el(id).append(li)}
+const timing=report.tiempos;el('timing').textContent=`Vigilante candidato: ${timing.datos_fabricante.timeout_ms.min}–${timing.datos_fabricante.timeout_ms.max} ms según ficha; latido supuesto hasta ${timing.supuestos.periodo_latido_max} ms. Margen al mínimo: ${timing.margen_latido_al_timeout_min_ms} ms.`;
+function render(){const s=report.escenarios[Number(el('scenario').value)],n=Number(el('step').value),r=s.traza[n];el('position').textContent=`${n+1} / ${s.traza.length} · ${r.t_ms} ms`;el('description').textContent=s.descripcion;el('enable').textContent=value(r.en_modelado);el('enable').className=r.en_modelado?'on':'off';el('latch').textContent=r.enclavado?'CORTE MEMORIZADO':'PERMISO MEMORIZADO';el('watchdog').textContent=value(r.wdo_n);el('q3').textContent=value(r.puerta_q3_estatica);el('note').textContent=r.rearme_aceptado?'Rearme aceptado con petición baja. EN sigue bajo hasta una petición nueva.':r.causa?`Causa del corte: ${r.causa.replaceAll('_',' ')}.`:'Permiso memorizado. Un fallo borra el permiso aunque el MCU no lea el evento.';el('trace').replaceChildren();s.traza.forEach((r,j)=>{const tr=document.createElement('tr');if(j===n)tr.className='current';for(const v of [r.t_ms,value(r.entradas.wdi),value(r.entradas.peticion),value(r.entradas.rearme_fisico),value(r.entradas.fault_n),value(r.wdo_n),r.enclavado?'CORTADO':'PERMISO',value(r.en_modelado)]){const td=document.createElement('td');td.textContent=v;tr.append(td)}el('trace').append(tr)});}
+function select(){el('step').max=report.escenarios[Number(el('scenario').value)].traza.length-1;el('step').value=0;render()}
+el('scenario').addEventListener('change',select);el('step').addEventListener('input',render);el('next').addEventListener('click',()=>{el('step').value=Math.min(Number(el('step').value)+1,Number(el('step').max));render()});select();
+</script></body></html>

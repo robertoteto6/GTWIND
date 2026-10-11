@@ -1,0 +1,14 @@
+{
+  "fecha_consulta": "2026-10-08",
+  "tipo": "DATOS_DE_FABRICANTE_Y_LIMITES_DE_APLICACION",
+  "componentes": [
+    {"id": "UMIST", "referencia": "TPS2553DBVR-1", "documento": "SLVS841F", "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf", "EN_VIH_min_v": 1.1, "EN_VIL_max_v": 0.66, "EN_fuga_max_uA": 0.5, "FAULT_fuga_max_uA": 1, "FAULT_VOL_max_v_a_1mA": 0.18},
+    {"id": "GROVEAND", "referencia": "SN74LVC1G08DBVR", "documento": "SCES217AA", "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf", "VIH_min_v_a_3_3v": 2, "VIL_max_v_a_3_3v": 0.8, "Ioff_max_uA_a_VCC_0": 10, "entradas_max_recomendado_v": 5.5},
+    {"id": "FAULTBUF", "referencia": "SN74LVC1G17DBVR", "documento": "SCES351Y", "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf", "entradas_max_recomendado_v": 5.5, "Ioff_disponible": true, "VCC_logico_nominal_v": 3.3},
+    {"id": "BUFMIST", "referencia": "SN74LVC1T45DBVR", "documento": "SCES515N", "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf", "VCCA_nominal_v": 3.3, "VCCB_nominal_v": 5, "DIR": "VCCA: A hacia B", "aislamiento": "Puertos de alta impedancia si cualquiera de los dos rails está a GND"}
+  ],
+  "pinout_nano": "https://docs.arduino.cc/resources/pinouts/ABX00083-full-pinout.pdf",
+  "gpio_s3": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/peripherals/gpio.html",
+  "restricciones": ["Ioff con VCC exactamente 0 V no garantiza niveles durante toda la rampa de caída", "EN bajo no demuestra descarga del rail Grove ni elimina la causa de un fallo", "La ficha no fija aquí la latencia instalada de la interrupción ni el mínimo pulso capturable"],
+  "medidas_instaladas": null
+}

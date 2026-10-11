@@ -1,0 +1,73 @@
+{
+  "revision": "C3-Q5",
+  "fecha": "2026-10-09",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "salida": "outputs/control-coordinado-q5-20261009",
+  "firmware": "firmware/gtwind_c3_q5",
+  "sustituye_referencia": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "habilitar_banco_seco": false,
+  "latido": {
+    "gpio": 4,
+    "etiqueta_nano": "A3",
+    "semiperiodo_ms": 15,
+    "pausa_max_ms": 10,
+    "habilitar_salida": false
+  },
+  "rearme": {
+    "estabilidad_ms": 100
+  },
+  "medidas": {
+    "latencia_corte_ms": null,
+    "ancho_pulso_wdi_us": null,
+    "caudal_medido_l_min": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-electronica-q3-resuelta.json",
+      "sha256": "3ad108041d8066dbe265ca11a69a20c6292e55c12964d0f4cca55bcb0dc6be9d"
+    },
+    {
+      "ruta": "data/corte-independiente-q4.json",
+      "sha256": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8"
+    },
+    {
+      "ruta": "data/fichas-corte-q4.json",
+      "sha256": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/README.md",
+      "sha256": "1e31933be82762749f7806eef4024b33055868d79d04ba54d59874cf6e81c76c"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/ajustes_grove.h",
+      "sha256": "4f225c9902be26c07cf5c12b8aae4eac6dff6968b149f6663a8fa46a2a71616b"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/gtwind_c3_q3.ino",
+      "sha256": "4d605f991db14aec81d107d77d3cee0dc98537bf4036143b6ca0188450d861bd"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/perfil.h",
+      "sha256": "26290218ef86b107712c43758d5076c60320bdafc859efe261e654a7e5859183"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/supervisor_grove.h",
+      "sha256": "33a73fb1defea1b7b34c8d93f69064df2aa3d8eba1fc94fad79ad87325228f10"
+    }
+  ]
+}

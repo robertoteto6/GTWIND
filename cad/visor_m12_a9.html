@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTWIND · Cinco trazas sobre M12</title>
+<style>
+strong{overflow-wrap:anywhere}
+:root{color-scheme:dark;--bg:#101416;--panel:#191f22;--ink:#eff1ee;--muted:#b7c1bd;--line:#38423f;--accent:#d6f396}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:28px}header{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.14em;text-transform:uppercase}h1{font-weight:550;font-size:clamp(25px,4vw,42px);line-height:1.15;margin:10px 0}h2{font-size:18px;font-weight:550;margin:0 0 16px}p{margin:8px 0;color:var(--muted)}
+.pill{border:1px solid var(--line);border-radius:50px;padding:6px 12px;white-space:nowrap;color:var(--accent);font-size:12px}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px}.card{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-width:0}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:16px}select,input,button{font:inherit}select{display:block;width:100%;margin-top:6px;padding:9px 10px;background:#111719;border:1px solid var(--line);border-radius:7px;color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--accent)}button{border:1px solid var(--line);background:#222b27;color:var(--ink);padding:9px 13px;border-radius:8px;cursor:pointer}button:disabled{opacity:.5;cursor:default}.primary{background:var(--accent);color:#1b2712;font-weight:600;border:0}a{color:var(--accent)}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}.figure{position:relative}canvas{width:100%;height:390px;display:block;border-radius:8px;background:#111719}.legend{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0;font-size:13px}.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}#status{font-size:13px;color:var(--muted);min-height:42px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.stat{border-top:1px solid var(--line);padding-top:12px}.stat span{display:block;font-size:12px;color:var(--muted)}.stat strong{font-size:23px;font-weight:500}
+.below{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:18px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px 5px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:400}.scroll{overflow:auto}ul{margin:0;padding-left:18px;color:var(--muted)}.notice{font-size:13px;color:var(--muted);margin-top:18px}.settingsnote{font-size:12px;margin:12px 0}
+@media(max-width:850px){.layout,.below{grid-template-columns:1fr}.controls{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.controls h2,.controls .buttons,.controls .settingsnote{grid-column:1/-1}canvas{height:320px}}
+@media(max-width:430px){main{padding:14px}header{align-items:start;flex-direction:column;gap:5px}.card{padding:14px}.stats{grid-template-columns:1fr 1fr}.controls{grid-template-columns:1fr}canvas{height:270px}.toolbar button{font-size:13px}}
+</style></head><body><main>
+<header><div><div class="eyebrow">GTWIND · Estudio A9</div><h1>Cinco trazas sobre M12</h1><p>Cámara actual, cinco salidas juntas y un coche supuesto a escala 1:18.</p></div><span class="pill">Niebla OFF · Estudio digital</span></header>
+<div class="layout"><aside class="card controls"><h2>Explorar una condición</h2>
+<label>Velocidad supuesta en cámara<select id="speed"><option value="0.2">0,20 m/s</option><option value="0.3" selected>0,30 m/s</option><option value="0.4">0,40 m/s</option></select></label>
+<label>Reparto de aire N4<select id="loss"><option value="sin_locales">Sin pérdidas locales</option><option value="K2" selected>K2 · Referencia de estudio</option><option value="K8">K8 · Pérdidas mayores</option></select></label>
+<label>Cámara<select id="car"><option value="COCHE">Con coche supuesto</option><option value="VACIA">Control vacío</option></select></label>
+<label>Resolución<select id="grid"><option value="24">24 celdas en largo</option><option value="32" selected>32 celdas en largo</option><option value="48">48 celdas en largo</option></select></label>
+<label>Trazador<select id="drop"><option value="10">Gota supuesta de 10 µm</option><option value="0">Ideal · Sin sedimentación</option></select></label>
+<div class="buttons"><button class="primary" id="calculate">Calcular condición</button><button id="cancel" disabled>Detener</button></div>
+<p class="settingsnote">U es una hipótesis independiente del reparto. La velocidad de cada salida se hereda del cálculo N4, con punta interior Ø2 mm. No es una medida del ventilador.</p>
+</aside><section class="card figure"><h2 id="title">Referencia calculada · K2 · 0,30 m/s</h2>
+<canvas id="canvas" aria-label="Cámara M12 y trayectorias calculadas de las cinco boquillas"></canvas>
+<div class="legend" id="legend"></div><div class="toolbar"><button data-view="iso">Perspectiva</button><button data-view="top">Planta</button><button data-view="side">Lateral</button><button id="play">Reproducir</button></div>
+<label>Tiempo del cálculo · <span id="time-label">1,65 s</span><input type="range" id="time" min="0" max="1.65" value="1.65" step="0.01"></label>
+<div id="status" role="status"></div><div class="buttons"><button id="download">Descargar cálculo JSON</button><a href="resultados-numericos.json">Resultados y sensibilidad</a></div>
+<div class="stats"><div class="stat"><span>Cámara entre cristales</span><strong>349 × 225 × 117</strong><span>mm · Geometría nominal M12</span></div><div class="stat"><span>Aire de cinco boquillas</span><strong id="q">—</strong><span>L/min · Calculado, aire seco</span></div><div class="stat"><span>Error de balance</span><strong id="balance">—</strong><span>Comprobación numérica</span></div></div>
+</section></div>
+<div class="below"><section class="card"><h2>Puntas del montaje actual</h2><div class="scroll"><table><thead><tr><th>Ramal</th><th>Punta CAD · mm</th><th>Cola · mm</th><th>Salida · m/s</th></tr></thead><tbody id="nozzles"></tbody></table></div><p class="notice">La cola regula la resistencia. Las cinco puntas conservan Ø2 mm. Las coordenadas se convierten explícitamente de CAD en mm a cálculo en metros.</p></section>
+<section class="card"><h2>Qué queda por comprobar</h2><ul><li>Miniatura, presión disponible y velocidades reales: sin medir.</li><li>Fuentes de Ø2 mm regularizadas a 12 mm: el chorro no queda resuelto.</li><li>Se excluyen plenums, rejilla, mástiles, luces, apoyos y pérdidas del ventilador.</li><li>Sin predicción de visibilidad, masa depositada, evaporación o tiempo de despejado.</li><li>La comparación de mallas expresa sensibilidad; no demuestra convergencia ni validación física.</li></ul></section></div>
+<p class="notice">A8 conserva sus resultados M6. A9 calcula una caja registrada con M12 y el coche paramétrico supuesto. Los caudales N4 se imponen sin realimentar presión a la red. M12/N4 y C3-E1 siguen vigentes; fabricación no liberada. <a href="LEEME.md">Guía y reproducción</a>.</p>
+</main>
+<script id="solver">__FLOW__</script><script id="multi">__MULTI__</script>
+<script>
+'use strict';
+const CONFIG=__CONFIG__,PRECOMPUTED=__RESULTS__;
+const $=id=>document.getElementById(id),colors=['#9ddcfa','#f6c875','#d2f48e','#c4aff4','#f391b6'];
+let current=null,view='iso',worker=null,playing=false,lastFrame=null;
+function selected(){return CONFIG.casos.find(c=>c.id==='A9-M12-'+$('loss').value+'-U'+String(Math.round(Number($('speed').value)*100)).padStart(3,'0')+'-'+$('car').value)}
+function settings(){const s=structuredClone(selected().settings);s.nx=Number($('grid').value);s.droplet=Number($('drop').value);return s}
+function conditionChanged(){stop();current=null;$('title').textContent='Condición preparada · '+$('loss').value+' · '+$('speed').value+' m/s';$('status').textContent='La geometría está preparada. Calcular para obtener nuevas trayectorias.';$('q').textContent=(selected().caudal_boquillas_m3_s*60000).toFixed(4);$('balance').textContent='—';$('download').disabled=true;renderTable();draw()}
+function renderTable(){const jets=settings().jets;$('nozzles').innerHTML=CONFIG.nozzles.map((n,i)=>'<tr><td><span style="color:'+colors[i]+'">'+n.id+'</span></td><td>'+n.punta_cad_mm.join(' · ')+'</td><td>'+n.interior_cola_mm.toFixed(2)+'</td><td>'+jets[i].v.toFixed(4)+'</td></tr>').join('')}
+function display(result){current=result;$('time').max=result.metrics.time;$('time').value=result.metrics.time;$('download').disabled=false;$('q').textContent=(result.metrics.qJet*60000).toFixed(4);$('balance').textContent=(result.metrics.massRelativeError*100).toExponential(2)+' %';$('title').textContent='Cálculo · '+result.id;$('status').textContent=result.metrics.steps+' pasos · '+result.metrics.grid.join(' × ')+' celdas · '+result.metrics.particles.emitted+' muestras numéricas. '+(result.metrics.geometryWarnings||[]).join(' ');draw()}
+function draw(){
+ const canvas=$('canvas'),ctx=canvas.getContext('2d'),dpr=devicePixelRatio||1,w=canvas.clientWidth,h=canvas.clientHeight;
+ canvas.width=w*dpr;canvas.height=h*dpr;ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
+ const s=current?current.settings:settings(),[L,W,H]=s.chamber,t=Number($('time').value);$('time-label').textContent=t.toFixed(2)+' s';
+ const raw=p=>view==='top'?[p[0],-p[1]]:view==='side'?[p[0],-p[2]]:[p[0]+.52*p[1],.27*p[0]-.23*p[1]-1.1*p[2]];
+ const corners=[[0,0,0],[L,0,0],[L,W,0],[0,W,0],[0,0,H],[L,0,H],[L,W,H],[0,W,H]], projected=corners.map(raw);
+ const xmin=Math.min(...projected.map(p=>p[0])),xmax=Math.max(...projected.map(p=>p[0])),ymin=Math.min(...projected.map(p=>p[1])),ymax=Math.max(...projected.map(p=>p[1]));
+ const scale=Math.min((w-50)/(xmax-xmin),(h-48)/(ymax-ymin)),project=p=>{const a=raw(p);return[25+(w-50-(xmax-xmin)*scale)/2+(a[0]-xmin)*scale,24+(h-48-(ymax-ymin)*scale)/2+(a[1]-ymin)*scale]};
+ const line=(pts,color,width=1)=>{if(!pts.length)return;ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();pts.forEach((p,i)=>{const q=project(p);i?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.stroke()};
+ for(const [a,b] of [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]])line([corners[a],corners[b]],'#49615a');
+ if(s.withCar){
+  const centre=s.chamber[1]/2+s.offset,profile=s.profile;
+  for(const sign of [-1,1])for(const zcol of [2,3])line(profile.map(r=>[s.front+r[0]*s.car[0],centre+sign*r[1]*s.car[1],s.base+r[zcol]*s.car[2]]),'#89958d',1.6);
+  for(const r of profile)line([[s.front+r[0]*s.car[0],centre-r[1]*s.car[1],s.base+r[3]*s.car[2]],[s.front+r[0]*s.car[0],centre+r[1]*s.car[1],s.base+r[3]*s.car[2]]],'#4a5750');
+ }
+ const traces=current?current.traces:[];
+ for(const tr of traces){const pts=tr.trail_mm.filter((p,i)=>tr.t_s[i]<=t);line(pts,colors[Number(tr.nozzleId.slice(1))-1],1.2);if(pts.length){const q=project(pts.at(-1));ctx.fillStyle=colors[Number(tr.nozzleId.slice(1))-1];ctx.beginPath();ctx.arc(...q,1.9,0,Math.PI*2);ctx.fill()}}
+ for(const [i,j] of s.jets.entries()){const q=project(j.point);ctx.fillStyle=colors[i];ctx.beginPath();ctx.arc(...q,4,0,Math.PI*2);ctx.fill();ctx.fillText(j.id,q[0]-14,q[1]-8)}
+ ctx.fillStyle='#b7c1bd';ctx.font='12px system-ui';ctx.fillText('Entrada → salida · '+(view==='top'?'planta':view==='side'?'lateral':'perspectiva'),16,h-10);
+}
+function stop(){playing=false;$('play').textContent='Reproducir'}
+function animate(timestamp){if(playing&&current){const last=lastFrame??timestamp;const next=Number($('time').value)+(timestamp-last)/1000;$('time').value=Math.min(current.metrics.time,next);draw();if(next>=current.metrics.time)stop()}lastFrame=timestamp;requestAnimationFrame(animate)}
+function cancel(){if(worker){worker.terminate();worker=null}$('calculate').disabled=false;$('cancel').disabled=true}
+$('calculate').onclick=()=>{
+ cancel();stop();current=null;draw();$('download').disabled=true;$('balance').textContent='—';$('calculate').disabled=true;$('cancel').disabled=false;$('status').textContent='Calculando las cinco fuentes…';
+ const program=$('solver').textContent+'\n'+$('multi').textContent+`\nonmessage=e=>{try{const f=new GTWIND_A9.MultiFlow(e.data.settings);while(f.step()){if(f.steps%20===0)postMessage({progress:f.time})}const metrics=f.diagnostics();if(!metrics.pressureConverged||metrics.massRelativeError>=1e-5)throw Error('Balance o proyección rechazados');const traces=[...f.completed,...f.particles].map(p=>({id:p.id,nozzleId:p.nozzleId,event:p.event||'activa',trail_mm:p.trail.map(v=>v.map(x=>x*1000)),t_s:p.trailTimes}));postMessage({result:{id:e.data.id,settings:e.data.settings,metrics,traces}})}catch(error){postMessage({error:error.message})}};`;
+ const url=URL.createObjectURL(new Blob([program],{type:'text/javascript'}));worker=new Worker(url);URL.revokeObjectURL(url);
+ worker.onmessage=e=>{if(e.data.progress!==undefined){$('status').textContent='Calculado hasta '+e.data.progress.toFixed(2)+' s';return}cancel();if(e.data.error){$('status').textContent='Cálculo detenido: '+e.data.error;return}display(e.data.result)};
+ worker.onerror=e=>{cancel();$('status').textContent='Cálculo detenido: '+e.message};
+ worker.postMessage({id:selected().id,settings:settings()});
+};
+$('cancel').onclick=()=>{cancel();$('status').textContent='Cálculo detenido. No hay un resultado aprobado para esta condición.'};
+for(const id of ['speed','loss','car','grid','drop'])$(id).onchange=()=>{cancel();conditionChanged()};
+for(const button of document.querySelectorAll('[data-view]'))button.onclick=()=>{view=button.dataset.view;draw()};
+$('time').oninput=()=>{stop();draw()};$('play').onclick=()=>{if(!current)return;if(playing){stop();return}if(Number($('time').value)>=current.metrics.time)$('time').value=0;playing=true;lastFrame=null;$('play').textContent='Pausar'};
+$('download').onclick=()=>{if(!current)return;const blob=new Blob([JSON.stringify({revision:'A9-C3',mecanica:'C3-M12',fuentes:CONFIG.fuentes,medidas:CONFIG.medidas,validacion_fisica:false,niebla:'OFF',...current},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=current.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('legend').innerHTML=colors.map((c,i)=>'<span><i style="background:'+c+'"></i>T'+(i+1)+'</span>').join('');
+renderTable();if(PRECOMPUTED)display(PRECOMPUTED.results.find(r=>r.id===selected().id));else conditionChanged();
+new ResizeObserver(draw).observe($('canvas'));requestAnimationFrame(animate);
+window.A9_STATE=()=>({revision:'A9-C3',mecanica:'C3-M12',current});
+</script></body></html>

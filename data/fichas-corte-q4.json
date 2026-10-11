@@ -1,0 +1,50 @@
+{
+  "revision": "C3-Q4",
+  "consulta": "2026-10-08",
+  "watchdog": {
+    "componente": "TPS3431",
+    "configuracion": "CWD 10 kohm a VDD; EN y SET1 activos fijos, no controlados por MCU",
+    "timeout_ms": {
+      "min": 170,
+      "typ": 200,
+      "max": 230
+    },
+    "pulso_fallo_ms": {
+      "min": 170,
+      "typ": 200,
+      "max": 230
+    }
+  },
+  "fuentes_primarias": [
+    {
+      "componente": "TPS3431",
+      "documento": "SNVSB66A",
+      "secciones": [
+        "6.6",
+        "7.3.2",
+        "7.4.1",
+        "8.1.1.1"
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/tps3431.pdf",
+      "archivo": "data/fuentes/c3-q4/tps3431.pdf"
+    },
+    {
+      "componente": "SN74LVC1G74",
+      "documento": "SCES794G",
+      "secciones": [
+        "8.3",
+        "8.4"
+      ],
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+      "archivo": "data/fuentes/c3-q4/sn74lvc1g74.pdf"
+    }
+  ],
+  "memoria_propuesta": {
+    "componente": "SN74LVC1G74",
+    "D": "alto",
+    "PRE_n": "alto",
+    "CLR_n": "borrado asincrono",
+    "CLK": "pulso fisico cualificado; circuito pendiente"
+  },
+  "datos_medidos": null
+}
