@@ -26,5 +26,5 @@
 
 ## Entorno e historial
 - Instalar dependencias en `.venv-cad`, usando `cad/requirements-piloto.lock.txt`. No modificar Python global.
-- No mover ni eliminar el repositorio Git anidado `GTWIND/.git`. La raíz de trabajo se versiona separadamente; ver la guía de flujo.
+- Un único repositorio Git en la raíz, con `origin` en GitHub (privado). Commits en `main`; ver la guía de flujo.
 - No subir archivos, publicar ni contactar a terceros sin instrucciones del usuario.
