@@ -1,0 +1,8895 @@
+{
+  "variante": "CELDAR",
+  "nombre": "Agujas en el panal · Huracán de malla",
+  "control": false,
+  "soporte": "CELDA",
+  "coche": "MALLA",
+  "caso": "A15-CELDAR",
+  "caudal_fan_m3_s": 0.007902231691691753,
+  "malla": {
+    "aprobado": true,
+    "regiones": 1,
+    "celdas": 1703808,
+    "incidencias": [
+      "***Concave cells (using face planes) found, number of cells: 26789"
+    ],
+    "clasificacion": "comprobacion_numerica",
+    "validacion_fisica": false,
+    "incidencias_declaradas": [
+      "***Concave cells (using face planes) found, number of cells: 26789"
+    ],
+    "incidencias_no_admitidas": [],
+    "puertos": {
+      "entrada": "entrada",
+      "salida": "salida",
+      "paredes": "paredes",
+      "T1": "T1",
+      "T2": "T2",
+      "T3": "T3",
+      "T4": "T4",
+      "T5": "T5"
+    },
+    "continuidad_y_puertos": true
+  },
+  "solucion_reutilizada_por_huellas": true,
+  "integrales": {
+    "iteracion_final": 800.0,
+    "tiempo_fisico_s": null,
+    "caudales_frontera_m3_s": {
+      "entrada": -0.007897521672658,
+      "salida": 0.00790223169169,
+      "T1": -9.51093148744e-07,
+      "T2": -9.42477796077e-07,
+      "T3": -9.46029724852e-07,
+      "T4": -9.46365179165e-07,
+      "T5": -9.45725842916e-07
+    },
+    "error_balance": 2.7425998882148624e-06,
+    "errores_caudal_boquilla": [
+      5.750955267558311e-14,
+      6.59472476627343e-14,
+      3.8813396940895473e-13,
+      2.1782575743145571e-13,
+      2.1660451210436804e-13
+    ],
+    "error_caudal_descarga": 2.219335826225688e-13,
+    "presion_estatica_descarga_pa": {
+      "media_ventana": -14.115751673254858,
+      "minimo_ventana": -14.28215690226,
+      "maximo_ventana": -13.970007116652,
+      "final": -14.09055428136
+    },
+    "deriva_presion": 0.02211357870508806,
+    "residuos_iniciales_max_ventana": {
+      "Ux": 0.0043859867213,
+      "Uy": 0.00721646752974,
+      "Uz": 0.00614225699377,
+      "p": 0.0430044803459,
+      "omega": 0.000173428925188,
+      "k": 0.00506421258126
+    },
+    "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+    "clasificacion": "resultado_calculado",
+    "aprobado": true
+  },
+  "estabilidad_camara": [
+    {
+      "iteracion": 600,
+      "retroceso_medio_zona_coche": 0.04485861603946736,
+      "retroceso_maximo_zona_coche": 0.12647126615047455,
+      "tercio_inferior_medio_zona_coche": 0.2532446020226806,
+      "tercio_superior_medio_zona_coche": 0.3504507759435512
+    },
+    {
+      "iteracion": 700,
+      "retroceso_medio_zona_coche": 0.044948590182078384,
+      "retroceso_maximo_zona_coche": 0.1262938678264618,
+      "tercio_inferior_medio_zona_coche": 0.2532563575262601,
+      "tercio_superior_medio_zona_coche": 0.35045100218416514
+    },
+    {
+      "iteracion": 800,
+      "retroceso_medio_zona_coche": 0.044885437663954995,
+      "retroceso_maximo_zona_coche": 0.12649430334568024,
+      "tercio_inferior_medio_zona_coche": 0.25325826632591336,
+      "tercio_superior_medio_zona_coche": 0.3504661171911186
+    }
+  ],
+  "diagnostico": {
+    "id": "A15-CELDAR",
+    "iteracion": 800.0,
+    "secciones": [
+      {
+        "id": "subida",
+        "area_m2": null,
+        "clasificacion": "sin_tramo_en_esta_variante"
+      },
+      {
+        "id": "colector_frontal",
+        "punto_m": [
+          0.008,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "area_m2": 0.0023134462535381317,
+        "caudal_m3_s": 2.1013736661597168e-05,
+        "velocidad_media_m_s": 0.009083304455186387,
+        "presion_estatica_media_pa": -0.20362690091133118,
+        "fraccion_area_retroceso": 0.0,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": null,
+        "desviacion_caudal_corte": null
+      },
+      {
+        "id": "tras_panal",
+        "punto_m": [
+          0.0265,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.026308700442314148,
+        "caudal_m3_s": 0.007742642771085823,
+        "velocidad_media_m_s": 0.29429970469513506,
+        "presion_estatica_media_pa": -0.2914227247238159,
+        "fraccion_area_retroceso": 0.14393115043640137,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.15302074168985647,
+        "desviacion_caudal_corte": -0.02019542413236497,
+        "reparto_tercios_altura": [
+          0.3485110870558777,
+          0.37652100119191073,
+          0.2749679117522114
+        ]
+      },
+      {
+        "id": "camara_065",
+        "punto_m": [
+          0.065,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.025322597473859787,
+        "caudal_m3_s": 0.007828366738916582,
+        "velocidad_media_m_s": 0.30914548742472847,
+        "presion_estatica_media_pa": -0.2628472149372101,
+        "fraccion_area_retroceso": 0.12649430334568024,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.15320302827932683,
+        "desviacion_caudal_corte": -0.009347353463810881,
+        "reparto_tercios_altura": [
+          0.3059942111955498,
+          0.4105739808757419,
+          0.28343180792870826
+        ]
+      },
+      {
+        "id": "camara_100",
+        "punto_m": [
+          0.1,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02256370335817337,
+        "caudal_m3_s": 0.007797376130150518,
+        "velocidad_media_m_s": 0.34557164692231396,
+        "presion_estatica_media_pa": -0.26317375898361206,
+        "fraccion_area_retroceso": 0.04567437991499901,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.1553798551645151,
+        "desviacion_caudal_corte": -0.013269107466372887,
+        "reparto_tercios_altura": [
+          0.23971854937837042,
+          0.43176715036043267,
+          0.328514300261197
+        ]
+      },
+      {
+        "id": "camara_150",
+        "punto_m": [
+          0.15,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.021305333822965622,
+        "caudal_m3_s": 0.007753309540987478,
+        "velocidad_media_m_s": 0.3639140135241611,
+        "presion_estatica_media_pa": -0.27159929275512695,
+        "fraccion_area_retroceso": 0.014581335708498955,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.1604068986037477,
+        "desviacion_caudal_corte": -0.01884558141478554,
+        "reparto_tercios_altura": [
+          0.22555781825167437,
+          0.3777085539777871,
+          0.3967336277705384
+        ]
+      },
+      {
+        "id": "camara_200",
+        "punto_m": [
+          0.2,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.021227270364761353,
+        "caudal_m3_s": 0.007801070974744093,
+        "velocidad_media_m_s": 0.36750231380170184,
+        "presion_estatica_media_pa": -0.2755087912082672,
+        "fraccion_area_retroceso": 0.003120678709819913,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.16494345242202718,
+        "desviacion_caudal_corte": -0.012801537704091759,
+        "reparto_tercios_altura": [
+          0.2257768639707311,
+          0.35642455887522745,
+          0.41779857715404145
+        ]
+      },
+      {
+        "id": "camara_250",
+        "punto_m": [
+          0.25,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.022053312510252,
+        "caudal_m3_s": 0.007809900670078616,
+        "velocidad_media_m_s": 0.354137305515804,
+        "presion_estatica_media_pa": -0.2790047228336334,
+        "fraccion_area_retroceso": 0.004230850376188755,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.16838966897399268,
+        "desviacion_caudal_corte": -0.01168417039837144,
+        "reparto_tercios_altura": [
+          0.23985947343397565,
+          0.3774655062159191,
+          0.38267502035010514
+        ]
+      },
+      {
+        "id": "camara_300",
+        "punto_m": [
+          0.3,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.02477928064763546,
+        "caudal_m3_s": 0.007789543157969609,
+        "velocidad_media_m_s": 0.31435711426566043,
+        "presion_estatica_media_pa": -0.29750192165374756,
+        "fraccion_area_retroceso": 0.07521107792854309,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.17588443179160007,
+        "desviacion_caudal_corte": -0.0142603429156124,
+        "reparto_tercios_altura": [
+          0.2826426817251788,
+          0.4237139485926996,
+          0.2936433696821215
+        ]
+      },
+      {
+        "id": "antes_rejilla",
+        "punto_m": [
+          0.372,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.026324301958084106,
+        "caudal_m3_s": 0.007900481669391252,
+        "velocidad_media_m_s": 0.3001212219025257,
+        "presion_estatica_media_pa": -0.37835100293159485,
+        "fraccion_area_retroceso": 0.21011367440223694,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -0.18735656151179148,
+        "desviacion_caudal_corte": -0.00022145924958660856
+      },
+      {
+        "id": "tras_rejilla",
+        "punto_m": [
+          0.382,
+          0.12,
+          0.15
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.022812021896243095,
+        "caudal_m3_s": 0.007263408190863199,
+        "velocidad_media_m_s": 0.31840264856397527,
+        "presion_estatica_media_pa": -1.312930703163147,
+        "fraccion_area_retroceso": 0.1836424171924591,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -1.326056645176863,
+        "desviacion_caudal_corte": -0.08084089732527078
+      },
+      {
+        "id": "descenso",
+        "punto_m": [
+          0.386,
+          0.12,
+          0.088
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "area_m2": 0.00438626017421484,
+        "caudal_m3_s": 0.007023357225616326,
+        "velocidad_media_m_s": 1.6012176539148268,
+        "presion_estatica_media_pa": -8.111791610717773,
+        "fraccion_area_retroceso": 0.12053906917572021,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -3.2588760273194657,
+        "desviacion_caudal_corte": -0.11121851400528515
+      },
+      {
+        "id": "colector",
+        "punto_m": [
+          0.372,
+          0.12,
+          0.075
+        ],
+        "normal": [
+          -1,
+          0,
+          0
+        ],
+        "area_m2": 0.0046854205429553986,
+        "caudal_m3_s": 0.007177121287782176,
+        "velocidad_media_m_s": 1.5317987407924543,
+        "presion_estatica_media_pa": -10.836097717285156,
+        "fraccion_area_retroceso": 0.1450306624174118,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -5.353534042232596,
+        "desviacion_caudal_corte": -0.09176020549637176
+      },
+      {
+        "id": "garganta_superior",
+        "punto_m": [
+          0.32,
+          0.12,
+          0.06
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "area_m2": 0.009808670729398727,
+        "caudal_m3_s": 0.007678585319811028,
+        "velocidad_media_m_s": 0.7828364853554144,
+        "presion_estatica_media_pa": -11.698143005371094,
+        "fraccion_area_retroceso": 0.21334919333457947,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -8.500901688405337,
+        "desviacion_caudal_corte": -0.028301672313134296
+      },
+      {
+        "id": "garganta_inferior",
+        "punto_m": [
+          0.32,
+          0.12,
+          0.032
+        ],
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "area_m2": 0.009837408550083637,
+        "caudal_m3_s": 0.007410227777197866,
+        "velocidad_media_m_s": 0.7532703088899225,
+        "presion_estatica_media_pa": -11.846556663513184,
+        "fraccion_area_retroceso": 0.24150340259075165,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -9.367254754477633,
+        "desviacion_caudal_corte": -0.06226138813560356
+      },
+      {
+        "id": "descarga",
+        "punto_m": [
+          0.385,
+          0.12,
+          0.016
+        ],
+        "normal": [
+          1,
+          0,
+          0
+        ],
+        "area_m2": 0.004283533431589603,
+        "caudal_m3_s": 0.007040618930124627,
+        "velocidad_media_m_s": 1.6436474799525211,
+        "presion_estatica_media_pa": -13.976481437683105,
+        "fraccion_area_retroceso": 0.0,
+        "clasificacion": "resultado_calculado",
+        "presion_total_ponderada_pa": -11.033955632032121,
+        "desviacion_caudal_corte": -0.10903410519752399
+      }
+    ],
+    "camara": {
+      "retroceso_medio_zona_coche": 0.044885437663954995,
+      "retroceso_maximo_zona_coche": 0.12649430334568024,
+      "tercio_inferior_medio_zona_coche": 0.25325826632591336,
+      "tercio_superior_medio_zona_coche": 0.3504661171911186
+    },
+    "clasificacion": "resultado_calculado",
+    "validacion_fisica": false
+  },
+  "nacimiento": [
+    {
+      "id": "nacimiento_030",
+      "punto_m": [
+        0.03,
+        0.12,
+        0.15
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "area_m2": 0.026325006037950516,
+      "caudal_m3_s": 0.007884466615349457,
+      "velocidad_media_m_s": 0.2995048359716649,
+      "presion_estatica_media_pa": -0.279550701379776,
+      "fraccion_area_retroceso": 0.15385125577449799,
+      "clasificacion": "resultado_calculado"
+    },
+    {
+      "id": "nacimiento_040",
+      "punto_m": [
+        0.04,
+        0.12,
+        0.15
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "area_m2": 0.026205267757177353,
+      "caudal_m3_s": 0.007908687054993667,
+      "velocidad_media_m_s": 0.30179760528596616,
+      "presion_estatica_media_pa": -0.2677580416202545,
+      "fraccion_area_retroceso": 0.14139771461486816,
+      "clasificacion": "resultado_calculado"
+    },
+    {
+      "id": "nacimiento_052",
+      "punto_m": [
+        0.052,
+        0.12,
+        0.15
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "area_m2": 0.026202868670225143,
+      "caudal_m3_s": 0.00792251492766019,
+      "velocidad_media_m_s": 0.30235296094365066,
+      "presion_estatica_media_pa": -0.261538028717041,
+      "fraccion_area_retroceso": 0.1319972276687622,
+      "clasificacion": "resultado_calculado"
+    }
+  ],
+  "trazas": {
+    "id": "A15-CELDAR",
+    "iteracion": 800,
+    "viscosidad_turbulenta_entrada_m2_s": 1.6099689437998485e-05,
+    "estaciones_x_mm": {
+      "capo": 117.583333333325,
+      "techo": 180.16666666665,
+      "cola": 305.3333333333
+    },
+    "salidas": [
+      {
+        "id": "T1",
+        "tipo": "activa",
+        "punta_mm": [
+          27.0,
+          52.75,
+          131.4
+        ],
+        "alcance_x_mm": 388.77755403518677,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.8001733368093318,
+        "final_mm": [
+          260.5978846549988,
+          128.93840670585632,
+          21.897967904806137
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            37.99477964639664,
+            136.35234534740448
+          ],
+          "techo": [
+            35.20737588405609,
+            138.48142325878143
+          ],
+          "cola": [
+            40.674660354852676,
+            130.604550242424
+          ]
+        },
+        "distancia_minima_coche_mm": 18.571510124666645,
+        "distancia_final_coche_mm": 75.67786987712327,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00021595547164274893,
+          "techo": 0.0002003762419918045,
+          "cola": 0.00022424756508531815
+        },
+        "camino_mm": [
+          [
+            28.0,
+            52.7,
+            131.4
+          ],
+          [
+            32.0,
+            52.6,
+            131.4
+          ],
+          [
+            38.0,
+            51.9,
+            131.4
+          ],
+          [
+            41.9,
+            51.3,
+            131.4
+          ],
+          [
+            47.8,
+            50.2,
+            131.6
+          ],
+          [
+            51.7,
+            49.5,
+            131.7
+          ],
+          [
+            57.6,
+            48.2,
+            132.0
+          ],
+          [
+            61.5,
+            47.3,
+            132.2
+          ],
+          [
+            67.4,
+            46.2,
+            132.5
+          ],
+          [
+            73.3,
+            45.0,
+            132.9
+          ],
+          [
+            77.2,
+            44.3,
+            133.2
+          ],
+          [
+            83.1,
+            43.3,
+            133.6
+          ],
+          [
+            87.0,
+            42.6,
+            133.9
+          ],
+          [
+            92.9,
+            41.6,
+            134.3
+          ],
+          [
+            96.8,
+            40.9,
+            134.7
+          ],
+          [
+            102.7,
+            40.0,
+            135.1
+          ],
+          [
+            108.7,
+            39.2,
+            135.6
+          ],
+          [
+            112.6,
+            38.7,
+            135.9
+          ],
+          [
+            118.6,
+            38.0,
+            136.4
+          ],
+          [
+            122.5,
+            37.6,
+            136.6
+          ],
+          [
+            128.5,
+            37.1,
+            137.0
+          ],
+          [
+            132.5,
+            36.8,
+            137.2
+          ],
+          [
+            138.5,
+            36.4,
+            137.5
+          ],
+          [
+            144.5,
+            36.0,
+            137.8
+          ],
+          [
+            148.4,
+            35.9,
+            137.9
+          ],
+          [
+            154.4,
+            35.6,
+            138.1
+          ],
+          [
+            158.4,
+            35.5,
+            138.2
+          ],
+          [
+            164.4,
+            35.4,
+            138.3
+          ],
+          [
+            168.4,
+            35.3,
+            138.4
+          ],
+          [
+            174.4,
+            35.2,
+            138.5
+          ],
+          [
+            178.4,
+            35.2,
+            138.5
+          ],
+          [
+            180.4,
+            35.2,
+            138.5
+          ],
+          [
+            184.4,
+            35.2,
+            138.5
+          ],
+          [
+            190.4,
+            35.2,
+            138.4
+          ],
+          [
+            194.4,
+            35.3,
+            138.4
+          ],
+          [
+            200.4,
+            35.3,
+            138.3
+          ],
+          [
+            204.4,
+            35.4,
+            138.3
+          ],
+          [
+            210.4,
+            35.4,
+            138.1
+          ],
+          [
+            214.4,
+            35.5,
+            138.0
+          ],
+          [
+            220.4,
+            35.6,
+            137.9
+          ],
+          [
+            226.4,
+            35.7,
+            137.7
+          ],
+          [
+            230.4,
+            35.8,
+            137.5
+          ],
+          [
+            236.4,
+            35.9,
+            137.3
+          ],
+          [
+            240.4,
+            36.0,
+            137.1
+          ],
+          [
+            246.4,
+            36.2,
+            136.8
+          ],
+          [
+            250.4,
+            36.3,
+            136.5
+          ],
+          [
+            256.4,
+            36.5,
+            136.2
+          ],
+          [
+            262.3,
+            36.8,
+            135.7
+          ],
+          [
+            266.3,
+            37.0,
+            135.4
+          ],
+          [
+            272.3,
+            37.3,
+            134.9
+          ],
+          [
+            276.3,
+            37.6,
+            134.5
+          ],
+          [
+            282.2,
+            38.0,
+            133.9
+          ],
+          [
+            286.2,
+            38.4,
+            133.5
+          ],
+          [
+            292.1,
+            39.0,
+            132.7
+          ],
+          [
+            296.0,
+            39.4,
+            132.2
+          ],
+          [
+            301.9,
+            40.1,
+            131.3
+          ],
+          [
+            305.8,
+            40.7,
+            130.6
+          ],
+          [
+            307.8,
+            40.9,
+            130.3
+          ],
+          [
+            311.7,
+            41.5,
+            129.5
+          ],
+          [
+            317.5,
+            42.4,
+            128.4
+          ],
+          [
+            321.3,
+            43.1,
+            127.5
+          ],
+          [
+            327.1,
+            44.1,
+            126.1
+          ],
+          [
+            330.9,
+            44.8,
+            125.1
+          ],
+          [
+            336.6,
+            45.9,
+            123.6
+          ],
+          [
+            342.2,
+            47.0,
+            121.8
+          ],
+          [
+            346.0,
+            47.7,
+            120.6
+          ],
+          [
+            351.5,
+            48.7,
+            118.5
+          ],
+          [
+            355.2,
+            49.4,
+            117.1
+          ],
+          [
+            360.6,
+            50.4,
+            114.7
+          ],
+          [
+            364.2,
+            51.0,
+            113.0
+          ],
+          [
+            369.4,
+            51.7,
+            110.2
+          ],
+          [
+            374.4,
+            52.2,
+            106.9
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.02385255902435393,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.004066597600083091,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "T2",
+        "tipo": "activa",
+        "punta_mm": [
+          27.0,
+          119.45,
+          112.5
+        ],
+        "alcance_x_mm": 374.3226230144501,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.415492109728582,
+        "final_mm": [
+          374.3226230144501,
+          120.64103037118912,
+          110.22409051656723
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            122.96611070632935,
+            146.1227834224701
+          ],
+          "techo": [
+            121.53519690036774,
+            164.22639787197113
+          ],
+          "cola": [
+            119.502954185009,
+            158.58761966228485
+          ]
+        },
+        "distancia_minima_coche_mm": 4.907873419286042,
+        "distancia_final_coche_mm": 69.37638267574275,
+        "longitud_junto_al_coche_mm": 175.997991987118,
+        "indice_dispersion": {
+          "capo": 0.005686153525181779,
+          "techo": 0.003431267025742246,
+          "cola": 0.0021597688553219824
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            112.5
+          ],
+          [
+            32.0,
+            119.6,
+            112.5
+          ],
+          [
+            37.9,
+            120.3,
+            112.7
+          ],
+          [
+            43.3,
+            122.2,
+            114.3
+          ],
+          [
+            46.4,
+            123.3,
+            116.6
+          ],
+          [
+            51.3,
+            124.0,
+            119.9
+          ],
+          [
+            56.4,
+            124.5,
+            123.1
+          ],
+          [
+            61.7,
+            124.9,
+            125.9
+          ],
+          [
+            65.3,
+            125.1,
+            127.5
+          ],
+          [
+            70.9,
+            125.1,
+            129.6
+          ],
+          [
+            76.6,
+            125.0,
+            131.7
+          ],
+          [
+            80.3,
+            124.8,
+            133.0
+          ],
+          [
+            86.0,
+            124.4,
+            135.0
+          ],
+          [
+            91.6,
+            124.1,
+            137.1
+          ],
+          [
+            97.3,
+            123.8,
+            139.1
+          ],
+          [
+            101.0,
+            123.6,
+            140.4
+          ],
+          [
+            106.7,
+            123.3,
+            142.3
+          ],
+          [
+            112.4,
+            123.1,
+            144.2
+          ],
+          [
+            118.1,
+            123.0,
+            146.1
+          ],
+          [
+            121.9,
+            122.9,
+            147.4
+          ],
+          [
+            127.5,
+            122.8,
+            149.5
+          ],
+          [
+            133.1,
+            122.7,
+            151.6
+          ],
+          [
+            136.9,
+            122.7,
+            152.9
+          ],
+          [
+            142.6,
+            122.5,
+            154.9
+          ],
+          [
+            148.2,
+            122.4,
+            156.8
+          ],
+          [
+            154.0,
+            122.3,
+            158.6
+          ],
+          [
+            157.8,
+            122.2,
+            159.7
+          ],
+          [
+            163.6,
+            122.0,
+            161.2
+          ],
+          [
+            169.5,
+            121.9,
+            162.5
+          ],
+          [
+            175.4,
+            121.7,
+            163.5
+          ],
+          [
+            179.4,
+            121.6,
+            164.0
+          ],
+          [
+            181.3,
+            121.5,
+            164.2
+          ],
+          [
+            185.3,
+            121.4,
+            164.6
+          ],
+          [
+            191.3,
+            121.3,
+            165.1
+          ],
+          [
+            195.3,
+            121.2,
+            165.4
+          ],
+          [
+            201.3,
+            121.0,
+            165.6
+          ],
+          [
+            207.3,
+            120.9,
+            165.7
+          ],
+          [
+            213.3,
+            120.8,
+            165.7
+          ],
+          [
+            217.3,
+            120.7,
+            165.7
+          ],
+          [
+            223.3,
+            120.6,
+            165.6
+          ],
+          [
+            229.3,
+            120.5,
+            165.4
+          ],
+          [
+            233.3,
+            120.4,
+            165.2
+          ],
+          [
+            239.3,
+            120.4,
+            164.8
+          ],
+          [
+            245.2,
+            120.3,
+            164.4
+          ],
+          [
+            251.2,
+            120.2,
+            163.9
+          ],
+          [
+            255.2,
+            120.1,
+            163.5
+          ],
+          [
+            261.2,
+            120.0,
+            162.9
+          ],
+          [
+            267.1,
+            120.0,
+            162.1
+          ],
+          [
+            273.1,
+            119.9,
+            161.3
+          ],
+          [
+            277.0,
+            119.9,
+            160.8
+          ],
+          [
+            283.0,
+            119.8,
+            159.8
+          ],
+          [
+            288.9,
+            119.7,
+            159.0
+          ],
+          [
+            292.9,
+            119.7,
+            158.5
+          ],
+          [
+            298.9,
+            119.6,
+            158.4
+          ],
+          [
+            304.9,
+            119.5,
+            158.6
+          ],
+          [
+            306.9,
+            119.5,
+            158.6
+          ],
+          [
+            310.8,
+            119.4,
+            158.4
+          ],
+          [
+            314.8,
+            119.4,
+            157.9
+          ],
+          [
+            320.6,
+            119.3,
+            156.4
+          ],
+          [
+            326.3,
+            119.2,
+            154.4
+          ],
+          [
+            331.6,
+            119.2,
+            151.7
+          ],
+          [
+            335.1,
+            119.2,
+            149.6
+          ],
+          [
+            340.0,
+            119.2,
+            146.3
+          ],
+          [
+            344.8,
+            119.3,
+            142.6
+          ],
+          [
+            347.9,
+            119.4,
+            140.1
+          ],
+          [
+            352.3,
+            119.5,
+            136.0
+          ],
+          [
+            356.4,
+            119.6,
+            131.7
+          ],
+          [
+            360.5,
+            119.7,
+            127.3
+          ],
+          [
+            363.1,
+            119.8,
+            124.2
+          ],
+          [
+            367.0,
+            120.0,
+            119.7
+          ],
+          [
+            370.8,
+            120.2,
+            115.0
+          ],
+          [
+            374.3,
+            120.6,
+            110.2
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.5626404455947014,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.507996724998111,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "T3",
+        "tipo": "activa",
+        "punta_mm": [
+          27.0,
+          119.45,
+          140.9
+        ],
+        "alcance_x_mm": 389.369934797287,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.6189805630481604,
+        "final_mm": [
+          369.156152009964,
+          119.21962350606918,
+          6.185118108987808
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            119.8456808924675,
+            166.79421067237854
+          ],
+          "techo": [
+            121.08447402715683,
+            178.786963224411
+          ],
+          "cola": [
+            122.8688508272171,
+            168.1889146566391
+          ]
+        },
+        "distancia_minima_coche_mm": 15.217204451888712,
+        "distancia_final_coche_mm": 119.61057557481737,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.0026110531516382075,
+          "techo": 0.0037909142836048994,
+          "cola": 0.004756031613417561
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            140.9
+          ],
+          [
+            32.0,
+            119.4,
+            140.9
+          ],
+          [
+            38.0,
+            119.2,
+            141.3
+          ],
+          [
+            43.9,
+            119.1,
+            142.3
+          ],
+          [
+            47.8,
+            119.0,
+            143.3
+          ],
+          [
+            53.5,
+            119.0,
+            145.0
+          ],
+          [
+            59.2,
+            119.0,
+            146.8
+          ],
+          [
+            63.0,
+            119.0,
+            148.1
+          ],
+          [
+            68.6,
+            119.1,
+            150.2
+          ],
+          [
+            74.3,
+            119.1,
+            152.3
+          ],
+          [
+            78.0,
+            119.2,
+            153.7
+          ],
+          [
+            83.7,
+            119.3,
+            155.7
+          ],
+          [
+            89.3,
+            119.3,
+            157.7
+          ],
+          [
+            95.0,
+            119.4,
+            159.6
+          ],
+          [
+            98.8,
+            119.5,
+            160.9
+          ],
+          [
+            104.5,
+            119.6,
+            162.7
+          ],
+          [
+            110.2,
+            119.7,
+            164.5
+          ],
+          [
+            114.1,
+            119.8,
+            165.7
+          ],
+          [
+            117.9,
+            119.8,
+            166.8
+          ],
+          [
+            119.8,
+            119.9,
+            167.3
+          ],
+          [
+            125.6,
+            120.0,
+            169.0
+          ],
+          [
+            129.5,
+            120.1,
+            170.0
+          ],
+          [
+            135.3,
+            120.2,
+            171.5
+          ],
+          [
+            141.1,
+            120.4,
+            172.9
+          ],
+          [
+            147.0,
+            120.5,
+            174.2
+          ],
+          [
+            150.9,
+            120.6,
+            174.9
+          ],
+          [
+            156.8,
+            120.7,
+            176.0
+          ],
+          [
+            162.7,
+            120.8,
+            176.9
+          ],
+          [
+            166.7,
+            120.9,
+            177.4
+          ],
+          [
+            172.7,
+            121.0,
+            178.1
+          ],
+          [
+            178.6,
+            121.1,
+            178.6
+          ],
+          [
+            180.6,
+            121.1,
+            178.8
+          ],
+          [
+            182.6,
+            121.1,
+            178.9
+          ],
+          [
+            188.6,
+            121.2,
+            179.2
+          ],
+          [
+            194.6,
+            121.3,
+            179.4
+          ],
+          [
+            198.6,
+            121.3,
+            179.5
+          ],
+          [
+            204.6,
+            121.4,
+            179.5
+          ],
+          [
+            210.6,
+            121.5,
+            179.4
+          ],
+          [
+            216.6,
+            121.6,
+            179.3
+          ],
+          [
+            220.6,
+            121.6,
+            179.1
+          ],
+          [
+            226.6,
+            121.7,
+            178.8
+          ],
+          [
+            232.6,
+            121.8,
+            178.5
+          ],
+          [
+            236.6,
+            121.8,
+            178.2
+          ],
+          [
+            242.5,
+            121.9,
+            177.7
+          ],
+          [
+            248.5,
+            121.9,
+            177.1
+          ],
+          [
+            252.5,
+            122.0,
+            176.6
+          ],
+          [
+            258.4,
+            122.0,
+            175.9
+          ],
+          [
+            264.4,
+            122.1,
+            175.1
+          ],
+          [
+            270.3,
+            122.2,
+            174.2
+          ],
+          [
+            274.3,
+            122.3,
+            173.6
+          ],
+          [
+            280.2,
+            122.4,
+            172.6
+          ],
+          [
+            286.1,
+            122.5,
+            171.5
+          ],
+          [
+            290.0,
+            122.5,
+            170.9
+          ],
+          [
+            296.0,
+            122.6,
+            169.9
+          ],
+          [
+            301.9,
+            122.8,
+            168.9
+          ],
+          [
+            305.8,
+            122.9,
+            168.2
+          ],
+          [
+            311.7,
+            123.0,
+            167.0
+          ],
+          [
+            317.5,
+            123.2,
+            165.5
+          ],
+          [
+            321.3,
+            123.3,
+            164.3
+          ],
+          [
+            326.9,
+            123.5,
+            162.1
+          ],
+          [
+            332.3,
+            123.6,
+            159.5
+          ],
+          [
+            337.5,
+            123.8,
+            156.6
+          ],
+          [
+            340.9,
+            123.9,
+            154.4
+          ],
+          [
+            345.7,
+            124.1,
+            150.9
+          ],
+          [
+            350.3,
+            124.2,
+            147.0
+          ],
+          [
+            353.3,
+            124.4,
+            144.3
+          ],
+          [
+            357.4,
+            124.6,
+            140.0
+          ],
+          [
+            361.4,
+            124.8,
+            135.5
+          ],
+          [
+            363.9,
+            124.9,
+            132.4
+          ],
+          [
+            367.5,
+            125.1,
+            127.6
+          ],
+          [
+            371.1,
+            125.2,
+            122.8
+          ],
+          [
+            374.1,
+            125.4,
+            118.2
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.5574781994864755,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.10052162008387958,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "T4",
+        "tipo": "activa",
+        "punta_mm": [
+          27.0,
+          119.45,
+          169.2
+        ],
+        "alcance_x_mm": 398.7851142883301,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.5742223335034919,
+        "final_mm": [
+          398.7851142883301,
+          43.82920637726784,
+          22.201290354132652
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            118.30320209264755,
+            186.02949380874634
+          ],
+          "techo": [
+            118.25459450483322,
+            191.82170927524567
+          ],
+          "cola": [
+            118.65833401679993,
+            178.1778484582901
+          ]
+        },
+        "distancia_minima_coche_mm": 24.811147210720712,
+        "distancia_final_coche_mm": 139.06730390743823,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.0005439104674817934,
+          "techo": 0.005979641056087325,
+          "cola": 0.013780435969256486
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            169.2
+          ],
+          [
+            32.0,
+            119.4,
+            169.2
+          ],
+          [
+            38.0,
+            119.1,
+            169.1
+          ],
+          [
+            44.0,
+            118.9,
+            169.3
+          ],
+          [
+            48.0,
+            118.8,
+            169.7
+          ],
+          [
+            53.9,
+            118.7,
+            170.4
+          ],
+          [
+            59.8,
+            118.6,
+            171.5
+          ],
+          [
+            63.7,
+            118.6,
+            172.4
+          ],
+          [
+            69.5,
+            118.6,
+            173.9
+          ],
+          [
+            75.3,
+            118.5,
+            175.5
+          ],
+          [
+            79.2,
+            118.5,
+            176.6
+          ],
+          [
+            84.9,
+            118.5,
+            178.2
+          ],
+          [
+            90.7,
+            118.4,
+            179.8
+          ],
+          [
+            94.6,
+            118.4,
+            180.8
+          ],
+          [
+            100.4,
+            118.4,
+            182.3
+          ],
+          [
+            106.2,
+            118.3,
+            183.7
+          ],
+          [
+            110.2,
+            118.3,
+            184.5
+          ],
+          [
+            116.0,
+            118.3,
+            185.7
+          ],
+          [
+            118.0,
+            118.3,
+            186.0
+          ],
+          [
+            122.0,
+            118.3,
+            186.7
+          ],
+          [
+            125.9,
+            118.3,
+            187.3
+          ],
+          [
+            131.9,
+            118.3,
+            188.1
+          ],
+          [
+            137.8,
+            118.3,
+            188.9
+          ],
+          [
+            141.8,
+            118.2,
+            189.3
+          ],
+          [
+            147.8,
+            118.2,
+            189.9
+          ],
+          [
+            153.7,
+            118.2,
+            190.4
+          ],
+          [
+            159.7,
+            118.2,
+            190.9
+          ],
+          [
+            163.7,
+            118.2,
+            191.1
+          ],
+          [
+            169.7,
+            118.2,
+            191.4
+          ],
+          [
+            175.7,
+            118.2,
+            191.7
+          ],
+          [
+            179.7,
+            118.3,
+            191.8
+          ],
+          [
+            181.7,
+            118.3,
+            191.8
+          ],
+          [
+            185.7,
+            118.3,
+            191.9
+          ],
+          [
+            191.7,
+            118.3,
+            191.9
+          ],
+          [
+            195.7,
+            118.3,
+            191.9
+          ],
+          [
+            201.7,
+            118.3,
+            191.8
+          ],
+          [
+            207.7,
+            118.3,
+            191.6
+          ],
+          [
+            211.7,
+            118.3,
+            191.5
+          ],
+          [
+            217.7,
+            118.4,
+            191.2
+          ],
+          [
+            223.7,
+            118.4,
+            190.9
+          ],
+          [
+            227.7,
+            118.4,
+            190.6
+          ],
+          [
+            233.6,
+            118.4,
+            190.2
+          ],
+          [
+            239.6,
+            118.4,
+            189.6
+          ],
+          [
+            243.6,
+            118.5,
+            189.2
+          ],
+          [
+            249.6,
+            118.5,
+            188.6
+          ],
+          [
+            255.5,
+            118.5,
+            187.8
+          ],
+          [
+            259.5,
+            118.5,
+            187.3
+          ],
+          [
+            265.4,
+            118.6,
+            186.4
+          ],
+          [
+            271.3,
+            118.6,
+            185.4
+          ],
+          [
+            277.2,
+            118.6,
+            184.4
+          ],
+          [
+            281.2,
+            118.6,
+            183.6
+          ],
+          [
+            287.1,
+            118.6,
+            182.5
+          ],
+          [
+            292.9,
+            118.6,
+            181.3
+          ],
+          [
+            296.9,
+            118.6,
+            180.5
+          ],
+          [
+            302.7,
+            118.7,
+            179.1
+          ],
+          [
+            306.6,
+            118.7,
+            178.2
+          ],
+          [
+            308.5,
+            118.7,
+            177.7
+          ],
+          [
+            312.4,
+            118.7,
+            176.6
+          ],
+          [
+            318.1,
+            118.7,
+            174.8
+          ],
+          [
+            323.7,
+            118.6,
+            172.7
+          ],
+          [
+            327.4,
+            118.6,
+            171.1
+          ],
+          [
+            332.8,
+            118.6,
+            168.5
+          ],
+          [
+            338.0,
+            118.5,
+            165.5
+          ],
+          [
+            341.3,
+            118.4,
+            163.3
+          ],
+          [
+            346.2,
+            118.3,
+            159.8
+          ],
+          [
+            350.7,
+            118.2,
+            155.9
+          ],
+          [
+            353.6,
+            118.1,
+            153.1
+          ],
+          [
+            357.7,
+            118.0,
+            148.7
+          ],
+          [
+            361.5,
+            117.9,
+            144.0
+          ],
+          [
+            363.8,
+            117.8,
+            140.8
+          ],
+          [
+            367.1,
+            117.7,
+            135.8
+          ],
+          [
+            370.3,
+            117.6,
+            130.7
+          ],
+          [
+            373.3,
+            117.4,
+            125.5
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.015369030855181171,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.05060876672897453,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "T5",
+        "tipo": "activa",
+        "punta_mm": [
+          27.0,
+          186.15,
+          131.4
+        ],
+        "alcance_x_mm": 388.6823058128357,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.7585748759183017,
+        "final_mm": [
+          348.14634919166565,
+          49.243468791246414,
+          29.880285263061523
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            200.7916122674942,
+            137.15127110481262
+          ],
+          "techo": [
+            204.11518216133118,
+            139.13396000862122
+          ],
+          "cola": [
+            198.55345785617828,
+            130.46900928020477
+          ]
+        },
+        "distancia_minima_coche_mm": 8.994816802311076,
+        "distancia_final_coche_mm": 98.10417467620951,
+        "longitud_junto_al_coche_mm": 9.997334122607677,
+        "indice_dispersion": {
+          "capo": 0.00023175038481917338,
+          "techo": 0.00022610111576990374,
+          "cola": 0.0005051595314076504
+        },
+        "camino_mm": [
+          [
+            28.0,
+            186.1,
+            131.4
+          ],
+          [
+            32.0,
+            186.3,
+            131.4
+          ],
+          [
+            38.0,
+            186.9,
+            131.5
+          ],
+          [
+            41.9,
+            187.5,
+            131.6
+          ],
+          [
+            47.8,
+            188.4,
+            131.8
+          ],
+          [
+            51.8,
+            189.1,
+            132.1
+          ],
+          [
+            57.6,
+            190.4,
+            132.5
+          ],
+          [
+            61.5,
+            191.3,
+            132.9
+          ],
+          [
+            67.3,
+            192.5,
+            133.4
+          ],
+          [
+            73.2,
+            193.6,
+            133.9
+          ],
+          [
+            77.2,
+            194.3,
+            134.2
+          ],
+          [
+            83.1,
+            195.3,
+            134.6
+          ],
+          [
+            87.0,
+            195.9,
+            134.9
+          ],
+          [
+            92.9,
+            197.0,
+            135.4
+          ],
+          [
+            96.8,
+            197.6,
+            135.7
+          ],
+          [
+            102.7,
+            198.6,
+            136.1
+          ],
+          [
+            108.6,
+            199.5,
+            136.5
+          ],
+          [
+            112.6,
+            200.1,
+            136.8
+          ],
+          [
+            118.5,
+            200.8,
+            137.2
+          ],
+          [
+            122.5,
+            201.2,
+            137.4
+          ],
+          [
+            128.5,
+            201.8,
+            137.8
+          ],
+          [
+            132.4,
+            202.2,
+            138.0
+          ],
+          [
+            138.4,
+            202.6,
+            138.3
+          ],
+          [
+            144.4,
+            203.0,
+            138.5
+          ],
+          [
+            148.4,
+            203.3,
+            138.6
+          ],
+          [
+            154.4,
+            203.6,
+            138.8
+          ],
+          [
+            158.4,
+            203.7,
+            138.9
+          ],
+          [
+            164.4,
+            203.9,
+            139.0
+          ],
+          [
+            168.4,
+            204.0,
+            139.1
+          ],
+          [
+            174.4,
+            204.1,
+            139.1
+          ],
+          [
+            178.4,
+            204.1,
+            139.1
+          ],
+          [
+            180.4,
+            204.1,
+            139.1
+          ],
+          [
+            184.4,
+            204.1,
+            139.1
+          ],
+          [
+            190.4,
+            204.1,
+            139.1
+          ],
+          [
+            194.4,
+            204.1,
+            139.0
+          ],
+          [
+            200.4,
+            204.0,
+            138.9
+          ],
+          [
+            204.4,
+            204.0,
+            138.8
+          ],
+          [
+            210.4,
+            203.9,
+            138.7
+          ],
+          [
+            214.4,
+            203.9,
+            138.6
+          ],
+          [
+            220.4,
+            203.8,
+            138.4
+          ],
+          [
+            226.4,
+            203.7,
+            138.1
+          ],
+          [
+            230.4,
+            203.6,
+            138.0
+          ],
+          [
+            236.3,
+            203.4,
+            137.7
+          ],
+          [
+            240.3,
+            203.3,
+            137.5
+          ],
+          [
+            246.3,
+            203.2,
+            137.1
+          ],
+          [
+            250.3,
+            203.1,
+            136.9
+          ],
+          [
+            256.3,
+            202.8,
+            136.4
+          ],
+          [
+            262.3,
+            202.6,
+            136.0
+          ],
+          [
+            266.3,
+            202.4,
+            135.6
+          ],
+          [
+            272.2,
+            202.0,
+            135.1
+          ],
+          [
+            276.2,
+            201.7,
+            134.7
+          ],
+          [
+            282.1,
+            201.3,
+            134.0
+          ],
+          [
+            286.1,
+            200.9,
+            133.5
+          ],
+          [
+            292.0,
+            200.3,
+            132.7
+          ],
+          [
+            295.9,
+            199.8,
+            132.1
+          ],
+          [
+            301.8,
+            199.1,
+            131.2
+          ],
+          [
+            305.7,
+            198.6,
+            130.5
+          ],
+          [
+            307.7,
+            198.3,
+            130.1
+          ],
+          [
+            311.5,
+            197.7,
+            129.3
+          ],
+          [
+            317.3,
+            196.7,
+            128.1
+          ],
+          [
+            321.2,
+            196.1,
+            127.2
+          ],
+          [
+            326.9,
+            195.0,
+            125.8
+          ],
+          [
+            330.7,
+            194.3,
+            124.7
+          ],
+          [
+            336.4,
+            193.2,
+            123.1
+          ],
+          [
+            342.0,
+            192.1,
+            121.3
+          ],
+          [
+            345.7,
+            191.3,
+            120.1
+          ],
+          [
+            351.2,
+            190.2,
+            118.0
+          ],
+          [
+            354.9,
+            189.5,
+            116.5
+          ],
+          [
+            360.3,
+            188.5,
+            114.2
+          ],
+          [
+            363.9,
+            187.9,
+            112.5
+          ],
+          [
+            369.1,
+            187.2,
+            109.7
+          ],
+          [
+            374.2,
+            186.7,
+            106.6
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.009086935312154817,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.012234588393618804,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "C13",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          119.45,
+          103.0
+        ],
+        "alcance_x_mm": 374.200314283371,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.6328661807558754,
+        "final_mm": [
+          374.200314283371,
+          116.45675450563431,
+          102.41755098104477
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            112.87340521812439,
+            95.82728147506714
+          ],
+          "techo": [
+            110.50911992788315,
+            95.13598680496216
+          ],
+          "cola": [
+            113.01755905151367,
+            99.4197279214859
+          ]
+        },
+        "distancia_minima_coche_mm": 2.1545822221229387,
+        "distancia_final_coche_mm": 70.82923764865748,
+        "longitud_junto_al_coche_mm": 264.44821178149226,
+        "indice_dispersion": {
+          "capo": 0.10150578463708737,
+          "techo": 0.06173793576945311,
+          "cola": 0.03391355403779442
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            103.0
+          ],
+          [
+            32.0,
+            119.9,
+            102.9
+          ],
+          [
+            38.0,
+            120.4,
+            102.8
+          ],
+          [
+            41.9,
+            120.8,
+            102.8
+          ],
+          [
+            47.9,
+            120.7,
+            103.0
+          ],
+          [
+            51.2,
+            120.2,
+            102.5
+          ],
+          [
+            53.0,
+            118.7,
+            99.8
+          ],
+          [
+            56.9,
+            116.8,
+            96.8
+          ],
+          [
+            60.8,
+            115.9,
+            96.2
+          ],
+          [
+            66.7,
+            115.0,
+            96.2
+          ],
+          [
+            70.7,
+            114.6,
+            96.3
+          ],
+          [
+            76.7,
+            114.3,
+            96.4
+          ],
+          [
+            80.7,
+            114.2,
+            96.4
+          ],
+          [
+            86.7,
+            114.0,
+            96.3
+          ],
+          [
+            92.7,
+            113.8,
+            96.3
+          ],
+          [
+            96.7,
+            113.7,
+            96.3
+          ],
+          [
+            102.7,
+            113.4,
+            96.2
+          ],
+          [
+            106.7,
+            113.2,
+            96.1
+          ],
+          [
+            112.7,
+            113.0,
+            96.0
+          ],
+          [
+            118.7,
+            112.9,
+            95.8
+          ],
+          [
+            122.7,
+            112.8,
+            95.7
+          ],
+          [
+            128.6,
+            112.7,
+            95.6
+          ],
+          [
+            132.6,
+            112.6,
+            95.5
+          ],
+          [
+            138.6,
+            112.5,
+            95.4
+          ],
+          [
+            142.6,
+            112.4,
+            95.4
+          ],
+          [
+            148.6,
+            112.1,
+            95.3
+          ],
+          [
+            154.6,
+            111.9,
+            95.3
+          ],
+          [
+            158.6,
+            111.7,
+            95.2
+          ],
+          [
+            164.6,
+            111.4,
+            95.2
+          ],
+          [
+            168.6,
+            111.1,
+            95.2
+          ],
+          [
+            174.6,
+            110.8,
+            95.2
+          ],
+          [
+            178.6,
+            110.6,
+            95.1
+          ],
+          [
+            180.6,
+            110.5,
+            95.1
+          ],
+          [
+            184.6,
+            110.3,
+            95.1
+          ],
+          [
+            190.6,
+            110.0,
+            95.1
+          ],
+          [
+            194.6,
+            109.8,
+            95.1
+          ],
+          [
+            200.6,
+            109.6,
+            95.1
+          ],
+          [
+            204.6,
+            109.4,
+            95.0
+          ],
+          [
+            210.6,
+            109.2,
+            95.0
+          ],
+          [
+            216.6,
+            109.1,
+            94.9
+          ],
+          [
+            220.6,
+            109.0,
+            94.9
+          ],
+          [
+            226.6,
+            109.1,
+            94.8
+          ],
+          [
+            230.6,
+            109.1,
+            94.8
+          ],
+          [
+            236.6,
+            109.3,
+            94.8
+          ],
+          [
+            240.6,
+            109.4,
+            94.7
+          ],
+          [
+            246.6,
+            109.7,
+            94.7
+          ],
+          [
+            252.5,
+            109.9,
+            94.7
+          ],
+          [
+            256.5,
+            110.2,
+            94.6
+          ],
+          [
+            262.5,
+            110.5,
+            94.6
+          ],
+          [
+            266.5,
+            110.7,
+            94.6
+          ],
+          [
+            272.5,
+            111.1,
+            94.7
+          ],
+          [
+            276.5,
+            111.3,
+            94.8
+          ],
+          [
+            282.5,
+            111.7,
+            95.2
+          ],
+          [
+            288.4,
+            112.0,
+            96.0
+          ],
+          [
+            292.3,
+            112.2,
+            96.7
+          ],
+          [
+            298.2,
+            112.6,
+            97.8
+          ],
+          [
+            302.1,
+            112.8,
+            98.6
+          ],
+          [
+            306.1,
+            113.0,
+            99.4
+          ],
+          [
+            308.0,
+            113.1,
+            99.8
+          ],
+          [
+            313.8,
+            113.5,
+            101.3
+          ],
+          [
+            317.7,
+            113.8,
+            102.3
+          ],
+          [
+            323.4,
+            114.5,
+            103.9
+          ],
+          [
+            327.2,
+            115.2,
+            104.9
+          ],
+          [
+            333.0,
+            116.6,
+            106.0
+          ],
+          [
+            336.9,
+            117.3,
+            106.5
+          ],
+          [
+            342.8,
+            117.9,
+            106.8
+          ],
+          [
+            348.8,
+            118.0,
+            106.8
+          ],
+          [
+            352.8,
+            118.0,
+            106.4
+          ],
+          [
+            358.7,
+            117.9,
+            105.5
+          ],
+          [
+            362.7,
+            117.7,
+            104.8
+          ],
+          [
+            368.5,
+            117.4,
+            103.6
+          ],
+          [
+            374.2,
+            116.5,
+            102.4
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.9416155272667014,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 1.5741884305344502,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "C32",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          119.45,
+          121.9
+        ],
+        "alcance_x_mm": 398.3379900455475,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.7167648817553666,
+        "final_mm": [
+          398.3379900455475,
+          79.69442754983902,
+          6.7692226730287075
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            114.31486904621124,
+            155.3519070148468
+          ],
+          "techo": [
+            112.86141723394394,
+            170.94141244888306
+          ],
+          "cola": [
+            111.66319251060486,
+            162.0454639196396
+          ]
+        },
+        "distancia_minima_coche_mm": 9.131992265528766,
+        "distancia_final_coche_mm": 140.51043145749517,
+        "longitud_junto_al_coche_mm": 25.999671752160534,
+        "indice_dispersion": {
+          "capo": 0.011458060655868406,
+          "techo": 0.012181890237555792,
+          "cola": 0.010762824183030343
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            121.9
+          ],
+          [
+            32.0,
+            119.4,
+            122.0
+          ],
+          [
+            38.0,
+            119.3,
+            122.4
+          ],
+          [
+            43.9,
+            119.3,
+            123.3
+          ],
+          [
+            47.8,
+            119.5,
+            124.3
+          ],
+          [
+            53.4,
+            119.8,
+            126.3
+          ],
+          [
+            59.1,
+            120.0,
+            128.3
+          ],
+          [
+            62.8,
+            120.0,
+            129.8
+          ],
+          [
+            68.3,
+            119.6,
+            132.2
+          ],
+          [
+            73.6,
+            119.0,
+            134.9
+          ],
+          [
+            77.1,
+            118.6,
+            136.7
+          ],
+          [
+            82.4,
+            117.9,
+            139.5
+          ],
+          [
+            87.7,
+            117.1,
+            142.2
+          ],
+          [
+            93.0,
+            116.4,
+            144.8
+          ],
+          [
+            96.7,
+            116.0,
+            146.5
+          ],
+          [
+            102.1,
+            115.4,
+            148.9
+          ],
+          [
+            107.7,
+            115.0,
+            151.1
+          ],
+          [
+            111.4,
+            114.7,
+            152.6
+          ],
+          [
+            117.0,
+            114.4,
+            154.7
+          ],
+          [
+            118.9,
+            114.3,
+            155.4
+          ],
+          [
+            122.7,
+            114.1,
+            156.7
+          ],
+          [
+            126.4,
+            114.0,
+            158.0
+          ],
+          [
+            132.1,
+            113.8,
+            160.0
+          ],
+          [
+            137.8,
+            113.7,
+            161.9
+          ],
+          [
+            143.5,
+            113.6,
+            163.6
+          ],
+          [
+            147.4,
+            113.5,
+            164.7
+          ],
+          [
+            153.2,
+            113.4,
+            166.3
+          ],
+          [
+            159.0,
+            113.2,
+            167.7
+          ],
+          [
+            162.9,
+            113.2,
+            168.5
+          ],
+          [
+            168.8,
+            113.1,
+            169.5
+          ],
+          [
+            174.8,
+            113.0,
+            170.3
+          ],
+          [
+            178.7,
+            112.9,
+            170.8
+          ],
+          [
+            180.7,
+            112.9,
+            170.9
+          ],
+          [
+            184.7,
+            112.8,
+            171.3
+          ],
+          [
+            190.7,
+            112.7,
+            171.6
+          ],
+          [
+            194.7,
+            112.7,
+            171.7
+          ],
+          [
+            200.7,
+            112.6,
+            171.9
+          ],
+          [
+            206.7,
+            112.6,
+            171.9
+          ],
+          [
+            212.7,
+            112.6,
+            171.8
+          ],
+          [
+            216.7,
+            112.5,
+            171.7
+          ],
+          [
+            222.7,
+            112.5,
+            171.4
+          ],
+          [
+            228.7,
+            112.5,
+            171.1
+          ],
+          [
+            232.7,
+            112.5,
+            170.9
+          ],
+          [
+            238.7,
+            112.5,
+            170.4
+          ],
+          [
+            244.6,
+            112.5,
+            169.9
+          ],
+          [
+            248.6,
+            112.4,
+            169.5
+          ],
+          [
+            254.6,
+            112.4,
+            168.8
+          ],
+          [
+            260.5,
+            112.4,
+            168.1
+          ],
+          [
+            266.5,
+            112.4,
+            167.3
+          ],
+          [
+            270.4,
+            112.4,
+            166.7
+          ],
+          [
+            276.4,
+            112.3,
+            165.8
+          ],
+          [
+            282.3,
+            112.2,
+            164.8
+          ],
+          [
+            286.2,
+            112.2,
+            164.2
+          ],
+          [
+            292.2,
+            112.1,
+            163.3
+          ],
+          [
+            298.2,
+            111.9,
+            162.7
+          ],
+          [
+            302.1,
+            111.8,
+            162.4
+          ],
+          [
+            306.1,
+            111.7,
+            162.0
+          ],
+          [
+            308.1,
+            111.6,
+            161.8
+          ],
+          [
+            314.0,
+            111.3,
+            160.9
+          ],
+          [
+            317.9,
+            111.2,
+            159.9
+          ],
+          [
+            323.6,
+            110.9,
+            158.1
+          ],
+          [
+            329.1,
+            110.7,
+            155.7
+          ],
+          [
+            334.5,
+            110.6,
+            153.0
+          ],
+          [
+            337.9,
+            110.5,
+            151.0
+          ],
+          [
+            343.0,
+            110.4,
+            147.7
+          ],
+          [
+            347.8,
+            110.4,
+            144.2
+          ],
+          [
+            350.9,
+            110.3,
+            141.7
+          ],
+          [
+            355.4,
+            110.3,
+            137.7
+          ],
+          [
+            359.7,
+            110.3,
+            133.5
+          ],
+          [
+            362.5,
+            110.3,
+            130.6
+          ],
+          [
+            366.4,
+            110.4,
+            126.1
+          ],
+          [
+            370.3,
+            110.5,
+            121.6
+          ],
+          [
+            373.7,
+            110.5,
+            116.6
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 1.8421641760547918,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.3263517316254651,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "C41",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          119.45,
+          131.4
+        ],
+        "alcance_x_mm": 398.73671531677246,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.9568193103327896,
+        "final_mm": [
+          398.73671531677246,
+          172.60704934597015,
+          10.018629021942616
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            120.42450904846191,
+            158.1677794456482
+          ],
+          "techo": [
+            120.6861138343811,
+            173.8351583480835
+          ],
+          "cola": [
+            121.21361494064331,
+            165.2681976556778
+          ]
+        },
+        "distancia_minima_coche_mm": 12.36686224446105,
+        "distancia_final_coche_mm": 140.60233997533618,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.005037663877823571,
+          "techo": 0.005047031456202444,
+          "cola": 0.004529472524064576
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            131.4
+          ],
+          [
+            30.5,
+            119.4,
+            131.4
+          ],
+          [
+            36.5,
+            119.2,
+            131.7
+          ],
+          [
+            42.4,
+            119.2,
+            132.4
+          ],
+          [
+            46.4,
+            119.2,
+            133.2
+          ],
+          [
+            52.1,
+            119.4,
+            134.8
+          ],
+          [
+            57.8,
+            119.7,
+            136.6
+          ],
+          [
+            61.6,
+            119.9,
+            138.0
+          ],
+          [
+            67.2,
+            120.2,
+            140.0
+          ],
+          [
+            72.9,
+            120.3,
+            142.1
+          ],
+          [
+            78.5,
+            120.5,
+            144.3
+          ],
+          [
+            82.2,
+            120.5,
+            145.7
+          ],
+          [
+            87.8,
+            120.6,
+            147.8
+          ],
+          [
+            93.5,
+            120.6,
+            149.8
+          ],
+          [
+            97.3,
+            120.6,
+            151.1
+          ],
+          [
+            102.9,
+            120.5,
+            153.1
+          ],
+          [
+            108.6,
+            120.5,
+            155.0
+          ],
+          [
+            114.3,
+            120.5,
+            156.9
+          ],
+          [
+            118.1,
+            120.4,
+            158.2
+          ],
+          [
+            123.8,
+            120.4,
+            160.1
+          ],
+          [
+            129.5,
+            120.4,
+            162.0
+          ],
+          [
+            133.3,
+            120.4,
+            163.2
+          ],
+          [
+            139.0,
+            120.4,
+            165.1
+          ],
+          [
+            144.7,
+            120.4,
+            166.8
+          ],
+          [
+            150.5,
+            120.5,
+            168.4
+          ],
+          [
+            154.4,
+            120.5,
+            169.3
+          ],
+          [
+            160.3,
+            120.6,
+            170.6
+          ],
+          [
+            166.2,
+            120.6,
+            171.8
+          ],
+          [
+            170.1,
+            120.6,
+            172.4
+          ],
+          [
+            176.0,
+            120.7,
+            173.2
+          ],
+          [
+            182.0,
+            120.7,
+            173.8
+          ],
+          [
+            188.0,
+            120.7,
+            174.3
+          ],
+          [
+            192.0,
+            120.7,
+            174.5
+          ],
+          [
+            198.0,
+            120.8,
+            174.8
+          ],
+          [
+            204.0,
+            120.8,
+            174.9
+          ],
+          [
+            208.0,
+            120.8,
+            175.0
+          ],
+          [
+            214.0,
+            120.8,
+            174.9
+          ],
+          [
+            220.0,
+            120.8,
+            174.8
+          ],
+          [
+            224.0,
+            120.8,
+            174.6
+          ],
+          [
+            230.0,
+            120.9,
+            174.4
+          ],
+          [
+            236.0,
+            120.9,
+            174.0
+          ],
+          [
+            241.9,
+            120.9,
+            173.5
+          ],
+          [
+            245.9,
+            120.9,
+            173.2
+          ],
+          [
+            251.9,
+            120.9,
+            172.6
+          ],
+          [
+            257.9,
+            121.0,
+            171.9
+          ],
+          [
+            261.8,
+            121.0,
+            171.5
+          ],
+          [
+            267.8,
+            121.0,
+            170.7
+          ],
+          [
+            273.7,
+            121.0,
+            169.8
+          ],
+          [
+            279.6,
+            121.0,
+            168.9
+          ],
+          [
+            283.6,
+            121.0,
+            168.2
+          ],
+          [
+            289.5,
+            121.1,
+            167.3
+          ],
+          [
+            295.5,
+            121.1,
+            166.5
+          ],
+          [
+            299.4,
+            121.2,
+            166.0
+          ],
+          [
+            305.4,
+            121.2,
+            165.3
+          ],
+          [
+            311.3,
+            121.3,
+            164.4
+          ],
+          [
+            317.2,
+            121.3,
+            163.1
+          ],
+          [
+            321.0,
+            121.4,
+            161.9
+          ],
+          [
+            326.6,
+            121.4,
+            159.8
+          ],
+          [
+            332.1,
+            121.5,
+            157.3
+          ],
+          [
+            335.6,
+            121.5,
+            155.3
+          ],
+          [
+            340.6,
+            121.6,
+            152.1
+          ],
+          [
+            345.4,
+            121.6,
+            148.5
+          ],
+          [
+            350.0,
+            121.7,
+            144.6
+          ],
+          [
+            352.9,
+            121.8,
+            141.9
+          ],
+          [
+            357.0,
+            121.8,
+            137.6
+          ],
+          [
+            361.0,
+            121.9,
+            133.0
+          ],
+          [
+            363.5,
+            122.0,
+            129.9
+          ],
+          [
+            367.1,
+            122.1,
+            125.2
+          ],
+          [
+            370.7,
+            122.3,
+            120.3
+          ],
+          [
+            374.0,
+            122.9,
+            115.4
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.27927797692758954,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.06943810689976752,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "C60",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          119.45,
+          150.3
+        ],
+        "alcance_x_mm": 374.7038543224335,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.952536039280169,
+        "final_mm": [
+          374.7038543224335,
+          118.05643141269684,
+          118.7857910990715
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            118.27203631401062,
+            169.8615401983261
+          ],
+          "techo": [
+            118.36550384759903,
+            180.9185892343521
+          ],
+          "cola": [
+            118.97855252027512,
+            170.9839105606079
+          ]
+        },
+        "distancia_minima_coche_mm": 17.865760840631992,
+        "distancia_final_coche_mm": 69.02299219254989,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.0017382502087359064,
+          "techo": 0.003418467991679737,
+          "cola": 0.005580567275062314
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            150.3
+          ],
+          [
+            32.0,
+            119.4,
+            150.2
+          ],
+          [
+            38.0,
+            119.2,
+            150.2
+          ],
+          [
+            44.0,
+            119.1,
+            150.5
+          ],
+          [
+            48.0,
+            119.0,
+            151.0
+          ],
+          [
+            53.9,
+            118.8,
+            151.8
+          ],
+          [
+            59.8,
+            118.7,
+            153.0
+          ],
+          [
+            63.7,
+            118.7,
+            153.8
+          ],
+          [
+            69.5,
+            118.6,
+            155.3
+          ],
+          [
+            75.3,
+            118.5,
+            156.9
+          ],
+          [
+            79.1,
+            118.5,
+            158.0
+          ],
+          [
+            84.9,
+            118.4,
+            159.7
+          ],
+          [
+            90.6,
+            118.4,
+            161.5
+          ],
+          [
+            94.4,
+            118.4,
+            162.6
+          ],
+          [
+            100.2,
+            118.3,
+            164.4
+          ],
+          [
+            105.9,
+            118.3,
+            166.1
+          ],
+          [
+            109.8,
+            118.3,
+            167.2
+          ],
+          [
+            115.6,
+            118.3,
+            168.8
+          ],
+          [
+            119.4,
+            118.3,
+            169.9
+          ],
+          [
+            121.3,
+            118.3,
+            170.4
+          ],
+          [
+            125.2,
+            118.2,
+            171.4
+          ],
+          [
+            131.0,
+            118.2,
+            172.9
+          ],
+          [
+            136.8,
+            118.2,
+            174.4
+          ],
+          [
+            140.7,
+            118.2,
+            175.3
+          ],
+          [
+            146.6,
+            118.2,
+            176.5
+          ],
+          [
+            152.5,
+            118.3,
+            177.6
+          ],
+          [
+            158.4,
+            118.3,
+            178.5
+          ],
+          [
+            162.4,
+            118.3,
+            179.1
+          ],
+          [
+            168.4,
+            118.3,
+            179.8
+          ],
+          [
+            174.3,
+            118.3,
+            180.4
+          ],
+          [
+            178.3,
+            118.4,
+            180.8
+          ],
+          [
+            180.3,
+            118.4,
+            180.9
+          ],
+          [
+            184.3,
+            118.4,
+            181.2
+          ],
+          [
+            190.3,
+            118.4,
+            181.5
+          ],
+          [
+            194.3,
+            118.4,
+            181.6
+          ],
+          [
+            200.3,
+            118.5,
+            181.7
+          ],
+          [
+            206.3,
+            118.5,
+            181.7
+          ],
+          [
+            210.3,
+            118.5,
+            181.7
+          ],
+          [
+            216.3,
+            118.5,
+            181.6
+          ],
+          [
+            222.3,
+            118.6,
+            181.4
+          ],
+          [
+            226.3,
+            118.6,
+            181.2
+          ],
+          [
+            232.3,
+            118.6,
+            180.9
+          ],
+          [
+            238.3,
+            118.7,
+            180.4
+          ],
+          [
+            242.2,
+            118.7,
+            180.1
+          ],
+          [
+            248.2,
+            118.7,
+            179.6
+          ],
+          [
+            254.2,
+            118.8,
+            179.0
+          ],
+          [
+            258.2,
+            118.8,
+            178.5
+          ],
+          [
+            264.1,
+            118.8,
+            177.7
+          ],
+          [
+            270.0,
+            118.8,
+            176.9
+          ],
+          [
+            276.0,
+            118.9,
+            176.0
+          ],
+          [
+            279.9,
+            118.9,
+            175.4
+          ],
+          [
+            285.8,
+            118.9,
+            174.4
+          ],
+          [
+            291.8,
+            118.9,
+            173.4
+          ],
+          [
+            295.7,
+            118.9,
+            172.7
+          ],
+          [
+            301.6,
+            119.0,
+            171.7
+          ],
+          [
+            305.6,
+            119.0,
+            171.0
+          ],
+          [
+            307.5,
+            119.0,
+            170.6
+          ],
+          [
+            311.4,
+            119.0,
+            169.8
+          ],
+          [
+            317.2,
+            119.0,
+            168.2
+          ],
+          [
+            322.9,
+            119.0,
+            166.4
+          ],
+          [
+            326.6,
+            119.0,
+            164.9
+          ],
+          [
+            332.1,
+            119.0,
+            162.3
+          ],
+          [
+            337.3,
+            118.9,
+            159.4
+          ],
+          [
+            340.7,
+            118.9,
+            157.3
+          ],
+          [
+            345.5,
+            118.9,
+            153.7
+          ],
+          [
+            350.2,
+            118.8,
+            149.9
+          ],
+          [
+            353.1,
+            118.8,
+            147.2
+          ],
+          [
+            357.2,
+            118.7,
+            142.8
+          ],
+          [
+            361.1,
+            118.7,
+            138.3
+          ],
+          [
+            363.6,
+            118.6,
+            135.1
+          ],
+          [
+            367.1,
+            118.6,
+            130.3
+          ],
+          [
+            370.5,
+            118.5,
+            125.3
+          ],
+          [
+            373.9,
+            118.2,
+            120.4
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.18525465632336538,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.04845847768600533,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "C89",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          119.45,
+          178.7
+        ],
+        "alcance_x_mm": 398.34487438201904,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 0.9327026930722323,
+        "final_mm": [
+          398.34487438201904,
+          43.393369764089584,
+          22.30517752468586
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            118.36293339729309,
+            192.4651563167572
+          ],
+          "techo": [
+            118.30553412437439,
+            196.1403340101242
+          ],
+          "cola": [
+            118.72676014900208,
+            181.12812936306
+          ]
+        },
+        "distancia_minima_coche_mm": 27.68525199866494,
+        "distancia_final_coche_mm": 138.79859960564968,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00950113696253728,
+          "techo": 0.021492368100684455,
+          "cola": 0.02700157427893564
+        },
+        "camino_mm": [
+          [
+            28.0,
+            119.5,
+            178.7
+          ],
+          [
+            32.0,
+            119.4,
+            178.6
+          ],
+          [
+            38.0,
+            119.2,
+            178.4
+          ],
+          [
+            44.0,
+            119.1,
+            178.4
+          ],
+          [
+            48.0,
+            119.0,
+            178.6
+          ],
+          [
+            54.0,
+            119.0,
+            178.9
+          ],
+          [
+            59.9,
+            118.9,
+            179.6
+          ],
+          [
+            63.9,
+            118.9,
+            180.3
+          ],
+          [
+            69.8,
+            118.8,
+            181.5
+          ],
+          [
+            75.6,
+            118.7,
+            182.8
+          ],
+          [
+            79.5,
+            118.7,
+            183.8
+          ],
+          [
+            85.3,
+            118.6,
+            185.4
+          ],
+          [
+            91.1,
+            118.6,
+            187.0
+          ],
+          [
+            96.9,
+            118.5,
+            188.5
+          ],
+          [
+            100.8,
+            118.5,
+            189.4
+          ],
+          [
+            106.6,
+            118.4,
+            190.6
+          ],
+          [
+            112.5,
+            118.4,
+            191.6
+          ],
+          [
+            116.5,
+            118.4,
+            192.2
+          ],
+          [
+            118.5,
+            118.4,
+            192.5
+          ],
+          [
+            122.5,
+            118.3,
+            193.0
+          ],
+          [
+            128.4,
+            118.3,
+            193.6
+          ],
+          [
+            132.4,
+            118.3,
+            194.0
+          ],
+          [
+            138.4,
+            118.3,
+            194.5
+          ],
+          [
+            144.4,
+            118.3,
+            194.9
+          ],
+          [
+            150.4,
+            118.3,
+            195.3
+          ],
+          [
+            154.4,
+            118.3,
+            195.5
+          ],
+          [
+            160.3,
+            118.3,
+            195.7
+          ],
+          [
+            166.3,
+            118.3,
+            195.9
+          ],
+          [
+            170.3,
+            118.3,
+            196.0
+          ],
+          [
+            176.3,
+            118.3,
+            196.1
+          ],
+          [
+            180.3,
+            118.3,
+            196.1
+          ],
+          [
+            182.3,
+            118.3,
+            196.1
+          ],
+          [
+            186.3,
+            118.3,
+            196.1
+          ],
+          [
+            192.3,
+            118.3,
+            196.0
+          ],
+          [
+            198.3,
+            118.4,
+            195.9
+          ],
+          [
+            202.3,
+            118.4,
+            195.8
+          ],
+          [
+            208.3,
+            118.4,
+            195.6
+          ],
+          [
+            214.3,
+            118.4,
+            195.3
+          ],
+          [
+            220.3,
+            118.4,
+            194.9
+          ],
+          [
+            224.3,
+            118.5,
+            194.7
+          ],
+          [
+            230.3,
+            118.5,
+            194.2
+          ],
+          [
+            236.3,
+            118.5,
+            193.7
+          ],
+          [
+            240.2,
+            118.5,
+            193.3
+          ],
+          [
+            246.2,
+            118.5,
+            192.6
+          ],
+          [
+            252.2,
+            118.6,
+            191.9
+          ],
+          [
+            256.1,
+            118.6,
+            191.4
+          ],
+          [
+            262.1,
+            118.6,
+            190.5
+          ],
+          [
+            268.0,
+            118.6,
+            189.5
+          ],
+          [
+            273.9,
+            118.7,
+            188.4
+          ],
+          [
+            277.8,
+            118.7,
+            187.7
+          ],
+          [
+            283.7,
+            118.7,
+            186.5
+          ],
+          [
+            289.6,
+            118.7,
+            185.3
+          ],
+          [
+            293.5,
+            118.7,
+            184.4
+          ],
+          [
+            299.3,
+            118.7,
+            183.1
+          ],
+          [
+            305.1,
+            118.7,
+            181.6
+          ],
+          [
+            307.1,
+            118.7,
+            181.1
+          ],
+          [
+            309.0,
+            118.7,
+            180.6
+          ],
+          [
+            314.8,
+            118.7,
+            178.9
+          ],
+          [
+            320.4,
+            118.7,
+            176.9
+          ],
+          [
+            324.1,
+            118.7,
+            175.4
+          ],
+          [
+            329.6,
+            118.7,
+            172.9
+          ],
+          [
+            334.9,
+            118.6,
+            170.1
+          ],
+          [
+            340.0,
+            118.5,
+            167.0
+          ],
+          [
+            343.3,
+            118.5,
+            164.7
+          ],
+          [
+            348.0,
+            118.4,
+            161.0
+          ],
+          [
+            352.4,
+            118.2,
+            156.9
+          ],
+          [
+            355.2,
+            118.1,
+            154.1
+          ],
+          [
+            359.1,
+            118.0,
+            149.5
+          ],
+          [
+            362.7,
+            117.9,
+            144.7
+          ],
+          [
+            364.8,
+            117.8,
+            141.3
+          ],
+          [
+            368.0,
+            117.7,
+            136.2
+          ],
+          [
+            371.1,
+            117.6,
+            131.1
+          ],
+          [
+            373.9,
+            117.4,
+            125.8
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.011413319204247745,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.05307212567750701,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "I22",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          52.75,
+          112.5
+        ],
+        "alcance_x_mm": 398.67305755615234,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.2541203516902346,
+        "final_mm": [
+          398.67305755615234,
+          199.62063431739807,
+          8.540280163288116
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            36.06097400188446,
+            116.366907954216
+          ],
+          "techo": [
+            32.59129822254181,
+            118.40281635522842
+          ],
+          "cola": [
+            38.17293047904968,
+            113.71473222970963
+          ]
+        },
+        "distancia_minima_coche_mm": 18.1994850501745,
+        "distancia_final_coche_mm": 148.38907232177692,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00017113611659738434,
+          "techo": 0.00020823611957178803,
+          "cola": 0.002556832771034255
+        },
+        "camino_mm": [
+          [
+            28.0,
+            52.7,
+            112.5
+          ],
+          [
+            32.0,
+            52.4,
+            112.4
+          ],
+          [
+            37.9,
+            51.8,
+            112.3
+          ],
+          [
+            41.9,
+            51.2,
+            112.3
+          ],
+          [
+            47.8,
+            50.2,
+            112.3
+          ],
+          [
+            51.7,
+            49.3,
+            112.4
+          ],
+          [
+            57.6,
+            48.0,
+            112.6
+          ],
+          [
+            61.4,
+            47.0,
+            112.7
+          ],
+          [
+            67.3,
+            45.6,
+            113.1
+          ],
+          [
+            71.1,
+            44.6,
+            113.3
+          ],
+          [
+            77.0,
+            43.3,
+            113.6
+          ],
+          [
+            82.8,
+            42.0,
+            114.0
+          ],
+          [
+            86.7,
+            41.2,
+            114.2
+          ],
+          [
+            92.6,
+            40.0,
+            114.6
+          ],
+          [
+            96.5,
+            39.3,
+            114.9
+          ],
+          [
+            102.4,
+            38.3,
+            115.3
+          ],
+          [
+            106.4,
+            37.7,
+            115.6
+          ],
+          [
+            112.3,
+            36.8,
+            116.0
+          ],
+          [
+            116.3,
+            36.3,
+            116.2
+          ],
+          [
+            118.2,
+            36.1,
+            116.4
+          ],
+          [
+            122.2,
+            35.6,
+            116.6
+          ],
+          [
+            128.2,
+            35.0,
+            116.9
+          ],
+          [
+            132.1,
+            34.6,
+            117.2
+          ],
+          [
+            138.1,
+            34.2,
+            117.4
+          ],
+          [
+            142.1,
+            33.9,
+            117.6
+          ],
+          [
+            148.1,
+            33.5,
+            117.8
+          ],
+          [
+            152.1,
+            33.3,
+            117.9
+          ],
+          [
+            158.1,
+            33.1,
+            118.1
+          ],
+          [
+            162.1,
+            33.0,
+            118.2
+          ],
+          [
+            168.1,
+            32.8,
+            118.3
+          ],
+          [
+            172.1,
+            32.7,
+            118.3
+          ],
+          [
+            178.1,
+            32.6,
+            118.4
+          ],
+          [
+            182.1,
+            32.6,
+            118.4
+          ],
+          [
+            184.1,
+            32.6,
+            118.4
+          ],
+          [
+            188.1,
+            32.6,
+            118.4
+          ],
+          [
+            194.1,
+            32.5,
+            118.4
+          ],
+          [
+            198.1,
+            32.6,
+            118.4
+          ],
+          [
+            204.1,
+            32.6,
+            118.4
+          ],
+          [
+            208.1,
+            32.6,
+            118.3
+          ],
+          [
+            214.1,
+            32.6,
+            118.3
+          ],
+          [
+            218.1,
+            32.7,
+            118.2
+          ],
+          [
+            224.1,
+            32.8,
+            118.1
+          ],
+          [
+            230.1,
+            32.8,
+            117.9
+          ],
+          [
+            234.1,
+            32.9,
+            117.8
+          ],
+          [
+            240.1,
+            33.0,
+            117.7
+          ],
+          [
+            244.1,
+            33.1,
+            117.5
+          ],
+          [
+            250.1,
+            33.3,
+            117.3
+          ],
+          [
+            254.0,
+            33.4,
+            117.2
+          ],
+          [
+            260.0,
+            33.7,
+            116.9
+          ],
+          [
+            264.0,
+            33.9,
+            116.8
+          ],
+          [
+            270.0,
+            34.2,
+            116.5
+          ],
+          [
+            274.0,
+            34.5,
+            116.3
+          ],
+          [
+            280.0,
+            35.0,
+            115.9
+          ],
+          [
+            285.9,
+            35.6,
+            115.5
+          ],
+          [
+            289.9,
+            36.0,
+            115.2
+          ],
+          [
+            295.8,
+            36.7,
+            114.7
+          ],
+          [
+            299.8,
+            37.3,
+            114.3
+          ],
+          [
+            305.7,
+            38.2,
+            113.7
+          ],
+          [
+            309.6,
+            38.8,
+            113.3
+          ],
+          [
+            315.5,
+            39.9,
+            112.5
+          ],
+          [
+            319.3,
+            40.6,
+            112.0
+          ],
+          [
+            325.2,
+            41.8,
+            111.1
+          ],
+          [
+            330.9,
+            43.1,
+            110.1
+          ],
+          [
+            334.8,
+            43.9,
+            109.4
+          ],
+          [
+            340.5,
+            45.2,
+            108.2
+          ],
+          [
+            344.3,
+            46.1,
+            107.4
+          ],
+          [
+            350.1,
+            47.4,
+            106.1
+          ],
+          [
+            353.9,
+            48.2,
+            105.1
+          ],
+          [
+            359.6,
+            49.3,
+            103.7
+          ],
+          [
+            363.4,
+            50.0,
+            102.6
+          ],
+          [
+            369.1,
+            50.8,
+            101.0
+          ],
+          [
+            373.7,
+            51.3,
+            99.1
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.09078114036616217,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.013502828452552684,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "I60",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          52.75,
+          150.3
+        ],
+        "alcance_x_mm": 391.76905155181885,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.3389927690679377,
+        "final_mm": [
+          286.6107225418091,
+          65.95271825790405,
+          29.985064640641212
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            43.68846118450165,
+            153.87988090515137
+          ],
+          "techo": [
+            40.025174617767334,
+            155.80697357654572
+          ],
+          "cola": [
+            43.128326535224915,
+            145.7541286945343
+          ]
+        },
+        "distancia_minima_coche_mm": 24.014281793681146,
+        "distancia_final_coche_mm": 67.63248661509465,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00022494434024079014,
+          "techo": 0.00024898337967998844,
+          "cola": 0.0004806292107847144
+        },
+        "camino_mm": [
+          [
+            28.0,
+            52.7,
+            150.3
+          ],
+          [
+            32.0,
+            52.7,
+            150.2
+          ],
+          [
+            38.0,
+            52.5,
+            150.2
+          ],
+          [
+            42.0,
+            52.3,
+            150.2
+          ],
+          [
+            48.0,
+            52.0,
+            150.3
+          ],
+          [
+            52.0,
+            51.7,
+            150.3
+          ],
+          [
+            57.9,
+            51.2,
+            150.5
+          ],
+          [
+            61.9,
+            50.7,
+            150.6
+          ],
+          [
+            67.9,
+            50.1,
+            150.8
+          ],
+          [
+            73.8,
+            49.3,
+            151.1
+          ],
+          [
+            77.8,
+            48.8,
+            151.3
+          ],
+          [
+            83.7,
+            48.0,
+            151.6
+          ],
+          [
+            87.7,
+            47.5,
+            151.8
+          ],
+          [
+            93.6,
+            46.7,
+            152.2
+          ],
+          [
+            97.6,
+            46.2,
+            152.5
+          ],
+          [
+            103.5,
+            45.4,
+            152.9
+          ],
+          [
+            109.5,
+            44.7,
+            153.2
+          ],
+          [
+            113.4,
+            44.3,
+            153.5
+          ],
+          [
+            119.4,
+            43.7,
+            153.9
+          ],
+          [
+            123.4,
+            43.3,
+            154.1
+          ],
+          [
+            129.3,
+            42.8,
+            154.5
+          ],
+          [
+            133.3,
+            42.4,
+            154.7
+          ],
+          [
+            139.3,
+            42.0,
+            155.0
+          ],
+          [
+            145.3,
+            41.5,
+            155.2
+          ],
+          [
+            149.3,
+            41.3,
+            155.3
+          ],
+          [
+            155.2,
+            40.9,
+            155.5
+          ],
+          [
+            159.2,
+            40.7,
+            155.6
+          ],
+          [
+            165.2,
+            40.5,
+            155.7
+          ],
+          [
+            169.2,
+            40.3,
+            155.8
+          ],
+          [
+            175.2,
+            40.2,
+            155.8
+          ],
+          [
+            179.2,
+            40.1,
+            155.8
+          ],
+          [
+            181.2,
+            40.0,
+            155.8
+          ],
+          [
+            185.2,
+            40.0,
+            155.8
+          ],
+          [
+            191.2,
+            39.9,
+            155.7
+          ],
+          [
+            195.2,
+            39.8,
+            155.6
+          ],
+          [
+            201.2,
+            39.8,
+            155.5
+          ],
+          [
+            205.2,
+            39.8,
+            155.4
+          ],
+          [
+            211.2,
+            39.8,
+            155.2
+          ],
+          [
+            215.2,
+            39.8,
+            155.1
+          ],
+          [
+            221.2,
+            39.8,
+            154.9
+          ],
+          [
+            227.2,
+            39.8,
+            154.6
+          ],
+          [
+            231.2,
+            39.9,
+            154.4
+          ],
+          [
+            237.2,
+            39.9,
+            154.1
+          ],
+          [
+            241.2,
+            40.0,
+            153.9
+          ],
+          [
+            247.2,
+            40.1,
+            153.5
+          ],
+          [
+            251.2,
+            40.1,
+            153.2
+          ],
+          [
+            257.1,
+            40.3,
+            152.7
+          ],
+          [
+            263.1,
+            40.4,
+            152.2
+          ],
+          [
+            267.1,
+            40.6,
+            151.8
+          ],
+          [
+            273.1,
+            40.8,
+            151.2
+          ],
+          [
+            277.0,
+            41.0,
+            150.7
+          ],
+          [
+            283.0,
+            41.3,
+            149.9
+          ],
+          [
+            286.9,
+            41.5,
+            149.3
+          ],
+          [
+            292.8,
+            42.0,
+            148.4
+          ],
+          [
+            296.7,
+            42.3,
+            147.7
+          ],
+          [
+            302.6,
+            42.8,
+            146.6
+          ],
+          [
+            306.5,
+            43.1,
+            145.8
+          ],
+          [
+            308.5,
+            43.3,
+            145.3
+          ],
+          [
+            312.3,
+            43.7,
+            144.4
+          ],
+          [
+            318.1,
+            44.4,
+            143.0
+          ],
+          [
+            322.0,
+            44.8,
+            142.0
+          ],
+          [
+            327.7,
+            45.6,
+            140.4
+          ],
+          [
+            331.5,
+            46.1,
+            139.2
+          ],
+          [
+            337.1,
+            46.8,
+            137.3
+          ],
+          [
+            342.7,
+            47.6,
+            135.3
+          ],
+          [
+            346.4,
+            48.2,
+            133.8
+          ],
+          [
+            351.8,
+            49.0,
+            131.4
+          ],
+          [
+            355.4,
+            49.5,
+            129.6
+          ],
+          [
+            360.6,
+            50.2,
+            126.8
+          ],
+          [
+            364.0,
+            50.7,
+            124.7
+          ],
+          [
+            368.9,
+            51.3,
+            121.3
+          ],
+          [
+            373.3,
+            51.8,
+            117.3
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.015574415385449429,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.006506093391220143,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "D22",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          186.15,
+          112.5
+        ],
+        "alcance_x_mm": 399.95354413986206,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.246748295697299,
+        "final_mm": [
+          399.95354413986206,
+          196.9764083623886,
+          10.036061517894268
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            203.24639976024628,
+            117.2170415520668
+          ],
+          "techo": [
+            207.4212282896042,
+            119.91118639707565
+          ],
+          "cola": [
+            202.1152228116989,
+            114.79741334915161
+          ]
+        },
+        "distancia_minima_coche_mm": 13.216172840314258,
+        "distancia_final_coche_mm": 147.6084860923472,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00019028234100059688,
+          "techo": 0.0002914400290864267,
+          "cola": 0.004682465556471247
+        },
+        "camino_mm": [
+          [
+            28.0,
+            186.1,
+            112.5
+          ],
+          [
+            32.0,
+            186.4,
+            112.5
+          ],
+          [
+            38.0,
+            187.0,
+            112.5
+          ],
+          [
+            41.9,
+            187.5,
+            112.5
+          ],
+          [
+            47.9,
+            188.4,
+            112.6
+          ],
+          [
+            51.8,
+            189.2,
+            112.7
+          ],
+          [
+            57.6,
+            190.5,
+            112.9
+          ],
+          [
+            61.5,
+            191.5,
+            113.1
+          ],
+          [
+            67.3,
+            193.0,
+            113.5
+          ],
+          [
+            71.2,
+            194.0,
+            113.7
+          ],
+          [
+            77.0,
+            195.4,
+            114.1
+          ],
+          [
+            82.8,
+            196.7,
+            114.5
+          ],
+          [
+            86.7,
+            197.5,
+            114.8
+          ],
+          [
+            92.6,
+            198.8,
+            115.2
+          ],
+          [
+            96.5,
+            199.6,
+            115.5
+          ],
+          [
+            102.4,
+            200.7,
+            116.0
+          ],
+          [
+            106.3,
+            201.4,
+            116.3
+          ],
+          [
+            112.2,
+            202.4,
+            116.8
+          ],
+          [
+            116.1,
+            203.0,
+            117.1
+          ],
+          [
+            118.1,
+            203.2,
+            117.2
+          ],
+          [
+            122.1,
+            203.8,
+            117.5
+          ],
+          [
+            128.0,
+            204.5,
+            117.9
+          ],
+          [
+            132.0,
+            204.9,
+            118.2
+          ],
+          [
+            137.9,
+            205.5,
+            118.5
+          ],
+          [
+            141.9,
+            205.8,
+            118.7
+          ],
+          [
+            147.9,
+            206.2,
+            119.0
+          ],
+          [
+            151.9,
+            206.5,
+            119.2
+          ],
+          [
+            157.9,
+            206.8,
+            119.4
+          ],
+          [
+            161.9,
+            206.9,
+            119.5
+          ],
+          [
+            167.9,
+            207.1,
+            119.7
+          ],
+          [
+            171.9,
+            207.2,
+            119.8
+          ],
+          [
+            177.9,
+            207.4,
+            119.9
+          ],
+          [
+            181.9,
+            207.4,
+            119.9
+          ],
+          [
+            183.9,
+            207.4,
+            119.9
+          ],
+          [
+            187.9,
+            207.5,
+            120.0
+          ],
+          [
+            193.9,
+            207.5,
+            120.0
+          ],
+          [
+            197.9,
+            207.5,
+            120.0
+          ],
+          [
+            203.9,
+            207.5,
+            119.9
+          ],
+          [
+            207.9,
+            207.5,
+            119.9
+          ],
+          [
+            213.9,
+            207.5,
+            119.8
+          ],
+          [
+            217.9,
+            207.5,
+            119.8
+          ],
+          [
+            223.9,
+            207.4,
+            119.7
+          ],
+          [
+            229.9,
+            207.3,
+            119.5
+          ],
+          [
+            233.9,
+            207.3,
+            119.4
+          ],
+          [
+            239.9,
+            207.2,
+            119.2
+          ],
+          [
+            243.9,
+            207.1,
+            119.1
+          ],
+          [
+            249.8,
+            206.9,
+            118.8
+          ],
+          [
+            253.8,
+            206.8,
+            118.7
+          ],
+          [
+            259.8,
+            206.5,
+            118.4
+          ],
+          [
+            263.8,
+            206.3,
+            118.2
+          ],
+          [
+            269.8,
+            206.0,
+            117.9
+          ],
+          [
+            273.8,
+            205.7,
+            117.6
+          ],
+          [
+            279.8,
+            205.3,
+            117.2
+          ],
+          [
+            285.7,
+            204.7,
+            116.8
+          ],
+          [
+            289.7,
+            204.3,
+            116.4
+          ],
+          [
+            295.6,
+            203.5,
+            115.9
+          ],
+          [
+            299.5,
+            203.0,
+            115.5
+          ],
+          [
+            305.4,
+            202.1,
+            114.8
+          ],
+          [
+            309.4,
+            201.5,
+            114.3
+          ],
+          [
+            315.2,
+            200.4,
+            113.5
+          ],
+          [
+            319.1,
+            199.7,
+            112.9
+          ],
+          [
+            324.9,
+            198.5,
+            112.0
+          ],
+          [
+            330.7,
+            197.2,
+            111.0
+          ],
+          [
+            334.5,
+            196.3,
+            110.2
+          ],
+          [
+            340.2,
+            195.0,
+            109.0
+          ],
+          [
+            344.0,
+            194.2,
+            108.2
+          ],
+          [
+            349.7,
+            192.9,
+            106.8
+          ],
+          [
+            353.5,
+            192.0,
+            105.9
+          ],
+          [
+            359.2,
+            190.9,
+            104.3
+          ],
+          [
+            363.0,
+            190.2,
+            103.3
+          ],
+          [
+            368.7,
+            189.3,
+            101.6
+          ],
+          [
+            373.5,
+            188.7,
+            99.6
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.02126226530382848,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.013734686102670507,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "D60",
+        "tipo": "anadida",
+        "punta_mm": [
+          27.0,
+          186.15,
+          150.3
+        ],
+        "alcance_x_mm": 399.9699652194977,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.30618334719629,
+        "final_mm": [
+          399.9699652194977,
+          197.00604677200317,
+          21.035531535744667
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            194.25033032894135,
+            152.82322466373444
+          ],
+          "techo": [
+            198.30144941806793,
+            154.44090962409973
+          ],
+          "cola": [
+            195.5122947692871,
+            143.96268129348755
+          ]
+        },
+        "distancia_minima_coche_mm": 17.35944491145735,
+        "distancia_final_coche_mm": 140.8125876510917,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.0002275901173553983,
+          "techo": 0.00025691547367147816,
+          "cola": 0.0004549322692219292
+        },
+        "camino_mm": [
+          [
+            28.0,
+            186.1,
+            150.3
+          ],
+          [
+            32.0,
+            186.2,
+            150.1
+          ],
+          [
+            38.0,
+            186.4,
+            149.9
+          ],
+          [
+            42.0,
+            186.5,
+            149.9
+          ],
+          [
+            48.0,
+            186.8,
+            149.8
+          ],
+          [
+            52.0,
+            187.0,
+            149.8
+          ],
+          [
+            58.0,
+            187.4,
+            149.8
+          ],
+          [
+            61.9,
+            187.8,
+            149.9
+          ],
+          [
+            67.9,
+            188.3,
+            150.0
+          ],
+          [
+            73.9,
+            188.9,
+            150.2
+          ],
+          [
+            77.9,
+            189.4,
+            150.4
+          ],
+          [
+            83.8,
+            190.1,
+            150.7
+          ],
+          [
+            87.8,
+            190.5,
+            150.9
+          ],
+          [
+            93.7,
+            191.3,
+            151.3
+          ],
+          [
+            97.7,
+            191.8,
+            151.5
+          ],
+          [
+            103.6,
+            192.5,
+            151.9
+          ],
+          [
+            109.6,
+            193.2,
+            152.3
+          ],
+          [
+            113.5,
+            193.6,
+            152.5
+          ],
+          [
+            119.5,
+            194.3,
+            152.8
+          ],
+          [
+            123.5,
+            194.7,
+            153.0
+          ],
+          [
+            129.4,
+            195.2,
+            153.3
+          ],
+          [
+            133.4,
+            195.6,
+            153.5
+          ],
+          [
+            139.4,
+            196.1,
+            153.8
+          ],
+          [
+            145.4,
+            196.6,
+            154.0
+          ],
+          [
+            149.4,
+            196.9,
+            154.1
+          ],
+          [
+            155.3,
+            197.2,
+            154.3
+          ],
+          [
+            159.3,
+            197.5,
+            154.4
+          ],
+          [
+            165.3,
+            197.8,
+            154.4
+          ],
+          [
+            169.3,
+            197.9,
+            154.5
+          ],
+          [
+            175.3,
+            198.1,
+            154.5
+          ],
+          [
+            179.3,
+            198.3,
+            154.5
+          ],
+          [
+            181.3,
+            198.3,
+            154.4
+          ],
+          [
+            185.3,
+            198.4,
+            154.4
+          ],
+          [
+            191.3,
+            198.5,
+            154.3
+          ],
+          [
+            195.3,
+            198.6,
+            154.2
+          ],
+          [
+            201.3,
+            198.6,
+            154.1
+          ],
+          [
+            205.3,
+            198.6,
+            154.0
+          ],
+          [
+            211.3,
+            198.7,
+            153.8
+          ],
+          [
+            215.3,
+            198.7,
+            153.6
+          ],
+          [
+            221.3,
+            198.7,
+            153.4
+          ],
+          [
+            227.3,
+            198.7,
+            153.1
+          ],
+          [
+            231.3,
+            198.6,
+            152.9
+          ],
+          [
+            237.3,
+            198.6,
+            152.6
+          ],
+          [
+            241.3,
+            198.6,
+            152.4
+          ],
+          [
+            247.3,
+            198.5,
+            152.0
+          ],
+          [
+            251.2,
+            198.4,
+            151.7
+          ],
+          [
+            257.2,
+            198.3,
+            151.2
+          ],
+          [
+            263.2,
+            198.2,
+            150.6
+          ],
+          [
+            267.2,
+            198.0,
+            150.2
+          ],
+          [
+            273.1,
+            197.8,
+            149.6
+          ],
+          [
+            277.1,
+            197.7,
+            149.1
+          ],
+          [
+            283.0,
+            197.3,
+            148.3
+          ],
+          [
+            287.0,
+            197.1,
+            147.7
+          ],
+          [
+            292.9,
+            196.7,
+            146.7
+          ],
+          [
+            296.8,
+            196.4,
+            146.0
+          ],
+          [
+            302.7,
+            195.9,
+            144.8
+          ],
+          [
+            306.6,
+            195.5,
+            144.0
+          ],
+          [
+            308.5,
+            195.3,
+            143.5
+          ],
+          [
+            312.4,
+            194.9,
+            142.6
+          ],
+          [
+            318.2,
+            194.2,
+            141.1
+          ],
+          [
+            322.0,
+            193.8,
+            140.1
+          ],
+          [
+            327.7,
+            193.0,
+            138.4
+          ],
+          [
+            331.5,
+            192.5,
+            137.2
+          ],
+          [
+            337.1,
+            191.7,
+            135.3
+          ],
+          [
+            342.7,
+            190.9,
+            133.2
+          ],
+          [
+            346.3,
+            190.3,
+            131.7
+          ],
+          [
+            351.8,
+            189.5,
+            129.3
+          ],
+          [
+            355.3,
+            189.0,
+            127.5
+          ],
+          [
+            360.5,
+            188.2,
+            124.7
+          ],
+          [
+            363.9,
+            187.7,
+            122.6
+          ],
+          [
+            368.9,
+            187.1,
+            119.2
+          ],
+          [
+            373.5,
+            186.6,
+            115.5
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.00809189307556288,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.009204745311961847,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "S11",
+        "tipo": "sonda",
+        "punta_mm": [
+          27.0,
+          85.0,
+          115.0
+        ],
+        "alcance_x_mm": 398.88012409210205,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.273870865503947,
+        "final_mm": [
+          398.88012409210205,
+          31.42378106713295,
+          12.120874598622322
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            69.67051327228546,
+            139.3129527568817
+          ],
+          "techo": [
+            65.34816324710846,
+            141.78317785263062
+          ],
+          "cola": [
+            73.68346303701401,
+            130.3519457578659
+          ]
+        },
+        "distancia_minima_coche_mm": 0.9321766112623067,
+        "distancia_final_coche_mm": 149.17265033724217,
+        "longitud_junto_al_coche_mm": 207.99460729210023,
+        "indice_dispersion": {
+          "capo": 0.00013233358462620364,
+          "techo": 8.22691905849147e-05,
+          "cola": 6.033799330953328e-05
+        },
+        "camino_mm": [
+          [
+            28.0,
+            85.0,
+            115.0
+          ],
+          [
+            32.0,
+            85.0,
+            115.2
+          ],
+          [
+            38.0,
+            84.8,
+            115.7
+          ],
+          [
+            43.9,
+            84.6,
+            116.5
+          ],
+          [
+            47.8,
+            84.3,
+            117.2
+          ],
+          [
+            53.6,
+            83.8,
+            118.7
+          ],
+          [
+            59.2,
+            83.0,
+            120.6
+          ],
+          [
+            62.9,
+            82.3,
+            122.2
+          ],
+          [
+            68.2,
+            81.1,
+            124.6
+          ],
+          [
+            73.6,
+            79.8,
+            127.0
+          ],
+          [
+            77.2,
+            78.9,
+            128.5
+          ],
+          [
+            82.6,
+            77.5,
+            130.6
+          ],
+          [
+            88.1,
+            76.2,
+            132.6
+          ],
+          [
+            91.8,
+            75.3,
+            133.8
+          ],
+          [
+            97.4,
+            74.0,
+            135.4
+          ],
+          [
+            103.1,
+            72.8,
+            136.9
+          ],
+          [
+            107.0,
+            72.0,
+            137.7
+          ],
+          [
+            112.8,
+            70.8,
+            138.7
+          ],
+          [
+            118.6,
+            69.7,
+            139.3
+          ],
+          [
+            122.5,
+            68.9,
+            139.6
+          ],
+          [
+            128.5,
+            67.9,
+            139.8
+          ],
+          [
+            134.4,
+            67.1,
+            139.8
+          ],
+          [
+            138.4,
+            66.6,
+            139.8
+          ],
+          [
+            144.3,
+            66.0,
+            140.0
+          ],
+          [
+            150.1,
+            65.7,
+            141.5
+          ],
+          [
+            154.1,
+            65.6,
+            142.2
+          ],
+          [
+            160.1,
+            65.4,
+            142.5
+          ],
+          [
+            166.1,
+            65.3,
+            142.4
+          ],
+          [
+            170.0,
+            65.3,
+            142.3
+          ],
+          [
+            176.0,
+            65.3,
+            142.0
+          ],
+          [
+            182.0,
+            65.3,
+            141.8
+          ],
+          [
+            186.0,
+            65.5,
+            141.7
+          ],
+          [
+            192.0,
+            65.7,
+            141.5
+          ],
+          [
+            198.0,
+            66.0,
+            141.4
+          ],
+          [
+            202.0,
+            66.2,
+            141.3
+          ],
+          [
+            208.0,
+            66.5,
+            141.2
+          ],
+          [
+            214.0,
+            66.9,
+            141.2
+          ],
+          [
+            218.0,
+            67.1,
+            141.2
+          ],
+          [
+            224.0,
+            67.4,
+            141.2
+          ],
+          [
+            230.0,
+            67.6,
+            141.3
+          ],
+          [
+            234.0,
+            67.6,
+            141.4
+          ],
+          [
+            240.0,
+            67.6,
+            141.5
+          ],
+          [
+            246.0,
+            67.6,
+            141.6
+          ],
+          [
+            250.0,
+            67.6,
+            141.7
+          ],
+          [
+            256.0,
+            67.8,
+            141.6
+          ],
+          [
+            262.0,
+            68.0,
+            141.4
+          ],
+          [
+            265.9,
+            68.1,
+            141.2
+          ],
+          [
+            271.9,
+            68.4,
+            140.6
+          ],
+          [
+            277.8,
+            68.7,
+            139.7
+          ],
+          [
+            281.8,
+            68.9,
+            138.9
+          ],
+          [
+            287.5,
+            69.4,
+            137.4
+          ],
+          [
+            293.2,
+            70.3,
+            135.5
+          ],
+          [
+            296.8,
+            71.1,
+            134.1
+          ],
+          [
+            302.2,
+            72.6,
+            131.9
+          ],
+          [
+            305.7,
+            73.7,
+            130.4
+          ],
+          [
+            307.4,
+            74.3,
+            129.6
+          ],
+          [
+            310.9,
+            75.6,
+            127.9
+          ],
+          [
+            315.9,
+            77.7,
+            125.4
+          ],
+          [
+            320.8,
+            80.1,
+            122.9
+          ],
+          [
+            324.0,
+            81.8,
+            121.2
+          ],
+          [
+            328.7,
+            84.4,
+            118.6
+          ],
+          [
+            333.4,
+            87.0,
+            115.9
+          ],
+          [
+            336.5,
+            88.7,
+            114.1
+          ],
+          [
+            341.2,
+            91.2,
+            111.3
+          ],
+          [
+            345.9,
+            93.6,
+            108.5
+          ],
+          [
+            349.1,
+            95.1,
+            106.6
+          ],
+          [
+            354.1,
+            97.0,
+            103.8
+          ],
+          [
+            359.2,
+            98.8,
+            101.2
+          ],
+          [
+            362.7,
+            99.8,
+            99.5
+          ],
+          [
+            368.2,
+            101.0,
+            97.4
+          ],
+          [
+            374.0,
+            101.8,
+            96.3
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.007240339134097977,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.01135211301260671,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "S12",
+        "tipo": "sonda",
+        "punta_mm": [
+          27.0,
+          85.0,
+          145.0
+        ],
+        "alcance_x_mm": 389.51119780540466,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.5066711017579744,
+        "final_mm": [
+          375.97978115081787,
+          79.1136845946312,
+          62.38670274615288
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            79.26615327596664,
+            161.77575290203094
+          ],
+          "techo": [
+            73.49173724651337,
+            167.37113893032074
+          ],
+          "cola": [
+            71.88811898231506,
+            154.82944250106812
+          ]
+        },
+        "distancia_minima_coche_mm": 11.332080165935672,
+        "distancia_final_coche_mm": 90.02540879232927,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00024314516341322423,
+          "techo": 0.000290447206755749,
+          "cola": 0.00030534052835151047
+        },
+        "camino_mm": [
+          [
+            28.0,
+            85.0,
+            145.0
+          ],
+          [
+            32.0,
+            85.0,
+            145.1
+          ],
+          [
+            38.0,
+            85.0,
+            145.5
+          ],
+          [
+            42.0,
+            84.9,
+            145.9
+          ],
+          [
+            47.9,
+            84.7,
+            146.6
+          ],
+          [
+            53.8,
+            84.5,
+            147.7
+          ],
+          [
+            57.7,
+            84.3,
+            148.4
+          ],
+          [
+            63.6,
+            83.9,
+            149.7
+          ],
+          [
+            67.5,
+            83.6,
+            150.7
+          ],
+          [
+            73.3,
+            83.2,
+            152.1
+          ],
+          [
+            79.1,
+            82.7,
+            153.5
+          ],
+          [
+            83.0,
+            82.4,
+            154.5
+          ],
+          [
+            88.8,
+            81.9,
+            155.9
+          ],
+          [
+            94.6,
+            81.4,
+            157.2
+          ],
+          [
+            98.5,
+            81.0,
+            158.0
+          ],
+          [
+            104.3,
+            80.5,
+            159.3
+          ],
+          [
+            108.3,
+            80.2,
+            160.0
+          ],
+          [
+            114.1,
+            79.6,
+            161.1
+          ],
+          [
+            118.1,
+            79.3,
+            161.8
+          ],
+          [
+            120.0,
+            79.1,
+            162.1
+          ],
+          [
+            124.0,
+            78.7,
+            162.7
+          ],
+          [
+            129.9,
+            78.1,
+            163.6
+          ],
+          [
+            135.8,
+            77.5,
+            164.4
+          ],
+          [
+            139.7,
+            77.1,
+            164.9
+          ],
+          [
+            145.7,
+            76.5,
+            165.5
+          ],
+          [
+            149.6,
+            76.1,
+            165.9
+          ],
+          [
+            155.6,
+            75.5,
+            166.4
+          ],
+          [
+            161.5,
+            75.0,
+            166.8
+          ],
+          [
+            165.5,
+            74.6,
+            167.0
+          ],
+          [
+            171.5,
+            74.2,
+            167.2
+          ],
+          [
+            177.5,
+            73.7,
+            167.3
+          ],
+          [
+            181.5,
+            73.5,
+            167.4
+          ],
+          [
+            187.5,
+            73.2,
+            167.4
+          ],
+          [
+            191.5,
+            73.0,
+            167.4
+          ],
+          [
+            197.5,
+            72.7,
+            167.3
+          ],
+          [
+            203.5,
+            72.5,
+            167.1
+          ],
+          [
+            207.4,
+            72.4,
+            167.0
+          ],
+          [
+            213.4,
+            72.2,
+            166.8
+          ],
+          [
+            219.4,
+            72.1,
+            166.6
+          ],
+          [
+            223.4,
+            72.0,
+            166.4
+          ],
+          [
+            229.4,
+            72.0,
+            166.1
+          ],
+          [
+            233.4,
+            71.9,
+            165.9
+          ],
+          [
+            239.4,
+            71.9,
+            165.5
+          ],
+          [
+            245.4,
+            71.9,
+            165.0
+          ],
+          [
+            249.4,
+            71.9,
+            164.7
+          ],
+          [
+            255.3,
+            72.0,
+            164.1
+          ],
+          [
+            261.3,
+            72.0,
+            163.5
+          ],
+          [
+            265.3,
+            72.0,
+            163.0
+          ],
+          [
+            271.2,
+            72.1,
+            162.2
+          ],
+          [
+            275.2,
+            72.1,
+            161.6
+          ],
+          [
+            281.1,
+            72.1,
+            160.6
+          ],
+          [
+            287.0,
+            72.1,
+            159.6
+          ],
+          [
+            290.9,
+            72.0,
+            158.8
+          ],
+          [
+            296.8,
+            71.9,
+            157.5
+          ],
+          [
+            302.6,
+            71.9,
+            155.9
+          ],
+          [
+            306.4,
+            71.9,
+            154.8
+          ],
+          [
+            312.1,
+            72.0,
+            153.0
+          ],
+          [
+            315.9,
+            72.1,
+            151.7
+          ],
+          [
+            321.5,
+            72.4,
+            149.5
+          ],
+          [
+            327.0,
+            72.9,
+            147.3
+          ],
+          [
+            330.7,
+            73.2,
+            145.6
+          ],
+          [
+            336.1,
+            73.7,
+            143.1
+          ],
+          [
+            341.4,
+            74.4,
+            140.3
+          ],
+          [
+            344.8,
+            74.8,
+            138.4
+          ],
+          [
+            350.0,
+            75.6,
+            135.3
+          ],
+          [
+            353.3,
+            76.1,
+            133.2
+          ],
+          [
+            358.2,
+            76.9,
+            129.8
+          ],
+          [
+            362.8,
+            77.7,
+            126.1
+          ],
+          [
+            365.9,
+            78.3,
+            123.5
+          ],
+          [
+            370.2,
+            79.1,
+            119.5
+          ],
+          [
+            374.4,
+            79.8,
+            115.3
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.04224366715529888,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.001898319626532783,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "S13",
+        "tipo": "sonda",
+        "punta_mm": [
+          27.0,
+          85.0,
+          170.0
+        ],
+        "alcance_x_mm": 374.0989565849304,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.1006831671252395,
+        "final_mm": [
+          374.0989565849304,
+          74.87877458333969,
+          139.3066793680191
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            81.73821866512299,
+            179.50426042079926
+          ],
+          "techo": [
+            77.05483585596085,
+            182.89931118488312
+          ],
+          "cola": [
+            73.55900853872299,
+            171.33450508117676
+          ]
+        },
+        "distancia_minima_coche_mm": 24.686364210061402,
+        "distancia_final_coche_mm": 74.40798426762038,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00017408919586337036,
+          "techo": 0.0002797632295629231,
+          "cola": 0.0012305036398095595
+        },
+        "camino_mm": [
+          [
+            28.0,
+            85.0,
+            170.0
+          ],
+          [
+            32.0,
+            85.1,
+            169.9
+          ],
+          [
+            38.0,
+            85.1,
+            170.0
+          ],
+          [
+            42.0,
+            85.1,
+            170.1
+          ],
+          [
+            48.0,
+            85.0,
+            170.3
+          ],
+          [
+            52.0,
+            84.9,
+            170.6
+          ],
+          [
+            58.0,
+            84.8,
+            171.1
+          ],
+          [
+            63.9,
+            84.7,
+            171.8
+          ],
+          [
+            67.9,
+            84.6,
+            172.2
+          ],
+          [
+            73.8,
+            84.4,
+            173.0
+          ],
+          [
+            77.8,
+            84.2,
+            173.6
+          ],
+          [
+            83.7,
+            84.0,
+            174.4
+          ],
+          [
+            87.7,
+            83.8,
+            175.0
+          ],
+          [
+            93.6,
+            83.5,
+            176.0
+          ],
+          [
+            99.5,
+            83.2,
+            176.9
+          ],
+          [
+            103.5,
+            82.9,
+            177.5
+          ],
+          [
+            109.4,
+            82.5,
+            178.3
+          ],
+          [
+            113.4,
+            82.2,
+            178.8
+          ],
+          [
+            119.3,
+            81.7,
+            179.5
+          ],
+          [
+            125.2,
+            81.3,
+            180.1
+          ],
+          [
+            129.2,
+            80.9,
+            180.5
+          ],
+          [
+            135.2,
+            80.4,
+            181.1
+          ],
+          [
+            139.1,
+            80.1,
+            181.4
+          ],
+          [
+            145.1,
+            79.6,
+            181.8
+          ],
+          [
+            149.1,
+            79.3,
+            182.0
+          ],
+          [
+            155.1,
+            78.8,
+            182.3
+          ],
+          [
+            161.0,
+            78.3,
+            182.6
+          ],
+          [
+            165.0,
+            78.1,
+            182.7
+          ],
+          [
+            171.0,
+            77.7,
+            182.8
+          ],
+          [
+            175.0,
+            77.4,
+            182.9
+          ],
+          [
+            181.0,
+            77.1,
+            182.9
+          ],
+          [
+            185.0,
+            76.8,
+            182.9
+          ],
+          [
+            191.0,
+            76.5,
+            182.8
+          ],
+          [
+            197.0,
+            76.3,
+            182.7
+          ],
+          [
+            201.0,
+            76.1,
+            182.6
+          ],
+          [
+            207.0,
+            75.9,
+            182.5
+          ],
+          [
+            211.0,
+            75.8,
+            182.3
+          ],
+          [
+            216.9,
+            75.6,
+            182.1
+          ],
+          [
+            222.9,
+            75.4,
+            181.8
+          ],
+          [
+            226.9,
+            75.3,
+            181.6
+          ],
+          [
+            232.9,
+            75.2,
+            181.2
+          ],
+          [
+            236.9,
+            75.1,
+            181.0
+          ],
+          [
+            242.9,
+            75.0,
+            180.5
+          ],
+          [
+            246.9,
+            74.9,
+            180.2
+          ],
+          [
+            252.8,
+            74.8,
+            179.6
+          ],
+          [
+            258.8,
+            74.7,
+            179.0
+          ],
+          [
+            262.8,
+            74.6,
+            178.6
+          ],
+          [
+            268.7,
+            74.5,
+            177.9
+          ],
+          [
+            272.7,
+            74.4,
+            177.4
+          ],
+          [
+            278.7,
+            74.3,
+            176.5
+          ],
+          [
+            282.6,
+            74.2,
+            175.9
+          ],
+          [
+            288.5,
+            74.1,
+            174.9
+          ],
+          [
+            294.4,
+            73.9,
+            173.8
+          ],
+          [
+            298.3,
+            73.8,
+            173.1
+          ],
+          [
+            304.2,
+            73.6,
+            171.8
+          ],
+          [
+            306.1,
+            73.6,
+            171.3
+          ],
+          [
+            308.1,
+            73.5,
+            170.9
+          ],
+          [
+            313.9,
+            73.3,
+            169.4
+          ],
+          [
+            319.7,
+            73.2,
+            167.7
+          ],
+          [
+            323.5,
+            73.1,
+            166.5
+          ],
+          [
+            329.2,
+            73.1,
+            164.6
+          ],
+          [
+            332.9,
+            73.0,
+            163.2
+          ],
+          [
+            338.5,
+            73.0,
+            161.0
+          ],
+          [
+            342.2,
+            73.0,
+            159.4
+          ],
+          [
+            347.6,
+            73.1,
+            156.9
+          ],
+          [
+            353.0,
+            73.2,
+            154.2
+          ],
+          [
+            356.5,
+            73.3,
+            152.3
+          ],
+          [
+            361.6,
+            73.5,
+            149.1
+          ],
+          [
+            364.9,
+            73.7,
+            146.9
+          ],
+          [
+            369.5,
+            74.2,
+            143.1
+          ],
+          [
+            374.1,
+            74.9,
+            139.3
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.004981558700951583,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.01895267937229532,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "S21",
+        "tipo": "sonda",
+        "punta_mm": [
+          27.0,
+          155.0,
+          115.0
+        ],
+        "alcance_x_mm": 374.02570247650146,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.661527743845275,
+        "final_mm": [
+          374.02570247650146,
+          109.03143137693405,
+          102.21388190984726
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            173.7414002418518,
+            135.22475957870483
+          ],
+          "techo": [
+            173.57896268367767,
+            130.75745105743408
+          ],
+          "cola": [
+            158.60861539840698,
+            117.71953105926514
+          ]
+        },
+        "distancia_minima_coche_mm": 0.22898130411061773,
+        "distancia_final_coche_mm": 70.72515367349877,
+        "longitud_junto_al_coche_mm": 265.9905839421449,
+        "indice_dispersion": {
+          "capo": 0.00017636379215914185,
+          "techo": 0.00010616770067872897,
+          "cola": 0.0003556494900884124
+        },
+        "camino_mm": [
+          [
+            28.0,
+            155.0,
+            115.0
+          ],
+          [
+            32.0,
+            155.1,
+            115.1
+          ],
+          [
+            38.0,
+            155.4,
+            115.4
+          ],
+          [
+            43.9,
+            155.8,
+            115.9
+          ],
+          [
+            49.9,
+            156.4,
+            116.7
+          ],
+          [
+            55.7,
+            157.2,
+            117.9
+          ],
+          [
+            61.3,
+            158.3,
+            119.6
+          ],
+          [
+            66.8,
+            159.7,
+            121.7
+          ],
+          [
+            70.3,
+            160.7,
+            123.3
+          ],
+          [
+            75.7,
+            162.3,
+            125.5
+          ],
+          [
+            81.0,
+            163.9,
+            127.6
+          ],
+          [
+            86.5,
+            165.6,
+            129.4
+          ],
+          [
+            92.0,
+            167.3,
+            131.1
+          ],
+          [
+            97.6,
+            168.8,
+            132.5
+          ],
+          [
+            103.3,
+            170.3,
+            133.7
+          ],
+          [
+            109.1,
+            171.8,
+            134.6
+          ],
+          [
+            113.0,
+            172.6,
+            135.0
+          ],
+          [
+            118.8,
+            173.7,
+            135.2
+          ],
+          [
+            124.8,
+            174.6,
+            135.2
+          ],
+          [
+            130.7,
+            175.3,
+            135.1
+          ],
+          [
+            136.7,
+            175.8,
+            134.7
+          ],
+          [
+            142.6,
+            176.1,
+            133.9
+          ],
+          [
+            148.4,
+            176.1,
+            132.2
+          ],
+          [
+            154.2,
+            175.7,
+            131.0
+          ],
+          [
+            158.2,
+            175.4,
+            130.5
+          ],
+          [
+            164.2,
+            175.0,
+            130.3
+          ],
+          [
+            170.2,
+            174.5,
+            130.4
+          ],
+          [
+            176.1,
+            174.1,
+            130.6
+          ],
+          [
+            182.1,
+            173.6,
+            130.8
+          ],
+          [
+            188.1,
+            173.1,
+            130.9
+          ],
+          [
+            194.1,
+            172.7,
+            130.9
+          ],
+          [
+            198.1,
+            172.4,
+            130.9
+          ],
+          [
+            204.1,
+            172.1,
+            130.8
+          ],
+          [
+            210.1,
+            171.9,
+            130.6
+          ],
+          [
+            216.0,
+            171.7,
+            130.2
+          ],
+          [
+            222.0,
+            171.7,
+            129.7
+          ],
+          [
+            228.0,
+            171.9,
+            129.2
+          ],
+          [
+            234.0,
+            172.3,
+            128.6
+          ],
+          [
+            239.9,
+            172.9,
+            128.1
+          ],
+          [
+            243.9,
+            173.3,
+            127.7
+          ],
+          [
+            249.8,
+            173.9,
+            126.7
+          ],
+          [
+            255.6,
+            173.9,
+            125.5
+          ],
+          [
+            261.6,
+            173.7,
+            124.7
+          ],
+          [
+            267.5,
+            173.6,
+            124.0
+          ],
+          [
+            273.5,
+            174.1,
+            124.2
+          ],
+          [
+            279.4,
+            173.5,
+            124.2
+          ],
+          [
+            285.1,
+            171.9,
+            123.5
+          ],
+          [
+            288.8,
+            170.5,
+            122.9
+          ],
+          [
+            294.1,
+            167.8,
+            122.1
+          ],
+          [
+            299.1,
+            164.7,
+            120.9
+          ],
+          [
+            303.6,
+            161.2,
+            119.1
+          ],
+          [
+            306.3,
+            158.6,
+            117.7
+          ],
+          [
+            307.6,
+            157.3,
+            117.0
+          ],
+          [
+            311.2,
+            153.0,
+            114.8
+          ],
+          [
+            314.4,
+            148.2,
+            112.9
+          ],
+          [
+            316.3,
+            144.9,
+            111.9
+          ],
+          [
+            319.0,
+            139.7,
+            110.9
+          ],
+          [
+            321.6,
+            134.2,
+            111.1
+          ],
+          [
+            324.0,
+            129.0,
+            112.5
+          ],
+          [
+            326.1,
+            124.0,
+            115.2
+          ],
+          [
+            328.5,
+            120.4,
+            119.3
+          ],
+          [
+            331.3,
+            117.9,
+            124.0
+          ],
+          [
+            336.2,
+            115.4,
+            125.8
+          ],
+          [
+            339.8,
+            113.9,
+            125.1
+          ],
+          [
+            345.0,
+            112.3,
+            122.6
+          ],
+          [
+            350.1,
+            111.3,
+            119.5
+          ],
+          [
+            354.9,
+            110.5,
+            116.1
+          ],
+          [
+            359.7,
+            110.1,
+            112.5
+          ],
+          [
+            364.5,
+            109.8,
+            108.9
+          ],
+          [
+            369.3,
+            109.4,
+            105.3
+          ],
+          [
+            374.0,
+            109.0,
+            102.2
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.030679001239349177,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.02660054695725987,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "S22",
+        "tipo": "sonda",
+        "punta_mm": [
+          27.0,
+          155.0,
+          145.0
+        ],
+        "alcance_x_mm": 388.38621973991394,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.9067716959751013,
+        "final_mm": [
+          365.0992214679718,
+          156.76485002040863,
+          62.15598061680794
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            158.2736074924469,
+            160.73429584503174
+          ],
+          "techo": [
+            163.9281064271927,
+            167.06548631191254
+          ],
+          "cola": [
+            166.19867086410522,
+            153.78063917160034
+          ]
+        },
+        "distancia_minima_coche_mm": 9.322720280371312,
+        "distancia_final_coche_mm": 80.47634606373919,
+        "longitud_junto_al_coche_mm": 5.999967018757318,
+        "indice_dispersion": {
+          "capo": 0.0002806839216455275,
+          "techo": 0.0003180857232085539,
+          "cola": 0.00032705737564096745
+        },
+        "camino_mm": [
+          [
+            28.0,
+            155.0,
+            145.0
+          ],
+          [
+            32.0,
+            154.9,
+            145.1
+          ],
+          [
+            38.0,
+            154.8,
+            145.3
+          ],
+          [
+            42.0,
+            154.8,
+            145.6
+          ],
+          [
+            48.0,
+            154.9,
+            146.1
+          ],
+          [
+            53.9,
+            155.0,
+            146.9
+          ],
+          [
+            57.9,
+            155.1,
+            147.5
+          ],
+          [
+            63.8,
+            155.2,
+            148.6
+          ],
+          [
+            67.7,
+            155.4,
+            149.4
+          ],
+          [
+            73.5,
+            155.6,
+            150.7
+          ],
+          [
+            79.4,
+            155.9,
+            152.1
+          ],
+          [
+            83.2,
+            156.1,
+            153.0
+          ],
+          [
+            89.1,
+            156.3,
+            154.4
+          ],
+          [
+            94.9,
+            156.7,
+            155.8
+          ],
+          [
+            98.8,
+            156.9,
+            156.7
+          ],
+          [
+            104.6,
+            157.3,
+            158.0
+          ],
+          [
+            108.5,
+            157.5,
+            158.8
+          ],
+          [
+            114.4,
+            158.0,
+            160.0
+          ],
+          [
+            118.3,
+            158.3,
+            160.7
+          ],
+          [
+            120.3,
+            158.4,
+            161.1
+          ],
+          [
+            124.2,
+            158.8,
+            161.8
+          ],
+          [
+            130.1,
+            159.3,
+            162.8
+          ],
+          [
+            136.0,
+            159.9,
+            163.6
+          ],
+          [
+            140.0,
+            160.3,
+            164.2
+          ],
+          [
+            145.9,
+            160.9,
+            164.9
+          ],
+          [
+            149.8,
+            161.3,
+            165.4
+          ],
+          [
+            155.8,
+            161.9,
+            165.9
+          ],
+          [
+            161.7,
+            162.4,
+            166.3
+          ],
+          [
+            165.7,
+            162.8,
+            166.6
+          ],
+          [
+            171.7,
+            163.2,
+            166.8
+          ],
+          [
+            177.7,
+            163.7,
+            167.0
+          ],
+          [
+            181.7,
+            163.9,
+            167.1
+          ],
+          [
+            187.7,
+            164.3,
+            167.1
+          ],
+          [
+            191.7,
+            164.5,
+            167.1
+          ],
+          [
+            197.7,
+            164.8,
+            167.0
+          ],
+          [
+            203.6,
+            165.0,
+            166.9
+          ],
+          [
+            207.6,
+            165.1,
+            166.7
+          ],
+          [
+            213.6,
+            165.3,
+            166.5
+          ],
+          [
+            219.6,
+            165.4,
+            166.3
+          ],
+          [
+            223.6,
+            165.5,
+            166.1
+          ],
+          [
+            229.6,
+            165.6,
+            165.7
+          ],
+          [
+            233.6,
+            165.7,
+            165.5
+          ],
+          [
+            239.6,
+            165.7,
+            165.1
+          ],
+          [
+            245.6,
+            165.7,
+            164.6
+          ],
+          [
+            249.6,
+            165.7,
+            164.2
+          ],
+          [
+            255.5,
+            165.7,
+            163.6
+          ],
+          [
+            261.5,
+            165.7,
+            162.9
+          ],
+          [
+            265.4,
+            165.7,
+            162.4
+          ],
+          [
+            271.4,
+            165.7,
+            161.5
+          ],
+          [
+            275.3,
+            165.7,
+            160.9
+          ],
+          [
+            281.2,
+            165.7,
+            159.9
+          ],
+          [
+            287.1,
+            165.8,
+            158.7
+          ],
+          [
+            291.1,
+            165.9,
+            157.9
+          ],
+          [
+            296.9,
+            166.0,
+            156.5
+          ],
+          [
+            302.7,
+            166.2,
+            155.0
+          ],
+          [
+            306.5,
+            166.2,
+            153.8
+          ],
+          [
+            312.2,
+            166.1,
+            151.8
+          ],
+          [
+            315.9,
+            166.0,
+            150.4
+          ],
+          [
+            321.5,
+            165.7,
+            148.1
+          ],
+          [
+            326.9,
+            165.2,
+            145.7
+          ],
+          [
+            330.5,
+            164.9,
+            144.0
+          ],
+          [
+            335.8,
+            164.2,
+            141.3
+          ],
+          [
+            341.0,
+            163.5,
+            138.4
+          ],
+          [
+            344.5,
+            163.0,
+            136.4
+          ],
+          [
+            349.5,
+            162.2,
+            133.3
+          ],
+          [
+            352.8,
+            161.6,
+            131.1
+          ],
+          [
+            357.6,
+            160.7,
+            127.6
+          ],
+          [
+            362.3,
+            159.8,
+            123.9
+          ],
+          [
+            365.3,
+            159.2,
+            121.4
+          ],
+          [
+            369.7,
+            158.4,
+            117.4
+          ],
+          [
+            374.3,
+            157.6,
+            113.6
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.01879906542706446,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.014359911261360514,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      },
+      {
+        "id": "S23",
+        "tipo": "sonda",
+        "punta_mm": [
+          27.0,
+          155.0,
+          170.0
+        ],
+        "alcance_x_mm": 398.23898673057556,
+        "llega_a_cola": true,
+        "retrocede": false,
+        "velocidad_inicial_relativa": 1.4432126825506038,
+        "final_mm": [
+          398.23898673057556,
+          194.01118159294128,
+          18.78475770354271
+        ],
+        "clasificacion": "resultado_calculado",
+        "paso_mm": {
+          "capo": [
+            158.70051085948944,
+            177.93208360671997
+          ],
+          "techo": [
+            163.9752984046936,
+            181.191086769104
+          ],
+          "cola": [
+            168.51072013378143,
+            168.92224550247192
+          ]
+        },
+        "distancia_minima_coche_mm": 23.136331942014404,
+        "distancia_final_coche_mm": 140.0567153129388,
+        "longitud_junto_al_coche_mm": 0.0,
+        "indice_dispersion": {
+          "capo": 0.00022505316805848235,
+          "techo": 0.00024991939147633364,
+          "cola": 0.0005379158541445353
+        },
+        "camino_mm": [
+          [
+            28.0,
+            155.0,
+            170.0
+          ],
+          [
+            32.0,
+            155.0,
+            169.9
+          ],
+          [
+            38.0,
+            155.0,
+            169.9
+          ],
+          [
+            42.0,
+            155.0,
+            170.0
+          ],
+          [
+            48.0,
+            155.1,
+            170.1
+          ],
+          [
+            52.0,
+            155.2,
+            170.3
+          ],
+          [
+            58.0,
+            155.3,
+            170.6
+          ],
+          [
+            64.0,
+            155.5,
+            171.1
+          ],
+          [
+            67.9,
+            155.6,
+            171.4
+          ],
+          [
+            73.9,
+            155.8,
+            172.1
+          ],
+          [
+            77.9,
+            156.0,
+            172.5
+          ],
+          [
+            83.8,
+            156.3,
+            173.3
+          ],
+          [
+            89.8,
+            156.6,
+            174.0
+          ],
+          [
+            93.7,
+            156.8,
+            174.6
+          ],
+          [
+            99.7,
+            157.2,
+            175.4
+          ],
+          [
+            103.6,
+            157.4,
+            176.0
+          ],
+          [
+            109.5,
+            157.9,
+            176.7
+          ],
+          [
+            115.5,
+            158.4,
+            177.5
+          ],
+          [
+            119.4,
+            158.7,
+            177.9
+          ],
+          [
+            125.4,
+            159.2,
+            178.6
+          ],
+          [
+            129.3,
+            159.6,
+            178.9
+          ],
+          [
+            135.3,
+            160.1,
+            179.5
+          ],
+          [
+            141.3,
+            160.7,
+            179.9
+          ],
+          [
+            145.2,
+            161.0,
+            180.2
+          ],
+          [
+            151.2,
+            161.6,
+            180.5
+          ],
+          [
+            155.2,
+            161.9,
+            180.7
+          ],
+          [
+            161.1,
+            162.5,
+            180.9
+          ],
+          [
+            167.1,
+            162.9,
+            181.1
+          ],
+          [
+            171.1,
+            163.3,
+            181.1
+          ],
+          [
+            177.1,
+            163.7,
+            181.2
+          ],
+          [
+            181.1,
+            164.0,
+            181.2
+          ],
+          [
+            187.1,
+            164.4,
+            181.1
+          ],
+          [
+            193.1,
+            164.7,
+            181.1
+          ],
+          [
+            197.1,
+            164.9,
+            181.0
+          ],
+          [
+            203.0,
+            165.2,
+            180.8
+          ],
+          [
+            207.0,
+            165.4,
+            180.7
+          ],
+          [
+            213.0,
+            165.7,
+            180.4
+          ],
+          [
+            217.0,
+            165.9,
+            180.2
+          ],
+          [
+            223.0,
+            166.1,
+            179.9
+          ],
+          [
+            229.0,
+            166.3,
+            179.6
+          ],
+          [
+            233.0,
+            166.4,
+            179.3
+          ],
+          [
+            239.0,
+            166.6,
+            178.9
+          ],
+          [
+            243.0,
+            166.7,
+            178.6
+          ],
+          [
+            248.9,
+            166.9,
+            178.0
+          ],
+          [
+            254.9,
+            167.0,
+            177.4
+          ],
+          [
+            258.9,
+            167.1,
+            177.0
+          ],
+          [
+            264.8,
+            167.3,
+            176.3
+          ],
+          [
+            268.8,
+            167.4,
+            175.8
+          ],
+          [
+            274.7,
+            167.5,
+            175.0
+          ],
+          [
+            280.7,
+            167.7,
+            174.1
+          ],
+          [
+            284.6,
+            167.8,
+            173.4
+          ],
+          [
+            290.5,
+            168.0,
+            172.3
+          ],
+          [
+            294.4,
+            168.1,
+            171.6
+          ],
+          [
+            300.3,
+            168.3,
+            170.3
+          ],
+          [
+            306.1,
+            168.5,
+            168.9
+          ],
+          [
+            310.0,
+            168.6,
+            167.9
+          ],
+          [
+            315.8,
+            168.8,
+            166.3
+          ],
+          [
+            319.6,
+            168.8,
+            165.1
+          ],
+          [
+            325.3,
+            168.9,
+            163.2
+          ],
+          [
+            330.9,
+            168.9,
+            161.1
+          ],
+          [
+            334.6,
+            168.9,
+            159.7
+          ],
+          [
+            340.2,
+            168.8,
+            157.3
+          ],
+          [
+            343.8,
+            168.8,
+            155.7
+          ],
+          [
+            349.2,
+            168.6,
+            153.0
+          ],
+          [
+            354.5,
+            168.5,
+            150.2
+          ],
+          [
+            357.9,
+            168.3,
+            148.1
+          ],
+          [
+            362.8,
+            168.0,
+            144.8
+          ],
+          [
+            366.0,
+            167.8,
+            142.3
+          ],
+          [
+            370.4,
+            167.2,
+            138.3
+          ],
+          [
+            374.2,
+            166.6,
+            133.7
+          ]
+        ],
+        "campos_anteriores": [
+          {
+            "iteracion": 600,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.03211963528551722,
+            "coincide": true
+          },
+          {
+            "iteracion": 700,
+            "llega_a_cola": true,
+            "desplazamiento_en_techo_mm": 0.021164690553754053,
+            "coincide": true
+          }
+        ],
+        "recorrido_estable": true,
+        "clase": "limpia"
+      }
+    ],
+    "clasificacion": "resultado_calculado",
+    "validacion_fisica": false
+  }
+}

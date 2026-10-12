@@ -1,0 +1,43 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object snappyHexMeshDict; }
+castellatedMesh true; snap true; addLayers false;
+        geometry { circuito { type triSurfaceMesh; file "circuito.stl"; scale .001; name circuito; regions { paredes { name paredes; }
+entrada { name entrada; }
+salida { name salida; }
+T1 { name T1; }
+T2 { name T2; }
+T3 { name T3; }
+T4 { name T4; }
+T5 { name T5; } } } enderezador { type searchableBox; min (0 0.016 0.09); max (0.058 0.224 0.2); }
+coche { type searchableBox; min (0.047 0.048 0.09); max (0.316 0.192 0.168); }
+rejilla { type searchableBox; min (0.374 0.016 0.089); max (0.38 0.224 0.201); }
+T1_refino { type searchableBox; min (0.024 0.04975 0.1284); max (0.03 0.05575 0.1344); }
+T2_refino { type searchableBox; min (0.024 0.11645 0.1095); max (0.03 0.12245 0.1155); }
+T3_refino { type searchableBox; min (0.024 0.11645 0.1379); max (0.03 0.12245 0.1439); }
+T4_refino { type searchableBox; min (0.024 0.11645 0.1662); max (0.03 0.12245 0.1722); }
+T5_refino { type searchableBox; min (0.024 0.18315 0.1284); max (0.03 0.18915 0.1344); } }
+        castellatedMeshControls { maxLocalCells 5000000; maxGlobalCells 5000000;
+            minRefinementCells 0; maxLoadUnbalance .1; nCellsBetweenLevels 3;
+            features (); refinementSurfaces { circuito { level (1 1); regions { paredes { level (1 1); patchInfo { type wall; } } entrada { level (2 2); patchInfo { type patch; } } salida { level (2 2); patchInfo { type patch; } } T1 { level (5 5); patchInfo { type patch; } } T2 { level (5 5); patchInfo { type patch; } } T3 { level (5 5); patchInfo { type patch; } } T4 { level (5 5); patchInfo { type patch; } } T5 { level (5 5); patchInfo { type patch; } } } } }
+            resolveFeatureAngle 30; refinementRegions { enderezador { mode inside; level 2; }
+coche { mode inside; level 2; }
+rejilla { mode inside; level 2; }
+T1_refino { mode inside; level 5; }
+T2_refino { mode inside; level 5; }
+T3_refino { mode inside; level 5; }
+T4_refino { mode inside; level 5; }
+T5_refino { mode inside; level 5; } };
+            insidePoint (.1801 .1201 .1851); allowFreeStandingZoneFaces true;
+        }
+        snapControls { nSmoothPatch 3; tolerance 1; nSolveIter 50; nRelaxIter 5;
+            nFeatureSnapIter 10; implicitFeatureSnap true; explicitFeatureSnap false; multiRegionFeatureSnap true; }
+        addLayersControls { relativeSizes true; layers { paredes { nSurfaceLayers 0; } }
+            expansionRatio 1.2; finalLayerThickness .3; minThickness .05; nGrow 0; featureAngle 60;
+            nRelaxIter 5; nSmoothSurfaceNormals 1; nSmoothNormals 3; nSmoothThickness 10;
+            maxFaceThicknessRatio .5; maxThicknessToMedialRatio .3; minMedialAxisAngle 90;
+            nBufferCellsNoExtrude 0; nLayerIter 50; }
+        meshQualityControls { maxNonOrtho 65; maxBoundarySkewness 4; maxInternalSkewness 4;
+            maxConcave 80; minVol 1e-18; minTetQuality 1e-12; minArea -1; minTwist .02;
+            minDeterminant .002; minFaceWeight .05; minVolRatio .01; minTriangleTwist -1;
+            nSmoothScale 4; errorReduction .75; }
+        mergeTolerance 1e-7;

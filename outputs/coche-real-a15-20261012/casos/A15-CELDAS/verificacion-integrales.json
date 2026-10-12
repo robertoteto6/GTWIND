@@ -1,0 +1,40 @@
+{
+  "iteracion_final": 800.0,
+  "tiempo_fisico_s": null,
+  "caudales_frontera_m3_s": {
+    "entrada": -0.007897530814524,
+    "salida": 0.00790223169169,
+    "T1": -9.51093148744e-07,
+    "T2": -9.42477796077e-07,
+    "T3": -9.46029724852e-07,
+    "T4": -9.46365179165e-07,
+    "T5": -9.45725842916e-07
+  },
+  "error_balance": 3.899471308465534e-06,
+  "errores_caudal_boquilla": [
+    5.750955267558311e-14,
+    6.59472476627343e-14,
+    3.8813396940895473e-13,
+    2.1782575743145571e-13,
+    2.1660451210436804e-13
+  ],
+  "error_caudal_descarga": 2.219335826225688e-13,
+  "presion_estatica_descarga_pa": {
+    "media_ventana": -14.121697167949142,
+    "minimo_ventana": -14.272422930996001,
+    "maximo_ventana": -13.927924608131999,
+    "final": -14.249573117424001
+  },
+  "deriva_presion": 0.02439496604175039,
+  "residuos_iniciales_max_ventana": {
+    "Ux": 0.0038239470326,
+    "Uy": 0.00647278967459,
+    "Uz": 0.00569200875887,
+    "p": 0.0408590772668,
+    "omega": 0.000187377017717,
+    "k": 0.00477520751617
+  },
+  "incidencia_declarada": "Residuos registrados sin criterio: flujo con retroceso; se aprueba por estabilidad de integrales",
+  "clasificacion": "resultado_calculado",
+  "aprobado": true
+}

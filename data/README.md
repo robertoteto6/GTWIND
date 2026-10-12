@@ -214,6 +214,10 @@ La cámara libre entre cristales es 349 × 225 × 117 mm. La cámara nominal con
 
 Circuito A12 y ficha de Maisto 31391 con dimensiones comerciales discrepantes. [Guía A12](../docs/45-circuito-aire-a12.md). La aprobación depende del registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, fabricación sin liberar y niebla OFF.
 
+## Coche real A15-C3
+
+[huracan-performante-malla.json](huracan-performante-malla.json) fija por huella la malla y la nota de prensa de `Miniatura-Geometria/huracan/`, las cotas nominales del fabricante, los grupos de ruedas y espejos, los límites admitidos entre malla y ficha y los pasos de la reconstrucción por vóxeles; autor, licencia y medidas de la miniatura en `null`. [coche-real-a15.json](coche-real-a15.json) declara las cuatro variantes (soporte de A14 y coche), la zona fina alrededor del coche y las huellas de los dominios con el coche supuesto que deben reproducirse; hereda salidas, sondas y lectura de trazas de `peine-trazas-a14.json`. Recoge la decisión del usuario del 12 de octubre de 2026. [Guía A15](../docs/53-coche-real-a15.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
+
 ## Peine de trazas A14-C3
 
 [peine-trazas-a14.json](peine-trazas-a14.json) declara las cuatro variantes de soporte (piezas M12 retiradas, cajas y prismas candidatos y celdas abiertas del panal, en mm), las cinco salidas activas, las nueve añadidas, las seis sondas de aire libre y los supuestos de lectura de trazas; hereda circuito, condición y criterios de `revision-circuito-a13.json`, fijado por huella, y declara la huella del dominio E1S1 que A13 registró, que el control debe reproducir. Recoge la decisión del usuario del 12 de octubre de 2026. Medidas reales en `null`. [Guía A14](../docs/52-peine-de-trazas-a14.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.

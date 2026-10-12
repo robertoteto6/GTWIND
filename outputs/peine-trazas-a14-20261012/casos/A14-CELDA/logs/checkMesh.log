@@ -8,9 +8,9 @@
 Build  : 14-a4867fc914c1
 Exec   : checkMesh -allTopology -allGeometry
 Date   : Oct 12 2026
-Time   : 01:59:39
+Time   : 15:48:46
 Host   : "gtwind-cfd-a12"
-PID    : 74062
+PID    : 99343
 I/O    : uncollated
 Case   : /home/ubuntu/gtwind-a12-native/2079ea997a3ace2a/casos/A14-CELDA
 nProcs : 1

@@ -1,0 +1,159 @@
+{
+  "id": "HURACAN-PERFORMANTE-MALLA",
+  "clasificacion": "Malla de terceros del coche real aportada por el usuario, escalada al largo publicado por el fabricante. No es una medición del coche ni de la miniatura Maisto.",
+  "malla": {
+    "ruta": "Miniatura-Geometria/huracan/huracan.obj",
+    "sha256": "7d41a42ff69387d1849ddb1b2ba918bf4c30df69d03fd8465c1696ec10a2020e"
+  },
+  "mm_reales_por_unidad_de_malla": 241.53296247745232,
+  "giro_corregido_grados": {
+    "guinada": -1.3880568932278097,
+    "cabeceo": 0.5698057938070855
+  },
+  "grupos_invisibles_excluidos": [
+    1,
+    11,
+    21,
+    31
+  ],
+  "grupos_usados": 135,
+  "triangulos": 105351,
+  "comparacion_con_lo_publicado": [
+    {
+      "cota": "largo",
+      "publicada_mm": 4506,
+      "malla_mm": 4506.0,
+      "diferencia_pct": 0.0,
+      "limite_pct": null,
+      "conforme": null
+    },
+    {
+      "cota": "ancho_con_espejos",
+      "publicada_mm": 2236,
+      "malla_mm": 2224.2,
+      "diferencia_pct": -0.53,
+      "limite_pct": 2,
+      "conforme": true
+    },
+    {
+      "cota": "ancho_sin_espejos",
+      "publicada_mm": 1924,
+      "malla_mm": 1947.9,
+      "diferencia_pct": 1.24,
+      "limite_pct": 3,
+      "conforme": true
+    },
+    {
+      "cota": "alto",
+      "publicada_mm": 1165,
+      "malla_mm": 1120.4,
+      "diferencia_pct": -3.83,
+      "limite_pct": 5,
+      "conforme": true
+    },
+    {
+      "cota": "batalla",
+      "publicada_mm": 2620,
+      "malla_mm": 2616.2,
+      "diferencia_pct": -0.15,
+      "limite_pct": 1,
+      "conforme": true
+    },
+    {
+      "cota": "via_delantera",
+      "publicada_mm": 1668,
+      "malla_mm": 1603.0,
+      "diferencia_pct": -3.9,
+      "limite_pct": 5,
+      "conforme": true
+    },
+    {
+      "cota": "via_trasera",
+      "publicada_mm": 1620,
+      "malla_mm": 1612.6,
+      "diferencia_pct": -0.45,
+      "limite_pct": 2,
+      "conforme": true
+    },
+    {
+      "cota": "diametro_rueda_delantera",
+      "publicada_mm": 655,
+      "malla_mm": 662.5,
+      "diferencia_pct": 1.15,
+      "limite_pct": 2,
+      "conforme": true
+    },
+    {
+      "cota": "diametro_rueda_trasera",
+      "publicada_mm": 691,
+      "malla_mm": 687.2,
+      "diferencia_pct": -0.56,
+      "limite_pct": 2,
+      "conforme": true
+    },
+    {
+      "cota": "ancho_rueda_delantera",
+      "publicada_mm": 245,
+      "malla_mm": 305.8,
+      "diferencia_pct": 24.8,
+      "limite_pct": null,
+      "conforme": null
+    },
+    {
+      "cota": "ancho_rueda_trasera",
+      "publicada_mm": 305,
+      "malla_mm": 309.4,
+      "diferencia_pct": 1.43,
+      "limite_pct": 3,
+      "conforme": true
+    }
+  ],
+  "otras_cotas_de_la_malla_mm": {
+    "clasificacion": "resultado_calculado sobre la malla; ninguna fuente las publica",
+    "voladizo_delantero": 1080.8,
+    "altura_libre": 37.8,
+    "asimetria_lateral": -5.1,
+    "desnivel_neumaticos": 0.0
+  },
+  "solido": {
+    "paso_mm": 0.4,
+    "voxeles": [
+      634,
+      328,
+      164
+    ],
+    "fraccion_descartada": 0.0,
+    "piezas_sueltas_descartadas": 0,
+    "puntos_de_contacto_separados": 161,
+    "limites_malla_mm": [
+      [
+        0.0,
+        -61.925,
+        0.0
+      ],
+      [
+        250.333,
+        61.644,
+        61.742
+      ]
+    ],
+    "limites_solido_mm": [
+      [
+        -0.175,
+        -61.802,
+        0.0
+      ],
+      [
+        250.7,
+        61.653,
+        61.73
+      ]
+    ],
+    "error_maximo_mm": 0.3665720621744981,
+    "tolerancia_mm": 0.5,
+    "caras": 690254,
+    "volumen_mm3": 971978.4694426706
+  },
+  "validacion_fisica": false,
+  "miniatura_medida": false
+}

@@ -1,0 +1,158 @@
+{
+  "revision": "A15-C3",
+  "fecha": "2026-10-12",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "estudio_base": "A14-C3",
+  "configuracion_base": "data/peine-trazas-a14.json",
+  "variante_base": "E1S1",
+  "carroceria": "data/huracan-performante-malla.json",
+  "salida": "outputs/coche-real-a15-20261012",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "validacion_fisica": false,
+  "diseno_seleccionado": null,
+  "cad_piezas_candidatas": false,
+  "decision_usuario": {
+    "fecha": "2026-10-12",
+    "texto": "Sí, lanza el estudio nuevo con este coche sobre E1S1 y compara las ventajas y mejoras frente al modelo anterior, utiliza el mejor.",
+    "base_circuito": "E1S1 de A13, elegida por el usuario el 11 de octubre de 2026"
+  },
+  "objetivo": "Calcular sobre el circuito E1S1 el mismo aire y las mismas trazas con el coche supuesto de A12–A14 y con la carrocería del Huracán Performante reconstruida de la malla aportada, y ver qué conclusiones cambian",
+  "medidas": {
+    "velocidad_camara_m_s": null,
+    "dimensiones_miniatura_mm": null,
+    "caudal_niebla_disponible_m3_s": null,
+    "visibilidad_trazas": null
+  },
+  "refinamiento_coche": {
+    "clasificacion": "criterio_de_estudio: zona fina común a los cuatro casos alrededor de los dos coches; A13 y A14 dejaban ahí la malla de pared",
+    "minimo_mm": [
+      47,
+      48,
+      90
+    ],
+    "maximo_mm": [
+      316,
+      192,
+      168
+    ],
+    "nivel": 2
+  },
+  "paridad_supuesto": {
+    "origen": "Dominios con el coche supuesto que A14-C3 registró en geometria-comparada.json; el de M12 es el E1S1 de A13",
+    "sha256_dominio": {
+      "M12": "b09648639ec2a025710517132d34936463362cbfe4b16f60e4ecd0d1a9320871",
+      "CELDA": "5a98921718609ecb6c752b7ea61abb83bbcc286ec1b5034dcea02f31d8b89309"
+    }
+  },
+  "comparacion": {
+    "clasificacion": "supuestos de lectura; no son criterios de aprobación",
+    "desplazamiento_apreciable_mm": 5
+  },
+  "variantes": [
+    {
+      "id": "M12S",
+      "nombre": "Mástiles M12 · coche supuesto",
+      "soporte": "M12",
+      "coche": "SUPUESTO",
+      "control": true,
+      "descripcion": "Dominio E1S1 de A13 sin cambios, con el coche de secciones supuestas de A6: mismo dominio que el control de A14, calculado aquí con la zona fina alrededor del coche."
+    },
+    {
+      "id": "M12R",
+      "nombre": "Mástiles M12 · Huracán de malla",
+      "soporte": "M12",
+      "coche": "MALLA",
+      "control": false,
+      "descripcion": "El mismo circuito y los mismos mástiles con la carrocería del Huracán Performante reconstruida de la malla aportada."
+    },
+    {
+      "id": "CELDAS",
+      "nombre": "Agujas en el panal · coche supuesto",
+      "soporte": "CELDA",
+      "coche": "SUPUESTO",
+      "control": false,
+      "descripcion": "Variante CELDA de A14 (salidas como agujas dentro de celdas abiertas del panal) con el coche supuesto: mismo dominio que en A14."
+    },
+    {
+      "id": "CELDAR",
+      "nombre": "Agujas en el panal · Huracán de malla",
+      "soporte": "CELDA",
+      "coche": "MALLA",
+      "control": false,
+      "descripcion": "Variante CELDA de A14 con la carrocería del Huracán Performante reconstruida de la malla aportada."
+    }
+  ],
+  "fuentes": [
+    {
+      "ruta": "data/revision-circuito-a13.json",
+      "sha256": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122"
+    },
+    {
+      "ruta": "data/circuito-aire-a12.json",
+      "sha256": "8c8fc111c19a7eea6f791bb4ce89ab5024db9eac3804a45650d9264db0442017"
+    },
+    {
+      "ruta": "data/c3-minimal.json",
+      "sha256": "9c43057f9a45aacbf39e78c48ce218b012652fd4cf2c4a4c3489ff8604e785cc"
+    },
+    {
+      "ruta": "outputs/circuito-aire-a12-20261010/geometria-registrada.json",
+      "sha256": "ce5cc653e37c407072bf068ec8846bee52078044a9fcb6bdf17fd50244af16e0"
+    },
+    {
+      "ruta": "data/miniatura-maisto-31391.json",
+      "sha256": "d2fc2003223b36785e679ceeaa989052b1f3cd42f5dc642d1d6bdc81be142c9e"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "data/peine-trazas-a14.json",
+      "sha256": "ba9c4bff586551c6a3cf139fc7a28abb0decd49940b479ddf43f5c26c67c4caa"
+    },
+    {
+      "ruta": "data/huracan-performante-malla.json",
+      "sha256": "863bdcb880f09b0caea1911b92986ebb966363f85d88814cf2acccadcb273f6f"
+    },
+    {
+      "ruta": "Miniatura-Geometria/huracan/huracan.obj",
+      "sha256": "7d41a42ff69387d1849ddb1b2ba918bf4c30df69d03fd8465c1696ec10a2020e"
+    },
+    {
+      "ruta": "Miniatura-Geometria/huracan/huracan.mtl",
+      "sha256": "66d8854fe85d0d009efbeccc8348666c416ade6f176b39382d09ab2ed2b23374"
+    },
+    {
+      "ruta": "Miniatura-Geometria/huracan/Doc6574.pdf",
+      "sha256": "8d15ab0925ca9397bd07edecb3ceca42f9ddad2bac47e3a0eef40c0dd47e5bf7"
+    }
+  ]
+}

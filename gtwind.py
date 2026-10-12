@@ -56,6 +56,7 @@ def current_status():
             ('estudio_circuito_aire', 'A12-C3', 'mecanica'),
             ('estudio_revision_circuito', 'A13-C3', 'mecanica'),
             ('estudio_peine_trazas', 'A14-C3', 'mecanica'),
+            ('estudio_coche_real', 'A15-C3', 'mecanica'),
             ('control_coordinado_candidato', 'C3-Q5', 'mecanica'),
             ('circuito_corte_candidato', 'C3-Q6', 'mecanica')):
         if key not in active:
@@ -92,7 +93,8 @@ def current_status():
                 diseno_seleccionado=None, validacion_fisica=False, niebla='OFF')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
                             ('estudio_revision_circuito', 'verificacion-cribado.json'),
-                            ('estudio_peine_trazas', 'verificacion-cribado.json')):
+                            ('estudio_peine_trazas', 'verificacion-cribado.json'),
+                            ('estudio_coche_real', 'verificacion-cribado.json')):
         if key not in active:
             continue
         cfg = read(ROOT / active[key]['configuracion'])
@@ -116,7 +118,21 @@ def current_status():
         entry.update(alcance='cribado comparativo en una malla', cad_piezas_candidatas=False,
             base_circuito=comb['estudio_base'] + ' ' + comb['variante_base'], salidas_activas=5,
             salidas_anadidas_evaluadas=max(len(v.get('salidas_anadidas', [])) for v in comb['variantes']))
+    if 'estudio_coche_real' in result:
+        # A15 changes the car, not the outlets: both cars on the supports it takes from A14.
+        car = read(ROOT / active['estudio_coche_real']['configuracion'])
+        result['estudio_coche_real'].update(
+            alcance='cribado comparativo en una malla', cad_piezas_candidatas=False,
+            base_circuito=comb_base(car), coches=sorted({v['coche'] for v in car['variantes']}),
+            soportes=sorted({v['soporte'] for v in car['variantes']}),
+            coche_para_estudios_nuevos=active['estudio_coche_real']['coche_para_estudios_nuevos'],
+            miniatura_medida=False)
     return result
+
+
+def comb_base(car):
+    comb = read(ROOT / car['configuracion_base'])
+    return comb['estudio_base'] + ' ' + comb['variante_base']
 
 
 def records():
@@ -413,6 +429,7 @@ ACTIONS = {
     'circuito-aire': ('A12-C3', 'circuito_aire_a12', True, True),
     'revision-circuito': ('A13-C3', 'revision_circuito_a13', True, True),
     'peine-trazas': ('A14-C3', 'peine_trazas_a14', True, True),
+    'coche-real': ('A15-C3', 'coche_real_a15', True, True),
     'control-niebla': ('C3-Q1', 'control_niebla_q1', True, False),
     'supervision-grove': ('C3-Q2', 'supervision_grove_q2', True, False),
     'electronica-grove': ('C3-Q3', 'grove_q3', False, True),

@@ -1,0 +1,82 @@
+{
+  "esquema": 1,
+  "id": "HURACAN-PERFORMANTE",
+  "modelo": "Lamborghini Huracán LP 640-4 Performante (coupé)",
+  "fecha": "2026-10-12",
+  "miniatura": "data/miniatura-maisto-31391.json",
+  "unidades": "mm del coche real; la escala se aplica al construir el sólido",
+  "escala_nominal": 18,
+  "clasificacion": "Carrocería estimada: cotas generales publicadas y secciones intermedias supuestas. No es una medición del coche ni de la miniatura.",
+  "decision_usuario": {
+    "fecha": "2026-10-12",
+    "texto": "La silueta del coche debe ser la del que se está probando, el Huracán Performante, con bastante exactitud; se puede descargar la geometría o calcularla."
+  },
+  "dimensiones_publicadas_mm": {
+    "clasificacion": "nominal_publicado",
+    "largo": 4506,
+    "ancho_sin_espejos": 1924,
+    "ancho_con_espejos": 2236,
+    "alto": 1165,
+    "batalla": 2620,
+    "via_delantera": 1668,
+    "via_trasera": 1620,
+    "neumatico_delantero": "245/30 R20",
+    "neumatico_trasero": "305/30 R20",
+    "fuentes": [
+      "https://www.lamborghini.com/en-en/history/huracan-performante?mode=list",
+      "https://www.lambocars.com/huracan-performante-specs-performance/",
+      "https://autotijd.be/en/dimensions/lamborghini/huracan/performante-spyder-640-hp-awd"
+    ],
+    "fecha_consulta": "2026-10-12"
+  },
+  "derivadas_mm": {
+    "clasificacion": "resultado_calculado a partir de la designación del neumático: llanta + 2 × ancho × perfil",
+    "diametro_rueda_delantera": 655,
+    "ancho_rueda_delantera": 245,
+    "diametro_rueda_trasera": 691,
+    "ancho_rueda_trasera": 305
+  },
+  "supuestos_mm": {
+    "clasificacion": "supuesto: ninguna fuente consultada los publica",
+    "voladizo_delantero": 1050,
+    "altura_libre": 125,
+    "espejo": {
+      "x": [1420, 1600],
+      "z": [860, 960],
+      "raiz_semiancho": 620
+    },
+    "ala": {
+      "x": [4230, 4500],
+      "z": [1000, 1040],
+      "semiancho": 760,
+      "soportes_semiancho": [430, 490],
+      "soportes_x": [4290, 4400]
+    }
+  },
+  "medidas": {
+    "voladizo_delantero_mm": null,
+    "altura_libre_mm": null,
+    "perfil_medido": null,
+    "miniatura_medida": null
+  },
+  "secciones": {
+    "clasificacion": "supuesto: proporciones estimadas del coche, ancladas a largo, ancho, alto y ejes publicados",
+    "columnas": ["x", "suelo_z", "semiancho_bajo", "semiancho_cintura", "cintura_z", "semiancho_techo", "techo_z"],
+    "descripcion": "Cada sección es un octógono simétrico: bajos, flanco hasta la cintura y techo o capó. x desde el borde delantero del splitter; z desde el suelo.",
+    "filas": [
+      [0, 130, 740, 790, 250, 700, 330],
+      [150, 125, 870, 900, 420, 760, 480],
+      [500, 125, 925, 945, 560, 780, 590],
+      [1050, 125, 940, 955, 690, 740, 740],
+      [1250, 125, 945, 958, 730, 720, 775],
+      [1700, 125, 950, 962, 780, 640, 990],
+      [2150, 125, 950, 962, 800, 570, 1150],
+      [2400, 125, 950, 962, 810, 560, 1165],
+      [2900, 125, 950, 962, 830, 540, 1110],
+      [3300, 125, 950, 962, 850, 600, 1000],
+      [3800, 125, 945, 955, 860, 700, 910],
+      [4250, 200, 910, 930, 840, 760, 860],
+      [4506, 330, 830, 860, 800, 740, 820]
+    ]
+  }
+}

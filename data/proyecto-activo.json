@@ -256,5 +256,21 @@
     "salidas_activas": 5,
     "salidas_anadidas_evaluadas": 9,
     "estado": "Cribado comparativo en una malla; soportes y salidas candidatos sin piezas diseñadas"
+  },
+  "estudio_coche_real": {
+    "revision": "A15-C3",
+    "configuracion": "data/coche-real-a15.json",
+    "salida": "outputs/coche-real-a15-20261012",
+    "geometria_referencia": "C3-M12",
+    "estudio_base": "A14-C3",
+    "variante_base": "E1S1",
+    "carroceria": "data/huracan-performante-malla.json",
+    "sustituye_montaje": false,
+    "validacion_fisica": false,
+    "diseno_seleccionado": null,
+    "cad_piezas_candidatas": false,
+    "coche_para_estudios_nuevos": "MALLA",
+    "decision_usuario": "12-oct-2026: lanzar el estudio con el coche aportado sobre E1S1, compararlo con el modelo anterior y utilizar el mejor",
+    "estado": "Cribado comparativo en una malla; carrocería de malla de terceros escalada al largo publicado, miniatura sin medir"
   }
 }

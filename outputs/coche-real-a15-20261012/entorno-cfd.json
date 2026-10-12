@@ -1,0 +1,17 @@
+{
+  "resultado": "disponible",
+  "maquina": "gtwind-cfd-a12",
+  "versiones": [
+    "openfoam14\t20261008",
+    "aarch64"
+  ],
+  "multipass": "multipass   1.16.4+mac\nmultipassd  1.16.4+mac",
+  "cpu": "6",
+  "memoria_gb": 12,
+  "disco_gb": 40,
+  "ubuntu": "Ubuntu 24.04.5 LTS",
+  "memoria_real_bytes": 12510134272,
+  "disco_real_bytes": 41519586304,
+  "intercambio": "archivos temporales transferidos; cálculo en disco nativo Ubuntu",
+  "ruta_calculo": "/home/ubuntu/gtwind-a12-native/f6c1eedc7b21eb5a"
+}

@@ -1,0 +1,1373 @@
+{
+  "revision": "A15-C3",
+  "base": "A13-C3 E1S1",
+  "condicion": {
+    "velocidad_equivalente_m_s": 0.3,
+    "coche": "SUPUESTO y MALLA",
+    "modelo": "kOmegaSST",
+    "malla": "gruesa con zona fina de nivel 2 alrededor del coche",
+    "iteraciones": 800,
+    "impulsion": "Caudal impuesto en la descarga y presión total ambiente en la entrada; sin zona de fuerza",
+    "clasificacion": "cribado comparativo en una sola malla"
+  },
+  "lectura_trazas": {
+    "clasificacion": "supuestos de lectura; no son criterios de aprobación ni una predicción de imagen",
+    "avance_semilla_mm": 1,
+    "tramo_inicial_mm": 20,
+    "distancia_carroceria_mm": 10,
+    "distancia_impacto_mm": 3,
+    "estaciones_fraccion_coche": {
+      "capo": 0.25,
+      "techo": 0.5,
+      "cola": 1.0
+    },
+    "indice_dispersion": "Integral de la viscosidad turbulenta modelada sobre el tiempo de recorrido, dividida por la de un recorrido recto a la velocidad equivalente con la turbulencia supuesta en la entrada",
+    "clases_indice": {
+      "limpia_hasta": 2,
+      "revuelta_desde": 10
+    },
+    "clases": {
+      "limpia": "Índice hasta el umbral, sin retroceso y con el mismo recorrido en los tres campos guardados",
+      "agitada": "Llega al techo pero retrocede, cambia de recorrido o tiene un índice intermedio",
+      "revuelta": "Índice desde el umbral alto",
+      "impacta": "Termina sobre la carrocería supuesta antes del techo: línea de remanso",
+      "no_llega": "Se queda en una zona de aire parado o en retroceso"
+    },
+    "tolerancia_estabilidad_mm": 5
+  },
+  "lectura_comparacion": {
+    "clasificacion": "supuestos de lectura; no son criterios de aprobación",
+    "desplazamiento_apreciable_mm": 5,
+    "factor_diferencia_minima": 5
+  },
+  "variantes": [
+    {
+      "id": "M12S",
+      "nombre": "Mástiles M12 · coche supuesto",
+      "control": true,
+      "presion_necesaria_pa": 14.152946143933713,
+      "oscilacion_ventana_pa": 0.47680147840799947,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.09714571262399356,
+        "retroceso_maximo_zona_coche": 0.242364302277565,
+        "tercio_inferior_medio_zona_coche": 0.29141942017448536,
+        "tercio_superior_medio_zona_coche": 0.3791955703442252
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5786323368461145,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5187745693767497
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.26653420981840104,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.13939325511455536,
+          "velocidad_media_m_s": 0.40662447967260656
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.26160547137260437,
+          "velocidad_media_m_s": 0.31200402393712023
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.2533780634403229,
+          "velocidad_media_m_s": 0.30850095057476384
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 3,
+        "limpias": 0,
+        "agitadas": 3,
+        "revueltas": 2,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 1,
+        "velocidad_inicial_relativa_mediana": 0.19491921889428526,
+        "indice_dispersion_techo_mediana": 6.200584491184828
+      },
+      "trazas_anadidas": null,
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 5,
+        "retroceden": 1,
+        "limpias": 4,
+        "agitadas": 1,
+        "revueltas": 0,
+        "impactan": 1,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 2.124818924701575,
+        "indice_dispersion_techo_mediana": 0.26109898806877774
+      },
+      "soporte": "M12",
+      "coche": "SUPUESTO"
+    },
+    {
+      "id": "M12R",
+      "nombre": "Mástiles M12 · Huracán de malla",
+      "control": false,
+      "presion_necesaria_pa": 14.161583773605715,
+      "oscilacion_ventana_pa": 0.4066084988040011,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.08149958370874326,
+        "retroceso_maximo_zona_coche": 0.21535849571228027,
+        "tercio_inferior_medio_zona_coche": 0.25876458187427137,
+        "tercio_superior_medio_zona_coche": 0.35371132624539076
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5787681013227102,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5186528778776474
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.26653420981840104,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.1393750011920929,
+          "velocidad_media_m_s": 0.40669363915865536
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.25628817081451416,
+          "velocidad_media_m_s": 0.3119444977364154
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.25072547793388367,
+          "velocidad_media_m_s": 0.30832609050622356
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 3,
+        "limpias": 0,
+        "agitadas": 3,
+        "revueltas": 2,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 0,
+        "velocidad_inicial_relativa_mediana": 0.2536252773169315,
+        "indice_dispersion_techo_mediana": 3.713167979858552
+      },
+      "trazas_anadidas": null,
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 6,
+        "retroceden": 0,
+        "limpias": 5,
+        "agitadas": 1,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 2.1456432432839367,
+        "indice_dispersion_techo_mediana": 0.19955983311897826
+      },
+      "presion_respecto_control": 1.000610306121719,
+      "soporte": "M12",
+      "coche": "MALLA"
+    },
+    {
+      "id": "CELDAS",
+      "nombre": "Agujas en el panal · coche supuesto",
+      "control": false,
+      "presion_necesaria_pa": 14.121697167949142,
+      "oscilacion_ventana_pa": 0.34449832286400195,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.05624981690198183,
+        "retroceso_maximo_zona_coche": 0.12736915051937103,
+        "tercio_inferior_medio_zona_coche": 0.2777010405411755,
+        "tercio_superior_medio_zona_coche": 0.364534736314297
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5781408440180223,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5192155933640418
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.004411396722883598,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.16508495807647705,
+          "velocidad_media_m_s": 0.2995176260619955
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.1487802267074585,
+          "velocidad_media_m_s": 0.30178933856864903
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.13855920732021332,
+          "velocidad_media_m_s": 0.3023447104503799
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 0,
+        "limpias": 5,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 0.5743198209639752,
+        "indice_dispersion_techo_mediana": 0.0002934914383707767
+      },
+      "trazas_anadidas": {
+        "salidas": 9,
+        "llegan_a_cola": 9,
+        "retroceden": 0,
+        "limpias": 9,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 9,
+        "velocidad_inicial_relativa_mediana": 0.9899740598418496,
+        "indice_dispersion_techo_mediana": 0.0002423406974958617
+      },
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 5,
+        "retroceden": 0,
+        "limpias": 5,
+        "agitadas": 1,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 1.4919967542995107,
+        "indice_dispersion_techo_mediana": 0.0003260739932794379
+      },
+      "presion_respecto_control": 0.997792051515863,
+      "soporte": "CELDA",
+      "coche": "SUPUESTO"
+    },
+    {
+      "id": "CELDAR",
+      "nombre": "Agujas en el panal · Huracán de malla",
+      "control": false,
+      "presion_necesaria_pa": 14.115751673254858,
+      "oscilacion_ventana_pa": 0.3121497856079998,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.044885437663954995,
+        "retroceso_maximo_zona_coche": 0.12649430334568024,
+        "tercio_inferior_medio_zona_coche": 0.25325826632591336,
+        "tercio_superior_medio_zona_coche": 0.3504661171911186
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5780472733145396,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5192996407604626
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.004411396722883598,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.15385125577449799,
+          "velocidad_media_m_s": 0.2995048359716649
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.14139771461486816,
+          "velocidad_media_m_s": 0.30179760528596616
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.1319972276687622,
+          "velocidad_media_m_s": 0.30235296094365066
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 0,
+        "limpias": 5,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 0.6189805630481604,
+        "indice_dispersion_techo_mediana": 0.003431267025742246
+      },
+      "trazas_anadidas": {
+        "salidas": 9,
+        "llegan_a_cola": 9,
+        "retroceden": 0,
+        "limpias": 9,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 9,
+        "velocidad_inicial_relativa_mediana": 0.9568193103327896,
+        "indice_dispersion_techo_mediana": 0.003418467991679737
+      },
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 6,
+        "retroceden": 0,
+        "limpias": 6,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 6,
+        "velocidad_inicial_relativa_mediana": 1.474941892154289,
+        "indice_dispersion_techo_mediana": 0.0002648413105196284
+      },
+      "presion_respecto_control": 0.9973719626782585,
+      "soporte": "CELDA",
+      "coche": "MALLA"
+    }
+  ],
+  "parejas": {
+    "M12": {
+      "supuesto": "M12S",
+      "malla": "M12R",
+      "presion_necesaria_pa": [
+        14.152946143933713,
+        14.161583773605715
+      ],
+      "diferencia_presion_declarable": false,
+      "retroceso_medio_zona_coche": [
+        0.09714571262399356,
+        0.08149958370874326
+      ],
+      "diferencia_retroceso_declarable": true,
+      "clases": {
+        "SUPUESTO": {
+          "limpia": 4,
+          "agitada": 4,
+          "revuelta": 2,
+          "impacta": 1,
+          "no_llega": 0
+        },
+        "MALLA": {
+          "limpia": 5,
+          "agitada": 4,
+          "revuelta": 2,
+          "impacta": 0,
+          "no_llega": 0
+        }
+      },
+      "puntos": 11,
+      "cambian_de_clase": 2,
+      "desplazamiento_techo_mm": {
+        "mediana": 13.928995700282668,
+        "maximo": 67.19605942262939,
+        "apreciables": 10,
+        "comparables": 10
+      },
+      "salidas": [
+        {
+          "id": "T1",
+          "tipo": "activa",
+          "clase_supuesto": "revuelta",
+          "clase_malla": "revuelta",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 16.54970793112698,
+            "techo": 14.521083384210465,
+            "cola": 13.903981350451215
+          },
+          "distancia_minima_coche_mm": [
+            15.376840408138559,
+            14.642425202010182
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            16.672329791583362,
+            25.12196948698895
+          ]
+        },
+        {
+          "id": "T2",
+          "tipo": "activa",
+          "clase_supuesto": "agitada",
+          "clase_malla": "agitada",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 37.5256230802852,
+            "techo": 36.450421831124714,
+            "cola": 61.57443655920385
+          },
+          "distancia_minima_coche_mm": [
+            1.827244055147895,
+            3.642376156708084
+          ],
+          "longitud_junto_al_coche_mm": [
+            16.490923080508736,
+            33.51354293310404
+          ],
+          "indice_techo": [
+            5.486071085730243,
+            2.0318767686670705
+          ]
+        },
+        {
+          "id": "T3",
+          "tipo": "activa",
+          "clase_supuesto": "agitada",
+          "clase_malla": "agitada",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 12.166945426584151,
+            "techo": 9.730991988556363,
+            "cola": 25.837967104669364
+          },
+          "distancia_minima_coche_mm": [
+            19.928160159947943,
+            14.329611655820948
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            6.200584491184828,
+            2.629742585435244
+          ]
+        },
+        {
+          "id": "T4",
+          "tipo": "activa",
+          "clase_supuesto": "agitada",
+          "clase_malla": "agitada",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 58.735046803962256,
+            "techo": 67.19605942262939,
+            "cola": 56.66450690570766
+          },
+          "distancia_minima_coche_mm": [
+            6.57395153268802,
+            24.903182707540324
+          ],
+          "longitud_junto_al_coche_mm": [
+            31.999580760642395,
+            0.0
+          ],
+          "indice_techo": [
+            4.659880488067501,
+            3.713167979858552
+          ]
+        },
+        {
+          "id": "T5",
+          "tipo": "activa",
+          "clase_supuesto": "revuelta",
+          "clase_malla": "revuelta",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 12.058657806032192,
+            "techo": 13.33690801635487,
+            "cola": 12.2674949137801
+          },
+          "distancia_minima_coche_mm": [
+            8.449000775638297,
+            10.60654567705342
+          ],
+          "longitud_junto_al_coche_mm": [
+            17.999894439460554,
+            0.0
+          ],
+          "indice_techo": [
+            37.460612641436484,
+            114.55238432210494
+          ]
+        },
+        {
+          "id": "S11",
+          "tipo": "sonda",
+          "clase_supuesto": "impacta",
+          "clase_malla": "agitada",
+          "cambia_de_clase": true,
+          "desplazamiento_mm": {
+            "capo": 16.674732556159174,
+            "techo": null,
+            "cola": null
+          },
+          "distancia_minima_coche_mm": [
+            1.9408174386727535,
+            0.412957991089336
+          ],
+          "longitud_junto_al_coche_mm": [
+            102.71164318763752,
+            249.96486564673071
+          ],
+          "indice_techo": [
+            null,
+            0.0028423839170568384
+          ]
+        },
+        {
+          "id": "S12",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 4.821807505009723,
+            "techo": 6.072366045316444,
+            "cola": 11.130650104815775
+          },
+          "distancia_minima_coche_mm": [
+            2.752096451719127,
+            5.443868580183854
+          ],
+          "longitud_junto_al_coche_mm": [
+            73.99702327476962,
+            97.99982124138809
+          ],
+          "indice_techo": [
+            0.10047645881193737,
+            0.0020062728578773645
+          ]
+        },
+        {
+          "id": "S13",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 1.5222059854478935,
+            "techo": 8.035520016068077,
+            "cola": 16.64918636782143
+          },
+          "distancia_minima_coche_mm": [
+            8.356320493745454,
+            16.820943348633673
+          ],
+          "longitud_junto_al_coche_mm": [
+            15.9999103772804,
+            0.0
+          ],
+          "indice_techo": [
+            0.26109898806877774,
+            0.020821413004355704
+          ]
+        },
+        {
+          "id": "S21",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 16.325075610112773,
+            "techo": 18.224557839408316,
+            "cola": 51.096742648510286
+          },
+          "distancia_minima_coche_mm": [
+            1.9651582005990424,
+            2.3606427777545975
+          ],
+          "longitud_junto_al_coche_mm": [
+            217.96811623207802,
+            55.9973323470281
+          ],
+          "indice_techo": [
+            0.2190688236201502,
+            0.37829825323360083
+          ]
+        },
+        {
+          "id": "S22",
+          "tipo": "sonda",
+          "clase_supuesto": "agitada",
+          "clase_malla": "limpia",
+          "cambia_de_clase": true,
+          "desplazamiento_mm": {
+            "capo": 3.8682131074283497,
+            "techo": 15.443415195770648,
+            "cola": 4.123585884160608
+          },
+          "distancia_minima_coche_mm": [
+            4.287526917320817,
+            6.3864582842128375
+          ],
+          "longitud_junto_al_coche_mm": [
+            43.998865144699685,
+            17.99989458793777
+          ],
+          "indice_techo": [
+            0.5718640401800814,
+            0.5033719680965011
+          ]
+        },
+        {
+          "id": "S23",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 1.4490206782561004,
+            "techo": 6.985080123083314,
+            "cola": 12.092006100754487
+          },
+          "distancia_minima_coche_mm": [
+            3.6711392729574466,
+            17.472839595048193
+          ],
+          "longitud_junto_al_coche_mm": [
+            33.99974879751448,
+            0.0
+          ],
+          "indice_techo": [
+            0.9727792244843906,
+            0.853480706341219
+          ]
+        }
+      ],
+      "clasificacion": "resultado_calculado"
+    },
+    "CELDA": {
+      "supuesto": "CELDAS",
+      "malla": "CELDAR",
+      "presion_necesaria_pa": [
+        14.121697167949142,
+        14.115751673254858
+      ],
+      "diferencia_presion_declarable": false,
+      "retroceso_medio_zona_coche": [
+        0.05624981690198183,
+        0.044885437663954995
+      ],
+      "diferencia_retroceso_declarable": true,
+      "clases": {
+        "SUPUESTO": {
+          "limpia": 19,
+          "agitada": 1,
+          "revuelta": 0,
+          "impacta": 0,
+          "no_llega": 0
+        },
+        "MALLA": {
+          "limpia": 20,
+          "agitada": 0,
+          "revuelta": 0,
+          "impacta": 0,
+          "no_llega": 0
+        }
+      },
+      "puntos": 20,
+      "cambian_de_clase": 1,
+      "desplazamiento_techo_mm": {
+        "mediana": 5.175189228346408,
+        "maximo": 18.31937738747323,
+        "apreciables": 11,
+        "comparables": 20
+      },
+      "salidas": [
+        {
+          "id": "T1",
+          "tipo": "activa",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.5636014927851456,
+            "techo": 4.859734212579915,
+            "cola": 5.256132008200441
+          },
+          "distancia_minima_coche_mm": [
+            21.598930634054184,
+            18.571510124666645
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00022212895857972873,
+            0.0002003762419918045
+          ]
+        },
+        {
+          "id": "T2",
+          "tipo": "activa",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 11.448980490049163,
+            "techo": 5.113594138107597,
+            "cola": 10.578029755915065
+          },
+          "distancia_minima_coche_mm": [
+            3.678692773608344,
+            4.907873419286042
+          ],
+          "longitud_junto_al_coche_mm": [
+            99.99395781120414,
+            175.997991987118
+          ],
+          "indice_techo": [
+            0.0007916470750286265,
+            0.003431267025742246
+          ]
+        },
+        {
+          "id": "T3",
+          "tipo": "activa",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 5.272383563878755,
+            "techo": 6.045866475711572,
+            "cola": 11.118172944633198
+          },
+          "distancia_minima_coche_mm": [
+            18.83379032524978,
+            15.217204451888712
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.0002483213246851133,
+            0.0037909142836048994
+          ]
+        },
+        {
+          "id": "T4",
+          "tipo": "activa",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 1.528189764920002,
+            "techo": 2.925784565125938,
+            "cola": 3.5783553940946025
+          },
+          "distancia_minima_coche_mm": [
+            25.051143264297124,
+            24.811147210720712
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.006770122516919747,
+            0.005979641056087325
+          ]
+        },
+        {
+          "id": "T5",
+          "tipo": "activa",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.424079360529089,
+            "techo": 4.756912426352616,
+            "cola": 4.973822410128285
+          },
+          "distancia_minima_coche_mm": [
+            20.86287472338027,
+            8.994816802311076
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            9.997334122607677
+          ],
+          "indice_techo": [
+            0.0002934914383707767,
+            0.00022610111576990374
+          ]
+        },
+        {
+          "id": "C13",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 7.123577174396625,
+            "techo": 9.715445014178728,
+            "cola": 7.07688588054001
+          },
+          "distancia_minima_coche_mm": [
+            5.495671252245761,
+            2.1545822221229387
+          ],
+          "longitud_junto_al_coche_mm": [
+            263.9996801504984,
+            264.44821178149226
+          ],
+          "indice_techo": [
+            1.9447505222628495e-05,
+            0.06173793576945311
+          ]
+        },
+        {
+          "id": "C32",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 16.596911641486233,
+            "techo": 6.570827078111579,
+            "cola": 9.177669700145893
+          },
+          "distancia_minima_coche_mm": [
+            4.591277095679628,
+            9.131992265528766
+          ],
+          "longitud_junto_al_coche_mm": [
+            39.99909694945659,
+            25.999671752160534
+          ],
+          "indice_techo": [
+            0.0002448294241888277,
+            0.012181890237555792
+          ]
+        },
+        {
+          "id": "C41",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 8.643221323620967,
+            "techo": 7.706393588518273,
+            "cola": 11.619649269693465
+          },
+          "distancia_minima_coche_mm": [
+            12.52714525929459,
+            12.36686224446105
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00015544851946711042,
+            0.005047031456202444
+          ]
+        },
+        {
+          "id": "C60",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 4.54761132590353,
+            "techo": 4.059492810765918,
+            "cola": 6.6328890228663315
+          },
+          "distancia_minima_coche_mm": [
+            19.649010350417026,
+            17.865760840631992
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.0002423406974958617,
+            0.003418467991679737
+          ]
+        },
+        {
+          "id": "C89",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.5479889804702787,
+            "techo": 2.468998207496608,
+            "cola": 2.5328592963699132
+          },
+          "distancia_minima_coche_mm": [
+            27.058139134606225,
+            27.68525199866494
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.0252969389738363,
+            0.021492368100684455
+          ]
+        },
+        {
+          "id": "I22",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.4265231906483287,
+            "techo": 3.7046342640906995,
+            "cola": 3.6410630772387798
+          },
+          "distancia_minima_coche_mm": [
+            17.911043471909036,
+            18.1994850501745
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00018837613251064867,
+            0.00020823611957178803
+          ]
+        },
+        {
+          "id": "I60",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.30810617703596255,
+            "techo": 5.236784318585218,
+            "cola": 5.054169449089478
+          },
+          "distancia_minima_coche_mm": [
+            24.070176604259988,
+            24.014281793681146
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00028133987484315324,
+            0.00024898337967998844
+          ]
+        },
+        {
+          "id": "D22",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.6752663392649232,
+            "techo": 4.342302041394141,
+            "cola": 3.6247452308139585
+          },
+          "distancia_minima_coche_mm": [
+            16.803115881680824,
+            13.216172840314258
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00021414166103463672,
+            0.0002914400290864267
+          ]
+        },
+        {
+          "id": "D60",
+          "tipo": "anadida",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.3861333164656874,
+            "techo": 5.856906344204285,
+            "cola": 4.578025025207381
+          },
+          "distancia_minima_coche_mm": [
+            13.004055554266206,
+            17.35944491145735
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00029916562439435447,
+            0.00025691547367147816
+          ]
+        },
+        {
+          "id": "S11",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 12.240474250203276,
+            "techo": 17.32997088237775,
+            "cola": null
+          },
+          "distancia_minima_coche_mm": [
+            0.327983915805824,
+            0.9321766112623067
+          ],
+          "longitud_junto_al_coche_mm": [
+            155.98947968855578,
+            207.99460729210023
+          ],
+          "indice_techo": [
+            0.00011593939880375738,
+            8.22691905849147e-05
+          ]
+        },
+        {
+          "id": "S12",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 3.316829869989322,
+            "techo": 7.0908081683287465,
+            "cola": 12.178381681638196
+          },
+          "distancia_minima_coche_mm": [
+            3.547826585617493,
+            11.332080165935672
+          ],
+          "longitud_junto_al_coche_mm": [
+            33.99932690769518,
+            0.0
+          ],
+          "indice_techo": [
+            0.000360693863717618,
+            0.000290447206755749
+          ]
+        },
+        {
+          "id": "S13",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.6521406180820409,
+            "techo": 4.349219852413744,
+            "cola": 7.790599893390794
+          },
+          "distancia_minima_coche_mm": [
+            17.3459379483321,
+            24.686364210061402
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00040002532001875686,
+            0.0002797632295629231
+          ]
+        },
+        {
+          "id": "S21",
+          "tipo": "sonda",
+          "clase_supuesto": "agitada",
+          "clase_malla": "limpia",
+          "cambia_de_clase": true,
+          "desplazamiento_mm": {
+            "capo": 14.377890725927076,
+            "techo": 18.31937738747323,
+            "cola": 23.269940283861988
+          },
+          "distancia_minima_coche_mm": [
+            0.3067310139605439,
+            0.22898130411061773
+          ],
+          "longitud_junto_al_coche_mm": [
+            201.9712009116673,
+            265.9905839421449
+          ],
+          "indice_techo": [
+            0.00011797240943260243,
+            0.00010616770067872897
+          ]
+        },
+        {
+          "id": "S22",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 3.5334228300766832,
+            "techo": 7.092537407930309,
+            "cola": 11.752451438452248
+          },
+          "distancia_minima_coche_mm": [
+            4.4187377143517645,
+            9.322720280371312
+          ],
+          "longitud_junto_al_coche_mm": [
+            33.99933937111427,
+            5.999967018757318
+          ],
+          "indice_techo": [
+            0.0004033918196680609,
+            0.0003180857232085539
+          ]
+        },
+        {
+          "id": "S23",
+          "tipo": "sonda",
+          "clase_supuesto": "limpia",
+          "clase_malla": "limpia",
+          "cambia_de_clase": false,
+          "desplazamiento_mm": {
+            "capo": 0.4406903948429744,
+            "techo": 4.780970971979125,
+            "cola": 8.057053322317422
+          },
+          "distancia_minima_coche_mm": [
+            15.05080125940077,
+            23.136331942014404
+          ],
+          "longitud_junto_al_coche_mm": [
+            0.0,
+            0.0
+          ],
+          "indice_techo": [
+            0.00029145412284125775,
+            0.00024991939147633364
+          ]
+        }
+      ],
+      "clasificacion": "resultado_calculado"
+    }
+  },
+  "orden_soportes": {
+    "SUPUESTO": [
+      "CELDA",
+      "M12"
+    ],
+    "MALLA": [
+      "CELDA",
+      "M12"
+    ]
+  },
+  "orden_soportes_se_mantiene": true,
+  "coches": {
+    "SUPUESTO": {
+      "clasificacion": "supuesto",
+      "origen": "Secciones de A6 sobre cotas del coche real divididas entre 18",
+      "limites_mm": [
+        [
+          55.0,
+          57.88888931274414,
+          94.0
+        ],
+        [
+          305.3333282470703,
+          182.11111068725586,
+          158.72222137451172
+        ]
+      ],
+      "volumen_mm3": 859780.844184475,
+      "caras": 864
+    },
+    "MALLA": {
+      "clasificacion": "Malla de terceros del coche real aportada por el usuario, escalada al largo publicado por el fabricante. No es una medición del coche ni de la miniatura Maisto.",
+      "origen": "Miniatura-Geometria/huracan/huracan.obj",
+      "sha256_malla": "7d41a42ff69387d1849ddb1b2ba918bf4c30df69d03fd8465c1696ec10a2020e",
+      "limites_mm": [
+        [
+          55.0,
+          58.197635650634766,
+          94.0
+        ],
+        [
+          305.87461563944817,
+          181.6532096862793,
+          155.72965240478516
+        ]
+      ],
+      "volumen_mm3": 971978.4694426706,
+      "caras": 690254,
+      "comparacion_con_lo_publicado": [
+        {
+          "cota": "largo",
+          "publicada_mm": 4506,
+          "malla_mm": 4506.0,
+          "diferencia_pct": 0.0,
+          "limite_pct": null,
+          "conforme": null
+        },
+        {
+          "cota": "ancho_con_espejos",
+          "publicada_mm": 2236,
+          "malla_mm": 2224.2,
+          "diferencia_pct": -0.53,
+          "limite_pct": 2,
+          "conforme": true
+        },
+        {
+          "cota": "ancho_sin_espejos",
+          "publicada_mm": 1924,
+          "malla_mm": 1947.9,
+          "diferencia_pct": 1.24,
+          "limite_pct": 3,
+          "conforme": true
+        },
+        {
+          "cota": "alto",
+          "publicada_mm": 1165,
+          "malla_mm": 1120.4,
+          "diferencia_pct": -3.83,
+          "limite_pct": 5,
+          "conforme": true
+        },
+        {
+          "cota": "batalla",
+          "publicada_mm": 2620,
+          "malla_mm": 2616.2,
+          "diferencia_pct": -0.15,
+          "limite_pct": 1,
+          "conforme": true
+        },
+        {
+          "cota": "via_delantera",
+          "publicada_mm": 1668,
+          "malla_mm": 1603.0,
+          "diferencia_pct": -3.9,
+          "limite_pct": 5,
+          "conforme": true
+        },
+        {
+          "cota": "via_trasera",
+          "publicada_mm": 1620,
+          "malla_mm": 1612.6,
+          "diferencia_pct": -0.45,
+          "limite_pct": 2,
+          "conforme": true
+        },
+        {
+          "cota": "diametro_rueda_delantera",
+          "publicada_mm": 655,
+          "malla_mm": 662.5,
+          "diferencia_pct": 1.15,
+          "limite_pct": 2,
+          "conforme": true
+        },
+        {
+          "cota": "diametro_rueda_trasera",
+          "publicada_mm": 691,
+          "malla_mm": 687.2,
+          "diferencia_pct": -0.56,
+          "limite_pct": 2,
+          "conforme": true
+        },
+        {
+          "cota": "ancho_rueda_delantera",
+          "publicada_mm": 245,
+          "malla_mm": 305.8,
+          "diferencia_pct": 24.8,
+          "limite_pct": null,
+          "conforme": null
+        },
+        {
+          "cota": "ancho_rueda_trasera",
+          "publicada_mm": 305,
+          "malla_mm": 309.4,
+          "diferencia_pct": 1.43,
+          "limite_pct": 3,
+          "conforme": true
+        }
+      ],
+      "solido": {
+        "paso_mm": 0.4,
+        "voxeles": [
+          634,
+          328,
+          164
+        ],
+        "fraccion_descartada": 0.0,
+        "piezas_sueltas_descartadas": 0,
+        "puntos_de_contacto_separados": 161,
+        "limites_malla_mm": [
+          [
+            0.0,
+            -61.925,
+            0.0
+          ],
+          [
+            250.333,
+            61.644,
+            61.742
+          ]
+        ],
+        "limites_solido_mm": [
+          [
+            -0.175,
+            -61.802,
+            0.0
+          ],
+          [
+            250.7,
+            61.653,
+            61.73
+          ]
+        ],
+        "error_maximo_mm": 0.3665720621744981,
+        "tolerancia_mm": 0.5,
+        "caras": 690254,
+        "volumen_mm3": 971978.4694426706
+      }
+    }
+  },
+  "diseno_seleccionado": null,
+  "clasificacion": "cribado comparativo; sin contraste de mallas, aerosol ni validación física"
+}

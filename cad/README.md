@@ -11,7 +11,7 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | Montaje C3 M11–M12 (mallas) | `generar_niebla_m12.py`, `preparar_niebla_m12.py`, `empaquetar_niebla_m12.py` (M12); `generar_electromontaje_c3.py` (M11) |
 | Niebla N3–N4 | `analizar_niebla_n3.py`, `preparar_niebla_n3.py`, `empaquetar_niebla_n3.py`, `niebla_n3.html`; `analizar_reparto_c3.py` (red N1 que reutilizan N3 y P1) |
 | Simulador A8 | `generar_simulacion_humo.py`, `preparar_simulacion_proyecto.py`, `flujo3d.js`, `*_humo*.js`, `simulador_humo.html` |
-| Aire A9–A14 | `simulacion_m12_a9.py`, `mejora_trazas_a10.py`, `orientacion_trazas_a11.py`, sus `calcular_*.cjs` y `flujo3d_a*.js`; `circuito_aire_a12.py`, `geometria_cfd_a12.py`, `openfoam_a12.py`, `postproceso_cfd_a12.py`, `instalar_cfd_a12.py`; `revision_circuito_a13.py` (A13, reutiliza los módulos de A12 sin modificarlos); `peine_trazas_a14.py` (A14, reutiliza los de A12 y A13) |
+| Aire A9–A15 | `simulacion_m12_a9.py`, `mejora_trazas_a10.py`, `orientacion_trazas_a11.py`, sus `calcular_*.cjs` y `flujo3d_a*.js`; `circuito_aire_a12.py`, `geometria_cfd_a12.py`, `openfoam_a12.py`, `postproceso_cfd_a12.py`, `instalar_cfd_a12.py`; `revision_circuito_a13.py` (A13, reutiliza los módulos de A12 sin modificarlos); `peine_trazas_a14.py` (A14, reutiliza los de A12 y A13); `carroceria_huracan_malla.py` y `coche_real_a15.py` (A15, reutiliza los de A12–A14) |
 | Electrónica C3-E1 | `*_electronica_c3.py`, `preparar_contrato_electrico_c3.py`, `compilar_control_c3.py`, `preparar_entrega_c3_e1.py`, `reproducir_c3_e1.py` |
 | Control Q1–Q6 | `control_niebla_q1.py`, `supervision_grove_q2.py`, `grove_q3.py` y `*_grove_q3.py`, `corte_independiente_q4.py`, `control_coordinado_q5.py`, `compilar_control_q5.py`, `corte_circuito_q6.py` y `*_corte_q6.py`, `electronica_q*_base.py`, `huellas_q6/` |
 | Antecedentes fijados por huella | `generar_compacta.py` y `generar_*_c3.py` de D1–M10, `preparar_recorridos_c3.py`, `preparar_placa_arnes_c2.py`, `verificar_espacio_e6.py`. No son ejecutables: ver [antecedentes](#antecedentes-c3-d1-a-m10-r1-n1-y-n2). |
@@ -167,6 +167,10 @@ Para el estudio actual de cinco fuentes M12: `python3 gtwind.py simulacion-m12 -
 ## Diagnóstico A12-C3
 
 Generación del dominio, casos nativos y controles del diagnóstico CFD A12. [Guía A12](../docs/45-circuito-aire-a12.md). La aprobación depende del registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, fabricación sin liberar y niebla OFF.
+
+## Coche real A15-C3
+
+`carroceria_huracan_malla.py` lee la malla aportada, la alinea sobre sus neumáticos, la escala al largo publicado, la compara con la ficha del fabricante y la reconstruye por vóxeles como un sólido cerrado en mm de miniatura. `coche_real_a15.py` monta dos soportes de A14 con el coche supuesto y con ese sólido, añade la zona fina alrededor del coche, calcula con las funciones de A13 y compara las trazas coche contra coche; `visor_coche_a15.html` es la plantilla del visor local. [Guía A15](../docs/53-coche-real-a15.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
 
 ## Peine de trazas A14-C3
 
