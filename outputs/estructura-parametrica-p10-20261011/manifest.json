@@ -1,0 +1,1888 @@
+{
+  "revision": "C3-P10",
+  "archivos": [
+    {
+      "ruta": "AGENTS.md",
+      "sha256": "d5cc59911ac26d71a8edeba9d62896c546f3238fa0647183e8a800cd70f6a5d0"
+    },
+    {
+      "ruta": "cad/analizar_niebla_n3.py",
+      "sha256": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504"
+    },
+    {
+      "ruta": "cad/analizar_reparto_c3.py",
+      "sha256": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117"
+    },
+    {
+      "ruta": "cad/base_suelo_parametricos_p9.py",
+      "sha256": "89abf5ec2788a7bd22b7a8f1a9fd7a53c2ddb8a44f63ba7e29bc079048948986"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/calcular_mejora_trazas_a10.cjs",
+      "sha256": "386eb6e935ea374361144f5901e01906ff89e9ba79dfec035ee5cfd466ba74fa"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/compilar_control_c3.py",
+      "sha256": "517ed71278154529b7301ae850fc4c95633f68ec72c6792eede13dd9cf9fd7d7"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/corte_independiente_q4.py",
+      "sha256": "553359ea59a9232b70044726c7d9ee98a8c164505530602c12ce6bfa506dc49d"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "cad/estructura_parametrica_p10.py",
+      "sha256": "80a81d8d42068dd7e978b4c37591565c5a8d4e272388de69672f6155fd6f44c5"
+    },
+    {
+      "ruta": "cad/extremos_parametricos_p8.py",
+      "sha256": "a9a79aae250f216f7819d4e3dc737cf690195c2211b035c3f4ba46e4d34629d3"
+    },
+    {
+      "ruta": "cad/flujo3d.js",
+      "sha256": "e7c972483666fcacec72a3674a6f69b7bb4850621021b1cd2b6ccf9b4de98966"
+    },
+    {
+      "ruta": "cad/flujo3d_a9.js",
+      "sha256": "15ff33e1e4fbef551f175048a145a429166b317f2b00e7be7ec6639f825049cb"
+    },
+    {
+      "ruta": "cad/generar_compacta.py",
+      "sha256": "be3540948ad8ec290f332fbf60c153c4d1597a89f9306a8f75c1826a87db3b74"
+    },
+    {
+      "ruta": "cad/generar_conexiones_c3.py",
+      "sha256": "2fe22c7b10ef6d33b7ef14000fd3ccd49a8dd06833d4951fd3970de8bcc44c0b"
+    },
+    {
+      "ruta": "cad/generar_distribucion_c3.py",
+      "sha256": "04c34cbf9d518c4dbeff4e40b7944937c9c93548d448723bde06d90b43329a94"
+    },
+    {
+      "ruta": "cad/generar_electromontaje_c3.py",
+      "sha256": "f517fc2033f0e0ed7936811cfe5f63e785d00a1d5d3cac9d313a91d9bb2c6400"
+    },
+    {
+      "ruta": "cad/generar_extremos_c3.py",
+      "sha256": "9f22f307d6f97f2e17ecc6543fb8cbd84c1b40d1f13698f829e13b5e306a5522"
+    },
+    {
+      "ruta": "cad/generar_integracion_c3.py",
+      "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+    },
+    {
+      "ruta": "cad/generar_minimal_c3.py",
+      "sha256": "1d3f03378c11d0712afc02b8908c26bf10d54b9f2b0d70b4ebf7b85eb8303416"
+    },
+    {
+      "ruta": "cad/generar_modulos_c3.py",
+      "sha256": "ed2a4f4d90bee946b1e60a59a0e059ec5b926a8589e0164cf971a7f35613be5a"
+    },
+    {
+      "ruta": "cad/generar_montaje_c3.py",
+      "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+    },
+    {
+      "ruta": "cad/generar_niebla_m12.py",
+      "sha256": "c78aac1d0ae5900dbdda58f0f2338792f3180612568fc1a99874f62d071fce88"
+    },
+    {
+      "ruta": "cad/generar_organizacion_c3.py",
+      "sha256": "d268c6bf49f44d61e28f35a9ce26f2d5d478a5679bb11a6bce9f0378830d2c22"
+    },
+    {
+      "ruta": "cad/generar_retencion_c3.py",
+      "sha256": "94c15982a6210ae87b8bb5bdf9ca224a6fec6d374dc9f7394824a891adcd0bb2"
+    },
+    {
+      "ruta": "cad/generar_servicios_c3.py",
+      "sha256": "411a01c4e1374cf7b478f4391c54a6039f86f3244b2ccd636da9d8152f444549"
+    },
+    {
+      "ruta": "cad/huellas_q6/SM8-DCT.kicad_mod",
+      "sha256": "3751634722acf5d082ff420585d36df4b923f3df49e76c94521a46f2fb9590f5"
+    },
+    {
+      "ruta": "cad/huellas_q6/TP-1mm.kicad_mod",
+      "sha256": "590f8bf23a6f3aab0484b88b08518909c34420873699be185fce25f1e62a8116"
+    },
+    {
+      "ruta": "cad/huellas_q6/VSON-8-DRB.kicad_mod",
+      "sha256": "d3a3c2322ae75d69ded92a624bda1325b4a09ec4fbe1a740b94c6641a21af6dd"
+    },
+    {
+      "ruta": "cad/mastiles_parametricos_p7.py",
+      "sha256": "2fa633973e48724398443f8c26638f949c7c07e8abf4660bafa2c8f4359f83a6"
+    },
+    {
+      "ruta": "cad/mejora_trazas_a10.py",
+      "sha256": "aa327553a0fa85bd932669f8080864487d40b87ec1bea57cddff79eb21b4abf9"
+    },
+    {
+      "ruta": "cad/normalizar_electronica_c3.py",
+      "sha256": "050a6c45b82eb009e5b220cdd1df057422cf79f78156dbda79c28a13263197a4"
+    },
+    {
+      "ruta": "cad/preparar_contrato_electrico_c3.py",
+      "sha256": "7458068ee6685d854fe1908035d0a594e172809dcd50e9201f3b37bc7ecbf917"
+    },
+    {
+      "ruta": "cad/preparar_electronica_c3.py",
+      "sha256": "2fc9f9ee9702b3c65e33b2d63254ddec1f000d47a4f43d5896b09d59d87f353f"
+    },
+    {
+      "ruta": "cad/preparar_grove_q3.py",
+      "sha256": "d79db391585b00ded2d1533c239fdded42f989cbc1b850a1ea03f36565b49d3b"
+    },
+    {
+      "ruta": "cad/preparar_placa_arnes_c2.py",
+      "sha256": "025e89515f7f6bb0e0cb671a79a112075fab4e92680cc813148abcbcec3a62c5"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "cad/requirements-piloto.txt",
+      "sha256": "4ffa0bf986ed782fc2d246f2c1c3fb74ed5dc2b1249cb1b237a0e99681596372"
+    },
+    {
+      "ruta": "cad/rutear_electronica_c3.py",
+      "sha256": "c9386069a45f082ad70461816f75f9f1253d5129f9c17610a87f6ba580040ec2"
+    },
+    {
+      "ruta": "cad/simulacion_m12_a9.py",
+      "sha256": "9b66f5c509d452411abecd1af803b097c19ad6f72160f8836a8ce2dbe1ba67f7"
+    },
+    {
+      "ruta": "cad/soportes_parametricos_p6.py",
+      "sha256": "25ad8fb8e213400a85d36ac57549c49be6ce276b083cea8fc2bb4602a7592bf4"
+    },
+    {
+      "ruta": "cad/supervision_grove_q2.py",
+      "sha256": "cf3aa882bf75fe7741b9e311556a62095dda1974c07c8cb6d90883b9719b8ca2"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    },
+    {
+      "ruta": "data/atomizador-seeed-p3.json",
+      "sha256": "e187768470d1851b9c325915981c4a9054de2d3757c466310987f4739f3421e2"
+    },
+    {
+      "ruta": "data/base-suelo-m12-referencia.json",
+      "sha256": "15dd7d6afcbd8f734f7444df33c5b47719eef5bbfb47027135eb3ada88723393"
+    },
+    {
+      "ruta": "data/base-suelo-parametricos-p9.json",
+      "sha256": "f225135d18fedde77919e04cce561942140fd8fab8d2e78dfdb41ea9ec122fc4"
+    },
+    {
+      "ruta": "data/boquilla-m12-referencia.json",
+      "sha256": "a53a9404b285583f5f0bd9831399054f4551c750b1a24bfded96815a9d6696c5"
+    },
+    {
+      "ruta": "data/c3-conexiones.json",
+      "sha256": "332eda9d1e4e243bcd1c8dac8f51070b0242a7f7ae29be9db753b3edca709158"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-electronica-q3-resuelta.json",
+      "sha256": "3ad108041d8066dbe265ca11a69a20c6292e55c12964d0f4cca55bcb0dc6be9d"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/c3-minimal.json",
+      "sha256": "9c43057f9a45aacbf39e78c48ce218b012652fd4cf2c4a4c3489ff8604e785cc"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "data/cad-campana-p2.json",
+      "sha256": "1b4664d9bd29ec63e612b01e4fc8fa752fb087f0bef1b5333f158aef216f635a"
+    },
+    {
+      "ruta": "data/cad-parametrico.json",
+      "sha256": "56b74b05e035d1f2e2b1a00224a13cdcb4ec8b42550847dd7766d23f0f9b0ee9"
+    },
+    {
+      "ruta": "data/campana-m12-referencia.json",
+      "sha256": "07d5ed453e1fb5d6b1129cca10af1d31e89185840a5240965bdf5dd65d9c66ff"
+    },
+    {
+      "ruta": "data/circuito-aire-a12.json",
+      "sha256": "8c8fc111c19a7eea6f791bb4ce89ab5024db9eac3804a45650d9264db0442017"
+    },
+    {
+      "ruta": "data/conjunto-parametrico-p4.json",
+      "sha256": "6f1cde14131555cacab026ead41e45d9e2ede1b5ad7ee2f1aaeca2aac4b3ca7b"
+    },
+    {
+      "ruta": "data/control-coordinado-q5.json",
+      "sha256": "fc4036cc604f98c3bd0e4de1e4ce0d89337362badcdaa5a8898442bcb29f940e"
+    },
+    {
+      "ruta": "data/corte-circuito-q6.json",
+      "sha256": "b07859d2705e24ce5240cf72443ef06f07e5063b0f9dc14a5fc96f85074d3540"
+    },
+    {
+      "ruta": "data/corte-independiente-q4.json",
+      "sha256": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8"
+    },
+    {
+      "ruta": "data/distribuidor-parametrico-p5.json",
+      "sha256": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25"
+    },
+    {
+      "ruta": "data/electronica-grove-q3.json",
+      "sha256": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f"
+    },
+    {
+      "ruta": "data/estructura-m12-referencia.json",
+      "sha256": "ccdb3ac1d22e3dfc870399419713a3b6eba23eed396a117ba2611fbabb426b18"
+    },
+    {
+      "ruta": "data/estructura-parametrica-p10.json",
+      "sha256": "9ce5841ba92ee39fc72d6b73611e57d94ff9e771a9d3dbab9a4119bdf7d16b13"
+    },
+    {
+      "ruta": "data/extremos-m12-referencia.json",
+      "sha256": "022323f7c07bb9fabee722e09c361c908ad85df2caff880f2a2bd9ffbbbde719"
+    },
+    {
+      "ruta": "data/extremos-parametricos-p8.json",
+      "sha256": "3149eea465006cf0c31b914eb6a723fb874e1fec7fc42d807a0c8d923dd646a3"
+    },
+    {
+      "ruta": "data/fichas-corte-q4.json",
+      "sha256": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c"
+    },
+    {
+      "ruta": "data/fichas-corte-q6.json",
+      "sha256": "9e44c1da56704544567dab46247ae6a2a46f25fa164bd1a8ad72acb0de32e7fb"
+    },
+    {
+      "ruta": "data/fichas-grove-q3.json",
+      "sha256": "1a856c51e5c5224d1c7f2dcca7f86c34c80c8b295e5fd704a969fd58895055f9"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/tps3431.pdf",
+      "sha256": "99bf5dbfffe06e8f85d9a86cfb777a0151e85b4a103033bc025f4897a0bdc6f3"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc1g02.pdf",
+      "sha256": "38895735614b7fee3e6ccee1c02026dc1256ff83da5375cdcc4022ad84460d0f"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc1g11.pdf",
+      "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc2g17.pdf",
+      "sha256": "624dbe55679d2fed4123b0d7708cd0d295efcc78de395e71a0caf5cd13cbc216"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/tps3808.pdf",
+      "sha256": "74d889c0f68af88032f1633c26381817cc03e10d9fd3b4c177a044ad3ed86eed"
+    },
+    {
+      "ruta": "data/humedo-p3.json",
+      "sha256": "9a6604024878ccafb40ef501c844c787ab200adab8b5d7e0dee046a7706fd9a3"
+    },
+    {
+      "ruta": "data/mastiles-m12-referencia.json",
+      "sha256": "c75c99f7590b1810abc6b66219daccdfdc9f59396368f4c9d8ac87ac1ddf9936"
+    },
+    {
+      "ruta": "data/mastiles-parametricos-p7.json",
+      "sha256": "f6c347584c1e82acb16fbaa0d04e0aa49fc4baaadc80e88b01480bc53169ac18"
+    },
+    {
+      "ruta": "data/mejora-trazas-a10.json",
+      "sha256": "61b10d7be6c596be4597828b6f7412975f7be4068bb0018da010d883f0a44fc5"
+    },
+    {
+      "ruta": "data/miniatura-maisto-31391.json",
+      "sha256": "d2fc2003223b36785e679ceeaa989052b1f3cd42f5dc642d1d6bdc81be142c9e"
+    },
+    {
+      "ruta": "data/orientacion-trazas-a11.json",
+      "sha256": "4adbd9dabeadea49fe730625c1baa991f94fc703627b04f0cc74ac94c4c0f2d9"
+    },
+    {
+      "ruta": "data/proyecto-activo.json",
+      "sha256": "1b717c3c335d0f2941af92ea9c40da08bf82a3799e5cfaf24746fa7fc8a7589f"
+    },
+    {
+      "ruta": "data/revision-circuito-a13.json",
+      "sha256": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "data/simulacion-humo-a8.json",
+      "sha256": "fe0a0636df4638bf81c753c97565fca2aaf86054ba95877bdc9470227c37508b"
+    },
+    {
+      "ruta": "data/simulacion-m12-a9.json",
+      "sha256": "f39040237fdd7520b1fc878504678edb323fbf3727a34a7714efd182ccaf40b6"
+    },
+    {
+      "ruta": "data/soportes-m12-referencia.json",
+      "sha256": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96"
+    },
+    {
+      "ruta": "data/soportes-parametricos-p6.json",
+      "sha256": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "docs/36-electronica-grove-c3-q3.md",
+      "sha256": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a"
+    },
+    {
+      "ruta": "docs/39-conjunto-parametrico-c3-p4.md",
+      "sha256": "fd809f1ef435f0d5ab3f299ff199a1daef04f0670181aa29ac66e4f5ed2aa012"
+    },
+    {
+      "ruta": "docs/40-distribuidor-parametrico-c3-p5.md",
+      "sha256": "aa9f5a8f80f9faab8ca5cb49b52c51fab1a6e2f6ded41a24ca70365df8b3e153"
+    },
+    {
+      "ruta": "docs/41-soportes-parametricos-c3-p6.md",
+      "sha256": "1371d2ddf2c6804aac5e3370e94438a253bae385c50b2cb3e1e3b1ca2b231cc1"
+    },
+    {
+      "ruta": "docs/48-mastiles-parametricos-c3-p7.md",
+      "sha256": "4563ed0d9b5d7b9373db3e2891f52bda1813ff7f89c27f40e3bd586fb98be6e0"
+    },
+    {
+      "ruta": "docs/49-extremos-parametricos-c3-p8.md",
+      "sha256": "1de7f4e5e54730a686d95576903544acf0ac9a3f4b001f6122af06174a209c88"
+    },
+    {
+      "ruta": "docs/50-base-y-suelo-parametricos-c3-p9.md",
+      "sha256": "adbd97bf8bf1f9841354d6eaf5625ebc6fcfae85e49729b13a91bb177dd87aa2"
+    },
+    {
+      "ruta": "docs/51-estructura-parametrica-c3-p10.md",
+      "sha256": "c3ae7d80ddaf3705f771c549c5b25569ef14961492b79c9892026a9de77c1a56"
+    },
+    {
+      "ruta": "electronica/c3-e1/colocacion.json",
+      "sha256": "955565eed187f3be94766783716fe48d1a445ce215a859a74a0698290957792f"
+    },
+    {
+      "ruta": "electronica/c3-e1/gtwind-c3-e1.kicad_pcb",
+      "sha256": "6156ac31f99622b479d2297003dbb3e509a1c9c78e908155e82809a9852616c8"
+    },
+    {
+      "ruta": "electronica/c3-q3/pads-redes.json",
+      "sha256": "7f49c7f472eb7042dd4480fcd33345b2f24c4c5a781553a4f12316dab55bc269"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/perfil.h",
+      "sha256": "f91ada93b84be87b12b1093efcf196402bd7755dceb5239abf3c488b701027ef"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/README.md",
+      "sha256": "1e31933be82762749f7806eef4024b33055868d79d04ba54d59874cf6e81c76c"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/ajustes_grove.h",
+      "sha256": "4f225c9902be26c07cf5c12b8aae4eac6dff6968b149f6663a8fa46a2a71616b"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/gtwind_c3_q3.ino",
+      "sha256": "4d605f991db14aec81d107d77d3cee0dc98537bf4036143b6ca0188450d861bd"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/perfil.h",
+      "sha256": "26290218ef86b107712c43758d5076c60320bdafc859efe261e654a7e5859183"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q3/supervisor_grove.h",
+      "sha256": "33a73fb1defea1b7b34c8d93f69064df2aa3d8eba1fc94fad79ad87325228f10"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/README.md",
+      "sha256": "eb050d33a8e8034ac783d4d20ebc9935325f574f1c0d108ba8a754d20c55b9ca"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/ajustes_q5.h",
+      "sha256": "97808246642bc2ad228dfab49d300c055db4e06a508c53bccf17899b2e3dc92f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/control.h",
+      "sha256": "d1493254660d363c8b75bb81a6830b1e6e1362f68ede39416ae6262e4f7f7381"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/coordinador.h",
+      "sha256": "950ec300806f1c8274edbc1dd7984059c178a079744a1dbe7e8c8a03fa688b53"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/gtwind_c3_q5.ino",
+      "sha256": "aba3b13ab88cc8844891e31d1f6f01eac3e47e711d6ae7d624570863397e1cf4"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/latido.h",
+      "sha256": "e94c587dbad248418e63eba06c7a77eb12316943aa82031a4d83e5d976487426"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/perfil.h",
+      "sha256": "1b5840c9e510f2d44fddeed24bf043b35d847bf6d10b6b8d798977d584ed898a"
+    },
+    {
+      "ruta": "gtwind.py",
+      "sha256": "85f00c73fec88ef8fc4b22ec675be7bc8c4d804f90152ad3ad52f9989c3925bb"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/C-0805.kicad_mod",
+      "sha256": "99fff2e6692af4126feb9f9ebdfd454834bf414b13d04be0d075dffc23cfbd02"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/R-0805.kicad_mod",
+      "sha256": "34ef5a7238e8aa2622071b1ded0ce1aaaf9fd5fd2fa2d5e9914f8ee250ac3f7c"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOIC-8.kicad_mod",
+      "sha256": "c11287038ffba034da8faed0c90c4ef9d7d34bb728d370c841215c275677dcaf"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-5.kicad_mod",
+      "sha256": "559f4c60fd9a2f3b575b5c4efb9bcb51863ea2c8e3837c27504059c8fa704827"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-6.kicad_mod",
+      "sha256": "fa43b3b798136815af9733d3fe45e1547111765e49c0274d86c8ea7942f8e63b"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23.kicad_mod",
+      "sha256": "db5b998f0d36708205a4b8edc0db1501deb0246a81b52e9cb036cfd58b7570d3"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TO-220.kicad_mod",
+      "sha256": "d736a000415c944a7f1f47f396c126a4b78c9a96d6f81223ba1df51c9352f2af"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TSR-1.kicad_mod",
+      "sha256": "c2ef3bce5e591cd4ca4d1afbbc107ed98fb273d4b69d78f4389f4fc13536dc67"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/3d/vitrina-ensamblada.glb",
+      "sha256": "7c1730b646bc2f72db6e4712357ac0397e24cd854a80e80f70afae8d39fb2946"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/catalogo.json",
+      "sha256": "5d86145b662129fb5260b0b4b1b8ce98e24434ee560fed6c40b04b7956834cf7"
+    },
+    {
+      "ruta": "outputs/c3-electromontaje-20261006/verificacion-montaje.json",
+      "sha256": "81999276306fbeb77506809c586f516d8de764e50824ef3ce62d5efd9748c994"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_1.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_2.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_3.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/apoyo_rueda_4.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/bandeja_deposito.stl",
+      "sha256": "f6f696e9ee36d1623ecd2766b671906110fc7512480d5fd1061de76fe3f6f109"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/bandeja_fusibles.stl",
+      "sha256": "5f430417235146eed3b9e0795d5041db370d333f96e3db354e631d1168099b20"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_1_1.stl",
+      "sha256": "7fe258cbc1a5f5910e171104e39a519122ba824e1278fb30e7aeab242ce2c7df"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_1_2.stl",
+      "sha256": "7d2314faf8fe1b94840103a370cf235c03f38390be21be8b74621a60c2c60d16"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_2_1.stl",
+      "sha256": "25f44b60482ae4d08c4944b077290ce0f1acfb6922b923cca7955a8ae79c3c0f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_2_2.stl",
+      "sha256": "741032ea8cdeb3b26556c735cc73e9d5e827a505f04bcd272a8ab8753ce2c804"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_3_1.stl",
+      "sha256": "af91b252a7d5e087aeb0c24aa937bb105fb13ba8637d5006a4262154d79afce4"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_3_2.stl",
+      "sha256": "9ab1df914b1864f25c7bddfc9c41d0d1d2df1227271b551f6b82b49c35e17206"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_1_45.stl",
+      "sha256": "ea8bbe25d1cc6a33ad97a0ba54faa8a33895340ea1e5e17e899ebee31a89a3be"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_25.stl",
+      "sha256": "570875c20da19b67ca89102115988ddf3459e29556d4beec14a7110dca1394ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_55.stl",
+      "sha256": "ae5548dc200580491c412107b3cec4acfc5fc70e0c56c4f68dd21d91bfe6b3b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_2_80.stl",
+      "sha256": "c0e666cc516408c6e4abd5f5ec60c6f572f4d713d5a03413b41a20c961ec480f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/boquilla_3_45.stl",
+      "sha256": "6e1835a18fa9098b5eafb69b0b8b8c854aabac5b96d9ed910e7e8afd7dc5f6b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",
+      "sha256": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_descarga_ventilador.stl",
+      "sha256": "a5f02293e3286fb55d6accb26a97b5aa15d52281ec6bfab20f6f1bc42ee55da6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/campana_deposito.stl",
+      "sha256": "ce5f279f9bb652ff3d551ee04327b4f0a10ccabf73278b2a56b64538ffc9809f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_1_1.stl",
+      "sha256": "1bddc3b0d6780483d3fa491242ff4b56e7bc1727beeeb6c8c31c29725b57c4d3"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_1_2.stl",
+      "sha256": "f94893f25106957892bd0af93955665a0b50cfc8e4104da22a28a03c78cae70e"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_2_1.stl",
+      "sha256": "9ab58e495bb84a2b0161e79d8ecbe570d5a30e20d7ecb9b50072ddedfba8cfac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/canal_luz_2_2.stl",
+      "sha256": "45ec6eea281f137a90ddd996ee5c4ee267adf95ec21f3303530f946eca4a8993"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/conducto_descarga.stl",
+      "sha256": "1230a923ecb763f77eb3e85d19de876f628a292d2f60b1af797afb55f2a7b0f6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/conducto_entrada_1.stl",
+      "sha256": "5d43aacf49cfff5a043b07c2abcb170e7f8dfee2682fc523c1884405d8c2cad2"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/conducto_entrada_2.stl",
+      "sha256": "a19b150236b72edc40603058ae6ac0213587f7deeb1a19a16ce77dce2c1f581f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/cuello_colector_ventilador.stl",
+      "sha256": "52c62a78eb4ae46b4c8d8ee47d8ee173602d5a7792100491686662db53ba003a"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/cuna_distribuidor.stl",
+      "sha256": "41b40b94a333d6d475ee37967d8e669bd0c7356b133763ce094658ea4df21843"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_1_45.stl",
+      "sha256": "a94840dcae708c470b08b52eaebce26815bfb7482e9efbcd281f519e65b26f98"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_25.stl",
+      "sha256": "529c6af03f3b204646b97e7a5bb0df8447ed70ba2757883d67423477c67c3914"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_55.stl",
+      "sha256": "93d4d0f7b3a1b9bcff6b3568b26e09461fa55016d3d4d4054c78c166902ebe75"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_2_80.stl",
+      "sha256": "7b3bf600121d1eae0144a8d04d413e726fa199c4bbb7f397bc4aab45a07e7ed3"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/guia_tubo_3_45.stl",
+      "sha256": "e5b93b04d551b2324c0ebee71d7ef71c1020dffa8890849af3daf4ab1f082fae"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/marco_distribuidor.stl",
+      "sha256": "6a7de4603e0c952cc077d9b51aeb4f737cebc25ca6744839c6c811f0ac67514f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_1.stl",
+      "sha256": "095b395da3a240d5c3c947b70eceb3976bfa9014f4db49147d5e3d2728c992e5"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_2.stl",
+      "sha256": "ee6742b929c69539b6eeaf92922e9cbb14d04a2b6e92dd36147a86b12abbdc5c"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/mastil_boquillas_3.stl",
+      "sha256": "8e32dd179a4a9690937cb8663de7e2723dfa6eb9595176a43f8f9d4c7a46f45f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_COMUN.stl",
+      "sha256": "29ac8bffcc9c7eb12e3bd62997687660ba2847932ce44530e00cb9ce3eac63b8"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T1.stl",
+      "sha256": "eca7ff15bd43049447eb4b6dd202779adddf49ff79f69154b236f4a3e991f9dc"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T2.stl",
+      "sha256": "1acb4c0023758dfbdeea6276b36f8eff3f87424f59c9a92f019e74dce478ee0a"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T3.stl",
+      "sha256": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T4.stl",
+      "sha256": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_cartucho_T5.stl",
+      "sha256": "7c11cc07a296b3f79a6b0f03621c2230a30cc49123c653648d9b61a31703ddd4"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_distribuidor.stl",
+      "sha256": "18d264243749891997ac88f6636e12463ea05df19bb464f7ca4869224f175446"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_reten_entrada.stl",
+      "sha256": "40d5344905870618b4c1c028d6ea946f55da532b0492a2cc3905c8e17a31968a"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_reten_frontal.stl",
+      "sha256": "3decc495fd84f6819a214e6b858a0a675f6a36c38e318c4891c0fa7e2529109b"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/n2_tapa.stl",
+      "sha256": "7b3b4239c0802e23e8c1bd78232cef861890c6a083722f500ce154a04811549d"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/pared_salida_1_1.stl",
+      "sha256": "b78cdbecca42d89895089519d74735ad924b23c65599fbaa9dc75d7b5f41475a"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/pared_salida_1_2.stl",
+      "sha256": "78ac92ddafc2c6e20b1db2de7210cdaca6e4d807ca79a743a1c0205b8abb7620"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/peine_cables_frontal.stl",
+      "sha256": "6b0990173328445684b7d4742cad76507bb0198288c48eff6be17ff3f613cc98"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/peine_cables_trasero.stl",
+      "sha256": "16d6d4c49a7fb8083c9706d8b7cdb009f903d9e0658f1af0131109d3b2bbad19"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_1.stl",
+      "sha256": "e203cf2201b2560c6470dc807fe9ada97f37edb8cb90c7e620a4ecdaee45dfbf"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_2.stl",
+      "sha256": "897c4ac8a9352bed6cb4f04cfa45b47cc009b13a58e6721c8919205c0b4cfd17"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_3.stl",
+      "sha256": "02db3505c940ae81824bdf04d7fe98a2bdd2e583e5fb549131df741b12251465"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_4.stl",
+      "sha256": "b45daa16b765757ba9fb1bda66a50ee280969edc542ec3827710c273450d4e8a"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_5.stl",
+      "sha256": "eab3dbd73e2dd3729614c33489b64640db96f5d7b3aaf3fe77822a5f6ca976ec"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_union_base_6.stl",
+      "sha256": "35aabea61f93e5b7411cec819c63a128078e163282bac0d8d379aea173188e64"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/placa_ventilador.stl",
+      "sha256": "96c3c6bd1a44150d775d46ead32c870ac5f06232ba0b8a78cd6f729801c51278"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/plenum_entrada_1.stl",
+      "sha256": "961b802be1e088387c4abcb74995ef6aff3e0edd19e8515fd6d0404ea18b1c06"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/plenum_entrada_2.stl",
+      "sha256": "77dd9bbfb8bf0f472eb0c5462ccb3519ca48ebc9630202c226170f10d199d495"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_central_1.stl",
+      "sha256": "b67c840942467194f0e9b46ba492fd666645ea8a8fcbf770ccab3dd8c1689505"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_central_2.stl",
+      "sha256": "9fb1914d3ed6e4a5ee9e2d3d694359aa98691aeeb147801ce768897bdd35b9c8"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_lateral_1.stl",
+      "sha256": "064c47fd093d50f7571a623de8b238ad58236c141fd7915177642aa58c3ee8d6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/puente_suelo_lateral_2.stl",
+      "sha256": "70a431261f08f603fc3c27c408ec918fdf23dc7277abbfb3c79d396541a800ee"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/registro_caja.stl",
+      "sha256": "771e9bf6cb0410ce5ae3928abce3a598bc71cb9ba8ab13a7f360767a6821a252"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/registro_suelo.stl",
+      "sha256": "5c8ca3d6c185dbdf488a34d7f06b5833b8ae04a79bb17cca148e44a5458b9ee5"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/rejilla_salida_vertical.stl",
+      "sha256": "c28d97f7d659feaee59a9c6276a1d3a9df64913acfb677d222ffab1a485117ea"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_1_1.stl",
+      "sha256": "41bd35151c7714abfdfbba4459628a07572b55b601791e197a09e9e99ab282d1"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_1_2.stl",
+      "sha256": "b169e68e835e887ebbcd303d354f4a37ae3c75578ce81d4bf2f906c72d34b75e"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_2_1.stl",
+      "sha256": "ff90dc9bc767066e0841afeb9be264e72dc3d437a0114b6a1990e0a0b8bf091f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/retenedor_led_2_2.stl",
+      "sha256": "fa41b7732ac72a786dde61545334381f5f152e66f3ea41324ed4fadddb124bbc"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/soporte_nano_desmontable.stl",
+      "sha256": "d5551b0b0b4572f421e66f4fce5c62b2cd0eeec8f78a591e209785ef24124bc9"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_1_1.stl",
+      "sha256": "d3ad47b1b7cfef57f039bf6dc2edd7b96e2eb38d4e93665401c2504986f9f3bd"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_1_2.stl",
+      "sha256": "1b7bf4c15ec96ce8cf8a5c26a038602b01da919c433e1cd75a742edc4e8b00e0"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_2_1.stl",
+      "sha256": "187b7c6d3ab45cfe02a4ebcf19e39ad829e1d814484302a64b4f2743d197902c"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_2_2.stl",
+      "sha256": "03301848a262a91b64b93a986a9d8e853b7286284d4340bb1913e6aa02f0751e"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_3_1.stl",
+      "sha256": "7172ce75c46f801823e79e7ba8b238d6352984850a3c7482e40a11e9b60d4b35"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/suelo_camara_3_2.stl",
+      "sha256": "56a382200963cbbbb0a1e6e83cdf0458bfb76c80bcf789505a35473b68c8392b"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_control.stl",
+      "sha256": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_entrada_1.stl",
+      "sha256": "b88f2caf19f58b4e343fe93aad1777b3b8780ae46a77a4ff9681d56a211c4f41"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_entrada_2.stl",
+      "sha256": "ac352e94430bf834de8b0ddeb4eb5688a2de47663d6f0d2325465e313bcf4562"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_1_45.stl",
+      "sha256": "90f55e5f0747c3d191e44a9608411472c5c13aec875fc1f4d1ecbd6e9f66b1ac"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_25.stl",
+      "sha256": "15354245aa2f39aa5a79ae67e34d2509c24a9c61fc3937417c58aef606c4f520"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_55.stl",
+      "sha256": "fda5c303fc598729d901a8c17db37a0113be899fbb1a8e03f1f2274ffb236012"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_2_80.stl",
+      "sha256": "7349baceaa9b85274e5e850a7ecdd007b260b24be075d28c502fff6cf94201c4"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_guia_3_45.stl",
+      "sha256": "d6c44e7db71e4933589b53c55de76c097251180875c981ff9e0cf220c9708554"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_peine_frontal.stl",
+      "sha256": "3455ca5f2c68438923332aba6da001e371eb8c0c9bb19f7ac960ce5593e3c1ef"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_peine_trasero.stl",
+      "sha256": "34324319347f9b33825c41baebfd9ee88c5b59b18ff3040dfb8ecbf5fa4eae2b"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_salida_1.stl",
+      "sha256": "18865194bf23375888842fcdeb8d3ba285de6855484d9081cd0e8fa140b5faa7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_salida_2.stl",
+      "sha256": "f7f69c78d5dbe7f8f6baf5a965f66b0d4396701cb87fafda047f7f1618b64aca"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_1.stl",
+      "sha256": "f9ca0c0a78d887cf8f9e12a107247aa8a8db90e24cc512268752ff14c30b0ca0"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_2.stl",
+      "sha256": "16d688763b99c5a43f71833189c9312cd9864a0620d64fcc48f54bdd0a6729af"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_1_3.stl",
+      "sha256": "4928c204771303406933fb907f7c13a38e484bae0be817f708294e6c11d41f0e"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_1.stl",
+      "sha256": "c16840f68f3e9c62510d3e60abbbbcde9e5a4fe8a4fdad4f45d32adaef69dc5b"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_2.stl",
+      "sha256": "348bcb3518ffb86f8e0432289382d3d75f38b73a997b1bf12ed17433ceb35e16"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/zocalo_oculto_2_3.stl",
+      "sha256": "e61a01a2fc25707ea29e5f2d3de4c8935696d43dcfc7e842fa02e245599d90e9"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/inspeccion-condensado.json",
+      "sha256": "aa71105f7c7e7f0e1c8edfdb5d83042c28dd65ec44f00411813be56932b46c7b"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    },
+    {
+      "ruta": "outputs/circuito-aire-a12-20261010/geometria-registrada.json",
+      "sha256": "ce5cc653e37c407072bf068ec8846bee52078044a9fcb6bdf17fd50244af16e0"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/LEEME.md",
+      "sha256": "c3ae7d80ddaf3705f771c549c5b25569ef14961492b79c9892026a9de77c1a56"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_1_1.step",
+      "sha256": "10c94157bde2fae7e695f048141ee7594e7305b0735d3afef9070b57a3e9b085"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_1_1.stl",
+      "sha256": "0c3b56defd94b3506468086f1adcdd4fa9939e5d0d025dca4cd054723871a6ec"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_1_2.step",
+      "sha256": "150692d62688211344b6d765f7206ca725f60f581100d8781cb99e8beda55ace"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_1_2.stl",
+      "sha256": "069e0dfc57b413d14e937f7e1c19bbcd5869f2b6a568d89b7679e18bd3f309a7"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_2_1.step",
+      "sha256": "d3a6ff26639f698a44be8c0c6c014e3b7d9fc13c43c423a76d098fd3eaded523"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_2_1.stl",
+      "sha256": "080b0c954cb412ef96117545507e08619bb7b91a4090aa5342cb6f44a35fcfc4"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_2_2.step",
+      "sha256": "c9476635c330ab3c35993a0bb2247129dfdb9dd8c8d110510c3d578305450fd1"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_2_2.stl",
+      "sha256": "e1baac02a1ddc28141dbd89f7d549204ef9215c16b27e1265aab512104143e67"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_3_1.step",
+      "sha256": "a99857d26708ffcfbdfd9c583d6c90589298019a96ca5db11260c0778f157b78"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_3_1.stl",
+      "sha256": "3de14274a0177e179abdee8193d49ff2b672e10b22a4a52fb12378ee33a923e1"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_3_2.step",
+      "sha256": "7ce33d3b05a75de3b1855c2275d4e0b3ed72c284f1edae8a7f9e85b6662bae38"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/base/base_3_2.stl",
+      "sha256": "6e57f873fd6c2ffad47ac919edeef3f6ce2f95f540ea7b9fb6086b32e7b6553e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_1_45.step",
+      "sha256": "5bf756a2fac4163d5e821a9e3dfd84e516f5ae10fb85d7bfaa4ab49bcbd64aac"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_1_45.stl",
+      "sha256": "76619970980269b0a8f9ae81fef55efbdfaa23b67fd48c0ee6fb814bcc4e1a9d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_2_25.step",
+      "sha256": "dc063ffb4ac09ac587066c568ed590e97f21046e434bb1c3a3a67e4da39e14dd"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_2_25.stl",
+      "sha256": "e09131e50727fd4ab65b57800653065539da3f8d24ef1639a23a41b90ff4a285"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_2_55.step",
+      "sha256": "ba662773863dda68a8682bd9bfcd7b07e4d685966a676c1849dcf9e6465443d8"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_2_55.stl",
+      "sha256": "998576297f1dcdfff5880a7a837ba6d8e3138d4b489c1ec38aa900d0e2910868"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_2_80.step",
+      "sha256": "8348fa9a354773de5da0124fee34bfe8364cb3bf6f22c4bcd3b5757184282d81"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_2_80.stl",
+      "sha256": "ac3e12525ed7bc1eb9cd6f0c9b97a5c56a66210300b5167da996bf1d37856f82"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_3_45.step",
+      "sha256": "9404f625709f0523c33b9090b5ecd900e03ea8650a93d16a8716114397a512c4"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquilla_3_45.stl",
+      "sha256": "a3c9fb52de5e65378337211c435df8791726877c811580ec26b02ed90af6901f"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/boquillas.glb",
+      "sha256": "62d2675d6f6d594af82ab82ed76bf2423cd747df5ff1930eefc39c6d069abe46"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/catalogo.json",
+      "sha256": "50de887cc515656db9e5a76f3e348c5d3dbd5e2901fdeadb902289daa6904e4e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/comparacion-aire.json",
+      "sha256": "5291448a6fe239a1474530ad8e3c351e862c17221498447cd8e06d870d5c32d0"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/parametros-resueltos.json",
+      "sha256": "89ac518e62a9ff820458048ccdd4b4b2675735c774150557fb669879dd1987c9"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/boquillas/verificacion-cad.json",
+      "sha256": "31f38f74d231b6bdc2b103668a1597b5de7c4edb2620078d068f46033a79a4c5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/campana/campana.glb",
+      "sha256": "5c9e7163b885b0d672e82cc3fb1695a68d5dae7221561ec25f383b999fe7dd2b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/campana/campana_deposito.step",
+      "sha256": "852471fdfc4642601fda58cb1b4c37245c477c4da3810b885f69110a1816cf1f"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/campana/campana_deposito.stl",
+      "sha256": "8529117d89a96dc6884dcc3e169b57fb40ff6047fd42752edc1e6f1750e36857"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/campana/catalogo.json",
+      "sha256": "e4017dd537a660ddec76878a4417bbd1b3ee884470b847162fdd16f928ca9032"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/campana/parametros-resueltos.json",
+      "sha256": "18e813c385d932916253565bd5567b6ecc364a069e49fab1b3eff153235e3bc3"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/campana/verificacion-cad.json",
+      "sha256": "9459a74c21a7c55520e71474e602a711c1850aad4989ccdbe61ffef44743897f"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/catalogo.json",
+      "sha256": "2e3bfd1c8b04bb1d99db3b82132d567406205c2994c902f69c64400db36a9faf"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/comparacion-aire.json",
+      "sha256": "e4895999bbc4c5bd98f2c5d06775a3a2161d86a54baaf50efd7d0d3ffbc69f29"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/conjunto-p10.glb",
+      "sha256": "b8372e4f6748c5b2b0b5b8cc61aaa4c23f6c165328b3cd7f22a9e8fda140e0e7"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/cuna_distribuidor.step",
+      "sha256": "0e87b1d4c0d2d20b1740cf636fac832b134521fe96301d4d815e69a5f9e5d5ad"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/cuna_distribuidor.stl",
+      "sha256": "7a4fb3583a20388b02d3cf5b5e6351d06a93a272a13f8734d196e0332afc1362"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_1_45.step",
+      "sha256": "42c9b632a92e803e8f1bf24eebd30f4c531efc545c266765bd6c4c7b9e2467d2"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_1_45.stl",
+      "sha256": "2aa8a067cecec4557832ba32f0c4172675c7de747e52f2771eb18e3ee55d8979"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_2_25.step",
+      "sha256": "477c0eebb420b410ea8ef6569bc0ba294f744ae9b79cf0e5dbcefa7aeac9f254"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_2_25.stl",
+      "sha256": "61e7b0191a71e07bf43abaa68e5fabd5a8c85b7bdd672015f18349e6ce99d685"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_2_55.step",
+      "sha256": "9ad29380bba3f6a71a7f627d41c338db790ff696d3341ca698a7304894455972"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_2_55.stl",
+      "sha256": "bc8bb447dc5d0317f8e851aa7e984ed582947d97ed4e580a202d04a31c1f1cd5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_2_80.step",
+      "sha256": "f5a711e766e33a4d54e9272b701e3cae100e54c1f552cfc9a2f39686f47bdfd5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_2_80.stl",
+      "sha256": "869910b8b8a7c566ebc4a8895224855cb92e33d316342c73e57aaf491aa74d12"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_3_45.step",
+      "sha256": "e6c36d9fdb8de0863fe01109c69f998599ecd09ee762433be301a4ff278e29ac"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/guia_tubo_3_45.stl",
+      "sha256": "f5fcde38bc49e267c1c1e8612f0af8a25102d01c4e16f57dc917c830ce1b1d5e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/marco_distribuidor.step",
+      "sha256": "8e9badff66add34f8166d997985dc3d036eaae75cb8b17e9619887e49d275640"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/marco_distribuidor.stl",
+      "sha256": "f2c600d8106632b568388892c5d39c7eb3918257fec33f5a72a6b952295b5a1a"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_COMUN.step",
+      "sha256": "186c5e0a88c51448dead9a0b6efb41a006bdcdf9d3b573cff30a962c081043cb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_COMUN.stl",
+      "sha256": "d25036219f4bb8a00fcef54fddcd3783ad1eb9ca12adfe22ccc600cd2f38eff0"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T1.step",
+      "sha256": "d1bcb62018f886071e2aee1d9c1b74e4c32c1e5ca5f59f1796a0e252b99ae3da"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T1.stl",
+      "sha256": "3576ab58eebe325cfd2608ebaa2b9172771547673666ec1383098cb78183b035"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T2.step",
+      "sha256": "28bc83c43d230187dccbfd6cf161f0a20e444c40bd2055976a7b32e2f6e90f4a"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T2.stl",
+      "sha256": "b3ab1208aafae696af327f3a31f658925ea78ba8b5ba922f3ad0c3cebef52047"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T3.step",
+      "sha256": "77f71d4a33448f44747e837250f1fdce9980ea90b3f7492a9226dc87ed59bdbb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T3.stl",
+      "sha256": "5f4638eeebdc893028b6cf665cc0dfee196729f41d5dc6ecd5fd9a771d9a9c17"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T4.step",
+      "sha256": "3ec1b712e3292a54791fbe5b0ef3051a7b4a96a7c482524bfb897fc99057c08c"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T4.stl",
+      "sha256": "961aa17aefbcd29632fb978bff87e725aa4f22a1e1f462b410bfa0782e2edb02"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T5.step",
+      "sha256": "ecbf1001d227a879d7a971354c46f9b72fded100fa9585403c6d0f7f47eb3478"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_cartucho_T5.stl",
+      "sha256": "e3431e70bcfcf0401d773ac3a622fdf744d1a54b0405a34a690bd84ff912b224"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_distribuidor.step",
+      "sha256": "7cc620aa0b5dd6c27b1e3422fc14061d2f3b0b9c7dc33a9832efe1f18341359e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_distribuidor.stl",
+      "sha256": "284395c194b6bd71174de919df96914ef11208bc775ec70421fa064748a0d729"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_reten_entrada.step",
+      "sha256": "416ff36d50777dac43dd43f3aaf5051a5a79105167f1790c07175808f5a81228"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_reten_entrada.stl",
+      "sha256": "24b2eb6812d7eeba8afb99a8c043d48a7d2e38912a372c57848436e1006f78b7"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_reten_frontal.step",
+      "sha256": "d9a0e0ea8cfbce840363dd1d06b7ee06506b120c4547094676da9bab708feec4"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_reten_frontal.stl",
+      "sha256": "d12eb3871feff7db176c81e8444c1af86063793d34ee5583e1aad2952814e6d6"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_tapa.step",
+      "sha256": "a180891ef8aca764e0794bbe6a4b675c2fe2ec9e4141851f666c85c1a4a81591"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/n2_tapa.stl",
+      "sha256": "2171d932fb485529effdac28e2a417c38251b7794c9e142210dff6c10c097c1e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_1_45.step",
+      "sha256": "869a392f4e802db8c042bd153ef5b2cd9c6c871fde31de0591bda0a77a137ccb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_1_45.stl",
+      "sha256": "6d2f65f0101147f06bb253394ed000fe7d8c92b2b8cf7aae428ee2f3c2e92b7b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_2_25.step",
+      "sha256": "7c204069f5c6f03d26807fd4d7a6c20adba4e02da7b1e1a14ce9862982adb66b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_2_25.stl",
+      "sha256": "49ceb1c50aa5687664993d69869bbfe88d270d0989fcf4c08cefb4f49b9157c4"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_2_55.step",
+      "sha256": "a585110d9d8f233a742252c39b1bae4c35494b37ac3ca63caca4dcdc27481321"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_2_55.stl",
+      "sha256": "1ed4e9664ee5a9c9229f5bae8f6ab726270f1891c669badb68ef3c54f9fabc71"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_2_80.step",
+      "sha256": "520e6f4a9bd9bf05b157e67c29e842d817866806f331792ab09a6042086941b5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_2_80.stl",
+      "sha256": "b9e03fd895ddf322a005e9cdfdee6d755e90ceb29012e2e26cccf9b8275a8304"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_3_45.step",
+      "sha256": "871a43d0b729394ad09d7a5eeac0ac514511d0d184daabf747ff62c368742e6e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/distribuidor/tapa_guia_3_45.stl",
+      "sha256": "7f3f8fe7471643b562592cb47de45ff6bbbc80979bf0c0a077007b0462bfd679"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_1.step",
+      "sha256": "8bf4b8b8373039cd5f6247abe9e1ccb08a7fc7c46c260f97a6a937ff9aaa9686"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_1.stl",
+      "sha256": "6af616a375e308269f0b104be426a0417615473ebad89a9e4fda6cae12839092"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_2.step",
+      "sha256": "0b95b883d978af6c0ddde2c0fc734c2924bbed0492ecc1f23bbe9b408f46cd64"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_2.stl",
+      "sha256": "d343111e39ee28cbb1d1250ff1eb34fc6b441f42faf03fd6a9f58846d2dc4932"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_3.step",
+      "sha256": "e8863a18a1504286fe01fed9fb9b1c5ad341cc6e5f6100b96e5d0077a5e5560a"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_3.stl",
+      "sha256": "35db7e50ec8e9b02b213d2b38672489b0dec6e5288e24614437d967bd1de39bb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_4.step",
+      "sha256": "dd1f8fbfb800690fd19c0e13cbd5e9d899c5cad85e61b69061ba527f7e145888"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_4.stl",
+      "sha256": "9fe63c959eb257a98d835962c93070a5e30fac7f9c1cec9dd8c52d997e85ca9d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_5.step",
+      "sha256": "af4014ba0ceb02d990916e4f2be39263d1dde36e554bf352af7ac40d7229d2a1"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_5.stl",
+      "sha256": "4fab2d1c3216f399cf9a6b2102d96aacfefe263622bd3d8e2bbba078da17b080"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_6.step",
+      "sha256": "3c6275e8b36d1400fa2124024f9074e5087cb4c7b3e3d72def02c3702eb9c9e6"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/placa_union_base_6.stl",
+      "sha256": "e2263cedbc8300ffabdbeda27457d702ed41bbc5ff244976e48d80e6179e7df5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_central_1.step",
+      "sha256": "e3687f0fc80f2ecfe61c32b0689ca8014f2b149b549f1dab909eff0281ed56c3"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_central_1.stl",
+      "sha256": "28f9819ec2ea5d5c59eb345a464641b9d724255db28ef03031123a4fe5ea89fe"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_central_2.step",
+      "sha256": "dcac4c4a3031df6a3b4ae492c3815da8c5922ffa6425c50c381ed3234cc603e0"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_central_2.stl",
+      "sha256": "35af5fd7df59f6f917bd03ca76761027ef360dc44297819a3dfa18cc52593f55"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_lateral_1.step",
+      "sha256": "3ef90b3d0dcc88f6d88fd8e80e68842d36352b222b920e774881316edf445817"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_lateral_1.stl",
+      "sha256": "e9b94e444c22f80bd27f43a83ffdd1e8866a0c04fa56b21f0898b60416849232"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_lateral_2.step",
+      "sha256": "d1b26831df13b14dfa426c334e5d5d3f16fbfb2953dc04ed35b9256ce0098c1d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/puente_suelo_lateral_2.stl",
+      "sha256": "5a8cfe1beb9064c6c3bf552498fb0d2a67393d86b45d77210255af17ec4f6d83"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/registro_suelo.step",
+      "sha256": "1b25c9d7100bfa6ec646be79c6f5527d3dba79c97d76f0690fae813faefd5b09"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/registro_suelo.stl",
+      "sha256": "0bf8ce19c5dca5100e8eb4036d583856f39217380ba7e2cabd3e720cc6a5ac03"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_1_1.step",
+      "sha256": "bedeacf3835bf1dba6eead2e45e2f76dca4bb76b0f0b15bd87681861431bcbdb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_1_1.stl",
+      "sha256": "de3c2e9dc0a542e021399d601144120bc418db414ba8a3205e73a3644ecc378e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_1_2.step",
+      "sha256": "b47715cf7efe907d035763e670bab1ac473a9694f1761bd53ee482507dd748fd"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_1_2.stl",
+      "sha256": "38566878612c0005041e615d8741fe14f26b541ee6d3c6eecbaf6b6f97a394f5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_1_3.step",
+      "sha256": "971e3f52a2b12d9acaa501ea9605c2373f6e5cdc22cb71a16da385a46e0236d9"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_1_3.stl",
+      "sha256": "b10e2396721ad000e3588b8cb052b4013638e63463b53e8411a579734328a05d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_2_1.step",
+      "sha256": "ca92a4eea3129f3680cdfefdb894496701c23b4bcfd3f074da3ae5ee364aaeae"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_2_1.stl",
+      "sha256": "55168192ab88a58a8da115547da49e8c5eca2d943ed027c43d4bba6d1baea868"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_2_2.step",
+      "sha256": "920884598cae82065f9e2a4b53829d52a2c3751fc5164ca6eb6e35c7f7877f92"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_2_2.stl",
+      "sha256": "c477dd138cd41328851bebf86460c507a9f7c0870349735b840ba63d66447453"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_2_3.step",
+      "sha256": "a01e50ecfd9e6c5fe9d56d23f0d27b6c188c1c2a92ff26ef8dd20f8a1d51f16e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/estructura/zocalo_oculto_2_3.stl",
+      "sha256": "28fb0ac34e6100972bc17fee1e4ed7433e28a641e7d9eb16d6a901d4cf0a8919"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/caja_descarga_ventilador.step",
+      "sha256": "1af221a395887b23a15bd6b03d139cb196bfb3215a193c0db42b268f398f0040"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/caja_descarga_ventilador.stl",
+      "sha256": "cc834d5436a1cc03c74772ab919f1437029b3e47c21dd967bfe42ad91b442b4e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/conducto_descarga.step",
+      "sha256": "7ad53b2d3fb8a217178f187fa137685f3d0b8e0f59143925381285622074fd7a"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/conducto_descarga.stl",
+      "sha256": "df2b43c59d2c1471355390e316770bea5fefd6aaa82fc1d9208d44aa41ea6b01"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/conducto_entrada_1.step",
+      "sha256": "7b58d6f6f9e4ac35d11d7e9804220bf8d55eff934ca2d4f237ae6d9e959b53e3"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/conducto_entrada_1.stl",
+      "sha256": "ba44e84dad9eec55dbf356e093748e5b0af358c09f67900a5bc05a75446e2d6a"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/conducto_entrada_2.step",
+      "sha256": "acf615a5d1a63ac97629cc35a1d1a5dbdf301c565d4f5b68ca4439212b1e949d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/conducto_entrada_2.stl",
+      "sha256": "ad1133ee07848308ed41a6ecf0ae3230942949354bb381e05d46298dab0bb699"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/cuello_colector_ventilador.step",
+      "sha256": "74e6ff6c8cb2c2f54979c5e8a324a8522fcbc56a2a40aba9c3b0e24e424035e3"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/cuello_colector_ventilador.stl",
+      "sha256": "7d8f5d0fda83a96ee88ff6aa21d34653884b83516937b83ca69cb2d392a69e5c"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/pared_salida_1_1.step",
+      "sha256": "2e359d346d8da214d7f071daa6ab365cfe9a92a6deba5868c9b38102933845ac"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/pared_salida_1_1.stl",
+      "sha256": "2ecd7efc2ff2825e95f90d983e44adca139088a4c6549a1efb32488611aa85c7"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/pared_salida_1_2.step",
+      "sha256": "eb1c1fd677e397183c91d6d4d41d205a1e479bad34c43b0fae2e9a821f3d3a0b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/pared_salida_1_2.stl",
+      "sha256": "2e98ddde90cfdad3d2a8f2981240c5912633c98f48ecbf1747a93f8d97f52394"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/placa_ventilador.step",
+      "sha256": "ad487d4b06373e7c5f63eafb0bfe2ef926deab53acac8355c1e3558475162e49"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/placa_ventilador.stl",
+      "sha256": "9538fa70ed11cdd3632f8a07a101180200d107b3027bfb74cb40fff407953a60"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/plenum_entrada_1.step",
+      "sha256": "d37c4cc759caef32e5d318cdfb1a6417f1e4a683fb04eb716c135a6dbe102b84"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/plenum_entrada_1.stl",
+      "sha256": "021f2c9b6244aa48b3cde00578a160e127098ab686fa67ba40bce2c28b9083a5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/plenum_entrada_2.step",
+      "sha256": "2a0ef71991385b9ca3afe79ee683deb16d1d83953a0c92375e6f18ae439f12d1"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/plenum_entrada_2.stl",
+      "sha256": "bf5691a8311056e836f90af10d93c609a651243a7d27b69e4036381cf40adda7"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/rejilla_salida_vertical.step",
+      "sha256": "aa9a8947695fefbdea48415458af29895f65f38903b76ff4f6846c42de4545cb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/rejilla_salida_vertical.stl",
+      "sha256": "3e68a4a5ebdbbac219ac8dd10746baa8a8019c0f130f5bf443d28c21eec19b2c"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_entrada_1.step",
+      "sha256": "8405697ca426b8ccea1d87ac7992569456d91429f61f92af7856547234492d0d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_entrada_1.stl",
+      "sha256": "e01bef043d4aca04c8ab9654c696cdc24400aa1f88b17c1034994eddc5bcff3b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_entrada_2.step",
+      "sha256": "829f743447ffb0ad30b8a92b785fa804bd151b18236023d9d3d33221709a0ae9"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_entrada_2.stl",
+      "sha256": "d8dc4bf474a07d408c780f78074b3097a9bf29154d1ec21dc136ee78203c7fb6"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_salida_1.step",
+      "sha256": "bbbda4426a5ce842ec1138c51de2df591d5938f0f0aa62e242360414f5597dc5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_salida_1.stl",
+      "sha256": "113ff075c4ced9d735aa979b006da0dbffefe89570151c0c913fccd3dcca5fe8"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_salida_2.step",
+      "sha256": "4b9c6702ee201a0684b82eb3b0f5ea5c1bace583c8fab368ab519c95e8fd56ae"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/extremos/tapa_salida_2.stl",
+      "sha256": "8817c28265c4b5e291d759329c8015723acaa3003faf9fe830664dc06d6b33d3"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/mastiles/mastil_boquillas_1.step",
+      "sha256": "b1810329a57d294a37cd6f1fb2b609207773fca45654b3cd3aed1276ff6fc34d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/mastiles/mastil_boquillas_1.stl",
+      "sha256": "9a2fdf72c4a821794a863e27caff7858e656d2af5bdd417ebcd0ade693886906"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/mastiles/mastil_boquillas_2.step",
+      "sha256": "841dc839d29f7f5971f8a41258aa18c4ba72d45bd766050b7a8224cb0c622bdf"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/mastiles/mastil_boquillas_2.stl",
+      "sha256": "85e1a4cf9e56f34abec0f81209e6f15f85908916cc6723e17e7620d7f7a72b94"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/mastiles/mastil_boquillas_3.step",
+      "sha256": "46e6fbe3673aa47ca304685ca7ebfcabe03436150cd7765cbf7b3ad5e29d7152"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/mastiles/mastil_boquillas_3.stl",
+      "sha256": "fc06075d6de7a31f70740ddfb50e74939f3599126a1dabe8a8e68e56080347e6"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/parametros-resueltos.json",
+      "sha256": "9ce5841ba92ee39fc72d6b73611e57d94ff9e771a9d3dbab9a4119bdf7d16b13"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/apoyo_rueda_1.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/apoyo_rueda_2.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/apoyo_rueda_3.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/apoyo_rueda_4.stl",
+      "sha256": "be36347b5af7144f711a0d5eff5aaf7667a5a0843b7b8e0aec29a81f0d19b1fe"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/bandeja_deposito.stl",
+      "sha256": "f6f696e9ee36d1623ecd2766b671906110fc7512480d5fd1061de76fe3f6f109"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/bandeja_fusibles.stl",
+      "sha256": "5f430417235146eed3b9e0795d5041db370d333f96e3db354e631d1168099b20"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/caja_control_seca.stl",
+      "sha256": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/canal_luz_1_1.stl",
+      "sha256": "1bddc3b0d6780483d3fa491242ff4b56e7bc1727beeeb6c8c31c29725b57c4d3"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/canal_luz_1_2.stl",
+      "sha256": "f94893f25106957892bd0af93955665a0b50cfc8e4104da22a28a03c78cae70e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/canal_luz_2_1.stl",
+      "sha256": "9ab58e495bb84a2b0161e79d8ecbe570d5a30e20d7ecb9b50072ddedfba8cfac"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/canal_luz_2_2.stl",
+      "sha256": "45ec6eea281f137a90ddd996ee5c4ee267adf95ec21f3303530f946eca4a8993"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/peine_cables_frontal.stl",
+      "sha256": "6b0990173328445684b7d4742cad76507bb0198288c48eff6be17ff3f613cc98"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/peine_cables_trasero.stl",
+      "sha256": "16d6d4c49a7fb8083c9706d8b7cdb009f903d9e0658f1af0131109d3b2bbad19"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/registro_caja.stl",
+      "sha256": "771e9bf6cb0410ce5ae3928abce3a598bc71cb9ba8ab13a7f360767a6821a252"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/retenedor_led_1_1.stl",
+      "sha256": "41bd35151c7714abfdfbba4459628a07572b55b601791e197a09e9e99ab282d1"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/retenedor_led_1_2.stl",
+      "sha256": "b169e68e835e887ebbcd303d354f4a37ae3c75578ce81d4bf2f906c72d34b75e"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/retenedor_led_2_1.stl",
+      "sha256": "ff90dc9bc767066e0841afeb9be264e72dc3d437a0114b6a1990e0a0b8bf091f"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/retenedor_led_2_2.stl",
+      "sha256": "fa41b7732ac72a786dde61545334381f5f152e66f3ea41324ed4fadddb124bbc"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/soporte_nano_desmontable.stl",
+      "sha256": "d5551b0b0b4572f421e66f4fce5c62b2cd0eeec8f78a591e209785ef24124bc9"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/tapa_control.stl",
+      "sha256": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/tapa_peine_frontal.stl",
+      "sha256": "3455ca5f2c68438923332aba6da001e371eb8c0c9bb19f7ac960ce5593e3c1ef"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/referencias-m12/tapa_peine_trasero.stl",
+      "sha256": "34324319347f9b33825c41baebfd9ee88c5b59b18ff3040dfb8ecbf5fa4eae2b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-abertura.stl",
+      "sha256": "45fed284a71a294a61adc276de420fa8e8e62bc0827dedcb5c34346d86c3e662"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-acceso.stl",
+      "sha256": "c27149044266905f5061e0778593775a1d13f99973ff4a026be36299f71d3487"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-aire.stl",
+      "sha256": "8961c0d12b96a7aace4249374d1d38aa3d520a7326e75ffc4b1a30486d0e6685"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-boquilla.stl",
+      "sha256": "f3de26d37f5796dab901631975c0c25a3bd9e863501095384e01028d80e96992"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-camara-seis-puertos.stl",
+      "sha256": "15b65e58b76928329d2f1400018d3f61a2a960697f03636e41b0579f5a02f842"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-guia.stl",
+      "sha256": "ceaf4bb605b4699bf4e91d2dda1235405de3661b0849c685f47905aed28a0153"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-pared.stl",
+      "sha256": "bd6f5311c7c90de0be5d643c80ff73fff31f5be4c8d065decddaaa620912ac12"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-pie.stl",
+      "sha256": "62b53a473101c30bca659543a5e484d938fc6df43970ecb76979bf26400aa384"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-puente.stl",
+      "sha256": "38319b5583775dbe8f7b80f71475c14311997a0f1dc9147a6d5d3b03ffb71c5d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-suelo.stl",
+      "sha256": "f3f47ea69fc35c4519cf1cc3ffa7db3a91d4c1709f34dbd92710a0835621708f"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/sonda-vidrio.stl",
+      "sha256": "b6f1be348a0b833ff9aacea746cb339e61c1ce5dbe7e064d46ebd9affd239b74"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/subconjunto-75-piezas.step",
+      "sha256": "e5abeab6ef630e35c79637be5ef0fb69d7cf24824ef52fbecf416b7df3f067eb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_1_1.step",
+      "sha256": "89ccad87cb9feaed49a7c8bf2ac78a14bdf1b044924886abd3ce607b4e9a5a04"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_1_1.stl",
+      "sha256": "14cf9a3fb13294746c25c420e8cae334860b7a9205a3e89f57720b92ad8e03c0"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_1_2.step",
+      "sha256": "1882d0386971906bb13b4e9b40fbd89aaba23cc996e67e7b0ba91ce025e2bc16"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_1_2.stl",
+      "sha256": "2d325c399a3d151d637aac1476983fb551bb1f5346373489894960912c64896c"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_2_1.step",
+      "sha256": "18aca7f6e1104baef2c5686da1603a8e3f054be97dedb841f41198547557831c"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_2_1.stl",
+      "sha256": "eb0380f1ce33697bfb113a95858c71f99cd45262e41ca21585a598ace743ace7"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_2_2.step",
+      "sha256": "a2e35112f2fa052f7d6367e1405fd1aa2bbed6b439053589fe64f8664d676f8b"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_2_2.stl",
+      "sha256": "da51babd76262b826e24947b7c3b6ae05ebbf89387075bd5bb067adc842212d8"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_3_1.step",
+      "sha256": "b74714071cf917550a1ff80ee50d7d3172b40d417cd2f4f62e4cd6d1cd9310b2"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_3_1.stl",
+      "sha256": "94eea8453db267d702bee4640e55fa41e8aa9a5d78a29130ea03f179442c36dd"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_3_2.step",
+      "sha256": "47e097dd421f2589b4b0e34588026712c4703d1168bdf1c94a72555a73a06bd8"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/suelo/suelo_camara_3_2.stl",
+      "sha256": "d9dcee4147b4fa3c589539ecbe5501c87aa784e7ad07f1b620ed88ab4b1da08d"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/testigo-guia.stl",
+      "sha256": "5d4d5a515a7dc5d818325d2df4d8a37a94d71e130a9c830326e5687027e884e2"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/testigo-pie.stl",
+      "sha256": "f15101b4b730896b6f805158d2ab9d1ffe0cc0256aa72d105ea3a4f073710820"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/verificacion-conjunto.json",
+      "sha256": "9635f3ec2848f49b0f89220d760b833c294c72decf16c236bac5eb960825c2a5"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/verificacion-flujo.json",
+      "sha256": "fc86caa4a69d0c55e43408856c0f6bad7f759cc6b0592642eb3c43d42c9b92c8"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/verificacion-reproduccion.json",
+      "sha256": "28971d052a8d12b2dff5f1f8b8dad83afb07cbc5458412e7ae579a9a0e6ab352"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/verificacion-visor.json",
+      "sha256": "9fc7a87fb020720e3e1ad5af526f3b495883bc78a07200d7b3a9b0708beb2e5f"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/visor-conjunto.html",
+      "sha256": "822965376c78adf68cf8eb5d8461ac4ed6d66ac45be2a2c24d053bebfd38a290"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-air.png",
+      "sha256": "3f441273b914e958dc9b7cf65c073db3d49ca5bbae73cc35fdefbbe41802ff1a"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-conjunto.png",
+      "sha256": "8fc881ef046109f5b48770947f936a0477874af3d0f12291fbcb4eeaac43bd54"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-floor.png",
+      "sha256": "6b69ad9769d05059bc76ca5b60e319d2a92ab12a46bc1cac00fe9586fcdcaadb"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-frame.png",
+      "sha256": "a17e5dcf22d4e7578f34460180ea3c726b711763c261722a706d4e996d9819fa"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-masts.png",
+      "sha256": "f39b76b021bf1f9f31c221dd243f49e76b249365e2551717d8c2d416de239e69"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-module.png",
+      "sha256": "86ae32e4db7c1aa07e3f4f4a5d9e5d0bb47b105130274471dd159db2f9634d48"
+    },
+    {
+      "ruta": "outputs/estructura-parametrica-p10-20261011/vista-supports.png",
+      "sha256": "707ee316bd3353cb88a7420927b722c0daa4112031e81a9c8999a1c5beafcbdb"
+    },
+    {
+      "ruta": "tests/base_suelo_p9_test.py",
+      "sha256": "8b47d9e9cc5514d20bbc5e3acd444048857ce6e9b67fcff48c1353697b70581a"
+    },
+    {
+      "ruta": "tests/base_suelo_p9_visor_test.cjs",
+      "sha256": "1d7bfa2dc3620c4eee93e89fee67614b325b3e2b802c0b77cebcf6280d33be98"
+    },
+    {
+      "ruta": "tests/conjunto_p4_test.py",
+      "sha256": "9fc4f106ea7d82f2d34e42aad474a007fe8d7c8f10804f8eed557ee28be3e356"
+    },
+    {
+      "ruta": "tests/conjunto_p4_visor_test.cjs",
+      "sha256": "fd9f96cd9efb60a6ce29b0c56cee2ce579ed57c9bddd61316d81559bdacfc691"
+    },
+    {
+      "ruta": "tests/distribuidor_p5_test.py",
+      "sha256": "c6af32758493136094b09b213afb80f9f6851bf29baa362cfac6954e399e6759"
+    },
+    {
+      "ruta": "tests/distribuidor_p5_visor_test.cjs",
+      "sha256": "8f7ea02ac74c17c41e62945dc939ab02fa075f9f120839fb703b2508887d3851"
+    },
+    {
+      "ruta": "tests/estructura_p10_test.py",
+      "sha256": "d138d66dc4f9b710c3ffd9e5449920bd43a2220f7afb07dd11e0ae6c96ee76ad"
+    },
+    {
+      "ruta": "tests/estructura_p10_visor_test.cjs",
+      "sha256": "a9eaf8c2728eac93bcb06510f395511d7a6b83eb20e3854b4dde9a50c90b1a16"
+    },
+    {
+      "ruta": "tests/extremos_p8_test.py",
+      "sha256": "794783f957c7586be7a1dcc61997e336fdccc751f7f8745141a41845b46a9c48"
+    },
+    {
+      "ruta": "tests/extremos_p8_visor_test.cjs",
+      "sha256": "abac7a0a1e87056759b5998daf49ecb2b5914b789deccaf1c1e1280f0300150f"
+    },
+    {
+      "ruta": "tests/mastiles_p7_test.py",
+      "sha256": "08474ea2e1fffe2001acb435b6c5cc5eff4deadb58f7c1c6eea28997821be76b"
+    },
+    {
+      "ruta": "tests/mastiles_p7_visor_test.cjs",
+      "sha256": "7e30f47d84810fde059a38a7ebe7e401a7c90309390fe1fe064b90665802abc7"
+    },
+    {
+      "ruta": "tests/soportes_p6_test.py",
+      "sha256": "2e3f82819990a302f254109702bb9b38c481cd541653fd9596ec9e62ca84c7c9"
+    },
+    {
+      "ruta": "tests/soportes_p6_visor_test.cjs",
+      "sha256": "6925745416efdb985ec23dd4e703792e97248063f8eeb583c00a7a41fa8a0dfd"
+    }
+  ],
+  "entorno": "cad/requirements-piloto.lock.txt",
+  "fuentes_editables": true,
+  "fabricacion_liberada": false
+}

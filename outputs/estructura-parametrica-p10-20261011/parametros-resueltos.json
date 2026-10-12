@@ -1,0 +1,1587 @@
+{
+  "revision": "C3-P10",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "unidades": "mm",
+  "salida": "outputs/estructura-parametrica-p10-20261011",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "parametros": {
+    "tolerancia_exportacion_mm": 0.01,
+    "tolerancia_angular_rad": 0.05,
+    "margen_sonda_radial_mm": 0.08,
+    "paso_mantenimiento_mm": 0.25,
+    "limite_diferencia_simetrica_porcentaje": 2.5
+  },
+  "geometria": {
+    "piezas": [
+      {
+        "id": "placa_union_base_1",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  116.3333,
+                  3.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_2",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  116.3333,
+                  230.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_3",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  249.6667,
+                  3.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_4",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  249.6667,
+                  230.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_5",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  7,
+                  34,
+                  10
+                ],
+                [
+                  3.0,
+                  103.0,
+                  14.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_6",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  7,
+                  34,
+                  10
+                ],
+                [
+                  390.0,
+                  103.0,
+                  34.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_central_1",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Viga que cose las dos filas del suelo sobre la junta de X = 133,33 mm.",
+            "suma": [
+              [
+                [
+                  124.8,
+                  26,
+                  10
+                ],
+                [
+                  25,
+                  107,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Los dos tornillos del mástil central entran por debajo y atraviesan puente, suelo y pie.",
+            "uniones": [
+              "mastiles_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M10",
+            "nota": "Tres pasos de tubo Ø6,8 en X = 38 mm. Los pasos de M5 y M9 y los taladros de anclaje de M8 y M9 quedaron rellenos por completo: sin efecto neto, omitidos.",
+            "resta_cilindros": [
+              [
+                6.8,
+                23,
+                [
+                  38,
+                  110,
+                  75
+                ]
+              ],
+              [
+                6.8,
+                23,
+                [
+                  38,
+                  120,
+                  75
+                ]
+              ],
+              [
+                6.8,
+                23,
+                [
+                  38,
+                  129.5,
+                  75
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_central_2",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Segunda viga central, entre las dos filas del módulo intermedio.",
+            "suma": [
+              [
+                [
+                  102.8,
+                  26,
+                  10
+                ],
+                [
+                  150.2,
+                  107,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_1",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Viga corta sobre la junta de X = 266,67 mm. M1 abrió las dos ranuras de tuerca hacia +Y en ambos lados, sin espejo.",
+            "suma": [
+              [
+                [
+                  36,
+                  16,
+                  10
+                ],
+                [
+                  248.6667,
+                  17,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Paso de cable Ø4,5 del canal de luz trasero, simétrico respecto al eje de la vitrina.",
+            "resta_cilindros": [
+              [
+                4.5,
+                20,
+                [
+                  271,
+                  19.75,
+                  75
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_2",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Viga corta sobre la junta de X = 266,67 mm. M1 abrió las dos ranuras de tuerca hacia +Y en ambos lados, sin espejo.",
+            "suma": [
+              [
+                [
+                  36,
+                  16,
+                  10
+                ],
+                [
+                  248.6667,
+                  207,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Paso de cable Ø4,5 del canal de luz trasero, simétrico respecto al eje de la vitrina.",
+            "resta_cilindros": [
+              [
+                4.5,
+                20,
+                [
+                  271,
+                  220.25,
+                  75
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_1",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  25.5,
+                  3,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  39,
+                  8,
+                  82.5
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  99,
+                  8,
+                  82.5
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  25.4,
+                  4.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_2",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  127.3334,
+                  7,
+                  4
+                ],
+                [
+                  136.3333,
+                  3,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  165,
+                  8,
+                  82.5
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  229,
+                  8,
+                  82.5
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  127.5334,
+                  3.8,
+                  4
+                ],
+                [
+                  136.2333,
+                  4.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_3",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  269.6667,
+                  3,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  292,
+                  8,
+                  82.5
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  349,
+                  8,
+                  82.5
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  269.5667,
+                  4.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_1",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  25.5,
+                  230,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  39,
+                  217,
+                  82.5
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  99,
+                  217,
+                  82.5
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  25.4,
+                  232.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_2",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  127.3334,
+                  7,
+                  4
+                ],
+                [
+                  136.3333,
+                  230,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  165,
+                  217,
+                  82.5
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  229,
+                  217,
+                  82.5
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  127.5334,
+                  3.8,
+                  4
+                ],
+                [
+                  136.2333,
+                  232.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_3",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  269.6667,
+                  230,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  292,
+                  217,
+                  82.5
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  3.5
+                ],
+                [
+                  349,
+                  217,
+                  82.5
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  269.5667,
+                  232.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "registro_suelo",
+        "etapas": [
+          {
+            "revision": "C3-M11",
+            "nota": "Tapa del registro de servicio, 0,2 mm menor por lado que su abertura y enrasada con el suelo.",
+            "suma": [
+              [
+                [
+                  85.6,
+                  39.6,
+                  4
+                ],
+                [
+                  139.2,
+                  65.2,
+                  86
+                ]
+              ]
+            ],
+            "uniones": [
+              "registro_suelo"
+            ]
+          }
+        ]
+      }
+    ],
+    "uniones": [
+      {
+        "grupo": "uniones_base",
+        "tipo": "axial",
+        "fondo_tuerca_mm": 4.2,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "base_1_1",
+            "pieza": "placa_union_base_1"
+          },
+          {
+            "id": "base_1_2",
+            "pieza": "placa_union_base_1"
+          },
+          {
+            "id": "base_2_1",
+            "pieza": "placa_union_base_2"
+          },
+          {
+            "id": "base_2_2",
+            "pieza": "placa_union_base_2"
+          },
+          {
+            "id": "base_3_1",
+            "pieza": "placa_union_base_3"
+          },
+          {
+            "id": "base_3_2",
+            "pieza": "placa_union_base_3"
+          },
+          {
+            "id": "base_4_1",
+            "pieza": "placa_union_base_4"
+          },
+          {
+            "id": "base_4_2",
+            "pieza": "placa_union_base_4"
+          },
+          {
+            "id": "base_5_1",
+            "pieza": "placa_union_base_5"
+          },
+          {
+            "id": "base_5_2",
+            "pieza": "placa_union_base_5"
+          },
+          {
+            "id": "base_6_1",
+            "pieza": "placa_union_base_6"
+          },
+          {
+            "id": "base_6_2",
+            "pieza": "placa_union_base_6"
+          }
+        ]
+      },
+      {
+        "grupo": "puentes_suelo",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "puente_1_66_113",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 107
+          },
+          {
+            "id": "puente_1_66_127",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 133
+          },
+          {
+            "id": "puente_1_143_113",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 107
+          },
+          {
+            "id": "puente_1_143_127",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 133
+          },
+          {
+            "id": "puente_2_230_113",
+            "pieza": "puente_suelo_central_2",
+            "borde_mm": 107
+          },
+          {
+            "id": "puente_2_230_127",
+            "pieza": "puente_suelo_central_2",
+            "borde_mm": 133
+          },
+          {
+            "id": "puente_lateral_1_257",
+            "pieza": "puente_suelo_lateral_1",
+            "borde_mm": 33
+          },
+          {
+            "id": "puente_lateral_1_275",
+            "pieza": "puente_suelo_lateral_1",
+            "borde_mm": 33
+          },
+          {
+            "id": "puente_lateral_2_257",
+            "pieza": "puente_suelo_lateral_2",
+            "borde_mm": 223
+          },
+          {
+            "id": "puente_lateral_2_275",
+            "pieza": "puente_suelo_lateral_2",
+            "borde_mm": 223
+          }
+        ]
+      },
+      {
+        "grupo": "mastiles_a_suelo",
+        "tipo": "avellanado",
+        "apoyo": true,
+        "fijaciones": [
+          {
+            "id": "mastil_2_1",
+            "pieza": "puente_suelo_central_1"
+          },
+          {
+            "id": "mastil_2_2",
+            "pieza": "puente_suelo_central_1"
+          }
+        ]
+      },
+      {
+        "grupo": "zocalos_a_suelo",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "incidencia_pared_m12": "El labio entre la tuerca y el suelo mide 0,4 mm y el fondo bajo ella 0,5 mm. M3 declaró el inferior con impresión y resistencia pendientes; el superior no figuraba.",
+        "fijaciones": [
+          {
+            "id": "zocalo_1_1_1",
+            "pieza": "zocalo_oculto_1_1",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_1_2",
+            "pieza": "zocalo_oculto_1_1",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_2_1",
+            "pieza": "zocalo_oculto_1_2",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_2_2",
+            "pieza": "zocalo_oculto_1_2",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_3_1",
+            "pieza": "zocalo_oculto_1_3",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_3_2",
+            "pieza": "zocalo_oculto_1_3",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_2_1_1",
+            "pieza": "zocalo_oculto_2_1",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_1_2",
+            "pieza": "zocalo_oculto_2_1",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_2_1",
+            "pieza": "zocalo_oculto_2_2",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_2_2",
+            "pieza": "zocalo_oculto_2_2",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_3_1",
+            "pieza": "zocalo_oculto_2_3",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_3_2",
+            "pieza": "zocalo_oculto_2_3",
+            "borde_mm": 217
+          }
+        ]
+      },
+      {
+        "grupo": "suelo_a_base",
+        "tipo": "avellanado",
+        "fijaciones": [
+          {
+            "id": "suelo_base_1_1",
+            "pieza": "zocalo_oculto_1_1"
+          },
+          {
+            "id": "suelo_base_2_1",
+            "pieza": "zocalo_oculto_1_2"
+          },
+          {
+            "id": "suelo_base_3_1",
+            "pieza": "zocalo_oculto_1_3"
+          },
+          {
+            "id": "suelo_base_1_2",
+            "pieza": "zocalo_oculto_2_1"
+          },
+          {
+            "id": "suelo_base_2_2",
+            "pieza": "zocalo_oculto_2_2"
+          },
+          {
+            "id": "suelo_base_3_2",
+            "pieza": "zocalo_oculto_2_3"
+          }
+        ]
+      },
+      {
+        "grupo": "registro_suelo",
+        "tipo": "avellanado",
+        "apoyo": true,
+        "fijaciones": [
+          {
+            "id": "m11_registro_suelo_1",
+            "pieza": "registro_suelo"
+          },
+          {
+            "id": "m11_registro_suelo_2",
+            "pieza": "registro_suelo"
+          },
+          {
+            "id": "m11_registro_suelo_3",
+            "pieza": "registro_suelo"
+          },
+          {
+            "id": "m11_registro_suelo_4",
+            "pieza": "registro_suelo"
+          }
+        ]
+      }
+    ],
+    "empalmes": [
+      {
+        "id": "placa_union_base_1",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "modulos": [
+          "base_1_1",
+          "base_2_1"
+        ]
+      },
+      {
+        "id": "placa_union_base_2",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "modulos": [
+          "base_1_2",
+          "base_2_2"
+        ]
+      },
+      {
+        "id": "placa_union_base_3",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "modulos": [
+          "base_2_1",
+          "base_3_1"
+        ]
+      },
+      {
+        "id": "placa_union_base_4",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "modulos": [
+          "base_2_2",
+          "base_3_2"
+        ]
+      },
+      {
+        "id": "placa_union_base_5",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 0,
+          "cota_mm": 3
+        },
+        "modulos": [
+          "base_1_1",
+          "base_1_2"
+        ]
+      },
+      {
+        "id": "placa_union_base_6",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 0,
+          "cota_mm": 397
+        },
+        "modulos": [
+          "base_3_1",
+          "base_3_2"
+        ]
+      },
+      {
+        "id": "puente_suelo_central_1",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_1_1",
+          "suelo_camara_1_2",
+          "suelo_camara_2_1",
+          "suelo_camara_2_2"
+        ]
+      },
+      {
+        "id": "puente_suelo_central_2",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_2_1",
+          "suelo_camara_2_2"
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_1",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_2_1",
+          "suelo_camara_3_1"
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_2",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_2_2",
+          "suelo_camara_3_2"
+        ]
+      }
+    ],
+    "pasos_puentes": {
+      "z_mm": [
+        75.5,
+        86.5
+      ],
+      "testigo_z_mm": 81,
+      "incidencias_m12": {
+        "ref_paso_tubo_2_25": "El paso de Ø6,8 en Y = 110 mm sobresale 0,4 mm del canto del puente, en Y = 107 mm: queda una muesca abierta de 3,2 mm.",
+        "ref_paso_tubo_2_80": "El paso de Ø6,8 en Y = 129,5 mm deja una piel de 0,1 mm hasta el canto del puente, en Y = 133 mm.",
+        "ref_paso_cable_1_2": "El paso de Ø4,5 queda a 0,5 mm del canto del puente, en Y = 17 mm.",
+        "ref_paso_cable_2_2": "El paso de Ø4,5 corta la ranura de carga de la tuerca puente_lateral_2_275 y queda a 0,5 mm del canto, en Y = 223 mm."
+      }
+    },
+    "cuellos": [
+      {
+        "id": "cuello_zocalo_1_1_1",
+        "pieza": "zocalo_oculto_1_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            39,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_1_2",
+        "pieza": "zocalo_oculto_1_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            99,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_2_1",
+        "pieza": "zocalo_oculto_1_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            165,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_2_2",
+        "pieza": "zocalo_oculto_1_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            229,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_3_1",
+        "pieza": "zocalo_oculto_1_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            292,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_3_2",
+        "pieza": "zocalo_oculto_1_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            349,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_1_1",
+        "pieza": "zocalo_oculto_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            39,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_1_2",
+        "pieza": "zocalo_oculto_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            99,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_2_1",
+        "pieza": "zocalo_oculto_2_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            165,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_2_2",
+        "pieza": "zocalo_oculto_2_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            229,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_3_1",
+        "pieza": "zocalo_oculto_2_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            292,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_3_2",
+        "pieza": "zocalo_oculto_2_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            349,
+            217,
+            82.5
+          ]
+        ]
+      }
+    ],
+    "vidrio": [
+      {
+        "id": "asiento_vidrio_1",
+        "panel": "ref_panel_lateral_1",
+        "holgura_lateral_mm": 0.4,
+        "zocalos": [
+          "zocalo_oculto_1_1",
+          "zocalo_oculto_1_2",
+          "zocalo_oculto_1_3"
+        ],
+        "suelo": [
+          "suelo_camara_1_1",
+          "suelo_camara_2_1",
+          "suelo_camara_3_1"
+        ]
+      },
+      {
+        "id": "asiento_vidrio_2",
+        "panel": "ref_panel_lateral_2",
+        "holgura_lateral_mm": 0.4,
+        "zocalos": [
+          "zocalo_oculto_2_1",
+          "zocalo_oculto_2_2",
+          "zocalo_oculto_2_3"
+        ],
+        "suelo": [
+          "suelo_camara_1_2",
+          "suelo_camara_2_2",
+          "suelo_camara_3_2"
+        ]
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/base_suelo_parametricos_p9.py",
+      "sha256": "89abf5ec2788a7bd22b7a8f1a9fd7a53c2ddb8a44f63ba7e29bc079048948986"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "cad/extremos_parametricos_p8.py",
+      "sha256": "a9a79aae250f216f7819d4e3dc737cf690195c2211b035c3f4ba46e4d34629d3"
+    },
+    {
+      "ruta": "cad/generar_compacta.py",
+      "sha256": "be3540948ad8ec290f332fbf60c153c4d1597a89f9306a8f75c1826a87db3b74"
+    },
+    {
+      "ruta": "cad/generar_conexiones_c3.py",
+      "sha256": "2fe22c7b10ef6d33b7ef14000fd3ccd49a8dd06833d4951fd3970de8bcc44c0b"
+    },
+    {
+      "ruta": "cad/generar_distribucion_c3.py",
+      "sha256": "04c34cbf9d518c4dbeff4e40b7944937c9c93548d448723bde06d90b43329a94"
+    },
+    {
+      "ruta": "cad/generar_electromontaje_c3.py",
+      "sha256": "f517fc2033f0e0ed7936811cfe5f63e785d00a1d5d3cac9d313a91d9bb2c6400"
+    },
+    {
+      "ruta": "cad/generar_extremos_c3.py",
+      "sha256": "9f22f307d6f97f2e17ecc6543fb8cbd84c1b40d1f13698f829e13b5e306a5522"
+    },
+    {
+      "ruta": "cad/generar_integracion_c3.py",
+      "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+    },
+    {
+      "ruta": "cad/generar_minimal_c3.py",
+      "sha256": "1d3f03378c11d0712afc02b8908c26bf10d54b9f2b0d70b4ebf7b85eb8303416"
+    },
+    {
+      "ruta": "cad/generar_modulos_c3.py",
+      "sha256": "ed2a4f4d90bee946b1e60a59a0e059ec5b926a8589e0164cf971a7f35613be5a"
+    },
+    {
+      "ruta": "cad/generar_montaje_c3.py",
+      "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+    },
+    {
+      "ruta": "cad/generar_niebla_m12.py",
+      "sha256": "c78aac1d0ae5900dbdda58f0f2338792f3180612568fc1a99874f62d071fce88"
+    },
+    {
+      "ruta": "cad/generar_organizacion_c3.py",
+      "sha256": "d268c6bf49f44d61e28f35a9ce26f2d5d478a5679bb11a6bce9f0378830d2c22"
+    },
+    {
+      "ruta": "cad/generar_retencion_c3.py",
+      "sha256": "94c15982a6210ae87b8bb5bdf9ca224a6fec6d374dc9f7394824a891adcd0bb2"
+    },
+    {
+      "ruta": "cad/generar_servicios_c3.py",
+      "sha256": "411a01c4e1374cf7b478f4391c54a6039f86f3244b2ccd636da9d8152f444549"
+    },
+    {
+      "ruta": "cad/mastiles_parametricos_p7.py",
+      "sha256": "2fa633973e48724398443f8c26638f949c7c07e8abf4660bafa2c8f4359f83a6"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/soportes_parametricos_p6.py",
+      "sha256": "25ad8fb8e213400a85d36ac57549c49be6ce276b083cea8fc2bb4602a7592bf4"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    },
+    {
+      "ruta": "data/base-suelo-m12-referencia.json",
+      "sha256": "15dd7d6afcbd8f734f7444df33c5b47719eef5bbfb47027135eb3ada88723393"
+    },
+    {
+      "ruta": "data/base-suelo-parametricos-p9.json",
+      "sha256": "f225135d18fedde77919e04cce561942140fd8fab8d2e78dfdb41ea9ec122fc4"
+    },
+    {
+      "ruta": "data/c3-conexiones.json",
+      "sha256": "332eda9d1e4e243bcd1c8dac8f51070b0242a7f7ae29be9db753b3edca709158"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/conjunto-parametrico-p4.json",
+      "sha256": "6f1cde14131555cacab026ead41e45d9e2ede1b5ad7ee2f1aaeca2aac4b3ca7b"
+    },
+    {
+      "ruta": "data/distribuidor-parametrico-p5.json",
+      "sha256": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25"
+    },
+    {
+      "ruta": "data/estructura-m12-referencia.json",
+      "sha256": "ccdb3ac1d22e3dfc870399419713a3b6eba23eed396a117ba2611fbabb426b18"
+    },
+    {
+      "ruta": "data/extremos-m12-referencia.json",
+      "sha256": "022323f7c07bb9fabee722e09c361c908ad85df2caff880f2a2bd9ffbbbde719"
+    },
+    {
+      "ruta": "data/extremos-parametricos-p8.json",
+      "sha256": "3149eea465006cf0c31b914eb6a723fb874e1fec7fc42d807a0c8d923dd646a3"
+    },
+    {
+      "ruta": "data/mastiles-m12-referencia.json",
+      "sha256": "c75c99f7590b1810abc6b66219daccdfdc9f59396368f4c9d8ac87ac1ddf9936"
+    },
+    {
+      "ruta": "data/mastiles-parametricos-p7.json",
+      "sha256": "f6c347584c1e82acb16fbaa0d04e0aa49fc4baaadc80e88b01480bc53169ac18"
+    },
+    {
+      "ruta": "data/soportes-m12-referencia.json",
+      "sha256": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96"
+    },
+    {
+      "ruta": "data/soportes-parametricos-p6.json",
+      "sha256": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504"
+    }
+  ]
+}

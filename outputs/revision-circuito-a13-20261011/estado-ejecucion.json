@@ -1901,9 +1901,10 @@
   "niebla_habilitada": false,
   "cad_piezas_candidatas": false,
   "fuentes_ejecucion": {
-    "AGENTS.md": "d5cc59911ac26d71a8edeba9d62896c546f3238fa0647183e8a800cd70f6a5d0",
+    "AGENTS.md": "05516355e4881c441c43715f2826b4114f0d02c3608d5751eaf0ca64cc779742",
     "cad/analizar_niebla_n3.py": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504",
     "cad/analizar_reparto_c3.py": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117",
+    "cad/base_suelo_parametricos_p9.py": "89abf5ec2788a7bd22b7a8f1a9fd7a53c2ddb8a44f63ba7e29bc079048948986",
     "cad/boquillas_parametricas.py": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577",
     "cad/calcular_mejora_trazas_a10.cjs": "386eb6e935ea374361144f5901e01906ff89e9ba79dfec035ee5cfd466ba74fa",
     "cad/campana_parametrica.py": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599",
@@ -1975,6 +1976,8 @@
     "data/corte-independiente-q4.json": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8",
     "data/distribuidor-parametrico-p5.json": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25",
     "data/electronica-grove-q3.json": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f",
+    "data/estructura-m12-referencia.json": "ccdb3ac1d22e3dfc870399419713a3b6eba23eed396a117ba2611fbabb426b18",
+    "data/estructura-parametrica-p10.json": "9ce5841ba92ee39fc72d6b73611e57d94ff9e771a9d3dbab9a4119bdf7d16b13",
     "data/extremos-m12-referencia.json": "022323f7c07bb9fabee722e09c361c908ad85df2caff880f2a2bd9ffbbbde719",
     "data/extremos-parametricos-p8.json": "3149eea465006cf0c31b914eb6a723fb874e1fec7fc42d807a0c8d923dd646a3",
     "data/fichas-corte-q4.json": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c",
@@ -1992,7 +1995,8 @@
     "data/mejora-trazas-a10.json": "61b10d7be6c596be4597828b6f7412975f7be4068bb0018da010d883f0a44fc5",
     "data/miniatura-maisto-31391.json": "d2fc2003223b36785e679ceeaa989052b1f3cd42f5dc642d1d6bdc81be142c9e",
     "data/orientacion-trazas-a11.json": "4adbd9dabeadea49fe730625c1baa991f94fc703627b04f0cc74ac94c4c0f2d9",
-    "data/proyecto-activo.json": "54bd3c1346c215edf3d5390feb9bbb1fafc557f1bc496de05db9189b6cf1f5e6",
+    "data/peine-trazas-a14.json": "ba9c4bff586551c6a3cf139fc7a28abb0decd49940b479ddf43f5c26c67c4caa",
+    "data/proyecto-activo.json": "34598cbe583db9b2799e67a3f969f82de46240a27886585c9e5ab2523f9076b6",
     "data/revision-circuito-a13.json": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122",
     "data/simulacion-humo-a6.json": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6",
     "data/simulacion-humo-a8.json": "fe0a0636df4638bf81c753c97565fca2aaf86054ba95877bdc9470227c37508b",
@@ -2000,7 +2004,7 @@
     "data/soportes-m12-referencia.json": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96",
     "data/soportes-parametricos-p6.json": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504",
     "data/supervision-grove-q2.json": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42",
-    "docs/00-versiones-y-nomenclatura.md": "916aaeddc29d66cce5adda4dd84320ae60f9f7fd67735cbd2d4b662ed66c4318",
+    "docs/00-versiones-y-nomenclatura.md": "199639d6053ae9988f120f4a511490daff9a4cc29bf5026d96d00109f378aead",
     "docs/36-electronica-grove-c3-q3.md": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a",
     "docs/45-circuito-aire-a12.md": "c40ba44c2f4478990d52d421f1bd5e6d379cf5e56039b5737be0fb9627b78840",
     "docs/47-revision-circuito-aire-a13.md": "28cc98735bbaab5283906f7162c96e3e354b725096cefdad9c4152e23ada8536",
@@ -2029,7 +2033,7 @@
     "firmware/gtwind_c3_q5/gtwind_c3_q5.ino": "aba3b13ab88cc8844891e31d1f6f01eac3e47e711d6ae7d624570863397e1cf4",
     "firmware/gtwind_c3_q5/latido.h": "e94c587dbad248418e63eba06c7a77eb12316943aa82031a4d83e5d976487426",
     "firmware/gtwind_c3_q5/perfil.h": "1b5840c9e510f2d44fddeed24bf043b35d847bf6d10b6b8d798977d584ed898a",
-    "gtwind.py": "4ecd5a8416d429defa88b889903587553d63aba3865a1f5e8aaea6071b7912d5",
+    "gtwind.py": "53455538fa33768de505a7587af5d2598838fdfb1afacfb9fe4a996076dafe13",
     "outputs/c2-placa-arnes-20261003/fuentes/C-0805.kicad_mod": "99fff2e6692af4126feb9f9ebdfd454834bf414b13d04be0d075dffc23cfbd02",
     "outputs/c2-placa-arnes-20261003/fuentes/R-0805.kicad_mod": "34ef5a7238e8aa2622071b1ded0ce1aaaf9fd5fd2fa2d5e9914f8ee250ac3f7c",
     "outputs/c2-placa-arnes-20261003/fuentes/SOIC-8.kicad_mod": "c11287038ffba034da8faed0c90c4ef9d7d34bb728d370c841215c275677dcaf",
@@ -4278,7 +4282,7 @@
   },
   "avisos_celdas_sin_cortar": 97,
   "historicos": {
-    "archivos_verificados": 1971,
+    "archivos_verificados": 2478,
     "alterados": 0
   }
 }

@@ -12,6 +12,10 @@ El antecedente **C3-R1** estudia nueve recorridos curvos sobre M8 sin cambiar pi
 
 Del más reciente al más antiguo. Ninguno sustituye la referencia vigente. `python3 gtwind.py --help` lista la acción que reproduce cada uno; `python3 gtwind.py estado` comprueba sus huellas y permisos.
 
+**A14-C3** compara sobre el circuito E1S1 de A13, elegido por el usuario, cuatro formas de sujetar y repartir las salidas de humo: los mástiles de M12, un peine exento de perfiles finos, un peine integrado en el panal frontal y agujas dentro de las celdas del panal, sin soportes en la cámara. Mismo coche, numérica y caudal impuesto que A13, con una zona fina común donde nacen las trazas. Lee el aire en ese tramo y el recorrido medio de cada traza hasta la cola del coche: cinco salidas activas con los caudales N4, nueve añadidas sin chorro y seis sondas de aire libre. Soportes sin piezas diseñadas ni tubos; una malla, turbulencia modelada, sin aerosol ni validación física; diseño sin seleccionar. No sustituye M12/N4, E1 ni A13. [Guía A14](52-peine-de-trazas-a14.md).
+
+**C3-P10** migra las diecisiete piezas de estructura bajo el suelo: seis placas de unión de la base, cuatro puentes del suelo, seis zócalos ocultos de la cubierta y la tapa del registro. 75 sólidos paramétricos y 22 mallas M12. Recalcula montaje, servicios y las comprobaciones de P9 y añade diez empalmes con la unión de los módulos, cinco pasos por los puentes con su ligamento, 46 asientos, 34 trayectorias de tuerca con la pared de su alojamiento, doce cuellos de pestaña y los dos asientos del vidrio. Declara tres debilidades de M12: los pasos de tubo de M10 casi cortan el puente central y abren su canto, un paso de cable entra en la ranura de una tuerca de un puente lateral y los labios sobre las tuercas de los zócalos miden 0,4 mm. No sustituye M12/E1 ni libera fabricación. [Guía P10](51-estructura-parametrica-c3-p10.md).
+
 **C3-P9** migra los seis módulos de la base y los seis del suelo de la cámara, reconstruidos como dos cuerpos con sus etapas D1–M12 y partidos al final. 58 sólidos paramétricos y 39 mallas M12. Recalcula montaje y servicios y añade nueve pasos de servicio, doce aberturas, 94 asientos, el apoyo de 88 avellanados, diez trayectorias de tuerca, doce uniones de resalte y dos operaciones. Declara tres defectos de M12: el registro del suelo de M11 sin unión ni entrada de tuerca, dos apoyos de tornillo reducidos por taladros de D1 y seis huecos heredados en el suelo. No sustituye M12/E1 ni libera fabricación. [Guía P9](50-base-y-suelo-parametricos-c3-p9.md).
 
 **C3-P8** migra las quince piezas impresas de entrada y salida de aire: conductos de subida, plenum con panal, paredes, tapas, rejilla, placa, cuello, caja y conducto de descarga. 46 sólidos paramétricos y 51 mallas M12. Recalcula montaje y servicios y añade nueve pasos de aire con sonda y testigo, 38 asientos, 34 trayectorias de tuerca y cinco retiradas. Declara un defecto heredado de M1: seis tuercas de la caja y el conducto de descarga no tienen trayectoria de carga. No sustituye M12/E1 ni libera fabricación. [Guía P8](49-extremos-parametricos-c3-p8.md).
@@ -70,8 +74,8 @@ Del más reciente al más antiguo. Ninguno sustituye la referencia vigente. `pyt
 | **Q1–Q6** | Estudios y candidatos de control y electrónica C3 | Q1–Q2 estudian la rama Grove; Q3 es la placa candidata; Q4 el contrato de corte; Q5 el firmware coordinado; Q6 el circuito de corte en esquema y placa de cuatro capas. Ninguno sustituye C3-E1. |
 | **C2-E1–E6 / C3-E1** | Revisiones eléctricas, con numeración local por familia | C3-E1 es la referencia vigente ESP32-S3; E6 se conserva como antecedente AVR. |
 | **M1, M2…** | Incrementos mecánicos | El contexto importa: C2-M1 actualiza la caja de control; C3-M1–M12 revisan el montaje de la vitrina compacta. |
-| **P1–P9** | Candidatos CAD paramétricos C3 y estudio del módulo húmedo | P1 boquillas, P2 campana, P3 estudio húmedo sin piezas, P4–P9 conjuntos que integran distribuidor, soportes, guías, mástiles, extremos de aire, base y suelo con las mallas M12 restantes. Ninguno sustituye C3-M12. |
-| **A1–A13** | Estudios de aerodinámica y simulación | A8 conserva M6. A9 registra cámara y salidas M12; A10 y A11 comparan posiciones y orientación propuestas sobre esa caja y coche supuesto, con cinco fuentes N4 simultáneas; A12 diagnostica el circuito completo de aire y A13 compara sobre él revisiones candidatas de entrada y salida. Cada cálculo declara su geometría y alcance; no sustituye ensayos físicos. |
+| **P1–P10** | Candidatos CAD paramétricos C3 y estudio del módulo húmedo | P1 boquillas, P2 campana, P3 estudio húmedo sin piezas, P4–P10 conjuntos que integran distribuidor, soportes, guías, mástiles, extremos de aire, base, suelo y estructura bajo el suelo con las mallas M12 restantes. Ninguno sustituye C3-M12. |
+| **A1–A14** | Estudios de aerodinámica y simulación | A8 conserva M6. A9 registra cámara y salidas M12; A10 y A11 comparan posiciones y orientación propuestas sobre esa caja y coche supuesto, con cinco fuentes N4 simultáneas; A12 diagnostica el circuito completo de aire, A13 compara sobre él revisiones candidatas de entrada y salida y A14 compara sobre E1S1 soportes y reparto de las salidas de humo. Cada cálculo declara su geometría y alcance; no sustituye ensayos físicos. |
 | **R1** | Estudio de recorridos y conexiones C3 | C3-R1 analiza candidatos sobre M8; no es una revisión de piezas ni una liberación eléctrica. |
 | **N1** | Estudio de alimentación y reparto de niebla C3 | C3-N1 compara resistencias de aire sobre rutas M9; sin transporte de aerosol simulado, presión disponible medida ni geometría alternativa comprobada. |
 | **N2** | Módulo candidato de interfaces de niebla C3 | Antecedente independiente de cartuchos; integración de rutas y anclajes en M10. |
@@ -105,12 +109,12 @@ Para reconstruir el montaje vigente, usa las referencias y paquetes indicados en
 Desde el 11 de octubre de 2026 `outputs/` guarda sólo lo vigente y se versiona en Git:
 
 - **Referencias, completas:** `c3-entrada-boquillas-20261007` (M12/N4), `c3-niebla-20261007` (cálculo N3/N4), `c3-electronica-20261006` (E1) y `c3-electromontaje-20261006` (M11, fuente de M12 y montaje eléctrico de E1).
-- **Estudios y candidatos registrados:** una carpeta por cada entrada de `data/proyecto-activo.json` (P1–P9, Q1–Q6, A9–A13) y el simulador exploratorio A8.
+- **Estudios y candidatos registrados:** una carpeta por cada entrada de `data/proyecto-activo.json` (P1–P10, Q1–Q6, A9–A14) y el simulador exploratorio A8.
 - **Entradas fijadas por huella de entregas retiradas:** ocho huellas KiCad de C2-E6 (`c2-placa-arnes-20261003/fuentes`), catálogo, comprobaciones y GLB de M10 (`c3-integracion-20261006`) y los catálogos y secciones M5/M6 que lee A8 (`c3-servicios-20261004`, `c3-modulos-20261005`).
 
 Las demás entregas —B0, C1, C2, C3-D1 a M10, R1, N1, N2 y A1 a A7— se retiraron por decisión del usuario, y con ellas las fuentes que sólo servían para generarlas o comprobarlas: empaquetadores, planos, pruebas, el calculador A1–A3, el firmware C1 y C2-E1 y las configuraciones C1/C2. Quedan sus guías, como historia del diseño, y los generadores y configuraciones que los estudios vigentes fijan por huella, que sin esas entregas ya no se ejecutan ([tabla en `cad/README.md`](../cad/README.md#antecedentes-c3-d1-a-m10-r1-n1-y-n2)). Los enlaces de las guías antiguas a `outputs/` y a los scripts retirados no resuelven; lo retirado sigue en el historial de Git hasta el commit `a2ebf9d`.
 
-Git no incluye lo que cada acción regenera: el paquete ZIP y el visor con el modelo incrustado de los estudios (`visor-conjunto.html`, `visor-boquillas.html`), las superficies, mallas y campos CFD de A12/A13 y `outputs/historico/`, donde las acciones archivan el paquete anterior al regenerar. En un clon, `python3 gtwind.py estado` y `verificar-m12` funcionan sin más archivos; el resto se obtiene ejecutando la acción correspondiente.
+Git no incluye lo que cada acción regenera: el paquete ZIP y el visor con el modelo incrustado de los estudios (`visor-conjunto.html`, `visor-boquillas.html`), las superficies, mallas y campos CFD de A12/A13/A14 y `outputs/historico/`, donde las acciones archivan el paquete anterior al regenerar. En un clon, `python3 gtwind.py estado` y `verificar-m12` funcionan sin más archivos; el resto se obtiene ejecutando la acción correspondiente.
 
 ## Qué significan las etiquetas de entrega
 
@@ -121,6 +125,8 @@ Git no incluye lo que cada acción regenera: el paquete ZIP y el visor con el mo
 ## Documentos principales
 
 - [Resumen y estado del proyecto](../README.md).
+- [Peine de trazas sobre E1S1 A14](52-peine-de-trazas-a14.md).
+- [Estructura bajo el suelo paramétrica C3-P10](51-estructura-parametrica-c3-p10.md).
 - [Base y suelo paramétricos C3-P9](50-base-y-suelo-parametricos-c3-p9.md).
 - [Extremos de aire paramétricos C3-P8](49-extremos-parametricos-c3-p8.md).
 - [Mástiles paramétricos C3-P7](48-mastiles-parametricos-c3-p7.md).

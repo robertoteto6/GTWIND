@@ -1,0 +1,365 @@
+{
+  "revision": "A14-C3",
+  "base": "A13-C3 E1S1",
+  "condicion": {
+    "velocidad_equivalente_m_s": 0.3,
+    "coche": "HISTORICA",
+    "modelo": "kOmegaSST",
+    "malla": "gruesa",
+    "iteraciones": 800,
+    "impulsion": "Caudal impuesto en la descarga y presión total ambiente en la entrada; sin zona de fuerza",
+    "clasificacion": "cribado comparativo en una sola malla"
+  },
+  "lectura_trazas": {
+    "clasificacion": "supuestos de lectura; no son criterios de aprobación ni una predicción de imagen",
+    "avance_semilla_mm": 1,
+    "tramo_inicial_mm": 20,
+    "distancia_carroceria_mm": 10,
+    "distancia_impacto_mm": 3,
+    "estaciones_fraccion_coche": {
+      "capo": 0.25,
+      "techo": 0.5,
+      "cola": 1.0
+    },
+    "indice_dispersion": "Integral de la viscosidad turbulenta modelada sobre el tiempo de recorrido, dividida por la de un recorrido recto a la velocidad equivalente con la turbulencia supuesta en la entrada",
+    "clases_indice": {
+      "limpia_hasta": 2,
+      "revuelta_desde": 10
+    },
+    "clases": {
+      "limpia": "Índice hasta el umbral, sin retroceso y con el mismo recorrido en los tres campos guardados",
+      "agitada": "Llega al techo pero retrocede, cambia de recorrido o tiene un índice intermedio",
+      "revuelta": "Índice desde el umbral alto",
+      "impacta": "Termina sobre la carrocería supuesta antes del techo: línea de remanso",
+      "no_llega": "Se queda en una zona de aire parado o en retroceso"
+    },
+    "tolerancia_estabilidad_mm": 5
+  },
+  "variantes": [
+    {
+      "id": "M12",
+      "nombre": "Mástiles M12",
+      "control": true,
+      "presion_necesaria_pa": 13.998469348788571,
+      "oscilacion_ventana_pa": 0.2688915613199985,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.08631823553393285,
+        "retroceso_maximo_zona_coche": 0.22681836783885956,
+        "tercio_inferior_medio_zona_coche": 0.28656996011715635,
+        "tercio_superior_medio_zona_coche": 0.3721020197175739
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5761976465051637,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5209666217755287
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.26653420981840104,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.13718461990356445,
+          "velocidad_media_m_s": 0.40666101003338806
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.2579490840435028,
+          "velocidad_media_m_s": 0.31206810240408295
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.24804608523845673,
+          "velocidad_media_m_s": 0.3083586513696577
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 5,
+        "limpias": 0,
+        "agitadas": 4,
+        "revueltas": 1,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 0,
+        "velocidad_inicial_relativa_mediana": 0.113110454112757,
+        "indice_dispersion_techo_mediana": 2.713271009621117
+      },
+      "trazas_anadidas": null,
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 5,
+        "retroceden": 0,
+        "limpias": 4,
+        "agitadas": 1,
+        "revueltas": 0,
+        "impactan": 1,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 2.218367936033191,
+        "indice_dispersion_techo_mediana": 0.17286592082308963
+      }
+    },
+    {
+      "id": "FINO",
+      "nombre": "Peine exento fino",
+      "control": false,
+      "presion_necesaria_pa": 13.882375451464,
+      "oscilacion_ventana_pa": 0.2684898696480005,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.052435340000859774,
+        "retroceso_maximo_zona_coche": 0.1293022483587265,
+        "tercio_inferior_medio_zona_coche": 0.27265506307789106,
+        "tercio_superior_medio_zona_coche": 0.3568610901379059
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5743595284302941,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5226338669703745
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.039644364176882,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.16524383425712585,
+          "velocidad_media_m_s": 0.30396259964256445
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.1519479751586914,
+          "velocidad_media_m_s": 0.3106338766557513
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.14184625446796417,
+          "velocidad_media_m_s": 0.30232047096414
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 0,
+        "limpias": 5,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 0.6037555951060671,
+        "indice_dispersion_techo_mediana": 0.00012396311706863497
+      },
+      "trazas_anadidas": {
+        "salidas": 9,
+        "llegan_a_cola": 6,
+        "retroceden": 3,
+        "limpias": 6,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 3,
+        "recorrido_estable": 9,
+        "velocidad_inicial_relativa_mediana": 0.3072042243950295,
+        "indice_dispersion_techo_mediana": 0.00020617504379709666
+      },
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 4,
+        "retroceden": 0,
+        "limpias": 4,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 2,
+        "no_llegan": 0,
+        "recorrido_estable": 6,
+        "velocidad_inicial_relativa_mediana": 1.375489645835125,
+        "indice_dispersion_techo_mediana": 0.000270821015013017
+      },
+      "presion_respecto_control": 0.9917066720344951
+    },
+    {
+      "id": "PANAL",
+      "nombre": "Peine integrado en el panal",
+      "control": false,
+      "presion_necesaria_pa": 13.979375927757143,
+      "oscilacion_ventana_pa": 0.3906551643719993,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.05262653787697976,
+        "retroceso_maximo_zona_coche": 0.13164842128753662,
+        "tercio_inferior_medio_zona_coche": 0.2708660997415315,
+        "tercio_superior_medio_zona_coche": 0.36044859794681067
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5758958365699192,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.5212396449377018
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.04756241267431771,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.16343221068382263,
+          "velocidad_media_m_s": 0.30970166583531844
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.15773837268352509,
+          "velocidad_media_m_s": 0.30166436634079796
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.1433243453502655,
+          "velocidad_media_m_s": 0.3023869128245502
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 2,
+        "limpias": 3,
+        "agitadas": 2,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 4,
+        "velocidad_inicial_relativa_mediana": 0.38591861724853516,
+        "indice_dispersion_techo_mediana": 0.012673048864078508
+      },
+      "trazas_anadidas": {
+        "salidas": 9,
+        "llegan_a_cola": 9,
+        "retroceden": 3,
+        "limpias": 6,
+        "agitadas": 3,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 7,
+        "velocidad_inicial_relativa_mediana": 0.1652850559912622,
+        "indice_dispersion_techo_mediana": 0.002698798563649016
+      },
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 4,
+        "retroceden": 0,
+        "limpias": 4,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 2,
+        "no_llegan": 0,
+        "recorrido_estable": 6,
+        "velocidad_inicial_relativa_mediana": 1.458579365051154,
+        "indice_dispersion_techo_mediana": 0.000671942705013562
+      },
+      "presion_respecto_control": 0.9986360350867161
+    },
+    {
+      "id": "CELDA",
+      "nombre": "Agujas dentro del panal",
+      "control": false,
+      "presion_necesaria_pa": 13.928470688286284,
+      "oscilacion_ventana_pa": 0.38565425479199966,
+      "camara": {
+        "retroceso_medio_zona_coche": 0.051058066387971245,
+        "retroceso_maximo_zona_coche": 0.12977102398872375,
+        "tercio_inferior_medio_zona_coche": 0.2734449655136862,
+        "tercio_superior_medio_zona_coche": 0.3570308121032883
+      },
+      "ventilador": {
+        "clasificacion": "estimacion_supuesta",
+        "curva": "Recta entre presión estática máxima y caudal libre; curva instalada desconocida",
+        "presion_maxima_nominal_pa": 67.665885,
+        "caudal_libre_nominal_m3_s": 0.03638888888888889,
+        "fraccion_regimen_para_objetivo": 0.5750902225928626,
+        "objetivo_alcanzable_a_regimen_nominal": true,
+        "velocidad_camara_a_regimen_nominal_m_s": 0.521969822441789
+      },
+      "clasificacion": "resultado_calculado",
+      "seccion_ocupada_en_nacimiento": 0.004411396722883598,
+      "nacimiento": [
+        {
+          "id": "nacimiento_030",
+          "x_m": 0.03,
+          "fraccion_area_retroceso": 0.16201473772525787,
+          "velocidad_media_m_s": 0.2995071247709988
+        },
+        {
+          "id": "nacimiento_040",
+          "x_m": 0.04,
+          "fraccion_area_retroceso": 0.1489356905221939,
+          "velocidad_media_m_s": 0.3017874179060117
+        },
+        {
+          "id": "nacimiento_052",
+          "x_m": 0.052,
+          "fraccion_area_retroceso": 0.13904637098312378,
+          "velocidad_media_m_s": 0.3023295224232735
+        }
+      ],
+      "trazas_activas": {
+        "salidas": 5,
+        "llegan_a_cola": 5,
+        "retroceden": 0,
+        "limpias": 5,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 0.5729470830975157,
+        "indice_dispersion_techo_mediana": 0.00017778154507989773
+      },
+      "trazas_anadidas": {
+        "salidas": 9,
+        "llegan_a_cola": 9,
+        "retroceden": 0,
+        "limpias": 9,
+        "agitadas": 0,
+        "revueltas": 0,
+        "impactan": 0,
+        "no_llegan": 0,
+        "recorrido_estable": 9,
+        "velocidad_inicial_relativa_mediana": 0.9904683810291869,
+        "indice_dispersion_techo_mediana": 0.00014123498398634177
+      },
+      "sondas_libres": {
+        "salidas": 6,
+        "llegan_a_cola": 4,
+        "retroceden": 1,
+        "limpias": 4,
+        "agitadas": 1,
+        "revueltas": 0,
+        "impactan": 1,
+        "no_llegan": 0,
+        "recorrido_estable": 5,
+        "velocidad_inicial_relativa_mediana": 1.4953980617450946,
+        "indice_dispersion_techo_mediana": 0.00016640538866884085
+      },
+      "presion_respecto_control": 0.9949995489679487
+    }
+  ],
+  "diseno_seleccionado": null,
+  "clasificacion": "cribado comparativo; sin contraste de mallas, aerosol ni validación física"
+}

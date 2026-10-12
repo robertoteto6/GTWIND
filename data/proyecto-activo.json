@@ -142,7 +142,7 @@
     "parametrizacion_adicional_aplazada": false,
     "validacion_fisica": false
   },
-  "fecha_actualizacion": "2026-10-11",
+  "fecha_actualizacion": "2026-10-12",
   "estudio_orientacion_trazas": {
     "revision": "A11-C3",
     "configuracion": "data/orientacion-trazas-a11.json",
@@ -230,5 +230,31 @@
     "resaltes_sin_union_m12": 4,
     "apoyos_reducidos_m12": 2,
     "huecos_heredados_m12": 6
+  },
+  "estructura_parametrica_candidato": {
+    "revision": "C3-P10",
+    "configuracion": "data/estructura-parametrica-p10.json",
+    "salida": "outputs/estructura-parametrica-p10-20261011",
+    "sustituye_montaje": false,
+    "piezas_parametricas": 75,
+    "piezas_referencia_m12": 22,
+    "pasos_abiertos_m12": 2,
+    "pasos_finos_m12": 2,
+    "labios_de_tuerca_finos_m12": 12
+  },
+  "estudio_peine_trazas": {
+    "revision": "A14-C3",
+    "configuracion": "data/peine-trazas-a14.json",
+    "salida": "outputs/peine-trazas-a14-20261012",
+    "geometria_referencia": "C3-M12",
+    "estudio_base": "A13-C3",
+    "variante_base": "E1S1",
+    "sustituye_montaje": false,
+    "validacion_fisica": false,
+    "diseno_seleccionado": null,
+    "cad_piezas_candidatas": false,
+    "salidas_activas": 5,
+    "salidas_anadidas_evaluadas": 9,
+    "estado": "Cribado comparativo en una malla; soportes y salidas candidatos sin piezas diseñadas"
   }
 }

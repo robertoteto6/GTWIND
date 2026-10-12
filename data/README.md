@@ -206,9 +206,17 @@ La cámara libre entre cristales es 349 × 225 × 117 mm. La cámara nominal con
 
 [base-suelo-parametricos-p9.json](base-suelo-parametricos-p9.json) conserva las cotas de [base-suelo-m12-referencia.json](base-suelo-m12-referencia.json) y fuentes históricas fijadas por SHA-256. Declara base y suelo como dos cuerpos con sus etapas D1–M12, el despiece en seis módulos, 17 grupos de unión, doce resaltes, doce aberturas, seis huecos heredados y dos operaciones: 58 sólidos y 39 mallas M12. Un grupo de fijación, cuatro resaltes y dos apoyos de tornillo llevan una incidencia heredada de M12. Las cotas son nominales; las medidas físicas siguen pendientes. [Guía P9](../docs/50-base-y-suelo-parametricos-c3-p9.md). No sustituye M12/E1 y conserva permisos OFF.
 
+## Estructura bajo el suelo paramétrica candidata C3-P10
+
+[estructura-parametrica-p10.json](estructura-parametrica-p10.json) conserva las cotas de [estructura-m12-referencia.json](estructura-m12-referencia.json) y fuentes históricas fijadas por SHA-256. Declara diecisiete piezas con sus etapas M1–M11 —seis placas de unión, cuatro puentes, seis zócalos y la tapa del registro—, seis grupos de unión con 46 fijaciones, diez empalmes, los pasos por los puentes, doce cuellos y dos asientos del vidrio: 75 sólidos y 22 mallas M12. Cuatro pasos y un grupo de fijación llevan una incidencia heredada de M12. Las cotas son nominales; las medidas físicas siguen pendientes. [Guía P10](../docs/51-estructura-parametrica-c3-p10.md). No sustituye M12/E1 y conserva permisos OFF.
+
 ## Diagnóstico A12-C3
 
 Circuito A12 y ficha de Maisto 31391 con dimensiones comerciales discrepantes. [Guía A12](../docs/45-circuito-aire-a12.md). La aprobación depende del registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, fabricación sin liberar y niebla OFF.
+
+## Peine de trazas A14-C3
+
+[peine-trazas-a14.json](peine-trazas-a14.json) declara las cuatro variantes de soporte (piezas M12 retiradas, cajas y prismas candidatos y celdas abiertas del panal, en mm), las cinco salidas activas, las nueve añadidas, las seis sondas de aire libre y los supuestos de lectura de trazas; hereda circuito, condición y criterios de `revision-circuito-a13.json`, fijado por huella, y declara la huella del dominio E1S1 que A13 registró, que el control debe reproducir. Recoge la decisión del usuario del 12 de octubre de 2026. Medidas reales en `null`. [Guía A14](../docs/52-peine-de-trazas-a14.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
 
 ## Revisión candidata A13-C3
 

@@ -24,7 +24,8 @@ def current_status():
     active = read(ROOT / 'data/proyecto-activo.json')
     for key, revision, parts in (('mastiles_parametricos_candidato', 'C3-P7', 31),
                                  ('extremos_parametricos_candidato', 'C3-P8', 46),
-                                 ('base_suelo_parametricos_candidato', 'C3-P9', 58)):
+                                 ('base_suelo_parametricos_candidato', 'C3-P9', 58),
+                                 ('estructura_parametrica_candidato', 'C3-P10', 75)):
         if key not in active:
             continue
         candidate = read(checked_path(active[key]['configuracion']))
@@ -46,10 +47,15 @@ def current_status():
                 resaltes_sin_union=[r['id'] for r in geometry['resaltes'] if 'incidencia_m12' in r],
                 apoyos_reducidos=sorted(k for g in geometry['uniones'] for k in g.get('incidencias_apoyo_m12', {})),
                 huecos_heredados=[h['id'] for h in geometry['huecos_heredados']])
+        elif revision == 'C3-P10':
+            result[key]['incidencias_m12_declaradas'] = dict(
+                pasos_abiertos_o_finos=sorted(geometry['pasos_puentes']['incidencias_m12']),
+                labios_de_tuerca_finos=[g['grupo'] for g in geometry['uniones'] if 'incidencia_pared_m12' in g])
     for key, revision, mechanical_key in (
             ('estudio_orientacion_trazas', 'A11-C3', 'mecanica_referencia'),
             ('estudio_circuito_aire', 'A12-C3', 'mecanica'),
             ('estudio_revision_circuito', 'A13-C3', 'mecanica'),
+            ('estudio_peine_trazas', 'A14-C3', 'mecanica'),
             ('control_coordinado_candidato', 'C3-Q5', 'mecanica'),
             ('circuito_corte_candidato', 'C3-Q6', 'mecanica')):
         if key not in active:
@@ -85,7 +91,8 @@ def current_status():
                 cinco_boquillas_simultaneas=True, encaje_cad_validado=False,
                 diseno_seleccionado=None, validacion_fisica=False, niebla='OFF')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
-                            ('estudio_revision_circuito', 'verificacion-cribado.json')):
+                            ('estudio_revision_circuito', 'verificacion-cribado.json'),
+                            ('estudio_peine_trazas', 'verificacion-cribado.json')):
         if key not in active:
             continue
         cfg = read(ROOT / active[key]['configuracion'])
@@ -101,6 +108,14 @@ def current_status():
         result[key]['estado_calculo'] = calculation
     if 'estudio_revision_circuito' in result:
         result['estudio_revision_circuito'].update(alcance='cribado comparativo en una malla', cad_piezas_candidatas=False)
+    if 'estudio_peine_trazas' in result:
+        # A14 keeps five live outlets and also reads added ones: the count is no longer fixed at five.
+        comb = read(ROOT / active['estudio_peine_trazas']['configuracion'])
+        entry = result['estudio_peine_trazas']
+        del entry['cinco_boquillas_simultaneas']
+        entry.update(alcance='cribado comparativo en una malla', cad_piezas_candidatas=False,
+            base_circuito=comb['estudio_base'] + ' ' + comb['variante_base'], salidas_activas=5,
+            salidas_anadidas_evaluadas=max(len(v.get('salidas_anadidas', [])) for v in comb['variantes']))
     return result
 
 
@@ -391,11 +406,13 @@ ACTIONS = {
     'mastiles-parametricos': ('C3-P7', 'mastiles_parametricos_p7', True, True),
     'extremos-parametricos': ('C3-P8', 'extremos_parametricos_p8', True, True),
     'base-suelo-parametricos': ('C3-P9', 'base_suelo_parametricos_p9', True, True),
+    'estructura-parametrica': ('C3-P10', 'estructura_parametrica_p10', True, True),
     'simulacion-m12': ('A9-C3', 'simulacion_m12_a9', True, False),
     'mejora-trazas': ('A10-C3', 'mejora_trazas_a10', True, False),
     'orientacion-trazas': ('A11-C3', 'orientacion_trazas_a11', True, False),
     'circuito-aire': ('A12-C3', 'circuito_aire_a12', True, True),
     'revision-circuito': ('A13-C3', 'revision_circuito_a13', True, True),
+    'peine-trazas': ('A14-C3', 'peine_trazas_a14', True, True),
     'control-niebla': ('C3-Q1', 'control_niebla_q1', True, False),
     'supervision-grove': ('C3-Q2', 'supervision_grove_q2', True, False),
     'electronica-grove': ('C3-Q3', 'grove_q3', False, True),

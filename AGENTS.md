@@ -2,12 +2,14 @@
 
 ## Objetivo y decisiones del usuario
 - Desarrollar el proyecto digital con Codex, manteniendo fuentes editables y resultados reproducibles.
-- Vitrina para Lamborghini Huracán Performante a escala **1:18**. Exterior de referencia 400 × 240 × 210 mm, base negra, vidrio sin marcos superiores y cinco boquillas simultáneas.
+- Vitrina para Lamborghini Huracán Performante a escala **1:18**. Exterior de referencia 400 × 240 × 210 mm, base negra, vidrio sin marcos superiores y boquillas simultáneas: cinco en M12.
+- Prioridad del usuario (12-oct-2026): que el efecto de niebla sobre el coche sea el mejor visualmente. Para ello se pueden rediseñar mástiles, conductos o lo necesario y añadir boquillas, siempre que no aumente el exterior de la vitrina.
 - Presupuesto de pruebas flexible. No realizar compras ni habilitar niebla por deducción.
 
 ## Referencia y continuidad
 - Consultar `data/proyecto-activo.json` y `docs/00-versiones-y-nomenclatura.md` al empezar.
 - M12/N4 y C3-E1 son las referencias vigentes. El piloto P1 de CadQuery es un candidato independiente; no sustituye piezas del montaje.
+- El usuario eligió el circuito de aire E1S1 de A13 como base a desarrollar (11-oct-2026). Sigue siendo un candidato: M12 no se sustituye hasta que exista una revisión de montaje con piezas, encaje y comprobaciones propias.
 - A8 conserva M6. No presentar sus trayectorias como resultados del montaje M12 ni cambiar su etiqueta sin recalcular su geometría y comprobarla.
 - `outputs/` guarda sólo lo vigente: las referencias M12/N4 y E1/M11, los estudios registrados en `data/proyecto-activo.json` y las entradas de entregas anteriores fijadas por huella. Por decisión del usuario (11-oct-2026) las entregas superadas no se conservan en disco ni en GitHub; su historial son las fuentes en Git.
 - No mover ni reescribir lo que queda en `outputs/`: también son entradas de revisiones posteriores. De las revisiones anteriores a M12 quedan las guías y las fuentes fijadas por huella, que sin sus entregas no son ejecutables; el resto se retiró y está en el historial de Git (commit `a2ebf9d`).

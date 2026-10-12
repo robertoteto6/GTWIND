@@ -1,0 +1,906 @@
+{
+  "revision": "A14-C3",
+  "fecha": "2026-10-12",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "estudio_base": "A13-C3",
+  "configuracion_base": "data/revision-circuito-a13.json",
+  "variante_base": "E1S1",
+  "paridad_control": {
+    "origen": "Dominio E1S1 que A13-C3 registró en geometria-comparada.json",
+    "sha256_dominio": "b09648639ec2a025710517132d34936463362cbfe4b16f60e4ecd0d1a9320871",
+    "volumen_m3": 0.010649642836892285,
+    "areas_m2": {
+      "paredes": 0.7779453452175749,
+      "entrada": 0.022879999999999998,
+      "salida": 0.004285199981689453,
+      "T1": 3.128927889687475e-06,
+      "T2": 3.1286799889057874e-06,
+      "T3": 3.1289927164907568e-06,
+      "T4": 3.1291174918878822e-06,
+      "T5": 3.129009789903648e-06
+    }
+  },
+  "salida": "outputs/peine-trazas-a14-20261012",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "validacion_fisica": false,
+  "diseno_seleccionado": null,
+  "cad_piezas_candidatas": false,
+  "decision_usuario": {
+    "fecha": "2026-10-12",
+    "texto": "Se admite rediseñar mástiles, conductos o lo necesario, y añadir boquillas, para que el efecto de niebla sea el mejor visualmente, sin aumentar el exterior de la vitrina.",
+    "base_circuito": "E1S1 de A13, elegida por el usuario el 11 de octubre de 2026"
+  },
+  "objetivo": "Comparar en igualdad de condiciones, sobre el circuito E1S1, formas de sujetar y repartir las salidas de humo: aire donde nace cada traza y recorrido medio hasta la cola del coche",
+  "medidas": {
+    "velocidad_camara_m_s": null,
+    "dimensiones_miniatura_mm": null,
+    "caudal_niebla_disponible_m3_s": null,
+    "visibilidad_trazas": null
+  },
+  "refinamiento_mm": {
+    "enderezador": {
+      "minimo_mm": [
+        0,
+        16,
+        90
+      ],
+      "maximo_mm": [
+        58,
+        224,
+        200
+      ]
+    }
+  },
+  "trazas": {
+    "clasificacion": "supuestos de lectura; no son criterios de aprobación ni una predicción de imagen",
+    "avance_semilla_mm": 1,
+    "tramo_inicial_mm": 20,
+    "distancia_carroceria_mm": 10,
+    "distancia_impacto_mm": 3,
+    "estaciones_fraccion_coche": {
+      "capo": 0.25,
+      "techo": 0.5,
+      "cola": 1.0
+    },
+    "indice_dispersion": "Integral de la viscosidad turbulenta modelada sobre el tiempo de recorrido, dividida por la de un recorrido recto a la velocidad equivalente con la turbulencia supuesta en la entrada",
+    "clases_indice": {
+      "limpia_hasta": 2,
+      "revuelta_desde": 10
+    },
+    "clases": {
+      "limpia": "Índice hasta el umbral, sin retroceso y con el mismo recorrido en los tres campos guardados",
+      "agitada": "Llega al techo pero retrocede, cambia de recorrido o tiene un índice intermedio",
+      "revuelta": "Índice desde el umbral alto",
+      "impacta": "Termina sobre la carrocería supuesta antes del techo: línea de remanso",
+      "no_llega": "Se queda en una zona de aire parado o en retroceso"
+    },
+    "tolerancia_estabilidad_mm": 5
+  },
+  "sondas_libres": {
+    "descripcion": "Puntos sin soporte ni chorro, a 35 mm del plano medio, leídos en el plano de salida de cada variante: dan la referencia de aire libre del mismo campo.",
+    "puntos": [
+      {
+        "id": "S11",
+        "y_mm": 85,
+        "z_mm": 115
+      },
+      {
+        "id": "S12",
+        "y_mm": 85,
+        "z_mm": 145
+      },
+      {
+        "id": "S13",
+        "y_mm": 85,
+        "z_mm": 170
+      },
+      {
+        "id": "S21",
+        "y_mm": 155,
+        "z_mm": 115
+      },
+      {
+        "id": "S22",
+        "y_mm": 155,
+        "z_mm": 145
+      },
+      {
+        "id": "S23",
+        "y_mm": 155,
+        "z_mm": 170
+      }
+    ]
+  },
+  "variantes": [
+    {
+      "id": "M12",
+      "nombre": "Mástiles M12",
+      "control": true,
+      "descripcion": "Dominio E1S1 de A13 sin cambios: tres postes planos de 24 × 92 mm de cara al aire y cinco boquillas registradas."
+    },
+    {
+      "id": "FINO",
+      "nombre": "Peine exento fino",
+      "control": false,
+      "descripcion": "Retira mástiles, guías, tapas y boquillas. Tres perfiles verticales de 4 mm sobre el suelo, de canto al aire, con las tres salidas centrales alineadas en el plano medio.",
+      "piezas_retiradas": [
+        "mastil_boquillas_1",
+        "mastil_boquillas_2",
+        "mastil_boquillas_3",
+        "guia_tubo_1_45",
+        "guia_tubo_2_25",
+        "guia_tubo_2_55",
+        "guia_tubo_2_80",
+        "guia_tubo_3_45",
+        "tapa_guia_1_45",
+        "tapa_guia_2_25",
+        "tapa_guia_2_55",
+        "tapa_guia_2_80",
+        "tapa_guia_3_45",
+        "boquilla_1_45",
+        "boquilla_2_25",
+        "boquilla_2_55",
+        "boquilla_2_80",
+        "boquilla_3_45"
+      ],
+      "herrajes_retirados_mm": [
+        {
+          "minimo_mm": [
+            25.6,
+            26,
+            85.5
+          ],
+          "maximo_mm": [
+            56,
+            204,
+            190
+          ]
+        }
+      ],
+      "raiz_x_mm": 45,
+      "punta_x_mm": 50,
+      "soportes": [
+        {
+          "tipo": "prisma",
+          "id": "perfil_central",
+          "z_mm": [
+            90,
+            188
+          ],
+          "contorno_xy_mm": [
+            [
+              27,
+              120
+            ],
+            [
+              27.6,
+              118.6
+            ],
+            [
+              29,
+              118
+            ],
+            [
+              41,
+              118
+            ],
+            [
+              47,
+              118.8
+            ],
+            [
+              47,
+              121.2
+            ],
+            [
+              41,
+              122
+            ],
+            [
+              29,
+              122
+            ],
+            [
+              27.6,
+              121.4
+            ]
+          ]
+        },
+        {
+          "tipo": "prisma",
+          "id": "perfil_lateral_1",
+          "z_mm": [
+            90,
+            158
+          ],
+          "contorno_xy_mm": [
+            [
+              33,
+              50
+            ],
+            [
+              33.6,
+              48.6
+            ],
+            [
+              35,
+              48
+            ],
+            [
+              41,
+              48
+            ],
+            [
+              47,
+              48.8
+            ],
+            [
+              47,
+              51.2
+            ],
+            [
+              41,
+              52
+            ],
+            [
+              35,
+              52
+            ],
+            [
+              33.6,
+              51.4
+            ]
+          ]
+        },
+        {
+          "tipo": "prisma",
+          "id": "perfil_lateral_2",
+          "z_mm": [
+            90,
+            158
+          ],
+          "contorno_xy_mm": [
+            [
+              33,
+              190
+            ],
+            [
+              33.6,
+              188.6
+            ],
+            [
+              35,
+              188
+            ],
+            [
+              41,
+              188
+            ],
+            [
+              47,
+              188.8
+            ],
+            [
+              47,
+              191.2
+            ],
+            [
+              41,
+              192
+            ],
+            [
+              35,
+              192
+            ],
+            [
+              33.6,
+              191.4
+            ]
+          ]
+        }
+      ],
+      "salidas": [
+        {
+          "ramal": "T1",
+          "y_mm": 50,
+          "z_mm": 135
+        },
+        {
+          "ramal": "T2",
+          "y_mm": 120,
+          "z_mm": 115
+        },
+        {
+          "ramal": "T3",
+          "y_mm": 120,
+          "z_mm": 145
+        },
+        {
+          "ramal": "T4",
+          "y_mm": 120,
+          "z_mm": 170
+        },
+        {
+          "ramal": "T5",
+          "y_mm": 190,
+          "z_mm": 135
+        }
+      ],
+      "salidas_anadidas": [
+        {
+          "id": "C15",
+          "y_mm": 120,
+          "z_mm": 105
+        },
+        {
+          "id": "C35",
+          "y_mm": 120,
+          "z_mm": 125
+        },
+        {
+          "id": "C45",
+          "y_mm": 120,
+          "z_mm": 135
+        },
+        {
+          "id": "C65",
+          "y_mm": 120,
+          "z_mm": 155
+        },
+        {
+          "id": "C92",
+          "y_mm": 120,
+          "z_mm": 182
+        },
+        {
+          "id": "I25",
+          "y_mm": 50,
+          "z_mm": 115
+        },
+        {
+          "id": "I62",
+          "y_mm": 50,
+          "z_mm": 152
+        },
+        {
+          "id": "D25",
+          "y_mm": 190,
+          "z_mm": 115
+        },
+        {
+          "id": "D62",
+          "y_mm": 190,
+          "z_mm": 152
+        }
+      ]
+    },
+    {
+      "id": "PANAL",
+      "nombre": "Peine integrado en el panal",
+      "control": false,
+      "descripcion": "Retira mástiles, guías, tapas y boquillas. Las salidas nacen del panal frontal: carena sobre el nervio central que ya tiene el panal y dos nervios laterales de 4 mm con su carena.",
+      "piezas_retiradas": [
+        "mastil_boquillas_1",
+        "mastil_boquillas_2",
+        "mastil_boquillas_3",
+        "guia_tubo_1_45",
+        "guia_tubo_2_25",
+        "guia_tubo_2_55",
+        "guia_tubo_2_80",
+        "guia_tubo_3_45",
+        "tapa_guia_1_45",
+        "tapa_guia_2_25",
+        "tapa_guia_2_55",
+        "tapa_guia_2_80",
+        "tapa_guia_3_45",
+        "boquilla_1_45",
+        "boquilla_2_25",
+        "boquilla_2_55",
+        "boquilla_2_80",
+        "boquilla_3_45"
+      ],
+      "herrajes_retirados_mm": [
+        {
+          "minimo_mm": [
+            25.6,
+            26,
+            85.5
+          ],
+          "maximo_mm": [
+            56,
+            204,
+            190
+          ]
+        }
+      ],
+      "raiz_x_mm": 35,
+      "punta_x_mm": 40,
+      "soportes": [
+        {
+          "tipo": "prisma",
+          "id": "carena_central",
+          "z_mm": [
+            90,
+            200
+          ],
+          "contorno_xy_mm": [
+            [
+              24.5,
+              115.9
+            ],
+            [
+              37,
+              118.8
+            ],
+            [
+              37,
+              121.2
+            ],
+            [
+              24.5,
+              123
+            ]
+          ]
+        },
+        {
+          "tipo": "caja",
+          "id": "nervio_lateral_1",
+          "minimo_mm": [
+            1,
+            47.3,
+            90
+          ],
+          "maximo_mm": [
+            25,
+            51.3,
+            160
+          ]
+        },
+        {
+          "tipo": "prisma",
+          "id": "carena_lateral_1",
+          "z_mm": [
+            90,
+            160
+          ],
+          "contorno_xy_mm": [
+            [
+              24.5,
+              47.3
+            ],
+            [
+              37,
+              48.8
+            ],
+            [
+              37,
+              51.2
+            ],
+            [
+              24.5,
+              51.3
+            ]
+          ]
+        },
+        {
+          "tipo": "caja",
+          "id": "nervio_lateral_2",
+          "minimo_mm": [
+            1,
+            188.7,
+            90
+          ],
+          "maximo_mm": [
+            25,
+            192.7,
+            160
+          ]
+        },
+        {
+          "tipo": "prisma",
+          "id": "carena_lateral_2",
+          "z_mm": [
+            90,
+            160
+          ],
+          "contorno_xy_mm": [
+            [
+              24.5,
+              188.7
+            ],
+            [
+              37,
+              188.8
+            ],
+            [
+              37,
+              191.2
+            ],
+            [
+              24.5,
+              192.7
+            ]
+          ]
+        }
+      ],
+      "salidas": [
+        {
+          "ramal": "T1",
+          "y_mm": 50,
+          "z_mm": 135
+        },
+        {
+          "ramal": "T2",
+          "y_mm": 120,
+          "z_mm": 115
+        },
+        {
+          "ramal": "T3",
+          "y_mm": 120,
+          "z_mm": 145
+        },
+        {
+          "ramal": "T4",
+          "y_mm": 120,
+          "z_mm": 170
+        },
+        {
+          "ramal": "T5",
+          "y_mm": 190,
+          "z_mm": 135
+        }
+      ],
+      "salidas_anadidas": [
+        {
+          "id": "C15",
+          "y_mm": 120,
+          "z_mm": 105
+        },
+        {
+          "id": "C35",
+          "y_mm": 120,
+          "z_mm": 125
+        },
+        {
+          "id": "C45",
+          "y_mm": 120,
+          "z_mm": 135
+        },
+        {
+          "id": "C65",
+          "y_mm": 120,
+          "z_mm": 155
+        },
+        {
+          "id": "C92",
+          "y_mm": 120,
+          "z_mm": 182
+        },
+        {
+          "id": "I25",
+          "y_mm": 50,
+          "z_mm": 115
+        },
+        {
+          "id": "I62",
+          "y_mm": 50,
+          "z_mm": 152
+        },
+        {
+          "id": "D25",
+          "y_mm": 190,
+          "z_mm": 115
+        },
+        {
+          "id": "D62",
+          "y_mm": 190,
+          "z_mm": 152
+        }
+      ]
+    },
+    {
+      "id": "CELDA",
+      "nombre": "Agujas dentro del panal",
+      "control": false,
+      "descripcion": "Retira mástiles, guías, tapas y boquillas y no deja ningún soporte en la cámara. Abre el nervio central del panal en una columna de celdas de 4,9 mm y lleva cada salida por dentro de una celda abierta, como una aguja de Ø2 mm apoyada en su pared que asoma 2 mm.",
+      "piezas_retiradas": [
+        "mastil_boquillas_1",
+        "mastil_boquillas_2",
+        "mastil_boquillas_3",
+        "guia_tubo_1_45",
+        "guia_tubo_2_25",
+        "guia_tubo_2_55",
+        "guia_tubo_2_80",
+        "guia_tubo_3_45",
+        "tapa_guia_1_45",
+        "tapa_guia_2_25",
+        "tapa_guia_2_55",
+        "tapa_guia_2_80",
+        "tapa_guia_3_45",
+        "boquilla_1_45",
+        "boquilla_2_25",
+        "boquilla_2_55",
+        "boquilla_2_80",
+        "boquilla_3_45"
+      ],
+      "herrajes_retirados_mm": [
+        {
+          "minimo_mm": [
+            25.6,
+            26,
+            85.5
+          ],
+          "maximo_mm": [
+            56,
+            204,
+            190
+          ]
+        }
+      ],
+      "raiz_x_mm": 3,
+      "punta_x_mm": 27,
+      "panal_abierto_mm": [
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            93.0
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            101.3
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            102.4
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            110.8
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            111.9
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            120.3
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            121.3
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            129.7
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            130.8
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            139.1
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            140.3
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            148.6
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            149.7
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            158.1
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            159.1
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            167.5
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            168.6
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            176.9
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            178.1
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            186.4
+          ]
+        },
+        {
+          "minimo_mm": [
+            0.5,
+            117.0,
+            187.5
+          ],
+          "maximo_mm": [
+            25.5,
+            121.9,
+            195.9
+          ]
+        }
+      ],
+      "soportes": [],
+      "salidas": [
+        {
+          "ramal": "T1",
+          "y_mm": 52.75,
+          "z_mm": 131.4
+        },
+        {
+          "ramal": "T2",
+          "y_mm": 119.45,
+          "z_mm": 112.5
+        },
+        {
+          "ramal": "T3",
+          "y_mm": 119.45,
+          "z_mm": 140.9
+        },
+        {
+          "ramal": "T4",
+          "y_mm": 119.45,
+          "z_mm": 169.2
+        },
+        {
+          "ramal": "T5",
+          "y_mm": 186.15,
+          "z_mm": 131.4
+        }
+      ],
+      "salidas_anadidas": [
+        {
+          "id": "C13",
+          "y_mm": 119.45,
+          "z_mm": 103.0
+        },
+        {
+          "id": "C32",
+          "y_mm": 119.45,
+          "z_mm": 121.9
+        },
+        {
+          "id": "C41",
+          "y_mm": 119.45,
+          "z_mm": 131.4
+        },
+        {
+          "id": "C60",
+          "y_mm": 119.45,
+          "z_mm": 150.3
+        },
+        {
+          "id": "C89",
+          "y_mm": 119.45,
+          "z_mm": 178.7
+        },
+        {
+          "id": "I22",
+          "y_mm": 52.75,
+          "z_mm": 112.5
+        },
+        {
+          "id": "I60",
+          "y_mm": 52.75,
+          "z_mm": 150.3
+        },
+        {
+          "id": "D22",
+          "y_mm": 186.15,
+          "z_mm": 112.5
+        },
+        {
+          "id": "D60",
+          "y_mm": 186.15,
+          "z_mm": 150.3
+        }
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "ruta": "data/revision-circuito-a13.json",
+      "sha256": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122"
+    },
+    {
+      "ruta": "data/circuito-aire-a12.json",
+      "sha256": "8c8fc111c19a7eea6f791bb4ce89ab5024db9eac3804a45650d9264db0442017"
+    },
+    {
+      "ruta": "data/c3-minimal.json",
+      "sha256": "9c43057f9a45aacbf39e78c48ce218b012652fd4cf2c4a4c3489ff8604e785cc"
+    },
+    {
+      "ruta": "outputs/circuito-aire-a12-20261010/geometria-registrada.json",
+      "sha256": "ce5cc653e37c407072bf068ec8846bee52078044a9fcb6bdf17fd50244af16e0"
+    },
+    {
+      "ruta": "data/miniatura-maisto-31391.json",
+      "sha256": "d2fc2003223b36785e679ceeaa989052b1f3cd42f5dc642d1d6bdc81be142c9e"
+    },
+    {
+      "ruta": "data/c3-electromontaje.json",
+      "sha256": "74c0fe271288894cb6768666f298b72b36f8ebd81170c09fc9c03b1ad8100915"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/simulacion-humo-a6.json",
+      "sha256": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/comparacion-aire.json",
+      "sha256": "630772ff961ad57e04c95759de0e3f085d2c2565af779fbe797b8638722770b7"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    }
+  ]
+}

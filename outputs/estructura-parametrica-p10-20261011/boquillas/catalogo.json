@@ -1,0 +1,109 @@
+{
+  "revision": "C3-P1",
+  "piezas": [
+    {
+      "id": "boquilla_1_45",
+      "ramal": "T1",
+      "interior_cola_mm": 1.8,
+      "volumen_mm3": 610.4023791799267,
+      "dimensiones_mm": [
+        18.20040427909894,
+        6.400497528121763,
+        38.00040427909894
+      ],
+      "origen_local_a_mundo_mm": [
+        38,
+        50,
+        100
+      ],
+      "step": "boquilla_1_45.step",
+      "stl": "boquilla_1_45.stl",
+      "sha256_step": "5bf756a2fac4163d5e821a9e3dfd84e516f5ae10fb85d7bfaa4ab49bcbd64aac",
+      "sha256_stl": "76619970980269b0a8f9ae81fef55efbdfaa23b67fd48c0ee6fb814bcc4e1a9d"
+    },
+    {
+      "id": "boquilla_2_25",
+      "ramal": "T2",
+      "interior_cola_mm": 2.0,
+      "volumen_mm3": 602.64264532556,
+      "dimensiones_mm": [
+        18.20040427909894,
+        6.400497528121763,
+        38.00040427909894
+      ],
+      "origen_local_a_mundo_mm": [
+        38,
+        110,
+        80
+      ],
+      "step": "boquilla_2_25.step",
+      "stl": "boquilla_2_25.stl",
+      "sha256_step": "dc063ffb4ac09ac587066c568ed590e97f21046e434bb1c3a3a67e4da39e14dd",
+      "sha256_stl": "e09131e50727fd4ab65b57800653065539da3f8d24ef1639a23a41b90ff4a285"
+    },
+    {
+      "id": "boquilla_2_55",
+      "ramal": "T3",
+      "interior_cola_mm": 2.2,
+      "volumen_mm3": 594.0660973812597,
+      "dimensiones_mm": [
+        18.20040427909894,
+        6.400497528121763,
+        38.00040427909894
+      ],
+      "origen_local_a_mundo_mm": [
+        38,
+        120,
+        110
+      ],
+      "step": "boquilla_2_55.step",
+      "stl": "boquilla_2_55.stl",
+      "sha256_step": "ba662773863dda68a8682bd9bfcd7b07e4d685966a676c1849dcf9e6465443d8",
+      "sha256_stl": "998576297f1dcdfff5880a7a837ba6d8e3138d4b489c1ec38aa900d0e2910868"
+    },
+    {
+      "id": "boquilla_2_80",
+      "ramal": "T4",
+      "interior_cola_mm": 2.5,
+      "volumen_mm3": 579.6697490461846,
+      "dimensiones_mm": [
+        18.20040427909894,
+        6.400497528121763,
+        38.00040427909894
+      ],
+      "origen_local_a_mundo_mm": [
+        38,
+        129.5,
+        135
+      ],
+      "step": "boquilla_2_80.step",
+      "stl": "boquilla_2_80.stl",
+      "sha256_step": "8348fa9a354773de5da0124fee34bfe8364cb3bf6f22c4bcd3b5757184282d81",
+      "sha256_stl": "ac3e12525ed7bc1eb9cd6f0c9b97a5c56a66210300b5167da996bf1d37856f82"
+    },
+    {
+      "id": "boquilla_3_45",
+      "ramal": "T5",
+      "interior_cola_mm": 3.2,
+      "volumen_mm3": 538.931146310759,
+      "dimensiones_mm": [
+        18.20040427909894,
+        6.400497528121763,
+        38.00040427909894
+      ],
+      "origen_local_a_mundo_mm": [
+        38,
+        190,
+        100
+      ],
+      "step": "boquilla_3_45.step",
+      "stl": "boquilla_3_45.stl",
+      "sha256_step": "9404f625709f0523c33b9090b5ecd900e03ea8650a93d16a8716114397a512c4",
+      "sha256_stl": "a3c9fb52de5e65378337211c435df8791726877c811580ec26b02ed90af6901f"
+    }
+  ],
+  "unidades_stl": "mm",
+  "unidades_step": "mm",
+  "unidades_glb": "m",
+  "montaje_integrado": false
+}

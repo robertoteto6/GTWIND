@@ -22,7 +22,7 @@ node_modules/
 # Visores de candidatos con el modelo 3D incrustado (56–143 MB).
 /outputs/*/visor-conjunto.html
 /outputs/*/visor-boquillas.html
-# CFD A12/A13: superficies del dominio, mallas y campos. Diccionarios, registros e informes sí se versionan.
+# CFD A12–A14: superficies del dominio, mallas y campos. Diccionarios, registros e informes sí se versionan.
 /outputs/*/geometria/**/*.stl
 /outputs/*/casos/*/constant/
 /outputs/*/casos/*/[1-9]*/

@@ -1,0 +1,1707 @@
+{
+  "revision": "A14-C3",
+  "mecanica": "C3-M12",
+  "base": "A13-C3 E1S1",
+  "unidades_superficies": "mm",
+  "unidades_calculo": "SI",
+  "factor_stl_a_si": 0.001,
+  "coche": {
+    "variante": "HISTORICA",
+    "dimensiones_mm": [
+      250.3333333333,
+      124.2222222222,
+      64.7222222222
+    ],
+    "posicion_cad_mm": [
+      55.0,
+      120.0,
+      94.0
+    ],
+    "clasificacion": "supuesto"
+  },
+  "variantes": [
+    {
+      "id": "M12",
+      "nombre": "Mástiles M12",
+      "control": true,
+      "volumen_m3": 0.010649642836892285,
+      "superficies": [
+        {
+          "id": "paredes",
+          "area_m2": 0.7779453452175749,
+          "limites_m": [
+            [
+              0.0,
+              0.0075,
+              0.006
+            ],
+            [
+              0.4,
+              0.2325,
+              0.20700000000000002
+            ]
+          ],
+          "caras": 227217,
+          "sha256": "dbb2a5b0662e67c8eacc280a56db202b37df53b00271ab59c43497020d77069c"
+        },
+        {
+          "id": "entrada",
+          "area_m2": 0.022879999999999998,
+          "limites_m": [
+            [
+              0.0,
+              0.016,
+              0.09
+            ],
+            [
+              0.0,
+              0.224,
+              0.2
+            ]
+          ],
+          "caras": 3,
+          "sha256": "d69e0831f573c59d7808e5dbee4898f8e1d0803460e192a254436a884df6e83b"
+        },
+        {
+          "id": "salida",
+          "area_m2": 0.004285199981689453,
+          "limites_m": [
+            [
+              0.4,
+              0.024,
+              0.006
+            ],
+            [
+              0.4,
+              0.216,
+              0.03
+            ]
+          ],
+          "caras": 12,
+          "sha256": "38a9c34cdadac649c9323d3f75dd4413b47e18e1ed72f8df5ce9f040f1f9a05b"
+        },
+        {
+          "id": "T1",
+          "area_m2": 3.128927889687475e-06,
+          "limites_m": [
+            [
+              0.053,
+              0.049,
+              0.134
+            ],
+            [
+              0.053,
+              0.051000000000000004,
+              0.136
+            ]
+          ],
+          "caras": 60,
+          "sha256": "414c7a12b0c7506fe72e85228d5d4e99bfa5b53ad6801a4469e39f3f4965fc95"
+        },
+        {
+          "id": "T2",
+          "area_m2": 3.1286799889057874e-06,
+          "limites_m": [
+            [
+              0.053,
+              0.109,
+              0.114
+            ],
+            [
+              0.053,
+              0.111,
+              0.116
+            ]
+          ],
+          "caras": 40,
+          "sha256": "c5b5b5baf154533e5f9dadd738d74da2cb95974f45cf01cda1aa67aec9e59593"
+        },
+        {
+          "id": "T3",
+          "area_m2": 3.1289927164907568e-06,
+          "limites_m": [
+            [
+              0.053,
+              0.11900000000000001,
+              0.14400000000000002
+            ],
+            [
+              0.053,
+              0.121,
+              0.146
+            ]
+          ],
+          "caras": 60,
+          "sha256": "b502defb82b0b2bea2b955a00b852a29498c0be564a40c72cd9d137d746b39fe"
+        },
+        {
+          "id": "T4",
+          "area_m2": 3.1291174918878822e-06,
+          "limites_m": [
+            [
+              0.053,
+              0.1285,
+              0.169
+            ],
+            [
+              0.053,
+              0.1305,
+              0.171
+            ]
+          ],
+          "caras": 58,
+          "sha256": "1233a4f15836f473ee7722a37bef4318d2739c6f948d0d9dfd7821e1299f29dc"
+        },
+        {
+          "id": "T5",
+          "area_m2": 3.129009789903648e-06,
+          "limites_m": [
+            [
+              0.053,
+              0.189,
+              0.134
+            ],
+            [
+              0.053,
+              0.191,
+              0.136
+            ]
+          ],
+          "caras": 56,
+          "sha256": "d4ca76ff3cae8405a704cb95c538b18baa21a2fe304c2a2be2a03dc0749c17cc"
+        }
+      ],
+      "sha256": "b09648639ec2a025710517132d34936463362cbfe4b16f60e4ecd0d1a9320871",
+      "seccion_libre_minima": {
+        "x_mm": 32,
+        "area_mm2": 19308.486926530593,
+        "fraccion_ocupada": 0.26653420981840104,
+        "tramo_x_mm": [
+          26,
+          54
+        ],
+        "clasificacion": "resultado_calculado_cad"
+      },
+      "piezas_retiradas": [],
+      "herrajes_retirados": [],
+      "soportes": [
+        {
+          "id": "mastil_boquillas_1",
+          "tipo": "poste_m12",
+          "limites_mm": [
+            [
+              28.0,
+              31.0,
+              90.0
+            ],
+            [
+              33.0,
+              55.0,
+              188.0
+            ]
+          ],
+          "volumen_mm3": 13896.469537041337,
+          "clasificacion": "referencia_m12"
+        },
+        {
+          "id": "mastil_boquillas_2",
+          "tipo": "poste_m12",
+          "limites_mm": [
+            [
+              28.0,
+              101.0,
+              90.0
+            ],
+            [
+              33.0,
+              125.0,
+              188.0
+            ]
+          ],
+          "volumen_mm3": 13929.770912869315,
+          "clasificacion": "referencia_m12"
+        },
+        {
+          "id": "mastil_boquillas_3",
+          "tipo": "poste_m12",
+          "limites_mm": [
+            [
+              28.0,
+              171.0,
+              90.0
+            ],
+            [
+              33.0,
+              195.0,
+              188.0
+            ]
+          ],
+          "volumen_mm3": 13896.469532832061,
+          "clasificacion": "referencia_m12"
+        }
+      ],
+      "panal": null,
+      "salidas_activas": [
+        {
+          "ramal": "T1",
+          "pieza": "boquilla_1_45",
+          "punta_cad_mm": [
+            53,
+            50,
+            135
+          ],
+          "punta_si_m": [
+            0.053,
+            0.05,
+            0.135
+          ],
+          "direccion": [
+            1,
+            0,
+            0
+          ],
+          "diametro_boca_m": 0.002
+        },
+        {
+          "ramal": "T2",
+          "pieza": "boquilla_2_25",
+          "punta_cad_mm": [
+            53,
+            110,
+            115
+          ],
+          "punta_si_m": [
+            0.053,
+            0.11,
+            0.115
+          ],
+          "direccion": [
+            1,
+            0,
+            0
+          ],
+          "diametro_boca_m": 0.002
+        },
+        {
+          "ramal": "T3",
+          "pieza": "boquilla_2_55",
+          "punta_cad_mm": [
+            53,
+            120,
+            145
+          ],
+          "punta_si_m": [
+            0.053,
+            0.12,
+            0.145
+          ],
+          "direccion": [
+            1,
+            0,
+            0
+          ],
+          "diametro_boca_m": 0.002
+        },
+        {
+          "ramal": "T4",
+          "pieza": "boquilla_2_80",
+          "punta_cad_mm": [
+            53,
+            129.5,
+            170
+          ],
+          "punta_si_m": [
+            0.053,
+            0.1295,
+            0.17
+          ],
+          "direccion": [
+            1,
+            0,
+            0
+          ],
+          "diametro_boca_m": 0.002
+        },
+        {
+          "ramal": "T5",
+          "pieza": "boquilla_3_45",
+          "punta_cad_mm": [
+            53,
+            190,
+            135
+          ],
+          "punta_si_m": [
+            0.053,
+            0.19,
+            0.135
+          ],
+          "direccion": [
+            1,
+            0,
+            0
+          ],
+          "diametro_boca_m": 0.002
+        }
+      ],
+      "salidas_anadidas": [],
+      "vacios_aislados_excluidos_mm3": 0.06178562212485171,
+      "aperturas_esperadas": 7,
+      "paridad_con_a13": true
+    },
+    {
+      "id": "FINO",
+      "nombre": "Peine exento fino",
+      "control": false,
+      "volumen_m3": 0.01069194236169217,
+      "superficies": [
+        {
+          "id": "paredes",
+          "area_m2": 0.7505640448673484,
+          "limites_m": [
+            [
+              0.0,
+              0.0075,
+              0.006
+            ],
+            [
+              0.4,
+              0.2325,
+              0.20700000000000002
+            ]
+          ],
+          "caras": 31059,
+          "sha256": "76d80ac6e6e07d08e5a4d87b6c64a7565265fa430e561f24977220e95552eec3"
+        },
+        {
+          "id": "entrada",
+          "area_m2": 0.022879999999999998,
+          "limites_m": [
+            [
+              0.0,
+              0.016,
+              0.09
+            ],
+            [
+              0.0,
+              0.224,
+              0.2
+            ]
+          ],
+          "caras": 3,
+          "sha256": "d69e0831f573c59d7808e5dbee4898f8e1d0803460e192a254436a884df6e83b"
+        },
+        {
+          "id": "salida",
+          "area_m2": 0.004285199981689453,
+          "limites_m": [
+            [
+              0.4,
+              0.024,
+              0.006
+            ],
+            [
+              0.4,
+              0.216,
+              0.03
+            ]
+          ],
+          "caras": 12,
+          "sha256": "38a9c34cdadac649c9323d3f75dd4413b47e18e1ed72f8df5ce9f040f1f9a05b"
+        },
+        {
+          "id": "T1",
+          "area_m2": 3.1286890634801237e-06,
+          "limites_m": [
+            [
+              0.05,
+              0.049,
+              0.134
+            ],
+            [
+              0.05,
+              0.051000000000000004,
+              0.136
+            ]
+          ],
+          "caras": 40,
+          "sha256": "5789b0453fcd3edde84bb8fffc6794e2bc6b9cd569c906ee23904747de6c4c8c"
+        },
+        {
+          "id": "T2",
+          "area_m2": 3.1286799889057874e-06,
+          "limites_m": [
+            [
+              0.05,
+              0.11900000000000001,
+              0.114
+            ],
+            [
+              0.05,
+              0.121,
+              0.116
+            ]
+          ],
+          "caras": 40,
+          "sha256": "7f724997ddd8708bf9e769a10b2432b7f12ff9c889e72bb4fe674826183cbead"
+        },
+        {
+          "id": "T3",
+          "area_m2": 3.128682953538373e-06,
+          "limites_m": [
+            [
+              0.05,
+              0.11900000000000001,
+              0.14400000000000002
+            ],
+            [
+              0.05,
+              0.121,
+              0.146
+            ]
+          ],
+          "caras": 40,
+          "sha256": "35b7b0089f1b7c8405905fe747f73df18d1013f46fd7825ebf452e323e51cff2"
+        },
+        {
+          "id": "T4",
+          "area_m2": 3.128682953538373e-06,
+          "limites_m": [
+            [
+              0.05,
+              0.11900000000000001,
+              0.169
+            ],
+            [
+              0.05,
+              0.121,
+              0.171
+            ]
+          ],
+          "caras": 40,
+          "sha256": "98e91ee25d8ccecd0b07173d501d5b832b55f0b9da94c72c48b98d815cd7bc62"
+        },
+        {
+          "id": "T5",
+          "area_m2": 3.1286859177052975e-06,
+          "limites_m": [
+            [
+              0.05,
+              0.189,
+              0.134
+            ],
+            [
+              0.05,
+              0.191,
+              0.136
+            ]
+          ],
+          "caras": 40,
+          "sha256": "19444ee5463c48c53ba3b8bb99dd3d63c737be175df96f8b8013b23f89791ee9"
+        }
+      ],
+      "sha256": "976db02d2a171bbd3afc22db2c2fe6c66d990a2b73513da62405ab57a7afbf83",
+      "seccion_libre_minima": {
+        "x_mm": 40,
+        "area_mm2": 25281.362113043582,
+        "fraccion_ocupada": 0.039644364176882,
+        "tramo_x_mm": [
+          26,
+          54
+        ],
+        "clasificacion": "resultado_calculado_cad"
+      },
+      "piezas_retiradas": [
+        {
+          "id": "mastil_boquillas_1",
+          "accion": "retirada",
+          "volumen_original_mm3": 13896.469537041337,
+          "volumen_retirado_mm3": 13896.469537041337
+        },
+        {
+          "id": "guia_tubo_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.6955219310096,
+          "volumen_retirado_mm3": 1454.6955219310096
+        },
+        {
+          "id": "mastil_boquillas_2",
+          "accion": "retirada",
+          "volumen_original_mm3": 13929.770912869315,
+          "volumen_retirado_mm3": 13929.770912869315
+        },
+        {
+          "id": "guia_tubo_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 1262.6958899901385,
+          "volumen_retirado_mm3": 1262.6958899901385
+        },
+        {
+          "id": "guia_tubo_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.695750635201,
+          "volumen_retirado_mm3": 1454.695750635201
+        },
+        {
+          "id": "guia_tubo_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 1758.6957033129765,
+          "volumen_retirado_mm3": 1758.6957033129765
+        },
+        {
+          "id": "mastil_boquillas_3",
+          "accion": "retirada",
+          "volumen_original_mm3": 13896.469532832061,
+          "volumen_retirado_mm3": 13896.469532832061
+        },
+        {
+          "id": "guia_tubo_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.6957239129404,
+          "volumen_retirado_mm3": 1454.6957239129404
+        },
+        {
+          "id": "tapa_guia_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.52565357009956,
+          "volumen_retirado_mm3": 269.52565357009956
+        },
+        {
+          "id": "tapa_guia_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256456655463,
+          "volumen_retirado_mm3": 269.5256456655463
+        },
+        {
+          "id": "tapa_guia_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256680401526,
+          "volumen_retirado_mm3": 269.5256680401526
+        },
+        {
+          "id": "tapa_guia_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256848268548,
+          "volumen_retirado_mm3": 269.5256848268548
+        },
+        {
+          "id": "tapa_guia_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5257073815681,
+          "volumen_retirado_mm3": 269.5257073815681
+        },
+        {
+          "id": "boquilla_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 605.7284318725829,
+          "volumen_retirado_mm3": 605.7284318725829
+        },
+        {
+          "id": "boquilla_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 598.0005062019619,
+          "volumen_retirado_mm3": 598.0005062019619
+        },
+        {
+          "id": "boquilla_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 589.4591381958356,
+          "volumen_retirado_mm3": 589.4591381958356
+        },
+        {
+          "id": "boquilla_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 575.1221809950474,
+          "volumen_retirado_mm3": 575.1221809950474
+        },
+        {
+          "id": "boquilla_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 534.5507566450416,
+          "volumen_retirado_mm3": 534.5507566450416
+        }
+      ],
+      "herrajes_retirados": [
+        "ref_fijacion_guia_1_45_tornillo",
+        "ref_fijacion_guia_1_45_tuerca",
+        "ref_fijacion_guia_2_25_tornillo",
+        "ref_fijacion_guia_2_25_tuerca",
+        "ref_fijacion_guia_2_55_tornillo",
+        "ref_fijacion_guia_2_55_tuerca",
+        "ref_fijacion_guia_2_80_tornillo",
+        "ref_fijacion_guia_2_80_tuerca",
+        "ref_fijacion_guia_3_45_tornillo",
+        "ref_fijacion_guia_3_45_tuerca",
+        "ref_fijacion_mastil_1_1_tornillo",
+        "ref_fijacion_mastil_1_1_tuerca",
+        "ref_fijacion_mastil_1_2_tornillo",
+        "ref_fijacion_mastil_1_2_tuerca",
+        "ref_fijacion_mastil_2_1_tornillo",
+        "ref_fijacion_mastil_2_1_tuerca",
+        "ref_fijacion_mastil_2_2_tornillo",
+        "ref_fijacion_mastil_2_2_tuerca",
+        "ref_fijacion_mastil_3_1_tornillo",
+        "ref_fijacion_mastil_3_1_tuerca",
+        "ref_fijacion_mastil_3_2_tornillo",
+        "ref_fijacion_mastil_3_2_tuerca",
+        "ref_fijacion_tapa_guia_1_45_tornillo",
+        "ref_fijacion_tapa_guia_1_45_tuerca",
+        "ref_fijacion_tapa_guia_2_25_tornillo",
+        "ref_fijacion_tapa_guia_2_25_tuerca",
+        "ref_fijacion_tapa_guia_2_55_tornillo",
+        "ref_fijacion_tapa_guia_2_55_tuerca",
+        "ref_fijacion_tapa_guia_2_80_tornillo",
+        "ref_fijacion_tapa_guia_2_80_tuerca",
+        "ref_fijacion_tapa_guia_3_45_tornillo",
+        "ref_fijacion_tapa_guia_3_45_tuerca"
+      ],
+      "soportes": [
+        {
+          "id": "perfil_central",
+          "tipo": "prisma",
+          "limites_mm": [
+            [
+              27.0,
+              118.0,
+              90.0
+            ],
+            [
+              47.0,
+              122.0,
+              188.0
+            ]
+          ],
+          "volumen_mm3": 7134.400000000002,
+          "clasificacion": "geometria_candidata"
+        },
+        {
+          "id": "perfil_lateral_1",
+          "tipo": "prisma",
+          "limites_mm": [
+            [
+              33.0,
+              48.0,
+              90.0
+            ],
+            [
+              47.0,
+              52.0,
+              158.0
+            ]
+          ],
+          "volumen_mm3": 3318.400000000002,
+          "clasificacion": "geometria_candidata"
+        },
+        {
+          "id": "perfil_lateral_2",
+          "tipo": "prisma",
+          "limites_mm": [
+            [
+              33.0,
+              188.0,
+              90.0
+            ],
+            [
+              47.0,
+              192.0,
+              158.0
+            ]
+          ],
+          "volumen_mm3": 3318.3999999999965,
+          "clasificacion": "geometria_candidata"
+        }
+      ],
+      "panal": null,
+      "salidas_activas": [
+        {
+          "ramal": "T1",
+          "punta_cad_mm": [
+            50,
+            50,
+            135
+          ]
+        },
+        {
+          "ramal": "T2",
+          "punta_cad_mm": [
+            50,
+            120,
+            115
+          ]
+        },
+        {
+          "ramal": "T3",
+          "punta_cad_mm": [
+            50,
+            120,
+            145
+          ]
+        },
+        {
+          "ramal": "T4",
+          "punta_cad_mm": [
+            50,
+            120,
+            170
+          ]
+        },
+        {
+          "ramal": "T5",
+          "punta_cad_mm": [
+            50,
+            190,
+            135
+          ]
+        }
+      ],
+      "salidas_anadidas": [
+        {
+          "id": "C15",
+          "y_mm": 120,
+          "z_mm": 105
+        },
+        {
+          "id": "C35",
+          "y_mm": 120,
+          "z_mm": 125
+        },
+        {
+          "id": "C45",
+          "y_mm": 120,
+          "z_mm": 135
+        },
+        {
+          "id": "C65",
+          "y_mm": 120,
+          "z_mm": 155
+        },
+        {
+          "id": "C92",
+          "y_mm": 120,
+          "z_mm": 182
+        },
+        {
+          "id": "I25",
+          "y_mm": 50,
+          "z_mm": 115
+        },
+        {
+          "id": "I62",
+          "y_mm": 50,
+          "z_mm": 152
+        },
+        {
+          "id": "D25",
+          "y_mm": 190,
+          "z_mm": 115
+        },
+        {
+          "id": "D62",
+          "y_mm": 190,
+          "z_mm": 152
+        }
+      ],
+      "vacios_aislados_excluidos_mm3": 0.0,
+      "aperturas_esperadas": 7
+    },
+    {
+      "id": "PANAL",
+      "nombre": "Peine integrado en el panal",
+      "control": false,
+      "volumen_m3": 0.010685990852025635,
+      "superficies": [
+        {
+          "id": "paredes",
+          "area_m2": 0.7458416059898823,
+          "limites_m": [
+            [
+              0.0,
+              0.0075,
+              0.006
+            ],
+            [
+              0.4,
+              0.2325,
+              0.20700000000000002
+            ]
+          ],
+          "caras": 31238,
+          "sha256": "7936fa34dedbc1744f5d95dcf573a4574de4e04c8cf7203020162bbcba87cc49"
+        },
+        {
+          "id": "entrada",
+          "area_m2": 0.022879999999999998,
+          "limites_m": [
+            [
+              0.0,
+              0.016,
+              0.09
+            ],
+            [
+              0.0,
+              0.224,
+              0.2
+            ]
+          ],
+          "caras": 4,
+          "sha256": "49f9e73253283039e8f14410a3d572a74e9a7d48b36ce6a8d8d9f6da8ebe2eb7"
+        },
+        {
+          "id": "salida",
+          "area_m2": 0.004285199981689453,
+          "limites_m": [
+            [
+              0.4,
+              0.024,
+              0.006
+            ],
+            [
+              0.4,
+              0.216,
+              0.03
+            ]
+          ],
+          "caras": 12,
+          "sha256": "38a9c34cdadac649c9323d3f75dd4413b47e18e1ed72f8df5ce9f040f1f9a05b"
+        },
+        {
+          "id": "T1",
+          "area_m2": 3.1286890634801237e-06,
+          "limites_m": [
+            [
+              0.04,
+              0.049,
+              0.134
+            ],
+            [
+              0.04,
+              0.051000000000000004,
+              0.136
+            ]
+          ],
+          "caras": 40,
+          "sha256": "a7a230f9e08af3c69256d972d1ba839e65aa3f028fb67997bc471369bdbc199a"
+        },
+        {
+          "id": "T2",
+          "area_m2": 3.1286799889057874e-06,
+          "limites_m": [
+            [
+              0.04,
+              0.11900000000000001,
+              0.114
+            ],
+            [
+              0.04,
+              0.121,
+              0.116
+            ]
+          ],
+          "caras": 40,
+          "sha256": "0bf7e1d75ea39a118b48fb979d9c58033853eafd4afe01152c99c6d64ac6d8d4"
+        },
+        {
+          "id": "T3",
+          "area_m2": 3.128682953538373e-06,
+          "limites_m": [
+            [
+              0.04,
+              0.11900000000000001,
+              0.14400000000000002
+            ],
+            [
+              0.04,
+              0.121,
+              0.146
+            ]
+          ],
+          "caras": 40,
+          "sha256": "f661dadc417ff03324e06bef5cb2540657190fe12b4ebc27c22695d41ec5c5d1"
+        },
+        {
+          "id": "T4",
+          "area_m2": 3.128682953538373e-06,
+          "limites_m": [
+            [
+              0.04,
+              0.11900000000000001,
+              0.169
+            ],
+            [
+              0.04,
+              0.121,
+              0.171
+            ]
+          ],
+          "caras": 40,
+          "sha256": "a81eeb52a76ddb44bf9159d87afaf7a7f8db9f835de66071851cb2f67780f87d"
+        },
+        {
+          "id": "T5",
+          "area_m2": 3.1286859177052975e-06,
+          "limites_m": [
+            [
+              0.04,
+              0.189,
+              0.134
+            ],
+            [
+              0.04,
+              0.191,
+              0.136
+            ]
+          ],
+          "caras": 40,
+          "sha256": "851f98b285fd217623f57cfe1ccabf0114907db0c4fff64aed0c55f148c1ddce"
+        }
+      ],
+      "sha256": "3ddbd7f7bb8065cc21550b43bd3becd629674bb111860f2cf620289a151e766a",
+      "seccion_libre_minima": {
+        "x_mm": 26,
+        "area_mm2": 25072.919486348586,
+        "fraccion_ocupada": 0.04756241267431771,
+        "tramo_x_mm": [
+          26,
+          54
+        ],
+        "clasificacion": "resultado_calculado_cad"
+      },
+      "piezas_retiradas": [
+        {
+          "id": "mastil_boquillas_1",
+          "accion": "retirada",
+          "volumen_original_mm3": 13896.469537041337,
+          "volumen_retirado_mm3": 13896.469537041337
+        },
+        {
+          "id": "guia_tubo_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.6955219310096,
+          "volumen_retirado_mm3": 1454.6955219310096
+        },
+        {
+          "id": "mastil_boquillas_2",
+          "accion": "retirada",
+          "volumen_original_mm3": 13929.770912869315,
+          "volumen_retirado_mm3": 13929.770912869315
+        },
+        {
+          "id": "guia_tubo_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 1262.6958899901385,
+          "volumen_retirado_mm3": 1262.6958899901385
+        },
+        {
+          "id": "guia_tubo_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.695750635201,
+          "volumen_retirado_mm3": 1454.695750635201
+        },
+        {
+          "id": "guia_tubo_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 1758.6957033129765,
+          "volumen_retirado_mm3": 1758.6957033129765
+        },
+        {
+          "id": "mastil_boquillas_3",
+          "accion": "retirada",
+          "volumen_original_mm3": 13896.469532832061,
+          "volumen_retirado_mm3": 13896.469532832061
+        },
+        {
+          "id": "guia_tubo_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.6957239129404,
+          "volumen_retirado_mm3": 1454.6957239129404
+        },
+        {
+          "id": "tapa_guia_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.52565357009956,
+          "volumen_retirado_mm3": 269.52565357009956
+        },
+        {
+          "id": "tapa_guia_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256456655463,
+          "volumen_retirado_mm3": 269.5256456655463
+        },
+        {
+          "id": "tapa_guia_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256680401526,
+          "volumen_retirado_mm3": 269.5256680401526
+        },
+        {
+          "id": "tapa_guia_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256848268548,
+          "volumen_retirado_mm3": 269.5256848268548
+        },
+        {
+          "id": "tapa_guia_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5257073815681,
+          "volumen_retirado_mm3": 269.5257073815681
+        },
+        {
+          "id": "boquilla_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 605.7284318725829,
+          "volumen_retirado_mm3": 605.7284318725829
+        },
+        {
+          "id": "boquilla_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 598.0005062019619,
+          "volumen_retirado_mm3": 598.0005062019619
+        },
+        {
+          "id": "boquilla_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 589.4591381958356,
+          "volumen_retirado_mm3": 589.4591381958356
+        },
+        {
+          "id": "boquilla_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 575.1221809950474,
+          "volumen_retirado_mm3": 575.1221809950474
+        },
+        {
+          "id": "boquilla_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 534.5507566450416,
+          "volumen_retirado_mm3": 534.5507566450416
+        }
+      ],
+      "herrajes_retirados": [
+        "ref_fijacion_guia_1_45_tornillo",
+        "ref_fijacion_guia_1_45_tuerca",
+        "ref_fijacion_guia_2_25_tornillo",
+        "ref_fijacion_guia_2_25_tuerca",
+        "ref_fijacion_guia_2_55_tornillo",
+        "ref_fijacion_guia_2_55_tuerca",
+        "ref_fijacion_guia_2_80_tornillo",
+        "ref_fijacion_guia_2_80_tuerca",
+        "ref_fijacion_guia_3_45_tornillo",
+        "ref_fijacion_guia_3_45_tuerca",
+        "ref_fijacion_mastil_1_1_tornillo",
+        "ref_fijacion_mastil_1_1_tuerca",
+        "ref_fijacion_mastil_1_2_tornillo",
+        "ref_fijacion_mastil_1_2_tuerca",
+        "ref_fijacion_mastil_2_1_tornillo",
+        "ref_fijacion_mastil_2_1_tuerca",
+        "ref_fijacion_mastil_2_2_tornillo",
+        "ref_fijacion_mastil_2_2_tuerca",
+        "ref_fijacion_mastil_3_1_tornillo",
+        "ref_fijacion_mastil_3_1_tuerca",
+        "ref_fijacion_mastil_3_2_tornillo",
+        "ref_fijacion_mastil_3_2_tuerca",
+        "ref_fijacion_tapa_guia_1_45_tornillo",
+        "ref_fijacion_tapa_guia_1_45_tuerca",
+        "ref_fijacion_tapa_guia_2_25_tornillo",
+        "ref_fijacion_tapa_guia_2_25_tuerca",
+        "ref_fijacion_tapa_guia_2_55_tornillo",
+        "ref_fijacion_tapa_guia_2_55_tuerca",
+        "ref_fijacion_tapa_guia_2_80_tornillo",
+        "ref_fijacion_tapa_guia_2_80_tuerca",
+        "ref_fijacion_tapa_guia_3_45_tornillo",
+        "ref_fijacion_tapa_guia_3_45_tuerca"
+      ],
+      "soportes": [
+        {
+          "id": "carena_central",
+          "tipo": "prisma",
+          "limites_mm": [
+            [
+              24.5,
+              115.9,
+              90.0
+            ],
+            [
+              37.0,
+              123.0,
+              200.0
+            ]
+          ],
+          "volumen_mm3": 6531.250000000004,
+          "clasificacion": "geometria_candidata"
+        },
+        {
+          "id": "nervio_lateral_1",
+          "tipo": "caja",
+          "limites_mm": [
+            [
+              1.0,
+              47.3,
+              90.0
+            ],
+            [
+              25.0,
+              51.3,
+              160.0
+            ]
+          ],
+          "volumen_mm3": 6720.0,
+          "clasificacion": "geometria_candidata"
+        },
+        {
+          "id": "carena_lateral_1",
+          "tipo": "prisma",
+          "limites_mm": [
+            [
+              24.5,
+              47.3,
+              90.0
+            ],
+            [
+              37.0,
+              51.3,
+              160.0
+            ]
+          ],
+          "volumen_mm3": 2800.0000000000023,
+          "clasificacion": "geometria_candidata"
+        },
+        {
+          "id": "nervio_lateral_2",
+          "tipo": "caja",
+          "limites_mm": [
+            [
+              1.0,
+              188.7,
+              90.0
+            ],
+            [
+              25.0,
+              192.7,
+              160.0
+            ]
+          ],
+          "volumen_mm3": 6720.0,
+          "clasificacion": "geometria_candidata"
+        },
+        {
+          "id": "carena_lateral_2",
+          "tipo": "prisma",
+          "limites_mm": [
+            [
+              24.5,
+              188.7,
+              90.0
+            ],
+            [
+              37.0,
+              192.7,
+              160.0
+            ]
+          ],
+          "volumen_mm3": 2799.999999999989,
+          "clasificacion": "geometria_candidata"
+        }
+      ],
+      "panal": null,
+      "salidas_activas": [
+        {
+          "ramal": "T1",
+          "punta_cad_mm": [
+            40,
+            50,
+            135
+          ]
+        },
+        {
+          "ramal": "T2",
+          "punta_cad_mm": [
+            40,
+            120,
+            115
+          ]
+        },
+        {
+          "ramal": "T3",
+          "punta_cad_mm": [
+            40,
+            120,
+            145
+          ]
+        },
+        {
+          "ramal": "T4",
+          "punta_cad_mm": [
+            40,
+            120,
+            170
+          ]
+        },
+        {
+          "ramal": "T5",
+          "punta_cad_mm": [
+            40,
+            190,
+            135
+          ]
+        }
+      ],
+      "salidas_anadidas": [
+        {
+          "id": "C15",
+          "y_mm": 120,
+          "z_mm": 105
+        },
+        {
+          "id": "C35",
+          "y_mm": 120,
+          "z_mm": 125
+        },
+        {
+          "id": "C45",
+          "y_mm": 120,
+          "z_mm": 135
+        },
+        {
+          "id": "C65",
+          "y_mm": 120,
+          "z_mm": 155
+        },
+        {
+          "id": "C92",
+          "y_mm": 120,
+          "z_mm": 182
+        },
+        {
+          "id": "I25",
+          "y_mm": 50,
+          "z_mm": 115
+        },
+        {
+          "id": "I62",
+          "y_mm": 50,
+          "z_mm": 152
+        },
+        {
+          "id": "D25",
+          "y_mm": 190,
+          "z_mm": 115
+        },
+        {
+          "id": "D62",
+          "y_mm": 190,
+          "z_mm": 152
+        }
+      ],
+      "vacios_aislados_excluidos_mm3": 0.0,
+      "aperturas_esperadas": 7
+    },
+    {
+      "id": "CELDA",
+      "nombre": "Agujas dentro del panal",
+      "control": false,
+      "volumen_m3": 0.010716252466498556,
+      "superficies": [
+        {
+          "id": "paredes",
+          "area_m2": 0.7482774962855349,
+          "limites_m": [
+            [
+              0.0,
+              0.0075,
+              0.006
+            ],
+            [
+              0.4,
+              0.2325,
+              0.20700000000000002
+            ]
+          ],
+          "caras": 31225,
+          "sha256": "6b88389465ceabead334a62a09ec37e77b6a8941af622d50c1393c1522f84d2d"
+        },
+        {
+          "id": "entrada",
+          "area_m2": 0.022879999999999998,
+          "limites_m": [
+            [
+              0.0,
+              0.016,
+              0.09
+            ],
+            [
+              0.0,
+              0.224,
+              0.2
+            ]
+          ],
+          "caras": 3,
+          "sha256": "d69e0831f573c59d7808e5dbee4898f8e1d0803460e192a254436a884df6e83b"
+        },
+        {
+          "id": "salida",
+          "area_m2": 0.004285199981689453,
+          "limites_m": [
+            [
+              0.4,
+              0.024,
+              0.006
+            ],
+            [
+              0.4,
+              0.216,
+              0.03
+            ]
+          ],
+          "caras": 12,
+          "sha256": "38a9c34cdadac649c9323d3f75dd4413b47e18e1ed72f8df5ce9f040f1f9a05b"
+        },
+        {
+          "id": "T1",
+          "area_m2": 3.128690814191941e-06,
+          "limites_m": [
+            [
+              0.027,
+              0.051750000000000004,
+              0.13039999389648438
+            ],
+            [
+              0.027,
+              0.05375,
+              0.13239999389648438
+            ]
+          ],
+          "caras": 40,
+          "sha256": "1b0a757e9993c30e418444598138bf8b20a19ac8aa79a25707bc1f08adf830cd"
+        },
+        {
+          "id": "T2",
+          "area_m2": 3.1286856052465734e-06,
+          "limites_m": [
+            [
+              0.027,
+              0.1184499969482422,
+              0.1115
+            ],
+            [
+              0.027,
+              0.1204499969482422,
+              0.1135
+            ]
+          ],
+          "caras": 40,
+          "sha256": "fc002b8b6b970afd4cd830d63935afe1e6523b65c14607cb1f8f3b2c8407d90b"
+        },
+        {
+          "id": "T3",
+          "area_m2": 3.128690320474561e-06,
+          "limites_m": [
+            [
+              0.027,
+              0.1184499969482422,
+              0.1398999938964844
+            ],
+            [
+              0.027,
+              0.1204499969482422,
+              0.1418999938964844
+            ]
+          ],
+          "caras": 40,
+          "sha256": "fa1ba1aa307c066557f3d7bf566ffe486d50e1fbe9927da947832d0ac1188f29"
+        },
+        {
+          "id": "T4",
+          "area_m2": 3.1286931100767103e-06,
+          "limites_m": [
+            [
+              0.027,
+              0.1184499969482422,
+              0.1681999969482422
+            ],
+            [
+              0.027,
+              0.1204499969482422,
+              0.1701999969482422
+            ]
+          ],
+          "caras": 40,
+          "sha256": "f80cce970cf82a901370903dad2323f81fb2964a72ef42d405d6c32cac94c845"
+        },
+        {
+          "id": "T5",
+          "area_m2": 3.1286894192453474e-06,
+          "limites_m": [
+            [
+              0.027,
+              0.18514999389648437,
+              0.13039999389648438
+            ],
+            [
+              0.027,
+              0.18714999389648437,
+              0.13239999389648438
+            ]
+          ],
+          "caras": 40,
+          "sha256": "7fd2a0cc84461894b63ab2b83fb3e664fb1cb18a79901f6be55099bb46d8c352"
+        }
+      ],
+      "sha256": "5a98921718609ecb6c752b7ea61abb83bbcc286ec1b5034dcea02f31d8b89309",
+      "seccion_libre_minima": {
+        "x_mm": 48,
+        "area_mm2": 26208.86998127009,
+        "fraccion_ocupada": 0.004411396722883598,
+        "tramo_x_mm": [
+          26,
+          54
+        ],
+        "clasificacion": "resultado_calculado_cad"
+      },
+      "piezas_retiradas": [
+        {
+          "id": "mastil_boquillas_1",
+          "accion": "retirada",
+          "volumen_original_mm3": 13896.469537041337,
+          "volumen_retirado_mm3": 13896.469537041337
+        },
+        {
+          "id": "guia_tubo_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.6955219310096,
+          "volumen_retirado_mm3": 1454.6955219310096
+        },
+        {
+          "id": "mastil_boquillas_2",
+          "accion": "retirada",
+          "volumen_original_mm3": 13929.770912869315,
+          "volumen_retirado_mm3": 13929.770912869315
+        },
+        {
+          "id": "guia_tubo_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 1262.6958899901385,
+          "volumen_retirado_mm3": 1262.6958899901385
+        },
+        {
+          "id": "guia_tubo_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.695750635201,
+          "volumen_retirado_mm3": 1454.695750635201
+        },
+        {
+          "id": "guia_tubo_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 1758.6957033129765,
+          "volumen_retirado_mm3": 1758.6957033129765
+        },
+        {
+          "id": "mastil_boquillas_3",
+          "accion": "retirada",
+          "volumen_original_mm3": 13896.469532832061,
+          "volumen_retirado_mm3": 13896.469532832061
+        },
+        {
+          "id": "guia_tubo_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 1454.6957239129404,
+          "volumen_retirado_mm3": 1454.6957239129404
+        },
+        {
+          "id": "tapa_guia_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.52565357009956,
+          "volumen_retirado_mm3": 269.52565357009956
+        },
+        {
+          "id": "tapa_guia_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256456655463,
+          "volumen_retirado_mm3": 269.5256456655463
+        },
+        {
+          "id": "tapa_guia_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256680401526,
+          "volumen_retirado_mm3": 269.5256680401526
+        },
+        {
+          "id": "tapa_guia_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5256848268548,
+          "volumen_retirado_mm3": 269.5256848268548
+        },
+        {
+          "id": "tapa_guia_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 269.5257073815681,
+          "volumen_retirado_mm3": 269.5257073815681
+        },
+        {
+          "id": "boquilla_1_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 605.7284318725829,
+          "volumen_retirado_mm3": 605.7284318725829
+        },
+        {
+          "id": "boquilla_2_25",
+          "accion": "retirada",
+          "volumen_original_mm3": 598.0005062019619,
+          "volumen_retirado_mm3": 598.0005062019619
+        },
+        {
+          "id": "boquilla_2_55",
+          "accion": "retirada",
+          "volumen_original_mm3": 589.4591381958356,
+          "volumen_retirado_mm3": 589.4591381958356
+        },
+        {
+          "id": "boquilla_2_80",
+          "accion": "retirada",
+          "volumen_original_mm3": 575.1221809950474,
+          "volumen_retirado_mm3": 575.1221809950474
+        },
+        {
+          "id": "boquilla_3_45",
+          "accion": "retirada",
+          "volumen_original_mm3": 534.5507566450416,
+          "volumen_retirado_mm3": 534.5507566450416
+        }
+      ],
+      "herrajes_retirados": [
+        "ref_fijacion_guia_1_45_tornillo",
+        "ref_fijacion_guia_1_45_tuerca",
+        "ref_fijacion_guia_2_25_tornillo",
+        "ref_fijacion_guia_2_25_tuerca",
+        "ref_fijacion_guia_2_55_tornillo",
+        "ref_fijacion_guia_2_55_tuerca",
+        "ref_fijacion_guia_2_80_tornillo",
+        "ref_fijacion_guia_2_80_tuerca",
+        "ref_fijacion_guia_3_45_tornillo",
+        "ref_fijacion_guia_3_45_tuerca",
+        "ref_fijacion_mastil_1_1_tornillo",
+        "ref_fijacion_mastil_1_1_tuerca",
+        "ref_fijacion_mastil_1_2_tornillo",
+        "ref_fijacion_mastil_1_2_tuerca",
+        "ref_fijacion_mastil_2_1_tornillo",
+        "ref_fijacion_mastil_2_1_tuerca",
+        "ref_fijacion_mastil_2_2_tornillo",
+        "ref_fijacion_mastil_2_2_tuerca",
+        "ref_fijacion_mastil_3_1_tornillo",
+        "ref_fijacion_mastil_3_1_tuerca",
+        "ref_fijacion_mastil_3_2_tornillo",
+        "ref_fijacion_mastil_3_2_tuerca",
+        "ref_fijacion_tapa_guia_1_45_tornillo",
+        "ref_fijacion_tapa_guia_1_45_tuerca",
+        "ref_fijacion_tapa_guia_2_25_tornillo",
+        "ref_fijacion_tapa_guia_2_25_tuerca",
+        "ref_fijacion_tapa_guia_2_55_tornillo",
+        "ref_fijacion_tapa_guia_2_55_tuerca",
+        "ref_fijacion_tapa_guia_2_80_tornillo",
+        "ref_fijacion_tapa_guia_2_80_tuerca",
+        "ref_fijacion_tapa_guia_3_45_tornillo",
+        "ref_fijacion_tapa_guia_3_45_tuerca"
+      ],
+      "soportes": [],
+      "panal": {
+        "id": "panal_pasante",
+        "tipo": "panal_abierto",
+        "celdas_abiertas": 11,
+        "volumen_retirado_mm3": 10807.440853270702,
+        "porosidad_de_origen": 0.6985096037804621,
+        "clasificacion": "geometria_candidata"
+      },
+      "salidas_activas": [
+        {
+          "ramal": "T1",
+          "punta_cad_mm": [
+            27,
+            52.75,
+            131.4
+          ]
+        },
+        {
+          "ramal": "T2",
+          "punta_cad_mm": [
+            27,
+            119.45,
+            112.5
+          ]
+        },
+        {
+          "ramal": "T3",
+          "punta_cad_mm": [
+            27,
+            119.45,
+            140.9
+          ]
+        },
+        {
+          "ramal": "T4",
+          "punta_cad_mm": [
+            27,
+            119.45,
+            169.2
+          ]
+        },
+        {
+          "ramal": "T5",
+          "punta_cad_mm": [
+            27,
+            186.15,
+            131.4
+          ]
+        }
+      ],
+      "salidas_anadidas": [
+        {
+          "id": "C13",
+          "y_mm": 119.45,
+          "z_mm": 103.0
+        },
+        {
+          "id": "C32",
+          "y_mm": 119.45,
+          "z_mm": 121.9
+        },
+        {
+          "id": "C41",
+          "y_mm": 119.45,
+          "z_mm": 131.4
+        },
+        {
+          "id": "C60",
+          "y_mm": 119.45,
+          "z_mm": 150.3
+        },
+        {
+          "id": "C89",
+          "y_mm": 119.45,
+          "z_mm": 178.7
+        },
+        {
+          "id": "I22",
+          "y_mm": 52.75,
+          "z_mm": 112.5
+        },
+        {
+          "id": "I60",
+          "y_mm": 52.75,
+          "z_mm": 150.3
+        },
+        {
+          "id": "D22",
+          "y_mm": 186.15,
+          "z_mm": 112.5
+        },
+        {
+          "id": "D60",
+          "y_mm": 186.15,
+          "z_mm": 150.3
+        }
+      ],
+      "vacios_aislados_excluidos_mm3": 0.0,
+      "aperturas_esperadas": 7
+    }
+  ],
+  "validacion_fisica": false,
+  "cad_piezas_candidatas": false
+}

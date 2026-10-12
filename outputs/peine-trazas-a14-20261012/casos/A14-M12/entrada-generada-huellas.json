@@ -1,0 +1,18 @@
+{
+  "0/U": "863b5a40b98d0c34ecf439378c321b693f922060f1138a7ebd2123f25172aae3",
+  "0/k": "0740d397fccdb520bda4ccd502eae63726a2cc86fc347180417cef0f04451288",
+  "0/nut": "77744769e1dd6b42223978fe31cdcbc0c42aa858553af48c3a759fac60bdf1dd",
+  "0/omega": "a332bb223ca52e659614a39dbf32064cde766a9998e38270d7471e7e3339b4c1",
+  "0/p": "0791874acaab04793178eadc072e5fc4e5c1b9583ec6180d6a1e4829c3a887fe",
+  "caso.json": "ad60e2096cb6b408dacc472100687bc4bc4c092440d335bb8a57cfb7d9e3b226",
+  "constant/momentumTransport": "95a44c71080a81cf9908e222e77b615dcdb41f181347a2c3ae2bc6290d65cd01",
+  "constant/physicalProperties": "560237707d59f5f865a738b3a1fb2f5d04b2521628ddd830396e5b1005239a4e",
+  "constant/triSurface/circuito.stl": "f983a16bb837493c92fa166dc8224e9e15b8ba95d12f02f7cb38e94fe6b07283",
+  "system/blockMeshDict": "9a0266796ee7b991e27c3fada5b05af29ed5a2b75abdbbe73c33fec455298694",
+  "system/controlDict": "dd8e4984b8c1ebba0026b3e4ca21006a622c5d01cb2a10f511eedfb016cc559c",
+  "system/decomposeParDict": "21959a0b33a0bba933385ed22e91a4c1afbc1386ff13017c7dea6a9b90be358b",
+  "system/fvConstraints": "65f3979ed976ba6f605248f3f5e02a12aafdf7a2213611a1de85f92cc3497705",
+  "system/fvSchemes": "7eb171cf4729c8ca5535e1c6f1f9b5b2e7f137eda7d232753c37aa9385531b51",
+  "system/fvSolution": "907b903d56e79f5cfa38c72a4d0c03e967b761ecfb6d28c87c787e5166bba311",
+  "system/snappyHexMeshDict": "e07f00650adc9c2e038aae879a5f8fe64cbf6ab50eba9e2b674362b01c68e4dd"
+}

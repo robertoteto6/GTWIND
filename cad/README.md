@@ -7,11 +7,11 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | Área | Archivos |
 | --- | --- |
 | Común | `proyecto.py` (parámetros, huellas y `estado`; fijado por Q6), `recorridos_c3.py`, `requirements*.txt`. Punto de entrada: `../gtwind.py`. |
-| Paramétrico P1–P9 (CadQuery) | `boquillas_parametricas.py`, `preparar_piloto.py`, `campana_parametrica.py`, `humedo_p3.py`, `conjunto_parametrico_p4.py`, `distribuidor_parametrico_p5.py`, `soportes_parametricos_p6.py`, `mastiles_parametricos_p7.py`, `extremos_parametricos_p8.py`, `base_suelo_parametricos_p9.py` |
+| Paramétrico P1–P10 (CadQuery) | `boquillas_parametricas.py`, `preparar_piloto.py`, `campana_parametrica.py`, `humedo_p3.py`, `conjunto_parametrico_p4.py`, `distribuidor_parametrico_p5.py`, `soportes_parametricos_p6.py`, `mastiles_parametricos_p7.py`, `extremos_parametricos_p8.py`, `base_suelo_parametricos_p9.py`, `estructura_parametrica_p10.py` |
 | Montaje C3 M11–M12 (mallas) | `generar_niebla_m12.py`, `preparar_niebla_m12.py`, `empaquetar_niebla_m12.py` (M12); `generar_electromontaje_c3.py` (M11) |
 | Niebla N3–N4 | `analizar_niebla_n3.py`, `preparar_niebla_n3.py`, `empaquetar_niebla_n3.py`, `niebla_n3.html`; `analizar_reparto_c3.py` (red N1 que reutilizan N3 y P1) |
 | Simulador A8 | `generar_simulacion_humo.py`, `preparar_simulacion_proyecto.py`, `flujo3d.js`, `*_humo*.js`, `simulador_humo.html` |
-| Aire A9–A12 | `simulacion_m12_a9.py`, `mejora_trazas_a10.py`, `orientacion_trazas_a11.py`, sus `calcular_*.cjs` y `flujo3d_a*.js`; `circuito_aire_a12.py`, `geometria_cfd_a12.py`, `openfoam_a12.py`, `postproceso_cfd_a12.py`, `instalar_cfd_a12.py`; `revision_circuito_a13.py` (A13, reutiliza los módulos de A12 sin modificarlos) |
+| Aire A9–A14 | `simulacion_m12_a9.py`, `mejora_trazas_a10.py`, `orientacion_trazas_a11.py`, sus `calcular_*.cjs` y `flujo3d_a*.js`; `circuito_aire_a12.py`, `geometria_cfd_a12.py`, `openfoam_a12.py`, `postproceso_cfd_a12.py`, `instalar_cfd_a12.py`; `revision_circuito_a13.py` (A13, reutiliza los módulos de A12 sin modificarlos); `peine_trazas_a14.py` (A14, reutiliza los de A12 y A13) |
 | Electrónica C3-E1 | `*_electronica_c3.py`, `preparar_contrato_electrico_c3.py`, `compilar_control_c3.py`, `preparar_entrega_c3_e1.py`, `reproducir_c3_e1.py` |
 | Control Q1–Q6 | `control_niebla_q1.py`, `supervision_grove_q2.py`, `grove_q3.py` y `*_grove_q3.py`, `corte_independiente_q4.py`, `control_coordinado_q5.py`, `compilar_control_q5.py`, `corte_circuito_q6.py` y `*_corte_q6.py`, `electronica_q*_base.py`, `huellas_q6/` |
 | Antecedentes fijados por huella | `generar_compacta.py` y `generar_*_c3.py` de D1–M10, `preparar_recorridos_c3.py`, `preparar_placa_arnes_c2.py`, `verificar_espacio_e6.py`. No son ejecutables: ver [antecedentes](#antecedentes-c3-d1-a-m10-r1-n1-y-n2). |
@@ -35,6 +35,10 @@ M12/N4 y C3-E1 permanecen vigentes, sin fabricación liberada ni nuevas medidas 
 ## Prioridad: mejora de aire y trazas A10
 
 La migración adicional de mástiles se aplaza para comparar el efecto antes de consolidar geometría. `python3 gtwind.py mejora-trazas --navegador --reproducir` recalcula ocho propuestas y sensibilidad, conservando M12/N4, E1 y las entregas anteriores. Fuentes `mejora_trazas_a10.py`, `calcular_mejora_trazas_a10.cjs` y `data/mejora-trazas-a10.json`. Las posiciones propuestas todavía requieren medidas y encaje CAD. [Guía A10](../docs/42-mejora-aire-y-trazas-a10.md).
+
+## Estructura bajo el suelo C3-P10
+
+`python3 gtwind.py estructura-parametrica --navegador --reproducir` reconstruye sobre P9 las seis placas de unión de la base, los cuatro puentes del suelo, los seis zócalos de la cubierta y la tapa del registro, con las etapas M1–M11 de cada pieza. 75 sólidos STEP y 22 mallas M12 con huellas; montaje, 18 servicios, las comprobaciones de P9, diez empalmes, cinco pasos por los puentes, 46 asientos, seis apoyos de avellanado, 34 trayectorias de tuerca y sus paredes, doce cuellos y dos asientos del vidrio comprobados. Cuatro pasos y doce labios de tuerca quedan declarados como incidencias de M12. [Guía P10](../docs/51-estructura-parametrica-c3-p10.md). Python/JSON editables, paquete independiente y permisos OFF.
 
 ## Base y suelo C3-P9
 
@@ -107,7 +111,7 @@ Reconstruir en una carpeta nueva con `python cad/reproducir_c3_e1.py`, herramien
 
 ## Antecedentes C3-D1 a M10, R1, N1 y N2
 
-Sus entregas se retiraron de `outputs/` el 11 de octubre de 2026, y con ellas sus empaquetadores, planos, visores y pruebas (último commit que los contiene: `a2ebf9d`). Quedan el generador y la configuración de cada revisión porque P8, P9 y A13 fijan su huella —P9 reconstruye base y suelo siguiendo las etapas D1–M12— y porque flujos vigentes importan `recorridos_c3.py` y `analizar_reparto_c3.py`. **No se ejecutan:** cada generador parte de la entrega de la revisión anterior, que ya no existe. No editarlos ni moverlos: cambia su huella y `estado` falla.
+Sus entregas se retiraron de `outputs/` el 11 de octubre de 2026, y con ellas sus empaquetadores, planos, visores y pruebas (último commit que los contiene: `a2ebf9d`). Quedan el generador y la configuración de cada revisión porque P8, P9, P10 y A13 fijan su huella —P9 reconstruye base y suelo siguiendo las etapas D1–M12— y porque flujos vigentes importan `recorridos_c3.py` y `analizar_reparto_c3.py`. **No se ejecutan:** cada generador parte de la entrega de la revisión anterior, que ya no existe. No editarlos ni moverlos: cambia su huella y `estado` falla.
 
 | Revisión | Fuente conservada en `cad/` | Configuración en `data/` | Guía |
 | --- | --- | --- | --- |
@@ -163,6 +167,10 @@ Para el estudio actual de cinco fuentes M12: `python3 gtwind.py simulacion-m12 -
 ## Diagnóstico A12-C3
 
 Generación del dominio, casos nativos y controles del diagnóstico CFD A12. [Guía A12](../docs/45-circuito-aire-a12.md). La aprobación depende del registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, fabricación sin liberar y niebla OFF.
+
+## Peine de trazas A14-C3
+
+`peine_trazas_a14.py` monta sobre el dominio E1S1 de A13 los soportes y salidas de cada variante, calcula sus casos con las funciones de A13 y lee del campo medio el recorrido de cada traza; `visor_peine_a14.html` es la plantilla del visor local. [Guía A14](../docs/52-peine-de-trazas-a14.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
 
 ## Revisión candidata A13-C3
 

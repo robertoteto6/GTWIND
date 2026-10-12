@@ -1,0 +1,57 @@
+{
+  "revision": "C3-P10",
+  "resultado": "superado",
+  "piezas": 97,
+  "piezas_parametricas": 75,
+  "piezas_m12_preservadas": 22,
+  "servicios": 18,
+  "puertos": 6,
+  "pasos_aire": 9,
+  "pasos_suelo": 9,
+  "pasos_puentes": 5,
+  "aberturas": 12,
+  "empalmes": 10,
+  "asientos_vidrio": 2,
+  "operaciones_mantenimiento": 27,
+  "inserciones_tuercas": 83,
+  "tuercas_sin_trayectoria_m12": [
+    "caja_fan_261_61",
+    "caja_fan_261_179",
+    "caja_fan_379_61",
+    "caja_fan_379_179",
+    "descarga_61",
+    "descarga_179",
+    "m11_registro_suelo_1",
+    "m11_registro_suelo_2",
+    "m11_registro_suelo_3",
+    "m11_registro_suelo_4"
+  ],
+  "resaltes_sin_union_m12": [
+    "resalte_registro_1",
+    "resalte_registro_2",
+    "resalte_registro_3",
+    "resalte_registro_4"
+  ],
+  "apoyos_reducidos_m12": [
+    "suelo_base_2_1",
+    "suelo_base_2_2"
+  ],
+  "huecos_heredados_m12": 6,
+  "pasos_abiertos_m12": [
+    "ref_paso_cable_2_2",
+    "ref_paso_tubo_2_25"
+  ],
+  "pasos_finos_m12": [
+    "ref_paso_cable_1_2",
+    "ref_paso_tubo_2_80"
+  ],
+  "labios_finos_m12": 12,
+  "fuentes_preservadas": true,
+  "registros_preservados": 4,
+  "navegador_verificado": true,
+  "reconstruccion_desde_zip": true,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "segundos": 325.32
+}
