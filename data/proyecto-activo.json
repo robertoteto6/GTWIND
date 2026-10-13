@@ -142,7 +142,7 @@
     "parametrizacion_adicional_aplazada": false,
     "validacion_fisica": false
   },
-  "fecha_actualizacion": "2026-10-12",
+  "fecha_actualizacion": "2026-10-13",
   "estudio_orientacion_trazas": {
     "revision": "A11-C3",
     "configuracion": "data/orientacion-trazas-a11.json",
@@ -206,6 +206,20 @@
     "proteccion_inversion": true,
     "corte_sobretension": true,
     "alivio_termico_pasantes": true
+  },
+  "electronica_modular_candidata": {
+    "revision": "C3-Q8",
+    "configuracion": "data/electronica-modular-q8.json",
+    "salida": "outputs/electronica-modular-q8-20261013",
+    "sustituye_referencia": false,
+    "firmware": "firmware/gtwind_c3_q8",
+    "camino_de_construccion_elegido": true,
+    "decision_usuario": "2026-10-13",
+    "sin_soldadura": true,
+    "placa_propia": false,
+    "compras_realizadas": 0,
+    "hardware_construido": false,
+    "encaje_en_m12_comprobado": false
   },
   "estudio_revision_circuito": {
     "revision": "A13-C3",

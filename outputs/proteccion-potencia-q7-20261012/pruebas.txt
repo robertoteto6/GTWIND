@@ -1,1 +1,1 @@
-{"revision": "C3-Q7", "componentes": 103, "DRC": {"infracciones": 0, "sin_conectar": 0, "paridad": 0, "exclusiones": 0, "planos": {"In1.Cu": 1, "In2.Cu": 1}, "segmentos": 2759, "vias": 238}, "margenes": 44}
+{"revision": "C3-Q7", "componentes": 103, "DRC": {"infracciones": 0, "sin_conectar": 0, "paridad": 0, "exclusiones": 0, "planos": {"In1.Cu": 1, "In2.Cu": 1}, "segmentos": 2749, "vias": 250}, "margenes": 48}

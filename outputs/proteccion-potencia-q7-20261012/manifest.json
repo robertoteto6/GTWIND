@@ -3,7 +3,7 @@
   "archivos": [
     {
       "ruta": "cad/analisis_proteccion_q7.py",
-      "sha256": "98bf5ecdd9b3b6c5600e9fb0f73ff811ca9a82f35e564e4dd6fe62c9789e8868"
+      "sha256": "4b906ed9acb2d0b0d4f7361720efedb5a1a5f5b27b81a117334086cbb41401e6"
     },
     {
       "ruta": "cad/compilar_control_c3.py",
@@ -99,7 +99,7 @@
     },
     {
       "ruta": "cad/rutear_proteccion_q7.py",
-      "sha256": "6117afdfdce2898c5f1738ed06572a2f07433cc55fd36b3a11d86b1b83a3c501"
+      "sha256": "0a5d853b1aa9be91338c64002292270aac145d405bca8b7969a22dceabfb5b47"
     },
     {
       "ruta": "cad/supervision_grove_q2.py",
@@ -107,7 +107,7 @@
     },
     {
       "ruta": "data/c3-electronica-q7-resuelta.json",
-      "sha256": "9c7c358c8fdc183bc986f9039d2f7400390c8dc9856ebaa58adf82f4dde41cb3"
+      "sha256": "49340f14816044fdb1f38f6dc9a2dea0dcce90298e4eb23f5cc873bb916809a1"
     },
     {
       "ruta": "data/c3-electronica.json",
@@ -147,7 +147,7 @@
     },
     {
       "ruta": "data/fichas-proteccion-q7.json",
-      "sha256": "1563e87c323ca6a0ce4f75e08423ffc8930878dd8395aa49759ee0bce0054d27"
+      "sha256": "0c6447e748da81c489af1c4870e1cbb5fc0592bfd495b5ff0a806b807b6313ce"
     },
     {
       "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
@@ -191,7 +191,7 @@
     },
     {
       "ruta": "data/proteccion-potencia-q7.json",
-      "sha256": "f34b880522b3efafa019c9a2c1e4f1c2b35011e1b27cd733be49e499d983ce79"
+      "sha256": "abfc97486fcf744050b0d928e78aed0f6a46744b963d4a1d4924ca700c969ee1"
     },
     {
       "ruta": "data/supervision-grove-q2.json",
@@ -199,7 +199,7 @@
     },
     {
       "ruta": "docs/54-proteccion-potencia-c3-q7.md",
-      "sha256": "9b1b4bf66553472db8e19ecbee19f5f988fdec2283d6ae18153765cc74cfd811"
+      "sha256": "92f72021543f1ee267ca41cb41379d067503c64c9ee0d00eea940e0d94c711ef"
     },
     {
       "ruta": "electronica/c3-e1/colocacion.json",
@@ -211,91 +211,91 @@
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/C-0805.kicad_mod",
-      "sha256": "0facfff2c90b647c14d8223fc9b1155131decf0ba3c3323b3ebffe9aa452c1cd"
+      "sha256": "e6f54ffadeca06c89dd11f73324506fd284a5ca0e26b6bba25c9555b91564004"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/HTSSOP-16-PWP.kicad_mod",
-      "sha256": "b54650ba5dcb0cd408b0da4622104ea90242c44c2875e9513e7646bb5887a5fb"
+      "sha256": "9ceee6543efbe806f02009441705f4ac4fece6c9192e01e16abf58998ea6a34d"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/MountingHole.kicad_mod",
-      "sha256": "5ab167a7e49480dbeed45664c574a24899a303324d3d8b95303603aecdfeed1c"
+      "sha256": "c1878ec78ecbc1d86b9eaaa974f8259b52258b1c7928d6abf406b1f8857a8c3a"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/R-0805.kicad_mod",
-      "sha256": "5428b89a2b88351a4ed5ffa1ccc58345cbd1733f7f83ec6306fb0f7ac141d3e5"
+      "sha256": "32b9393bc4ed84740703a625bd0856e54319d6315920f76b368454afc1e32460"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/SM8-DCT.kicad_mod",
-      "sha256": "b502a7d5e6edea826fbea3da049aa7cb4d00e2615f2ad49074440b944936f281"
+      "sha256": "b2c63c16a1e953c3f23b433b4b836e56f73b04d31fe7a8ade1306dda55f9bd53"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/SMA.kicad_mod",
-      "sha256": "063aff7c1b099c6d87d999b501d2cfaa8effd47165892f3ab2d4d17db9922316"
+      "sha256": "062582174f285e734c494ccea1b151339b85101d46e7771cb5c101f9c7c6711d"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/SOIC-8.kicad_mod",
-      "sha256": "d589c27d36283e18091559ce50e5ae79e4cb51c62fcd5b452cb93ae685c6d424"
+      "sha256": "04699d7b1b9fae34dd9867122cc961e718e8cd0d856adc7c19994db57f7a4534"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/SOT-23-5.kicad_mod",
-      "sha256": "46431aabc9b6262048ee8e39b3e521b6b553e0a4b1790475f9dfdfc718db777b"
+      "sha256": "d5ddaf5156edc56266fe11412771ca03aafcd6908e3294e6ed73462e5c9966f9"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/SOT-23-6.kicad_mod",
-      "sha256": "0dc8d211ceda9ef8678b24c6d79670f7d13a4829839a7acb0c08b7ece335a8ee"
+      "sha256": "1a857fef3438b78c247017170c9aa87136a0e79b1ddf0ea53c85e42eab49db44"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/SOT-23.kicad_mod",
-      "sha256": "2d62ae2d8009dfeb6c3cae78a09075d9a384dcff87a03bdddce132fab806269a"
+      "sha256": "c9068d6f16465d35ec8ba1808cd73dc9a2c84ab0eadee13db971b662d82eb891"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/TO-220.kicad_mod",
-      "sha256": "8d859625084547449618f75819649c330b3aad52560d6b1438610ca4200f7396"
+      "sha256": "d5c3f17ac89a3b2cb5239e265b3d9c6fcf4b853c4d5718406486a24fe58a049f"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/TP-1mm.kicad_mod",
-      "sha256": "9d5a58075114261269aa760c722f623b6a1219c7ea34b5bcfe3b4c19ee367de8"
+      "sha256": "70b024f4f0f58d813865654d71a248d121352df6bf02bc30997fe89c2d7559a8"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/TSR-1.kicad_mod",
-      "sha256": "9716a51c15b5680b28ef0ee68b1a758d5529368fc4a68f738d6c57eabccb80ac"
+      "sha256": "096e6a3b86c0556d380bd896879f97547d205ba91d8bbfdb201cf49a41b7e359"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/VSON-8-DRB.kicad_mod",
-      "sha256": "2f6b6466cd966c351e2d9aabeb251c1da0aa63fa3ae2bea2ae6bb04a9aa70a15"
+      "sha256": "774b9c1cfca68ea6be3c3b509dd5f230640aa0012e9527c4326b6cab62f857f1"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WSON-6-DRV.kicad_mod",
-      "sha256": "805498b2b0fcacb0376690077ed2957b054ceec506ffb345bff32d947547f2e1"
+      "sha256": "64da9d1c07673235c88b274131b4149d4a48de52316e27cfbd5af24456bbb4b6"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_1.kicad_mod",
-      "sha256": "1fea1d6d8fbae55e1b448ca90b8cf357b46030cb2c3c9eb2eea2c9c2c8c4e445"
+      "sha256": "895e8b467df941d7e4bb87661e084835295dae3964ff5a66892eed738ab81c02"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_2.kicad_mod",
-      "sha256": "ffad6e4a90357fa23d0fc08d9a98bb31ffec9ec234b3a581225c6e429ce4aa26"
+      "sha256": "85888714b09d5a0f59b6e2c8bc533921bc25b92dfcf6ab67888119773ce871fa"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_2V.kicad_mod",
-      "sha256": "390a93d015c04b1163cdc4bcd0f0c8920a49fd34388dea4b8a7983cc7d727f0b"
+      "sha256": "59955cbc40e09526f2cfd3d7dc65646f44085ac3a23779c69dab2cf4abe6f2e7"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_3.kicad_mod",
-      "sha256": "bd157331f8e604c5a28d740cca05faf5736a2ddcd2626ab3e84d257f25e697cc"
+      "sha256": "672056a90d5f8d45e596e0fa52ec6fd9f4ccd4727aaa65664ed3972549b0be70"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_4.kicad_mod",
-      "sha256": "882d35b1db31e1f04369a30b730b5d0086e4d11c0871fe395d4ebb45625d3c6b"
+      "sha256": "7aafd839577b3d4895b84828313a16846be860f3ad827b470d212460020c267e"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_4V.kicad_mod",
-      "sha256": "081fda79e17fe9172fe3bf73d75ec2512fed4203582a8568dd7ea5212e1efae3"
+      "sha256": "71911cff36ac682ab98f48a67454bb902791db0fdb5055bc6603c977c3a3e4b0"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_C3.pretty/WirePads_8.kicad_mod",
-      "sha256": "620755d02c7ce8d669fae58c793f8b116ae307856cb6b68c97a3655662635555"
+      "sha256": "73a0be5fbe0bd89ac9c8619d8fed0a918b9a2ed795883e37b3f1fe1d502fdcb7"
     },
     {
       "ruta": "electronica/c3-q7/GTWIND_SYS.kicad_sym",
@@ -315,7 +315,7 @@
     },
     {
       "ruta": "electronica/c3-q7/gtwind-c3-q7.kicad_pcb",
-      "sha256": "da5779e22a40bc9044f3a7dcac03f88b1d7793424b7aefae3f9e39d67cb4f26b"
+      "sha256": "6e9add40ba1545eb773fdabe5f24fd9a93e9f51ae20b397d258bcaa6b6a36c24"
     },
     {
       "ruta": "electronica/c3-q7/gtwind-c3-q7.kicad_pro",
@@ -435,15 +435,15 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/LEEME.md",
-      "sha256": "9b1b4bf66553472db8e19ecbee19f5f988fdec2283d6ae18153765cc74cfd811"
+      "sha256": "92f72021543f1ee267ca41cb41379d067503c64c9ee0d00eea940e0d94c711ef"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/analisis-potencia.json",
-      "sha256": "23f8d70a37a390427c3c01d97f27370a267453cace6c5ca3e2c35ef0e8902a91"
+      "sha256": "e5451aad606edee4c666315e3972c615c41787998d9c47fe12e1c8369f746936"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/analisis.txt",
-      "sha256": "e44d1ed78bcbacd510c6abe53cdd7b80ef950378136c545208deb4301239668d"
+      "sha256": "e19995638f03ab6313a6b306a7712875e34d8487ec61243af796112ebf56d7eb"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/compilacion-n16r8.txt",
@@ -459,7 +459,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/compilaciones.json",
-      "sha256": "be9f7c2003c6e046b2f1dfd8cf6ff008db0a8667a08ba68fbe463b16b31364f7"
+      "sha256": "af4bbe5176bfbbe12d21a281d5f96fa1762aca21d0cdb895558d458025b489bd"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/componentes.csv",
@@ -479,7 +479,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/drc.json",
-      "sha256": "399565c66fdc93692e8ff617fe24769efaa60b34d171c11f4f9748b8cd11917c"
+      "sha256": "3d525fc743649fadd2a9819fc4fd626a2d6b91fd780d99e6d21199b7e6882206"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/drc.txt",
@@ -487,7 +487,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/erc-sistema.json",
-      "sha256": "a8edade1e887e28a6359c1ec3ec86c601ea2ce43616304744437c06413c76408"
+      "sha256": "a48d70633cd7534ac15fb3b09753128bddc1b743240e987ce723b300f0b29a75"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/erc-sistema.txt",
@@ -495,7 +495,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/erc.json",
-      "sha256": "739245e5eb1b0e03c41637e8220f3d9c74c7fd03bc22e7956eecbb9ca682ac1d"
+      "sha256": "eb089bf2b8a3c275e9aa9263c021370e828faa64ba3d35cb5c7a2f48d3de7259"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/erc.txt",
@@ -503,7 +503,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/esquema-placa.pdf",
-      "sha256": "46297a9eb0b7906e2bbe14b6853e3d60c9e70150dc9eec03763861a72495b5bf"
+      "sha256": "3e638871611bcd03b9cc340e4e736a07b9e3d43c351905bb0944cce1fc9161d9"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/esquema-placa.txt",
@@ -511,7 +511,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/esquema-sistema.pdf",
-      "sha256": "eb55ddb98fbaddd6a34977e10fe59f47371a1e29c4ba18a6545b354ad3dc0f93"
+      "sha256": "ceb65765f005c66c120f108d255b7b04b6505692995b7735bcead62b222a88a9"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/esquema-sistema.txt",
@@ -523,7 +523,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.bin",
-      "sha256": "e5c457b11b220a004ef7f62377974055b7f66719052fbed3078c3b65715a5468"
+      "sha256": "682694a08272cb8b910291cff2d59492653a48e59718500587dfc91efb6a2766"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.bootloader.bin",
@@ -531,15 +531,15 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.elf",
-      "sha256": "073c2463ae880063fd003a94898b3d77f030e24a51653e9e77c2cf49b1fb3c7e"
+      "sha256": "9e8fcd79e5fc0da366e343aa06c1ae211ff789f0a1a891a976af4b02eb0a51a4"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.map",
-      "sha256": "afcc25d8dd43e6ab218f1858790eaa29b5bc5578c06de28a3b61459a63417399"
+      "sha256": "57ecca54d4f4375061cbf232ec3cd85f621fe87db6e66aa07189c509671b8d3e"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.merged.bin",
-      "sha256": "2d1ab91daa6a31984e36fba6ffdb7793acf3ebf4dc62d44a6af3aa85f986cf0c"
+      "sha256": "4b3ef997af671bf490b0c52cfb9a799d84ed34bbf4729ac61cbb6b6ea8f852d7"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.partitions.bin",
@@ -551,7 +551,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.bin",
-      "sha256": "fac75d7c84bc220ed4ca1a8367ae0d203614bf05a8b1ae8aaed6f2313e709869"
+      "sha256": "46282630875e4300a9d913a182313f46f8d921601437b68052dc685ba8afe8d8"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.bootloader.bin",
@@ -559,15 +559,15 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.elf",
-      "sha256": "f41c3e9e35c019b0a6116afffa7f1036bde4079143a2007e467399a35a227b30"
+      "sha256": "63022cd7ff23e00545af802f668fe564968bdd447e477f218ffe247d75bd720a"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.map",
-      "sha256": "b67b225cc36f956780a4c0f5ffeda9e3cd09c313fb6b8e781dcb32a5f1148339"
+      "sha256": "54a19de737e947a2df1adac6e25311a0cd3a64bbaa25ffd3fd4d883914d15778"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.merged.bin",
-      "sha256": "d2e47c7eab941c7134129e9bead2ed8c4070cf4ab5791ada6af43657ec31b3e2"
+      "sha256": "fd017d34531246fffbb13226f12879562eedde7a61b9a85a7cf99718ec432311"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.partitions.bin",
@@ -579,7 +579,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/netlist-nativa.net",
-      "sha256": "c6dc8db9a46c9244958dc372f1d00855eed6165d42d703e4409c2c4526752238"
+      "sha256": "d479f1b23894b819db55606ca26df7b27e4b1b76ffdb4e6e1baea7a351f285cd"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/netlist-nativa.txt",
@@ -587,11 +587,11 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/normalizacion.txt",
-      "sha256": "ee48cdd3240415eaebec7c136e8c7534d4700c3fe9648f8bb14ecf2430579a67"
+      "sha256": "fb117d0f6cdf0aec1095661d558d1ffa3917322053c5af4c1f1685f8127026a0"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/placa-cobre.svg",
-      "sha256": "967397cf5fb98b1a5574b64eeaaa4c284d2e95fd17b5556d51652df7fd0bf74e"
+      "sha256": "e43700ec9c7a80a0b91063e1a48b641b0ae12affd385d17d260df781e9543463"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/placa-cobre.txt",
@@ -599,7 +599,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/placa-planos.svg",
-      "sha256": "da1308b00f92cd02634972d32ecbe18d9d7ea865e131ea9dd6f033280e9db7be"
+      "sha256": "ddecb7d730d8353f45f813c951305020387aa6000122e8c09b7bcef775aaabc0"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/placa-planos.txt",
@@ -607,11 +607,11 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/pruebas-fallos.txt",
-      "sha256": "2b93c85c2a502929edd0c068023610fe0da8f971d3935ee28e3a74759ef76096"
+      "sha256": "091b86772133163fe7dab02c42b43dc3fbc7fef14a940fef912fa98a77f1f515"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/pruebas.txt",
-      "sha256": "12befcbf037db2a4719d958fe6d29474dd077b2b62b80354ec27e82f51e539ae"
+      "sha256": "08da9b7d3136a6b7e89c6f9fcc146d71ccf3a1f70504be22905834c62b6edf33"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/reconstruccion.txt",
@@ -619,11 +619,11 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/ruteo.json",
-      "sha256": "aa07314ed041966f4d0f0468bba04570ad98c14e898ea94f07666a9c7ab0c906"
+      "sha256": "524fd62119634ac6b9ec7bb897771ad9aeb2425c305d3d469b67362b5ab2add1"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/ruteo.txt",
-      "sha256": "99368d1d14d407627cbd2cdde520dd4c2caa2f58aa522657df9559329653da39"
+      "sha256": "e98a099bcbfc86d2b7d0bd2be240df805f0fc3eb26a88f81d0a3939c9c449045"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/validacion-nativa.json",
@@ -631,7 +631,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/verificacion-fallos.json",
-      "sha256": "7d906ef1de4115c7ec0ce8ccd558365f6bda589a0a5b6c0d61e1ab6d0677cb8b"
+      "sha256": "78784359069d0d05c93ded8e4f7e2c4c7d0f93209b18b7c8d8e3e34ea2dd9dbb"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/verificacion-flujo.json",
@@ -639,7 +639,7 @@
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/verificacion-q7.json",
-      "sha256": "88142e663c9c2a163d9eda6cf67a2f8f3e0b5490279b13584a7f9e78beed4cf0"
+      "sha256": "c3b062ba3c7db2a74f3ed1a191b0c31680e71fe64144506704bfb0002dcd9ff2"
     },
     {
       "ruta": "outputs/proteccion-potencia-q7-20261012/verificacion-reproduccion.json",
@@ -647,11 +647,11 @@
     },
     {
       "ruta": "tests/proteccion_q7_fallos_test.py",
-      "sha256": "9baeafe55540aacf456d951b4ffa287277878ee61d308be3f7b2f01ff24d51f3"
+      "sha256": "a99e2bcbf4a6c119eb06c2d52a74a222546b163ba1fa428433650e0cf459b95c"
     },
     {
       "ruta": "tests/proteccion_q7_test.py",
-      "sha256": "ed7cbe8fd6a782cbea70c61d24a0dfbd01111345e56b59910ecdf4a9990172a9"
+      "sha256": "1bf6724fd01efbc1b26586f61cd494fd8a90c3167a30c12f83b4ce9c506e9251"
     }
   ],
   "fabricacion_liberada": false,

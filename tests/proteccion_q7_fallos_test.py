@@ -15,12 +15,13 @@ def weak_divider(q):
     # Lower leg halved: the overvoltage cutoff moves above what the 5 V protection input withstands.
     q['entrada']['divisor_ohm']['RUV3']=4420
 def thin_return(q):q['cobre']['redes']['LED_NEG_CONMUTADO']['ancho_mm']=0.18
+def no_thermal_vias(q):q['termica_entrada']['vias_mm']=q['termica_entrada']['vias_mm'][:4]
 def router(work,old,new):
     path=work/'cad/rutear_proteccion_q7.py';text=path.read_text();assert text.count(old)==1,old;path.write_text(text.replace(old,new))
 def main():
     results=[]
     # The untouched copy must pass first: otherwise a rejection would prove nothing about the injected fault.
-    for case in ('control','fuente_alterada','json_invalido','fallo_herramienta','permiso_wdi','rtn_a_masa','divisor_debil','retorno_led_fino','planos_sin_alivio','ruteo_incompleto'):
+    for case in ('control','fuente_alterada','json_invalido','fallo_herramienta','permiso_wdi','rtn_a_masa','divisor_debil','retorno_led_fino','vias_termicas_recortadas','planos_sin_alivio','ruteo_incompleto'):
         with tempfile.TemporaryDirectory(prefix='gtwind-q7-fallo-') as tmp:
             work=Path(tmp)
             with zipfile.ZipFile(ROOT/OUTPUT/ZIP) as z:z.extractall(work)
@@ -39,6 +40,7 @@ def main():
             elif case=='rtn_a_masa':edit(work,ground_rtn)
             elif case=='divisor_debil':edit(work,weak_divider)
             elif case=='retorno_led_fino':edit(work,thin_return)
+            elif case=='vias_termicas_recortadas':edit(work,no_thermal_vias)
             # Board gates: solid plane joints must be caught by the plane analysis, and an unfinished route by the router itself.
             elif case=='planos_sin_alivio':router(work,'(connect_pads thru_hole_only (clearance 0.2))','(connect_pads yes (clearance 0.2))')
             else:router(work,'RETIRADAS_MAX=1500','RETIRADAS_MAX=0')
@@ -46,7 +48,7 @@ def main():
             assert r.returncode!=0,case
             assert not (out/ZIP).exists() and not (out/'manifest.json').exists() and not (out/'compilaciones.json').exists() and not (out/'verificacion-q7.json').exists(),case
             flow=json.loads((out/'verificacion-flujo.json').read_text());assert flow['resultado']=='fallido',case
-            stage={'rtn_a_masa':'pruebas fallido','divisor_debil':'analisis fallido','retorno_led_fino':'analisis fallido','planos_sin_alivio':'analisis fallido','ruteo_incompleto':'ruteo fallido'}.get(case)
+            stage={'rtn_a_masa':'pruebas fallido','divisor_debil':'analisis fallido','retorno_led_fino':'analisis fallido','vias_termicas_recortadas':'pruebas fallido','planos_sin_alivio':'analisis fallido','ruteo_incompleto':'ruteo fallido'}.get(case)
             assert stage is None or flow['error'].startswith(stage),(case,flow['error'][:300])
             if stage and stage.startswith('analisis'):
                 failed=json.loads((out/'analisis-potencia.json').read_text())['criterios_no_cumplidos']
@@ -56,5 +58,5 @@ def main():
             assert sha(record)==original
             results.append(dict(caso=case,rechazado=True,etapa=stage,aprobaciones_eliminadas=True,registro_preservado=True))
     (ROOT/OUTPUT/'verificacion-fallos.json').write_text(json.dumps(dict(revision='C3-Q7',resultado='superado',pruebas_temporales=results),ensure_ascii=False,indent=2)+'\n')
-    print('PASS Q7: untouched control passes; altered source, invalid JSON, missing tool, enabled WDI, grounded RTN, weak divider, thin LED return, solid plane joints and unfinished route invalidate approvals')
+    print('PASS Q7: untouched control passes; altered source, invalid JSON, missing tool, enabled WDI, grounded RTN, weak divider, thin LED return, trimmed thermal vias, solid plane joints and unfinished route invalidate approvals')
 if __name__=='__main__':main()

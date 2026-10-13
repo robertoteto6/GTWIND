@@ -57,6 +57,13 @@
       "registro_preservado": true
     },
     {
+      "caso": "vias_termicas_recortadas",
+      "rechazado": true,
+      "etapa": "pruebas fallido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
       "caso": "planos_sin_alivio",
       "rechazado": true,
       "etapa": "analisis fallido",

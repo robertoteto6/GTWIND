@@ -5,6 +5,10 @@
 [Nano ESP32 y ESP32-S3 N16R8](gtwind_c3_e1/README.md), con perfiles separados, GPIO a 3,3 V, PWM ESP32 a 25 kHz, ISR PG/tacómetro y watchdog. Ciclo 3/20/7 s; cancelación y fallo enclavado con reconocimiento separado. Niebla OFF y radios sin iniciar. Ambos perfiles compilados, sin carga de hardware. [Guía completa](../docs/28-electronica-compacta-c3.md).
 
 
+## Candidato de construcción: C3-Q8
+
+[Electrónica modular sin soldadura](gtwind_c3_q8/README.md): mismo ciclo que C3-E1, con relés de disparo a nivel alto, PWM sin invertir, tacómetro con la resistencia interna y vigilancia del bus de 12 V por el ADC en lugar de la señal PG. No es intercambiable con las placas de E1 ni de Q3–Q7. Niebla OFF; compilado para Nano ESP32 y N16R8, sin carga de hardware. [Guía Q8](../docs/55-electronica-modular-c3-q8.md).
+
 ## Antecedente: C2-E6
 
 Abrir [gtwind_c2_e6/gtwind_c2_e6.ino](gtwind_c2_e6/gtwind_c2_e6.ino) para Uno R3. Usa cuatro archivos de esa carpeta. [Redes y límites E6](../docs/12-placa-arnes-y-fallos-c2.md). Añade captura de PG bajo por PCINT0 en D8, indicador enclavado mientras el ciclo está armado y corte de D5/D3 en la interrupción. La escritura final vuelve a comprobar PG/indicador en una sección atómica, evitando reactivar con una lectura anterior.

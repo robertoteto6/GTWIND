@@ -48,8 +48,8 @@
         "In1.Cu": 1,
         "In2.Cu": 1
       },
-      "segmentos": 2759,
-      "vias": 238
+      "segmentos": 2749,
+      "vias": 250
     },
     "alivio_termico_pasantes": true,
     "caminos_de_carga": [
@@ -102,6 +102,14 @@
       "max": 2.115
     },
     "rampa_ms": 2.18,
+    "termica_entrada": {
+      "vias": 9,
+      "cobre_rtn_inferior_mm2": 41.5,
+      "estimacion_c_w": [
+        82.3,
+        43.0
+      ]
+    },
     "limitacion_5v": {
       "min": 5.25,
       "typ": 5.4,
@@ -109,10 +117,10 @@
     },
     "calentamiento_max_c": 11.3,
     "paso_planos_mm": {
-      "In1.Cu": 0.8,
+      "In1.Cu": 0.7,
       "In2.Cu": 0.8
     },
-    "criterios_comprobados": 44,
+    "criterios_comprobados": 48,
     "naturaleza": "Cotas calculadas de ficha y de la placa; sin lecturas"
   }
 }

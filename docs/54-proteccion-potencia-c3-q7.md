@@ -13,7 +13,7 @@
 | Sobretensión del convertidor hacia Grove y lógica de 5 V | TPS25200 entre el TSR 1-2450 y `+5V_BUCK`: limita a 5,4 V y corta por encima de 7,6 V. |
 | Tacómetro sin protección frente a 12 V | Serie de 10 kΩ (antes 1 kΩ) y zener BZX84-C5V1 en la entrada del Schmitt. |
 | Planos unidos macizos a los pads pasantes | Alivio térmico en todos los pads pasantes; las vías siguen macizas. |
-| Estrechamientos de los planos sin medir | Paso de cobre garantizado entre todos los terminales de cada plano: 0,8 mm. |
+| Estrechamientos de los planos sin medir | Paso de cobre garantizado entre todos los terminales: 0,7 mm en GND y 0,8 mm en 3,3 V. |
 | Corriente de las pistas sin comprobar | Ancho por corriente declarada; `LED_NEG_CONMUTADO` pasa de 0,18 a 0,5 mm. |
 | Medidas sobre pads de resistencias | Ocho puntos de prueba nuevos, entre ellos GND, 5 V y la corriente total. |
 
@@ -59,7 +59,7 @@ Una línea de tacómetro forzada a 12 V llegaba al Schmitt a través de 1 kΩ, p
 
 ## Placa
 
-Se mantienen 85 × 30 mm, cuatro capas, la colocación de Q6 y sus reglas. 103 componentes y 321 pads; 2759 segmentos y 238 vías.
+Se mantienen 85 × 30 mm, cuatro capas, la colocación de Q6 y sus reglas. 103 componentes y 321 pads; 2749 segmentos y 250 vías, nueve de ellas térmicas.
 
 **Ancho por corriente.** Cada red de alimentación declara su corriente y su ancho; el calentamiento se calcula con IPC-2221 para cobre exterior de 35 µm supuestos, con 20 °C de criterio.
 
@@ -75,7 +75,9 @@ Se mantienen 85 × 30 mm, cuatro capas, la colocación de Q6 y sus reglas. 103 c
 
 Los dos caminos de carga del interruptor de entrada son cobre superior de 1 mm, sin vías, de menos de 4 mm de largo. Las derivaciones sin corriente de carga y los puentes de 0,7 mm entre pines contiguos pueden ser más finos; el análisis comprueba que los terminales de carga de cada red quedan unidos sin depender de ellos. Dos cuellos de 0,3 mm hasta pines de paso 0,65 mm del TPS25200 sí llevan carga: 18,2 °C calculados a 1,3 A.
 
-**Planos.** KiCad une ahora cada pad pasante a su plano por radios de 0,4 mm con 0,3 mm de separación; las vías siguen macizas. Sobre el relleno real se estrecha el cobre hasta que algún terminal queda aislado: todos los terminales de GND y de 3,3 V siguen unidos con pasos de 0,8 mm, frente a 0,3 mm de criterio. Cada pad pasante conserva al menos tres radios.
+**Planos.** KiCad une ahora cada pad pasante a su plano por radios de 0,4 mm con 0,3 mm de separación; las vías siguen macizas. Sobre el relleno real se estrecha el cobre hasta que algún terminal queda aislado: todos los terminales siguen unidos con pasos de 0,7 mm en GND y 0,8 mm en 3,3 V, frente a 0,3 mm de criterio. Cada pad pasante conserva al menos tres radios.
+
+**Térmica del interruptor de entrada** (revisión del 13 de octubre). La almohadilla expuesta baja por nueve vías, a 1,1 mm como en el ejemplo de huella de la ficha, a un área de cobre RTN de 41,5 mm² en la cara inferior, bajo el integrado. Vías y área se reservan antes de rutear: ninguna pista ni vía ajena entra en ellas. Ese cobre es RTN, no masa. Una estimación de orden de magnitud —dieléctrico de 0,2 mm hasta los planos, FR-4 a 0,3 W/m·K y 10 W/m²·K al aire, todo supuesto— da 82 °C/W sin vías ni cobre y 43 °C/W con ellos: unos 11 °C a 1 A y 48 °C en el límite máximo de 2,12 A, frente a 21 y 92 °C. No es una medida ni sustituye a la resistencia térmica de la ficha.
 
 **DRC nativo** con todas las severidades, paridad con el esquema y sin exclusiones: cero infracciones, cero elementos sin conectar y cero diferencias. Los dos ERC, también a cero.
 
@@ -93,7 +95,7 @@ El límite de corriente con 6,04 kΩ se calcula con la ecuación de la ficha y l
 
 ## Límites
 
-- **Térmica del interruptor de entrada.** A 1 A disipa 0,25 W; en el límite máximo, 1,1 W. La resistencia térmica de la ficha (38,6 °C/W) corresponde a una placa con la almohadilla soldada a un plano RTN con vías, que Q7 no tiene: el calentamiento real será mayor y no está acreditado. El consumo real de las ramas sigue sin medir.
+- **Térmica del interruptor de entrada.** A 1 A disipa 0,25 W; en el límite máximo, 1,1 W. Las vías y el cobre RTN inferior le dan un camino de calor, pero la cifra es una estimación con apilado supuesto: no incluye el reparto en los planos, la caja cerrada ni el calor de otros componentes, y la resistencia de la ficha (38,6 °C/W) sigue siendo la de su placa de ensayo. Las vías en la almohadilla, de 0,3 mm de taladro, pueden absorber estaño al soldar; hay que tratarlo con el fabricante. El consumo real de las ramas sigue sin medir.
 - **Fórmula de pista.** Pista aislada en aire en reposo; no incluye el calor de los componentes ni la caja cerrada. El espesor de cobre y el metalizado de las vías son supuestos.
 - **Perfil de fabricación.** Las reglas se contrastan con un perfil genérico supuesto de cuatro capas; no hay fabricante elegido ni apilado.
 - **Arnés.** Los dos hilos de 2 A de J8 y J9 no tienen recorrido, conector ni mantenimiento comprobados en M12, igual que los hilos de Q3 y Q6.
@@ -113,8 +115,8 @@ Usa `.venv-cad`, KiCad y Arduino CLI existentes; admite `GTWIND_KICAD_CLI`, `GTW
 
 El flujo rechaza fuentes alteradas, archiva el ZIP anterior con huella y borra las aprobaciones antes de regenerar. Rutea, normaliza huellas, ejecuta dos ERC y un DRC nativos sin exclusiones, calcula márgenes, cobre y planos, y comprueba la netlist que exporta KiCad frente a la declarada, cada pin frente a la tabla de su ficha y cada red de Q6 frente a Q6. Compila el firmware Q5 sin cambios para Nano y N16R8.
 
-Nueve inyecciones en carpetas temporales deben fallar: fuente alterada, JSON inválido, herramienta ausente, WDI habilitado, RTN unido a masa, divisor de sobretensión debilitado, retorno de LED a 0,18 mm, planos sin alivio térmico y ruteo sin retiradas. `--reproducir` extrae el ZIP, borra lo generado, repite todo y compara nueve artefactos deterministas.
+Diez inyecciones en carpetas temporales deben fallar: fuente alterada, JSON inválido, herramienta ausente, WDI habilitado, RTN unido a masa, divisor de sobretensión debilitado, retorno de LED a 0,18 mm, vías térmicas recortadas, planos sin alivio térmico y ruteo sin retiradas. `--reproducir` extrae el ZIP, borra lo generado, repite todo y compara nueve artefactos deterministas.
 
 ## Próximos pasos
 
-Decidir si Q7 pasa a ser la base de la electrónica. Antes de cualquier pedido: elegir fabricante y revisar apilado y reglas, dar a RTN cobre y vías bajo el interruptor de entrada, y registrar las tensiones máximas de ventilador, LED y cargas de 5 V. Después, y sólo con autorización, medir en banco con carga seca los umbrales, el límite, la rampa y el consumo total por TPIMON, junto a los ensayos de corte preparados en Q4. El recorrido de los hilos nuevos en M12 sigue pendiente.
+Decidir si Q7 pasa a ser la base de la electrónica. Antes de cualquier pedido: elegir fabricante y revisar apilado, reglas y vías en almohadilla, y registrar las tensiones máximas de ventilador, LED y cargas de 5 V. Después, y sólo con autorización, medir en banco con carga seca los umbrales, el límite, la rampa, la temperatura del interruptor y el consumo total por TPIMON, junto a los ensayos de corte preparados en Q4. El recorrido de los hilos nuevos en M12 sigue pendiente.

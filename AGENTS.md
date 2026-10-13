@@ -4,11 +4,13 @@
 - Desarrollar el proyecto digital con Codex, manteniendo fuentes editables y resultados reproducibles.
 - Vitrina para Lamborghini Huracán Performante a escala **1:18**. Exterior de referencia 400 × 240 × 210 mm, base negra, vidrio sin marcos superiores y boquillas simultáneas: cinco en M12.
 - Prioridad del usuario (12-oct-2026): que el efecto de niebla sobre el coche sea el mejor visualmente. Para ello se pueden rediseñar mástiles, conductos o lo necesario y añadir boquillas, siempre que no aumente el exterior de la vitrina.
+- Electrónica (decisión del usuario, 13-oct-2026): se construye con módulos comerciales, sin placa propia y **sin soldar**; la monta el usuario solo, comprando en AliExpress o tiendas parecidas. El candidato es C3-Q8 (`python gtwind.py electronica-modular`). No proponer piezas que obliguen a soldar ni placas a medida salvo que el usuario lo pida.
 - Presupuesto de pruebas flexible. No realizar compras ni habilitar niebla por deducción.
 
 ## Referencia y continuidad
 - Consultar `data/proyecto-activo.json` y `docs/00-versiones-y-nomenclatura.md` al empezar.
 - M12/N4 y C3-E1 son las referencias vigentes. El piloto P1 de CadQuery es un candidato independiente; no sustituye piezas del montaje.
+- C3-Q8 es el camino de construcción de la electrónica y sigue siendo un candidato: E1 no se sustituye hasta que Q8 tenga alojamiento en M12 y comprobaciones propias. Módulos, cableado y pines de Q8 se cambian en `data/electronica-modular-q8.json`; los documentos de `outputs/` se regeneran, no se editan. La rama del atomizador no se instala y las lecturas del usuario van a un registro nuevo, nunca a la configuración. Q3–Q7 se conservan sin ser el camino de construcción.
 - El usuario eligió el circuito de aire E1S1 de A13 como base a desarrollar (11-oct-2026). Sigue siendo un candidato: M12 no se sustituye hasta que exista una revisión de montaje con piezas, encaje y comprobaciones propias.
 - Coche de los estudios de aire nuevos (decisión del usuario, 12-oct-2026, tras A15): la carrocería que `cad/carroceria_huracan_malla.py` reconstruye de `Miniatura-Geometria/huracan/huracan.obj`. Es una malla de terceros escalada al largo publicado, no una medición: la miniatura sigue sin medir. A12–A14 conservan el coche supuesto de A6.
 - A8 conserva M6. No presentar sus trayectorias como resultados del montaje M12 ni cambiar su etiqueta sin recalcular su geometría y comprobarla.

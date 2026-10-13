@@ -1,0 +1,1601 @@
+{
+  "revision": "C3-Q8",
+  "fecha": "2026-10-13",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "salida": "outputs/electronica-modular-q8-20261013",
+  "firmware": "firmware/gtwind_c3_q8",
+  "sustituye_referencia": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "compras_realizadas": 0,
+  "hardware_construido": false,
+  "programa_cargado": false,
+  "decision_usuario": {
+    "fecha": "2026-10-13",
+    "texto": "Electrónica con módulos comerciales, sin placa propia y sin soldar, para montarla una sola persona comprando en AliExpress o tiendas parecidas.",
+    "alcance": "Camino de construcción elegido para la electrónica. Sigue siendo un candidato: C3-E1 no se sustituye hasta que Q8 tenga alojamiento en M12 y comprobaciones propias."
+  },
+  "criterios": {
+    "soldadura": false,
+    "placa_propia": false,
+    "tipos_de_terminal": [
+      "borna",
+      "pin",
+      "latiguillo",
+      "patilla"
+    ],
+    "disparo_reles": "nivel alto"
+  },
+  "alimentacion": {
+    "tension_nominal_v": 12.0,
+    "rail_estudiado_v": {
+      "min": 11.0,
+      "max": 12.36
+    },
+    "clasificacion_rail": "Rango del rail de 12 V estudiado en C3-E1; tolerancia de la fuente sin contrastar con su ficha",
+    "corriente_fuente_a": 2.08,
+    "fusible_entrada_a": 2.0,
+    "uso_maximo_del_fusible": 0.75,
+    "rail_5v_v": 5.0,
+    "eficiencia_convertidor_supuesta": 0.8,
+    "convertidor_salida_min_a": 1.0,
+    "fusible_atomizador_a": 1.0
+  },
+  "bus": {
+    "divisor_nominal": 5.0,
+    "resistencias_nominales_ohm": [
+      30000,
+      7500
+    ],
+    "ventana_v": {
+      "min": 9.5,
+      "max": 14.5
+    },
+    "muestras_fallo": 3,
+    "muestras_valido": 100,
+    "tolerancia_divisor_supuesta": 0.05,
+    "tolerancia_adc_supuesta": 0.03,
+    "adc_medible_max_v": 3.1,
+    "clasificacion": "Divisor de un módulo genérico sin ficha y calibración de fábrica del ADC sin contrastar: tolerancias supuestas",
+    "limites_v": {
+      "vin_nano_max": 21.0,
+      "entrada_divisor_para_3v3": 16.5
+    }
+  },
+  "modulos": [
+    {
+      "id": "PS12",
+      "nombre": "Fuente de 12 V",
+      "cantidad": 1,
+      "clasificacion": "fabricante",
+      "referencia": "MEAN WELL GST25E12-P1J o adaptador 12 V CC ≥ 2 A con clavija 5,5 × 2,1 mm y positivo en el centro",
+      "buscar": "adaptador 12V 2A 5.5x2.1 positivo central",
+      "requisitos": [
+        "12 V de continua regulados, 2 A o más",
+        "Clavija 5,5 × 2,1 mm con positivo en el centro",
+        "Marcado CE y protección contra cortocircuito"
+      ],
+      "comprobar": [
+        "En vacío: entre 11,4 y 12,6 V",
+        "Polaridad: positivo en el contacto central"
+      ],
+      "terminales": {},
+      "envolvente_mm": null
+    },
+    {
+      "id": "JDC",
+      "nombre": "Adaptador de jack hembra a bornas",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Jack hembra 5,5 × 2,1 mm con dos bornas de tornillo",
+      "buscar": "DC female jack 5.5x2.1 screw terminal adapter",
+      "requisitos": [
+        "Mismo tamaño de clavija que la fuente",
+        "Bornas marcadas + y −"
+      ],
+      "comprobar": [
+        "Con la fuente enchufada, el multímetro marca tensión positiva con la punta roja en la borna +"
+      ],
+      "terminales": {
+        "+": [
+          "borna",
+          30
+        ],
+        "-": [
+          "borna",
+          30
+        ]
+      },
+      "envolvente_mm": [
+        38,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "F12",
+      "nombre": "Portafusibles en línea y fusible de entrada",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Portafusibles en línea 5 × 20 mm con latiguillos y fusible lento T2A",
+      "buscar": "inline fuse holder 5x20 with wire + fusible 5x20 T2A lento",
+      "requisitos": [
+        "Latiguillos de 0,5 mm² (AWG20) o más",
+        "Fusibles de vidrio 5 × 20 mm de 2 A lentos (marcados T2A); comprar varios",
+        "Equivalente documentado en C3-E1: Littelfuse 0229002.MXP"
+      ],
+      "comprobar": [
+        "Continuidad de punta a punta con el fusible puesto"
+      ],
+      "terminales": {
+        "A": [
+          "latiguillo",
+          32
+        ],
+        "B": [
+          "latiguillo",
+          32
+        ]
+      },
+      "envolvente_mm": [
+        65,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "DCTRL",
+      "nombre": "Diodo de la alimentación del Nano",
+      "cantidad": 1,
+      "clasificacion": "fabricante",
+      "referencia": "1N5819, diodo Schottky axial de 1 A y 40 V",
+      "buscar": "1N5819 diodo schottky",
+      "requisitos": [
+        "Encapsulado axial DO-41 con patillas sin cortar",
+        "Se sujeta por las patillas entre dos conectores de palanca: no se suelda"
+      ],
+      "comprobar": [
+        "En la escala de diodos: entre 0,15 y 0,45 V en un sentido y sin paso en el otro",
+        "La banda marca el cátodo (K), que va hacia VIN del Nano"
+      ],
+      "terminales": {
+        "A": [
+          "patilla",
+          40
+        ],
+        "K": [
+          "patilla",
+          40
+        ]
+      },
+      "envolvente_mm": [
+        50,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "U5",
+      "nombre": "Convertidor de 12 V a 5 V",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Convertidor reductor encapsulado 12 V → 5 V fijos, 3 A, con cuatro latiguillos",
+      "buscar": "convertidor DC DC 12V a 5V 3A encapsulado con cables",
+      "requisitos": [
+        "Salida fija de 5 V: no ajustable, sin potenciómetro",
+        "1 A o más de salida",
+        "Entrada admisible de 20 V o más",
+        "No aislado: negativo de entrada y de salida unidos",
+        "Con latiguillos o con bornas; nunca con pads para soldar"
+      ],
+      "comprobar": [
+        "Identificar entrada y salida por la etiqueta, no por el color",
+        "Continuidad entre el negativo de entrada y el de salida",
+        "La tensión de salida se mide en la etapa A, antes de conectar nada a los 5 V"
+      ],
+      "terminales": {
+        "IN+": [
+          "latiguillo",
+          20
+        ],
+        "IN-": [
+          "latiguillo",
+          20
+        ],
+        "OUT+": [
+          "latiguillo",
+          5.5
+        ],
+        "OUT-": [
+          "latiguillo",
+          5.5
+        ]
+      },
+      "envolvente_mm": [
+        46,
+        27,
+        14
+      ]
+    },
+    {
+      "id": "MCU",
+      "nombre": "Arduino Nano ESP32 con pines",
+      "cantidad": 1,
+      "clasificacion": "fabricante",
+      "referencia": "Arduino Nano ESP32 ABX00083, versión «with headers»",
+      "buscar": "Arduino Nano ESP32 with headers ABX00083",
+      "requisitos": [
+        "Con los pines ya montados; la versión sin pines obliga a soldar",
+        "Original: el perfil de programa y los GPIO se han contrastado con su ficha"
+      ],
+      "comprobar": [
+        "Enchufado en el adaptador y conectado por USB al ordenador: 3,3 V entre las bornas 3V3 y GND"
+      ],
+      "terminales": {},
+      "envolvente_mm": null
+    },
+    {
+      "id": "ADP",
+      "nombre": "Adaptador de bornas para Nano",
+      "cantidad": 1,
+      "clasificacion": "fabricante",
+      "referencia": "Arduino Nano Screw Terminal Adapter ASX00037",
+      "buscar": "Arduino Nano Screw Terminal Adapter ASX00037 (o «Nano terminal adapter» con zócalo y bornas)",
+      "requisitos": [
+        "Zócalo para enchufar el Nano y una borna por pin, ya montados",
+        "Si es un adaptador genérico: comprobar que no trae los componentes sueltos"
+      ],
+      "comprobar": [
+        "Enchufar el Nano con el USB hacia el lado que marca la serigrafía",
+        "No usar las bornas VUSB, AREF ni el RST del lado analógico: en el Nano ESP32 esas posiciones son VBUS, BOOT0 y BOOT1"
+      ],
+      "terminales": {
+        "VIN": [
+          "borna",
+          21
+        ],
+        "GND1": [
+          "borna",
+          3.3
+        ],
+        "GND2": [
+          "borna",
+          3.3
+        ],
+        "GND3": [
+          "borna",
+          3.3
+        ],
+        "GND4": [
+          "borna",
+          3.3
+        ],
+        "3V3": [
+          "borna",
+          3.3
+        ],
+        "D2": [
+          "borna",
+          3.3
+        ],
+        "D3": [
+          "borna",
+          3.3
+        ],
+        "D4": [
+          "borna",
+          3.3
+        ],
+        "D5": [
+          "borna",
+          3.3
+        ],
+        "D7": [
+          "borna",
+          3.3
+        ],
+        "D9": [
+          "borna",
+          3.3
+        ],
+        "A0": [
+          "borna",
+          3.3
+        ],
+        "A1": [
+          "borna",
+          3.3
+        ]
+      },
+      "envolvente_mm": [
+        70,
+        50.5,
+        25
+      ]
+    },
+    {
+      "id": "KREL",
+      "nombre": "Módulo de cuatro relés",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Módulo de 4 relés con bobina de 5 V, optoacoplado, disparo seleccionable alto/bajo y bornas en alimentación, entradas y contactos",
+      "buscar": "4 channel relay module 5V optocoupler high low level trigger screw terminal",
+      "requisitos": [
+        "Bobinas de 5 V",
+        "Disparo a nivel alto, con los puentes en H si es seleccionable",
+        "El vendedor declara que se activa con 3,3 V",
+        "Bornas de tornillo también para DC+, DC− y las entradas IN"
+      ],
+      "comprobar": [
+        "Puentes de disparo en H (nivel alto) en los cuatro canales",
+        "La prueba con 3,3 V se hace en la etapa C, antes de conectar ninguna carga",
+        "Si algún relé actúa con la entrada al aire o no actúa con 3,3 V, el módulo no sirve"
+      ],
+      "terminales": {
+        "DC+": [
+          "borna",
+          5.5
+        ],
+        "DC-": [
+          "borna",
+          5.5
+        ],
+        "IN1": [
+          "borna",
+          5.5
+        ],
+        "IN2": [
+          "borna",
+          5.5
+        ],
+        "IN3": [
+          "borna",
+          5.5
+        ],
+        "COM1": [
+          "borna",
+          30
+        ],
+        "NO1": [
+          "borna",
+          30
+        ],
+        "COM2": [
+          "borna",
+          30
+        ],
+        "NO2": [
+          "borna",
+          30
+        ],
+        "COM3": [
+          "borna",
+          30
+        ],
+        "NO3": [
+          "borna",
+          30
+        ]
+      },
+      "sin_conectar": [
+        "IN4",
+        "COM4",
+        "NO4",
+        "NC1",
+        "NC2",
+        "NC3",
+        "NC4"
+      ],
+      "envolvente_mm": [
+        75,
+        55,
+        20
+      ]
+    },
+    {
+      "id": "VSEN",
+      "nombre": "Módulo divisor de tensión",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Módulo sensor de tensión de 0 a 25 V (divisor 30 kΩ / 7,5 kΩ) con bornas de entrada y tres pines",
+      "buscar": "voltage sensor module 0-25V arduino",
+      "requisitos": [
+        "Divisor resistivo de relación 5:1",
+        "Bornas VCC y GND y pines S, + y −"
+      ],
+      "comprobar": [
+        "Unos 37,5 kΩ entre las bornas VCC y GND y unos 7,5 kΩ entre el pin S y GND",
+        "La tensión del pin S se mide en la etapa D, antes de unirlo al Nano: más de 3,3 V dañaría la entrada"
+      ],
+      "terminales": {
+        "VCC": [
+          "borna",
+          16.5
+        ],
+        "GND": [
+          "borna",
+          16.5
+        ],
+        "S": [
+          "pin",
+          3.3
+        ]
+      },
+      "sin_conectar": [
+        "+",
+        "-"
+      ],
+      "envolvente_mm": [
+        27,
+        14,
+        12
+      ]
+    },
+    {
+      "id": "FAN",
+      "nombre": "Ventilador y alargador de cuatro pines",
+      "cantidad": 1,
+      "clasificacion": "fabricante",
+      "referencia": "ARCTIC P12 Pro PST ACFAN00306A y un alargador de ventilador PWM de 4 pines",
+      "buscar": "ARCTIC P12 Pro PST + cable alargador ventilador PWM 4 pin 30 cm",
+      "requisitos": [
+        "El alargador se corta por el extremo hembra y se pelan sus cuatro hilos: el ventilador no se toca",
+        "Identificar cada hilo por su posición en el conector, no por el color"
+      ],
+      "comprobar": [
+        "Marcar los cuatro hilos del alargador: pin 1 GND, pin 2 +12 V, pin 3 tacómetro, pin 4 PWM",
+        "Alimentarlo sólo por los pines 1 y 2, desde el jack y con el portafusibles en el positivo: gira a máxima velocidad",
+        "Con el ventilador girando: tensión del pin 4 respecto a GND, anotarla; debe ser de 5,25 V o menos",
+        "Con el ventilador girando: tensión del pin 3 respecto a GND; si supera 3,3 V no se conecta al Nano"
+      ],
+      "terminales": {
+        "1_GND": [
+          "latiguillo",
+          null
+        ],
+        "2_12V": [
+          "latiguillo",
+          null
+        ],
+        "3_TACH": [
+          "latiguillo",
+          null
+        ],
+        "4_PWM": [
+          "latiguillo",
+          null
+        ]
+      },
+      "envolvente_mm": null
+    },
+    {
+      "id": "LED",
+      "nombre": "Tira LED de 12 V y conectores de clip",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Tira LED blanca analógica de 12 V cortada en cuatro tramos de 87,5 mm, cada uno con un conector de clip de dos hilos",
+      "buscar": "tira LED 12V blanco frio + conector rapido 2 pin sin soldadura del mismo ancho",
+      "requisitos": [
+        "Tira y conectores de clip del mismo ancho, comprados a juego",
+        "Ancho de 6 mm o menos: los retenedores de M12 se dibujaron para una tira de 6 × 1,8 mm",
+        "Referencia de C3-E1: Adafruit 5864; no se ha comprobado que admita conectores de clip",
+        "Seis conectores o más, para tener repuesto"
+      ],
+      "comprobar": [
+        "Cada tramo enciende con 12 V en su clip, desde el jack y con el portafusibles en el positivo",
+        "Marcar en cada clip qué hilo es el positivo"
+      ],
+      "terminales": {
+        "1+": [
+          "latiguillo",
+          null
+        ],
+        "1-": [
+          "latiguillo",
+          null
+        ],
+        "2+": [
+          "latiguillo",
+          null
+        ],
+        "2-": [
+          "latiguillo",
+          null
+        ],
+        "3+": [
+          "latiguillo",
+          null
+        ],
+        "3-": [
+          "latiguillo",
+          null
+        ],
+        "4+": [
+          "latiguillo",
+          null
+        ],
+        "4-": [
+          "latiguillo",
+          null
+        ]
+      },
+      "envolvente_mm": null
+    },
+    {
+      "id": "POT",
+      "nombre": "Módulo de potenciómetro",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Módulo de potenciómetro giratorio lineal de 10 kΩ con tres pines",
+      "buscar": "rotary potentiometer module 10K 3 pin arduino",
+      "requisitos": [
+        "Lineal, 10 kΩ",
+        "Tres pines ya montados: GND, VCC y salida"
+      ],
+      "comprobar": [
+        "Unos 10 kΩ entre GND y VCC",
+        "Entre GND y la salida, la resistencia cambia al girar"
+      ],
+      "terminales": {
+        "GND": [
+          "pin",
+          3.3
+        ],
+        "VCC": [
+          "pin",
+          3.3
+        ],
+        "OUT": [
+          "pin",
+          3.3
+        ]
+      },
+      "envolvente_mm": [
+        26,
+        16,
+        25
+      ]
+    },
+    {
+      "id": "BUTTON",
+      "nombre": "Pulsador con cables",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "referencia": "Pulsador momentáneo normalmente abierto de panel de 16 mm, con latiguillos",
+      "buscar": "pulsador momentaneo 16mm con cable normalmente abierto",
+      "requisitos": [
+        "Momentáneo, no enclavado",
+        "Taladro de 16 mm, como el de M12",
+        "Con cables o con zócalo de cables; sin terminales para soldar",
+        "Si trae LED, sus hilos quedan sin conectar y aislados"
+      ],
+      "comprobar": [
+        "Continuidad entre los dos hilos sólo mientras se pulsa"
+      ],
+      "terminales": {
+        "1": [
+          "latiguillo",
+          30
+        ],
+        "2": [
+          "latiguillo",
+          30
+        ]
+      },
+      "envolvente_mm": null
+    },
+    {
+      "id": "MIST",
+      "nombre": "Kit de atomización Grove",
+      "cantidad": 1,
+      "clasificacion": "fabricante",
+      "fase": "niebla",
+      "referencia": "Seeed Grove - Water Atomization 101020090: driver, transductor y cable Grove",
+      "buscar": "Seeed Grove Water Atomization 101020090",
+      "requisitos": [
+        "Kit completo y original",
+        "El cable Grove incluido se corta por la mitad y se pelan sus cuatro hilos"
+      ],
+      "comprobar": [
+        "No se conecta ni se alimenta hasta que la niebla esté autorizada",
+        "Contrastar el orden de los hilos con la serigrafía del driver: SIG, NC, VCC, GND"
+      ],
+      "terminales": {
+        "SIG": [
+          "latiguillo",
+          5.5
+        ],
+        "VCC": [
+          "latiguillo",
+          5.5
+        ],
+        "GND": [
+          "latiguillo",
+          5.5
+        ]
+      },
+      "sin_conectar": [
+        "NC"
+      ],
+      "envolvente_mm": null
+    },
+    {
+      "id": "FMIST",
+      "nombre": "Portafusibles en línea y fusible del atomizador",
+      "cantidad": 1,
+      "clasificacion": "generico",
+      "fase": "niebla",
+      "referencia": "Portafusibles en línea 5 × 20 mm con latiguillos y fusible lento T1A",
+      "buscar": "inline fuse holder 5x20 with wire + fusible 5x20 T1A lento",
+      "requisitos": [
+        "Igual que el de entrada, con fusible lento de 1 A (T1A)"
+      ],
+      "comprobar": [
+        "Continuidad de punta a punta con el fusible puesto"
+      ],
+      "terminales": {
+        "A": [
+          "latiguillo",
+          32
+        ],
+        "B": [
+          "latiguillo",
+          32
+        ]
+      },
+      "envolvente_mm": [
+        65,
+        14,
+        14
+      ]
+    }
+  ],
+  "puentes_internos": [
+    [
+      "ADP:GND1",
+      "ADP:GND2",
+      "ADP:GND3",
+      "ADP:GND4"
+    ]
+  ],
+  "empalmes": [
+    {
+      "id": "N12A",
+      "modelo": "221-415",
+      "red": "+12V_BUS"
+    },
+    {
+      "id": "N12B",
+      "modelo": "221-413",
+      "red": "+12V_BUS"
+    },
+    {
+      "id": "NVIN",
+      "modelo": "221-412",
+      "red": "VIN_CTRL"
+    },
+    {
+      "id": "NGA",
+      "modelo": "221-415",
+      "red": "GND"
+    },
+    {
+      "id": "NGB",
+      "modelo": "221-415",
+      "red": "GND"
+    },
+    {
+      "id": "NGL",
+      "modelo": "221-415",
+      "red": "GND"
+    },
+    {
+      "id": "N5",
+      "modelo": "221-413",
+      "red": "+5V"
+    },
+    {
+      "id": "NLED",
+      "modelo": "221-415",
+      "red": "+12V_LED"
+    },
+    {
+      "id": "NMIST",
+      "modelo": "221-413",
+      "red": "+5V_MIST",
+      "fase": "niebla"
+    }
+  ],
+  "cables": {
+    "AWG22": {
+      "descripcion": "Cable flexible de cobre de 0,33 mm² (AWG22)",
+      "seccion_mm2": 0.33,
+      "corriente_max_a": 3.0,
+      "terminales": [
+        "borna",
+        "palanca"
+      ],
+      "clasificacion": "Corriente admitida en C3-E1 para este cable; conservadora"
+    },
+    "dupont": {
+      "descripcion": "Cable puente hembra-macho de 20 cm",
+      "seccion_mm2": null,
+      "corriente_max_a": 0.1,
+      "terminales": [
+        "pin",
+        "borna"
+      ],
+      "clasificacion": "Genérico sin ficha: sólo para señales de miliamperios"
+    },
+    "propio": {
+      "descripcion": "Hilo o patilla del propio componente",
+      "seccion_mm2": null,
+      "corriente_max_a": null,
+      "terminales": [
+        "latiguillo",
+        "patilla",
+        "borna",
+        "palanca"
+      ],
+      "clasificacion": "Sección desconocida hasta recibir el componente"
+    }
+  },
+  "redes": {
+    "+12V_ENTRADA": {
+      "v": 12.36,
+      "origen": "JDC:+",
+      "terminales": [
+        "JDC:+",
+        "F12:A"
+      ]
+    },
+    "+12V_BUS": {
+      "v": 12.36,
+      "origen": "F12:B",
+      "terminales": [
+        "F12:B",
+        "U5:IN+",
+        "KREL:COM1",
+        "KREL:COM2",
+        "VSEN:VCC",
+        "DCTRL:A"
+      ]
+    },
+    "VIN_CTRL": {
+      "v": 12.36,
+      "origen": "DCTRL:K",
+      "terminales": [
+        "DCTRL:K",
+        "ADP:VIN"
+      ]
+    },
+    "GND": {
+      "v": 0,
+      "origen": "JDC:-",
+      "terminales": [
+        "JDC:-",
+        "U5:IN-",
+        "U5:OUT-",
+        "ADP:GND1",
+        "ADP:GND2",
+        "ADP:GND3",
+        "ADP:GND4",
+        "KREL:DC-",
+        "VSEN:GND",
+        "FAN:1_GND",
+        "LED:1-",
+        "LED:2-",
+        "LED:3-",
+        "LED:4-",
+        "POT:GND",
+        "BUTTON:2",
+        "MIST:GND"
+      ]
+    },
+    "+5V": {
+      "v": 5.2,
+      "origen": "U5:OUT+",
+      "terminales": [
+        "U5:OUT+",
+        "KREL:DC+",
+        "KREL:COM3"
+      ]
+    },
+    "+12V_FAN": {
+      "v": 12.36,
+      "origen": "KREL:NO1",
+      "terminales": [
+        "KREL:NO1",
+        "FAN:2_12V"
+      ]
+    },
+    "+12V_LED": {
+      "v": 12.36,
+      "origen": "KREL:NO2",
+      "terminales": [
+        "KREL:NO2",
+        "LED:1+",
+        "LED:2+",
+        "LED:3+",
+        "LED:4+"
+      ]
+    },
+    "+5V_MIST_FUS": {
+      "v": 5.2,
+      "origen": "KREL:NO3",
+      "terminales": [
+        "KREL:NO3",
+        "FMIST:A"
+      ],
+      "fase": "niebla"
+    },
+    "+5V_MIST": {
+      "v": 5.2,
+      "origen": "FMIST:B",
+      "terminales": [
+        "FMIST:B",
+        "MIST:VCC",
+        "MIST:SIG"
+      ],
+      "fase": "niebla"
+    },
+    "+3V3": {
+      "v": 3.3,
+      "origen": "ADP:3V3",
+      "terminales": [
+        "ADP:3V3",
+        "POT:VCC"
+      ]
+    },
+    "PERMISO_FAN": {
+      "v": 3.3,
+      "origen": "ADP:D5",
+      "terminales": [
+        "ADP:D5",
+        "KREL:IN1"
+      ]
+    },
+    "LUZ_MANDO": {
+      "v": 3.3,
+      "origen": "ADP:D4",
+      "terminales": [
+        "ADP:D4",
+        "KREL:IN2"
+      ]
+    },
+    "NIEBLA_MANDO": {
+      "v": 3.3,
+      "origen": "ADP:D3",
+      "terminales": [
+        "ADP:D3",
+        "KREL:IN3"
+      ],
+      "fase": "niebla"
+    },
+    "PWM_FAN": {
+      "v": 3.3,
+      "origen": "ADP:D9",
+      "terminales": [
+        "ADP:D9",
+        "FAN:4_PWM"
+      ]
+    },
+    "TACH": {
+      "v": 3.3,
+      "origen": "ADP:D7",
+      "terminales": [
+        "ADP:D7",
+        "FAN:3_TACH"
+      ]
+    },
+    "PULSADOR": {
+      "v": 3.3,
+      "origen": "ADP:D2",
+      "terminales": [
+        "ADP:D2",
+        "BUTTON:1"
+      ]
+    },
+    "AJUSTE": {
+      "v": 3.3,
+      "origen": "POT:OUT",
+      "terminales": [
+        "POT:OUT",
+        "ADP:A0"
+      ]
+    },
+    "BUS_SENSE": {
+      "v": 2.9,
+      "origen": "VSEN:S",
+      "terminales": [
+        "VSEN:S",
+        "ADP:A1"
+      ]
+    }
+  },
+  "conductores": [
+    {
+      "id": "C01",
+      "red": "+12V_ENTRADA",
+      "de": "F12:A",
+      "a": "JDC:+",
+      "tipo": "propio"
+    },
+    {
+      "id": "C02",
+      "red": "+12V_BUS",
+      "de": "F12:B",
+      "a": "@N12A",
+      "tipo": "propio"
+    },
+    {
+      "id": "C03",
+      "red": "+12V_BUS",
+      "de": "U5:IN+",
+      "a": "@N12A",
+      "tipo": "propio"
+    },
+    {
+      "id": "C04",
+      "red": "+12V_BUS",
+      "de": "@N12A",
+      "a": "KREL:COM1",
+      "tipo": "AWG22",
+      "color": "rojo"
+    },
+    {
+      "id": "C05",
+      "red": "+12V_BUS",
+      "de": "@N12A",
+      "a": "KREL:COM2",
+      "tipo": "AWG22",
+      "color": "rojo"
+    },
+    {
+      "id": "C06",
+      "red": "+12V_BUS",
+      "de": "@N12A",
+      "a": "@N12B",
+      "tipo": "AWG22",
+      "color": "rojo"
+    },
+    {
+      "id": "C07",
+      "red": "+12V_BUS",
+      "de": "@N12B",
+      "a": "VSEN:VCC",
+      "tipo": "AWG22",
+      "color": "rojo"
+    },
+    {
+      "id": "C08",
+      "red": "+12V_BUS",
+      "de": "DCTRL:A",
+      "a": "@N12B",
+      "tipo": "propio"
+    },
+    {
+      "id": "C09",
+      "red": "VIN_CTRL",
+      "de": "DCTRL:K",
+      "a": "@NVIN",
+      "tipo": "propio"
+    },
+    {
+      "id": "C10",
+      "red": "VIN_CTRL",
+      "de": "@NVIN",
+      "a": "ADP:VIN",
+      "tipo": "AWG22",
+      "color": "rojo"
+    },
+    {
+      "id": "C11",
+      "red": "GND",
+      "de": "JDC:-",
+      "a": "@NGA",
+      "tipo": "AWG22",
+      "color": "negro"
+    },
+    {
+      "id": "C12",
+      "red": "GND",
+      "de": "U5:IN-",
+      "a": "@NGA",
+      "tipo": "propio"
+    },
+    {
+      "id": "C13",
+      "red": "GND",
+      "de": "U5:OUT-",
+      "a": "@NGA",
+      "tipo": "propio"
+    },
+    {
+      "id": "C14",
+      "red": "GND",
+      "de": "@NGA",
+      "a": "ADP:GND1",
+      "tipo": "AWG22",
+      "color": "negro"
+    },
+    {
+      "id": "C15",
+      "red": "GND",
+      "de": "@NGA",
+      "a": "@NGB",
+      "tipo": "AWG22",
+      "color": "negro"
+    },
+    {
+      "id": "C16",
+      "red": "GND",
+      "de": "@NGB",
+      "a": "KREL:DC-",
+      "tipo": "AWG22",
+      "color": "negro"
+    },
+    {
+      "id": "C17",
+      "red": "GND",
+      "de": "FAN:1_GND",
+      "a": "@NGB",
+      "tipo": "propio"
+    },
+    {
+      "id": "C18",
+      "red": "GND",
+      "de": "@NGB",
+      "a": "@NGL",
+      "tipo": "AWG22",
+      "color": "negro"
+    },
+    {
+      "id": "C19",
+      "red": "GND",
+      "de": "LED:1-",
+      "a": "@NGL",
+      "tipo": "propio"
+    },
+    {
+      "id": "C20",
+      "red": "GND",
+      "de": "LED:2-",
+      "a": "@NGL",
+      "tipo": "propio"
+    },
+    {
+      "id": "C21",
+      "red": "GND",
+      "de": "LED:3-",
+      "a": "@NGL",
+      "tipo": "propio"
+    },
+    {
+      "id": "C22",
+      "red": "GND",
+      "de": "LED:4-",
+      "a": "@NGL",
+      "tipo": "propio"
+    },
+    {
+      "id": "C23",
+      "red": "GND",
+      "de": "VSEN:GND",
+      "a": "ADP:GND4",
+      "tipo": "AWG22",
+      "color": "negro"
+    },
+    {
+      "id": "C24",
+      "red": "GND",
+      "de": "POT:GND",
+      "a": "ADP:GND2",
+      "tipo": "dupont",
+      "color": "negro"
+    },
+    {
+      "id": "C25",
+      "red": "GND",
+      "de": "BUTTON:2",
+      "a": "ADP:GND3",
+      "tipo": "propio"
+    },
+    {
+      "id": "C26",
+      "red": "+5V",
+      "de": "U5:OUT+",
+      "a": "@N5",
+      "tipo": "propio"
+    },
+    {
+      "id": "C27",
+      "red": "+5V",
+      "de": "@N5",
+      "a": "KREL:DC+",
+      "tipo": "AWG22",
+      "color": "naranja"
+    },
+    {
+      "id": "C28",
+      "red": "+5V",
+      "de": "@N5",
+      "a": "KREL:COM3",
+      "tipo": "AWG22",
+      "color": "naranja"
+    },
+    {
+      "id": "C29",
+      "red": "+12V_FAN",
+      "de": "FAN:2_12V",
+      "a": "KREL:NO1",
+      "tipo": "propio"
+    },
+    {
+      "id": "C30",
+      "red": "+12V_LED",
+      "de": "KREL:NO2",
+      "a": "@NLED",
+      "tipo": "AWG22",
+      "color": "rojo"
+    },
+    {
+      "id": "C31",
+      "red": "+12V_LED",
+      "de": "LED:1+",
+      "a": "@NLED",
+      "tipo": "propio"
+    },
+    {
+      "id": "C32",
+      "red": "+12V_LED",
+      "de": "LED:2+",
+      "a": "@NLED",
+      "tipo": "propio"
+    },
+    {
+      "id": "C33",
+      "red": "+12V_LED",
+      "de": "LED:3+",
+      "a": "@NLED",
+      "tipo": "propio"
+    },
+    {
+      "id": "C34",
+      "red": "+12V_LED",
+      "de": "LED:4+",
+      "a": "@NLED",
+      "tipo": "propio"
+    },
+    {
+      "id": "C35",
+      "red": "PERMISO_FAN",
+      "de": "ADP:D5",
+      "a": "KREL:IN1",
+      "tipo": "AWG22",
+      "color": "azul"
+    },
+    {
+      "id": "C36",
+      "red": "LUZ_MANDO",
+      "de": "ADP:D4",
+      "a": "KREL:IN2",
+      "tipo": "AWG22",
+      "color": "amarillo"
+    },
+    {
+      "id": "C37",
+      "red": "PWM_FAN",
+      "de": "FAN:4_PWM",
+      "a": "ADP:D9",
+      "tipo": "propio"
+    },
+    {
+      "id": "C38",
+      "red": "TACH",
+      "de": "FAN:3_TACH",
+      "a": "ADP:D7",
+      "tipo": "propio"
+    },
+    {
+      "id": "C39",
+      "red": "PULSADOR",
+      "de": "BUTTON:1",
+      "a": "ADP:D2",
+      "tipo": "propio"
+    },
+    {
+      "id": "C40",
+      "red": "AJUSTE",
+      "de": "POT:OUT",
+      "a": "ADP:A0",
+      "tipo": "dupont",
+      "color": "verde"
+    },
+    {
+      "id": "C41",
+      "red": "+3V3",
+      "de": "POT:VCC",
+      "a": "ADP:3V3",
+      "tipo": "dupont",
+      "color": "rojo"
+    },
+    {
+      "id": "C42",
+      "red": "BUS_SENSE",
+      "de": "VSEN:S",
+      "a": "ADP:A1",
+      "tipo": "dupont",
+      "color": "blanco"
+    },
+    {
+      "id": "C43",
+      "red": "NIEBLA_MANDO",
+      "de": "ADP:D3",
+      "a": "KREL:IN3",
+      "tipo": "AWG22",
+      "color": "blanco",
+      "fase": "niebla"
+    },
+    {
+      "id": "C44",
+      "red": "+5V_MIST_FUS",
+      "de": "FMIST:A",
+      "a": "KREL:NO3",
+      "tipo": "propio",
+      "fase": "niebla"
+    },
+    {
+      "id": "C45",
+      "red": "+5V_MIST",
+      "de": "FMIST:B",
+      "a": "@NMIST",
+      "tipo": "propio",
+      "fase": "niebla"
+    },
+    {
+      "id": "C46",
+      "red": "+5V_MIST",
+      "de": "MIST:VCC",
+      "a": "@NMIST",
+      "tipo": "propio",
+      "fase": "niebla"
+    },
+    {
+      "id": "C47",
+      "red": "+5V_MIST",
+      "de": "MIST:SIG",
+      "a": "@NMIST",
+      "tipo": "propio",
+      "fase": "niebla"
+    },
+    {
+      "id": "C48",
+      "red": "GND",
+      "de": "MIST:GND",
+      "a": "@NGB",
+      "tipo": "propio",
+      "fase": "niebla"
+    }
+  ],
+  "pasos": [
+    [
+      "F12:A",
+      "F12:B"
+    ],
+    [
+      "DCTRL:A",
+      "DCTRL:K"
+    ],
+    [
+      "KREL:COM1",
+      "KREL:NO1"
+    ],
+    [
+      "KREL:COM2",
+      "KREL:NO2"
+    ],
+    [
+      "KREL:COM3",
+      "KREL:NO3"
+    ],
+    [
+      "FMIST:A",
+      "FMIST:B"
+    ]
+  ],
+  "convertidor": {
+    "entrada": "U5:IN+",
+    "salida": "U5:OUT+",
+    "retorno_entrada": "U5:IN-",
+    "retorno_salida": "U5:OUT-"
+  },
+  "cargas": [
+    {
+      "terminal": "FAN:2_12V",
+      "retorno": "FAN:1_GND",
+      "a": 0.33,
+      "clasificacion": "Nominal de la ficha ARCTIC; arranque sin medir"
+    },
+    {
+      "terminal": "LED:1+",
+      "retorno": "LED:1-",
+      "a": 0.083125,
+      "clasificacion": "0,95 A/m máximos de la tira de C3-E1 por 87,5 mm; la tira comprada puede diferir"
+    },
+    {
+      "terminal": "LED:2+",
+      "retorno": "LED:2-",
+      "a": 0.083125,
+      "clasificacion": "Como el tramo 1"
+    },
+    {
+      "terminal": "LED:3+",
+      "retorno": "LED:3-",
+      "a": 0.083125,
+      "clasificacion": "Como el tramo 1"
+    },
+    {
+      "terminal": "LED:4+",
+      "retorno": "LED:4-",
+      "a": 0.083125,
+      "clasificacion": "Como el tramo 1"
+    },
+    {
+      "terminal": "MIST:VCC",
+      "retorno": "MIST:GND",
+      "a": 0.4,
+      "clasificacion": "2 W máximos de la guía Seeed a 5 V; arranque sin medir"
+    },
+    {
+      "terminal": "KREL:DC+",
+      "retorno": "KREL:DC-",
+      "a": 0.25,
+      "clasificacion": "Supuesto: tres bobinas de 5 V y 70 Ω más indicadores; módulo genérico sin ficha"
+    },
+    {
+      "terminal": "ADP:VIN",
+      "retorno": "ADP:GND1",
+      "a": 0.1,
+      "clasificacion": "Supuesto para el Nano sin radios; sin medir"
+    },
+    {
+      "terminal": "VSEN:VCC",
+      "retorno": "VSEN:GND",
+      "a": 0.00033,
+      "clasificacion": "12,36 V sobre 37,5 kΩ nominales"
+    }
+  ],
+  "tensiones_impuestas": [
+    {
+      "terminal": "FAN:4_PWM",
+      "v": 5.25,
+      "corriente_ma": 5,
+      "medida": "pwm_en_vacio_v",
+      "clasificacion": "Máximo de la especificación de ventiladores de cuatro hilos; ARCTIC no lo publica",
+      "mitigacion": "El ventilador sólo recibe 12 V a través del relé 1, que el programa cierra después de configurar D9 como salida; con el Nano apagado o en reinicio el relé está abierto y el pin PWM no tiene tensión."
+    },
+    {
+      "terminal": "FAN:3_TACH",
+      "v": null,
+      "corriente_ma": null,
+      "medida": "tach_en_vacio_v",
+      "clasificacion": "Salida de colector abierto según la especificación de cuatro hilos; hipótesis sin confirmar para este ventilador",
+      "mitigacion": "Se mide antes de conectarlo: si el pin supera 3,3 V con el ventilador girando no se une a D7."
+    }
+  ],
+  "pines": {
+    "pulsador": {
+      "gpio": 5,
+      "etiqueta_nano": "D2",
+      "red": "PULSADOR",
+      "firmware": "BUTTON"
+    },
+    "niebla": {
+      "gpio": 6,
+      "etiqueta_nano": "D3",
+      "red": "NIEBLA_MANDO",
+      "firmware": "MIST"
+    },
+    "luz": {
+      "gpio": 7,
+      "etiqueta_nano": "D4",
+      "red": "LUZ_MANDO",
+      "firmware": "LIGHT"
+    },
+    "permiso_fan": {
+      "gpio": 8,
+      "etiqueta_nano": "D5",
+      "red": "PERMISO_FAN",
+      "firmware": "FAN_ENABLE"
+    },
+    "tacometro": {
+      "gpio": 10,
+      "etiqueta_nano": "D7",
+      "red": "TACH",
+      "firmware": "TACH"
+    },
+    "pwm": {
+      "gpio": 18,
+      "etiqueta_nano": "D9",
+      "red": "PWM_FAN",
+      "firmware": "FAN"
+    },
+    "ajuste": {
+      "gpio": 1,
+      "etiqueta_nano": "A0",
+      "red": "AJUSTE",
+      "firmware": "SPEED"
+    },
+    "bus": {
+      "gpio": 2,
+      "etiqueta_nano": "A1",
+      "red": "BUS_SENSE",
+      "firmware": "BUS_SENSE"
+    }
+  },
+  "indicador": {
+    "gpio": 48,
+    "etiqueta_nano": "D13, LED de la placa",
+    "firmware": "STATUS_LED",
+    "codigos": {
+      "espera": "destello corto cada 2 s",
+      "ciclo": "fijo",
+      "sin_giro": "2 destellos",
+      "pausa_de_control": "3 destellos",
+      "alimentacion": "4 destellos"
+    }
+  },
+  "sin_uso_respecto_a_e1": {
+    "pg": {
+      "gpio": 17,
+      "etiqueta_nano": "D8",
+      "motivo": "No hay supervisores: la ventana del bus por A1 ocupa su lugar"
+    }
+  },
+  "alojamiento": {
+    "caja_seca_exterior_mm": [
+      130,
+      122,
+      64
+    ],
+    "procedencia": "Envolvente de impresión de caja_control_seca.stl en el catálogo de M12",
+    "clasificacion_envolventes": "Medidas típicas supuestas de módulos genéricos; medir al recibir",
+    "envolvente_empalmes_mm": {
+      "221-412": [
+        13.1,
+        18.6,
+        8.3
+      ],
+      "221-413": [
+        18.8,
+        18.6,
+        8.4
+      ],
+      "221-415": [
+        29.9,
+        18.6,
+        8.3
+      ]
+    },
+    "margen_para_cables": 0.6,
+    "encaje_comprobado": false
+  },
+  "herramientas": [
+    "Multímetro con escala de diodos y continuidad",
+    "Destornillador plano de 2 mm y uno de estrella pequeño",
+    "Pelacables para 0,1–1 mm²",
+    "Alicate de corte",
+    "Etiquetas o cinta para marcar hilos"
+  ],
+  "consumibles": [
+    {
+      "nombre": "Conectores de palanca WAGO 221",
+      "cantidad": "221-415 × 5, 221-413 × 3, 221-412 × 1, más repuesto",
+      "buscar": "WAGO 221-415 221-413 221-412 (originales)"
+    },
+    {
+      "nombre": "Cable flexible de 0,33 mm² (AWG22)",
+      "cantidad": "5 m de rojo y 5 m de negro; 2 m de otros tres colores",
+      "buscar": "cable silicona AWG22 colores"
+    },
+    {
+      "nombre": "Cables puente hembra-macho de 20 cm",
+      "cantidad": "10",
+      "buscar": "dupont jumper female male 20cm"
+    },
+    {
+      "nombre": "Cable USB-C de datos",
+      "cantidad": "1",
+      "buscar": "cable USB-C datos"
+    },
+    {
+      "nombre": "Punteras huecas de 0,34 y 0,5 mm² y su crimpadora",
+      "cantidad": "opcional",
+      "buscar": "ferrule kit 0.34 0.5 crimper"
+    },
+    {
+      "nombre": "Bridas pequeñas y cinta aislante",
+      "cantidad": "un surtido",
+      "buscar": "bridas 2.5x100"
+    }
+  ],
+  "protecciones_respecto_a_e1_y_q7": {
+    "se_conserva": [
+      "Fusible de entrada de 2 A",
+      "Diodo entre el bus y VIN del Nano",
+      "Convertidor de 5 V independiente",
+      "Corte del positivo del ventilador",
+      "Ciclo, cancelación y fallo enclavado del programa"
+    ],
+    "cambia": [
+      "Ventilador, luz y atomizador se conmutan con relés",
+      "La vigilancia de 12 V pasa de supervisores a una lectura del ADC en el programa",
+      "El atomizador se gobierna cortando sus 5 V, con SIG unido a VCC"
+    ],
+    "se_pierde": [
+      "Fusibles por rama de ventilador, LED, convertidor y Nano",
+      "Limitador de corriente del atomizador (TPS2553): queda un fusible de 1 A",
+      "Supervisores de 5 V y 3,3 V con corte por hardware",
+      "Acondicionamiento del tacómetro con filtro y Schmitt",
+      "Corte de niebla independiente del programa de C3-Q6",
+      "Protección de inversión, sobretensión y transitorios de C3-Q7"
+    ]
+  },
+  "medidas": {
+    "fuente_en_vacio_v": null,
+    "pwm_en_vacio_v": null,
+    "tach_en_vacio_v": null,
+    "hilos_propios_seccion_mm2": null,
+    "envolventes_reales_mm": null,
+    "bus_12v_v": null,
+    "rail_5v_v": null,
+    "vin_ctrl_v": null,
+    "rail_3v3_v": null,
+    "retorno_usb_al_bus_v": null,
+    "reles_en_reposo_con_entrada_al_aire": null,
+    "reles_actuan_con_3v3": null,
+    "divisor_salida_v": null,
+    "ciclo_seco_completo": null,
+    "consumo_total_a": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/fichas-modular-q8.json",
+      "sha256": "7017e5ce097b757363bc953e4dbec3badbd1f32bdd72c80ebd6f4cb9ec2e0b01"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/1n5819.pdf",
+      "sha256": "4465c825da3be36cc8a180c252d5d80e7651d9dc237cd3d09822a759f39c970b"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/adaptador-bornas-asx00037.pdf",
+      "sha256": "f18978ad9f7d1c585c27f166393097268be347175a6bc9635a28233b1a4f8893"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/arctic-p12-pro-pst.pdf",
+      "sha256": "3bb155ab6c747b731b8fa19847c0e19d9089e66cd29eaa98d9c483d9503d98ae"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    }
+  ]
+}

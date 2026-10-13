@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2 0)
 		(layer "F.Fab")
-		(uuid "3103f92a-b447-4c25-8a14-84aa028d5474")
+		(uuid "9e71f93e-8172-4307-948a-59d24e1de694")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,7 +17,7 @@
 	(property "Value" "MountingHole"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "d93b68c0-b6e4-44e2-bc7a-a6d4768f429c")
+		(uuid "bc5c74d5-870a-4b28-9045-0a253def4a17")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28,7 +28,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "110ca62c-8a6c-4bc6-9a28-dc0344794517")
+		(uuid "7635d0a6-924e-42b0-80a7-7e5a67361963")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,7 +39,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d2499349-5b8a-4604-9e8f-301bb87e5f64")
+		(uuid "25762bd0-5896-4cbd-b447-6b5d9a71754a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,14 +57,14 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "ca5f0779-52e8-4a0e-825b-520516b061b2")
+		(uuid "89f07adb-907b-4200-b1aa-30f571f05f39")
 	)
 	(pad "" np_thru_hole circle
 		(at 0 0)
 		(size 3.2 3.2)
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
-		(uuid "05a66f36-6d0e-46c2-9a4d-38aa83204f67")
+		(uuid "975f8eb2-2d71-448a-b5ea-d8947f58aa64")
 	)
 	(embedded_fonts no)
 )

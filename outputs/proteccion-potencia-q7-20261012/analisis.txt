@@ -1,1 +1,1 @@
-{"revision": "C3-Q7", "resultado": "superado", "no_cumplidos": [], "sobretension_v": {"min": 14.344, "typ": 14.86, "max": 15.581}, "limite_a": {"min": 1.861, "typ": 1.987, "max": 2.115}, "planos": {"In1.Cu": 0.8, "In2.Cu": 0.8}}
+{"revision": "C3-Q7", "resultado": "superado", "no_cumplidos": [], "sobretension_v": {"min": 14.344, "typ": 14.86, "max": 15.581}, "limite_a": {"min": 1.861, "typ": 1.987, "max": 2.115}, "planos": {"In1.Cu": 0.7, "In2.Cu": 0.8}}

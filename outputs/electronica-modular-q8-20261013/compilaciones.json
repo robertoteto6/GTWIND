@@ -1,0 +1,122 @@
+{
+  "revision": "C3-Q8",
+  "arduino_cli": "arduino-cli  Version: 1.5.1 Commit: 01f3d4f2b Date: 2026-06-05T10:21:41Z",
+  "core_esp32": "3.3.11",
+  "perfiles": {
+    "nano": {
+      "fqbn": "esp32:esp32:nano_nora:PinNumbers=byGPIONumber",
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "resultado": [
+        "Sketch uses 362006 bytes (11%) of program storage space. Maximum is 3145728 bytes.",
+        "Global variables use 55316 bytes (16%) of dynamic memory, leaving 272364 bytes for local variables. Maximum is 327680 bytes."
+      ],
+      "artefactos": [
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/boot_app0.bin",
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.bin",
+          "sha256": "84bc43a5ac55dea0d18ce01fefdc08186341d6fa05d9d55a167c1b9ea99795c0"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.bootloader.bin",
+          "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.elf",
+          "sha256": "d12025262a5bd5171f21f946e7d4b92bc138eff52914e2d59dc1d2e2b6e9ed4c"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.map",
+          "sha256": "0cc61e83ce871ef6ad0a8bc0ca10e082c8fb3921fe0d49a653a80e4c55613e26"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.merged.bin",
+          "sha256": "77251b367fa069d85dd46738edf0cf06bfc37839d7e87574b138b3b5607653fd"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.partitions.bin",
+          "sha256": "a8ed437803d579ea4db97d60e6b2eac9fc8a8ffadf6cfdcd2493130b17144e40"
+        }
+      ],
+      "compilacion_superada": true
+    },
+    "n16r8": {
+      "fqbn": "esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi,PartitionScheme=app3M_fat9M_16MB,FlashMode=qio,CDCOnBoot=cdc",
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "resultado": [
+        "Sketch uses 324779 bytes (10%) of program storage space. Maximum is 3145728 bytes.",
+        "Global variables use 23260 bytes (7%) of dynamic memory, leaving 304420 bytes for local variables. Maximum is 327680 bytes."
+      ],
+      "artefactos": [
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/boot_app0.bin",
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.bin",
+          "sha256": "b8b5a546d1e73f96a65556d244f5f8320590754c2433bf737b22eaa864d573af"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.bootloader.bin",
+          "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.elf",
+          "sha256": "84fe683f90f6490832f5dc995c70d48b1a263a88cb8bf873b7ac6a186b325906"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.map",
+          "sha256": "54962ea2a5e0e2d80532e5f25d1e1f5b9bf500fcecbb7fa4637d0370d9917a72"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.merged.bin",
+          "sha256": "3bff4ee3deae5d327a961d782e6dc02c865e5b165809f7a2ba7a5868684e5a79"
+        },
+        {
+          "archivo": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.partitions.bin",
+          "sha256": "ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9"
+        }
+      ],
+      "compilacion_superada": true
+    }
+  },
+  "fuentes": [
+    {
+      "ruta": "firmware/gtwind_c3_q8/ajustes_q8.h",
+      "sha256": "d8efa28e1cb4eb2707b49c7602d05893421ec8a68c58a1fd6302696d9ff71e42"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/gtwind_c3_q8.ino",
+      "sha256": "9d2c5e476639e698d739a0606dc6409c859deefa1c5135d3416a2a92fce262ea"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/modular.h",
+      "sha256": "b64c7041d1392c92fe11711400de3033be0c91ea4be738e16bc93a204f9ae32c"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/perfil.h",
+      "sha256": "c59c60ecd05a5c1a62823ca87aa7c5d762d493f6fe33315abeeaa88435ce49d2"
+    }
+  ],
+  "programa_cargado": false,
+  "niebla": false,
+  "wifi": false,
+  "bluetooth": false,
+  "alcance": "Compilación sin conexión física a placas; no valida controlador real, ADC, relés ni watchdog físico"
+}

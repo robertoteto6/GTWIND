@@ -1,1 +1,1 @@
-PASS Q7: untouched control passes; altered source, invalid JSON, missing tool, enabled WDI, grounded RTN, weak divider, thin LED return, solid plane joints and unfinished route invalidate approvals
+PASS Q7: untouched control passes; altered source, invalid JSON, missing tool, enabled WDI, grounded RTN, weak divider, thin LED return, trimmed thermal vias, solid plane joints and unfinished route invalidate approvals

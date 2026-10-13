@@ -18,6 +18,7 @@ COBRE=Q['cobre'];PLANO=Q['planos']
 ANCHOS={n:v['ancho_mm'] for n,v in COBRE['redes'].items()}
 DIRECTOS=COBRE['enlaces_directos']
 FINOS=COBRE['terminales_finos']
+TERMICA=Q['termica_entrada']
 STEP=.1;W=851;H=301;CELLS=W*H
 PLANOS=('GND','+3V3_LOGICA')
 CAPA_PLANO={'GND':'In1.Cu','+3V3_LOGICA':'In2.Cu'}
@@ -238,6 +239,15 @@ def route(quiet=True):
            coste=np.zeros(20000,dtype=np.float32),propio={},pasantes={})
     for p in pads:
         if p['through'] and p['net_id']:S['pasantes'].setdefault(p['net_id'],[]).append((p['xy_mm'][0],p['xy_mm'][1],.5))
+    # Heat path of the input switch: vias in its exposed pad down to a bottom RTN area. Both are fixed
+    # copper of that net before anything is routed, so no foreign track or via can enter them.
+    pad=next(p for p in pads if p['terminal']==TERMICA['pad']);rtn=pad['net_id'];x0,y0,x1,y1=TERMICA['cobre_inferior_mm']
+    area=(X>=x0-.075)&(X<=x1+.075)&(Y>=y0-.075)&(Y<=y1+.075);assert not np.any(area&(copper[1]!=0)),'cobre RTN inferior ocupado'
+    copper[1][area]=rtn;thermal=[]
+    for dx,dy in TERMICA['vias_mm']:
+        x=round(pad['xy_mm'][0]+dx,4);y=round(pad['xy_mm'][1]+dy,4);hole=(X-x)**2+(Y-y)**2<=(.3+.075)**2
+        assert not np.any(hole&(copper!=0)&(copper!=rtn)),'vía térmica ocupada'
+        copper[:,hole]=rtn;thermal.append(dict(net=rtn,xy=[x,y]));S['pasantes'].setdefault(rtn,[]).append((x,y,.15))
     # Reserve (without drawing copper) a short outward exit for every IC pin, so that
     # neighbouring stubs, vias and tracks cannot fence a pin inside its pad row.
     S['base']=copper
@@ -316,7 +326,8 @@ def route(quiet=True):
         longitud_mm=round(sum(math.hypot(b[0]-a[0],b[1]-a[1]) for a,b,_ in u['tramos'])*STEP,2)) for u in units if u['kind'] in ('senal','directo') and label[u['net']] in ANCHOS]
     directos=[dict(desde=u['p']['terminal'],hasta=u['q']['terminal'],net=label[u['net']],ancho_mm=u['width'],vias=len(u['vias']),capas=sorted({'F.Cu' if a[2]==0 else 'B.Cu' for a,_,_ in u['tramos']}),
         longitud_mm=round(sum(math.hypot(b[0]-a[0],b[1]-a[1]) for a,b,_ in u['tramos'])*STEP,2)) for u in fixed]
-    return dict(segments=segments,vias=vias,failed=failed,summary=summary,directos=directos,detalle=detail,pendientes_primera_pasada=initial,retiradas=S['total'],
+    vias+=thermal
+    return dict(segments=segments,vias=vias,failed=failed,termicas=len(thermal),rtn=rtn,summary=summary,directos=directos,detalle=detail,pendientes_primera_pasada=initial,retiradas=S['total'],
         planos={label[n]:n for n in nets if label[n] in PLANOS},segundos=round(time.monotonic()-beg,2))
 
 def write(result):
@@ -329,12 +340,14 @@ def write(result):
     # antipads of foreign holes and joins the through-hole pads by thermal spokes (vias stay solid).
     for name,net in sorted(result['planos'].items()):
         pcb.append(parse(f'(zone (net {net}) (net_name "/{name}") (layer "{CAPA_PLANO[name]}") (tstamp {uid("plano:"+name)}) (name "{name}") (hatch edge 0.5) (connect_pads thru_hole_only (clearance 0.2)) (min_thickness 0.2) (filled_areas_thickness no) (fill yes (thermal_gap {PLANO["separacion_alivio_mm"]}) (thermal_bridge_width {PLANO["ancho_radio_mm"]})) (polygon (pts (xy 100 100) (xy 185 100) (xy 185 130) (xy 100 130))))'))
+    x0,y0,x1,y1=[100+v for v in TERMICA['cobre_inferior_mm']]
+    pcb.append(parse(f'(zone (net {result["rtn"]}) (net_name "/UIN_RTN") (layer "B.Cu") (tstamp {uid("termica:UIN_RTN")}) (name "UIN_RTN") (hatch edge 0.5) (connect_pads yes (clearance 0.2)) (min_thickness 0.2) (filled_areas_thickness no) (fill yes (thermal_gap 0.3) (thermal_bridge_width 0.4)) (polygon (pts (xy {x0} {y0}) (xy {x1} {y0}) (xy {x1} {y1}) (xy {x0} {y1}))))'))
     (EDA/'gtwind-c3-q7.kicad_pcb').write_text(sexpr(pcb)+'\n')
 
 def main():
     result=route(quiet='--detalle' not in sys.argv);failed=result['failed']
     pads=json.loads((EDA/'pads-redes.json').read_text())
-    dump(OUT/'ruteo.json',dict(revision='C3-Q7',capas_cobre=4,planos_interiores=CAPA_PLANO,rejilla_mm=STEP,pista_mm=.18,anchos_por_red_mm=ANCHOS,terminales_finos_mm=FINOS,enlaces_directos=result['directos'],enlaces_de_potencia=result['detalle'],alivio_termico_pasantes=True,
+    dump(OUT/'ruteo.json',dict(revision='C3-Q7',capas_cobre=4,planos_interiores=CAPA_PLANO,rejilla_mm=STEP,pista_mm=.18,anchos_por_red_mm=ANCHOS,terminales_finos_mm=FINOS,enlaces_directos=result['directos'],enlaces_de_potencia=result['detalle'],alivio_termico_pasantes=True,vias_termicas=result['termicas'],cobre_rtn_inferior_mm=TERMICA['cobre_inferior_mm'],
         separacion_objetivo_mm=.15,via_mm=[.6,.3],pads=len(pads),segmentos=len(result['segments']),vias=len(result['vias']),
         pendientes_primera_pasada=result['pendientes_primera_pasada'],retiradas_y_reruteos=result['retiradas'],retiradas_max=RETIRADAS_MAX,
         enlaces=result['summary'],fallos=failed,ruteada=not failed,validacion_nativa_pendiente=True))

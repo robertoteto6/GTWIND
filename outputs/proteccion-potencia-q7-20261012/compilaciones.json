@@ -25,7 +25,7 @@
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.bin",
-          "sha256": "fac75d7c84bc220ed4ca1a8367ae0d203614bf05a8b1ae8aaed6f2313e709869"
+          "sha256": "46282630875e4300a9d913a182313f46f8d921601437b68052dc685ba8afe8d8"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.bootloader.bin",
@@ -33,15 +33,15 @@
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.elf",
-          "sha256": "f41c3e9e35c019b0a6116afffa7f1036bde4079143a2007e467399a35a227b30"
+          "sha256": "63022cd7ff23e00545af802f668fe564968bdd447e477f218ffe247d75bd720a"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.map",
-          "sha256": "b67b225cc36f956780a4c0f5ffeda9e3cd09c313fb6b8e781dcb32a5f1148339"
+          "sha256": "54a19de737e947a2df1adac6e25311a0cd3a64bbaa25ffd3fd4d883914d15778"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.merged.bin",
-          "sha256": "d2e47c7eab941c7134129e9bead2ed8c4070cf4ab5791ada6af43657ec31b3e2"
+          "sha256": "fd017d34531246fffbb13226f12879562eedde7a61b9a85a7cf99718ec432311"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.partitions.bin",
@@ -71,7 +71,7 @@
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.bin",
-          "sha256": "e5c457b11b220a004ef7f62377974055b7f66719052fbed3078c3b65715a5468"
+          "sha256": "682694a08272cb8b910291cff2d59492653a48e59718500587dfc91efb6a2766"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.bootloader.bin",
@@ -79,15 +79,15 @@
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.elf",
-          "sha256": "073c2463ae880063fd003a94898b3d77f030e24a51653e9e77c2cf49b1fb3c7e"
+          "sha256": "9e8fcd79e5fc0da366e343aa06c1ae211ff789f0a1a891a976af4b02eb0a51a4"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.map",
-          "sha256": "afcc25d8dd43e6ab218f1858790eaa29b5bc5578c06de28a3b61459a63417399"
+          "sha256": "57ecca54d4f4375061cbf232ec3cd85f621fe87db6e66aa07189c509671b8d3e"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.merged.bin",
-          "sha256": "2d1ab91daa6a31984e36fba6ffdb7793acf3ebf4dc62d44a6af3aa85f986cf0c"
+          "sha256": "4b3ef997af671bf490b0c52cfb9a799d84ed34bbf4729ac61cbb6b6ea8f852d7"
         },
         {
           "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.partitions.bin",

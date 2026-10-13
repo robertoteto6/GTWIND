@@ -1,0 +1,100 @@
+{
+  "revision": "C3-Q8",
+  "estado": "NO EJECUTADA",
+  "aviso": "Plantilla vacía. Copiarla a un archivo nuevo antes de apuntar lecturas; no es un registro de ensayo.",
+  "fecha": null,
+  "operador": null,
+  "instrumento": null,
+  "lecturas": {
+    "fuente_en_vacio_v": {
+      "etapa": "Recepción",
+      "que_medir": "Fuente de 12 V en vacío, medida en las bornas del jack",
+      "esperado": "11,4 a 12,6 V, positivo en la borna +",
+      "lectura": null
+    },
+    "pwm_en_vacio_v": {
+      "etapa": "Recepción",
+      "que_medir": "Pin 4 (PWM) del ventilador respecto a GND, con 12 V sólo en los pines 1 y 2",
+      "esperado": "5,25 V o menos",
+      "lectura": null
+    },
+    "tach_en_vacio_v": {
+      "etapa": "Recepción",
+      "que_medir": "Pin 3 (tacómetro) del ventilador respecto a GND, girando y con el pin al aire",
+      "esperado": "3,3 V o menos; si es más, no montar C38",
+      "lectura": null
+    },
+    "hilos_propios_seccion_mm2": {
+      "etapa": "Recepción",
+      "que_medir": "Sección de los hilos del convertidor, portafusibles, alargador, clips LED y cable Grove",
+      "esperado": "Anotar; 0,14 mm² o más para los empalmes",
+      "lectura": null
+    },
+    "envolventes_reales_mm": {
+      "etapa": "Recepción",
+      "que_medir": "Largo, ancho y alto de cada módulo",
+      "esperado": "Anotar: hacen falta para diseñar la bandeja",
+      "lectura": null
+    },
+    "bus_12v_v": {
+      "etapa": "A",
+      "que_medir": "Empalme N12A respecto a NGA",
+      "esperado": "11,4 a 12,6 V",
+      "lectura": null
+    },
+    "rail_5v_v": {
+      "etapa": "A",
+      "que_medir": "Empalme N5 respecto a NGA",
+      "esperado": "4,9 a 5,2 V",
+      "lectura": null
+    },
+    "vin_ctrl_v": {
+      "etapa": "B",
+      "que_medir": "Empalme NVIN respecto a NGA, antes de conectar C10 al Nano",
+      "esperado": "Entre 0,15 y 0,6 V menos que el bus",
+      "lectura": null
+    },
+    "rail_3v3_v": {
+      "etapa": "B",
+      "que_medir": "Bornas 3V3 y GND del adaptador, con el Nano enchufado",
+      "esperado": "3,2 a 3,4 V",
+      "lectura": null
+    },
+    "retorno_usb_al_bus_v": {
+      "etapa": "B",
+      "que_medir": "Empalme N12A respecto a NGA con la fuente desenchufada y el Nano conectado por USB",
+      "esperado": "Menos de 0,5 V",
+      "lectura": null
+    },
+    "reles_en_reposo_con_entrada_al_aire": {
+      "etapa": "C",
+      "que_medir": "Al dar tensión, con las entradas IN al aire",
+      "esperado": "Ningún relé actúa",
+      "lectura": null
+    },
+    "reles_actuan_con_3v3": {
+      "etapa": "C",
+      "que_medir": "Tocando cada entrada IN con un cable desde la borna 3V3",
+      "esperado": "Actúan los cuatro y sueltan al retirar",
+      "lectura": null
+    },
+    "divisor_salida_v": {
+      "etapa": "D",
+      "que_medir": "Extremo libre de C42 (pin S) respecto a GND, antes de conectarlo a A1",
+      "esperado": "La quinta parte del bus: 2,28 a 2,52 V",
+      "lectura": null
+    },
+    "ciclo_seco_completo": {
+      "etapa": "Prueba seca",
+      "que_medir": "Ciclo de 30 s con ventilador y luces, sin fallo",
+      "esperado": "Sí",
+      "lectura": null
+    },
+    "consumo_total_a": {
+      "etapa": "Prueba seca",
+      "que_medir": "Corriente de la fuente durante el ciclo, con el multímetro en serie en C01 (opcional)",
+      "esperado": "Menos de 1,5 A",
+      "lectura": null
+    }
+  }
+}

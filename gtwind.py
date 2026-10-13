@@ -59,7 +59,8 @@ def current_status():
             ('estudio_coche_real', 'A15-C3', 'mecanica'),
             ('control_coordinado_candidato', 'C3-Q5', 'mecanica'),
             ('circuito_corte_candidato', 'C3-Q6', 'mecanica'),
-            ('proteccion_potencia_candidata', 'C3-Q7', 'mecanica')):
+            ('proteccion_potencia_candidata', 'C3-Q7', 'mecanica'),
+            ('electronica_modular_candidata', 'C3-Q8', 'mecanica')):
         if key not in active:
             continue
         candidate = read(checked_path(active[key]['configuracion']))
@@ -77,6 +78,16 @@ def current_status():
                 sustituye_referencia=False, niebla='OFF', banco_seco_habilitado=False,
                 wdi_habilitado=False, hardware_construido=False,
                 placa_ruteada=bool(read(proof).get('placa_ruteada')) if proof.exists() else False,
+                estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
+        elif revision == 'C3-Q8':
+            # Chosen build path for the electronics, still a candidate: nothing bought, built or flashed.
+            if (candidate['sustituye_referencia'] is not False or candidate['compras_realizadas'] != 0
+                    or any(candidate[k] is not False for k in ('hardware_construido', 'programa_cargado'))):
+                raise ValueError('Q8: referencia y permisos deben permanecer OFF')
+            proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
+            result[key] = dict(revision=revision, fuentes_verificadas=True, sustituye_referencia=False,
+                camino_de_construccion_elegido=True, sin_soldadura=True, placa_propia=False, niebla='OFF',
+                compras_realizadas=0, hardware_construido=False, encaje_en_m12_comprobado=False,
                 estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
         elif revision == 'C3-Q5':
             if (candidate['sustituye_referencia'] is not False
@@ -438,6 +449,7 @@ ACTIONS = {
     'control-coordinado': ('C3-Q5', 'control_coordinado_q5', False, False),
     'corte-circuito': ('C3-Q6', 'corte_circuito_q6', False, True),
     'proteccion-potencia': ('C3-Q7', 'proteccion_potencia_q7', False, True),
+    'electronica-modular': ('C3-Q8', 'electronica_modular_q8', False, False),
 }
 
 

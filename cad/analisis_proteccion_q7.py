@@ -152,7 +152,7 @@ def planos(q,pcb,pads):
     p=q['planos'];res=p['resolucion_mm'];W=round(85/res)+1;H=round(30/res)+1;out={}
     yy,xx=np.indices((H,W));X=xx*res;Y=yy*res
     vias=[x for x in pcb if isinstance(x,list) and x[0]=='via']
-    for zone in (z for z in pcb if isinstance(z,list) and z[0]=='zone'):
+    for zone in (z for z in pcb if isinstance(z,list) and z[0]=='zone' and str(get(z,'layer')[1]).startswith('In')):
         name=str(get(zone,'net_name')[1] if get(zone,'net_name') else get(zone,'net')[1]).lstrip('/');layer=str(get(zone,'layer')[1])
         img=Image.new('1',(W,H),0);draw=ImageDraw.Draw(img);n=0
         for poly in (x for x in zone if isinstance(x,list) and x[0]=='filled_polygon'):
@@ -186,6 +186,32 @@ def planos(q,pcb,pads):
                 dos_radios_o_mas=min([v for v in spokes.values()] or [0])>=2))
     return out
 
+def termica(q,f,pcb,pads,flow):
+    """Heat path of the input switch: vias in the exposed pad, bottom RTN copper and an order-of-magnitude resistance."""
+    c=q['termica_entrada'];e=c['estimacion'];u=f['interruptor_entrada'];pad=next(p for p in pads if p['terminal']==c['pad'])
+    zones=[z for z in pcb if isinstance(z,list) and z[0]=='zone' and str(get(z,'layer')[1])=='B.Cu']
+    polys=[[(float(v[1])-100,float(v[2])-100) for v in get(x,'pts')[1:]] for z in zones for x in z if isinstance(x,list) and x[0]=='filled_polygon']
+    shoelace=lambda p:abs(sum(a[0]*b[1]-b[0]*a[1] for a,b in zip(p,p[1:]+p[:1])))/2
+    area=sum(shoelace(p) for p in polys);x0,y0,x1,y1=c['cobre_inferior_mm']
+    inside=lambda x,y:abs(x-pad['xy_mm'][0])<=pad['size_mm'][0]/2-.3 and abs(y-pad['xy_mm'][1])<=pad['size_mm'][1]/2-.3
+    vias=[v for v in pcb if isinstance(v,list) and v[0]=='via' and str(get(v,'net')[1])=='/'+pad['net'] and inside(float(get(v,'at')[1])-100,float(get(v,'at')[2])-100)]
+    foreign=[x for x in pcb if isinstance(x,list) and x[0] in ('segment','via') and str(get(x,'net')[1])!='/'+pad['net'] and (x[0]=='via' or str(get(x,'layer')[1])=='B.Cu')
+        and any(x0<float(get(x,k)[1])-100<x1 and y0<float(get(x,k)[2])-100<y1 for k in (('at',) if x[0]=='via' else ('start','end')))]
+    # Series and parallel one-dimensional resistances; every thickness and coefficient is a declared assumption.
+    d=e['dielectrico_mm']/1000;k=e['conductividad_fr4_w_mk'];plating=q['cobre']['metalizado_via_um']/1000;drill=q['cobre']['via_mm'][1]
+    r_pad=d/(k*pad['size_mm'][0]*pad['size_mm'][1]*1e-6)
+    r_vias=e['espesor_placa_mm']/1000/(e['conductividad_cobre_w_mk']*math.pi*(drill+plating)*plating*1e-6)/max(len(vias),1)
+    r_bottom=d/(k*area*1e-6) if area else math.inf;r_board=1/(e['conveccion_w_m2k']*2*85*30*1e-6);jc=u['rth_jc_inferior_c_w']
+    before=jc+r_pad+r_board;after=jc+1/(1/r_pad+1/(r_vias+r_bottom))+r_board
+    power={k2:v['potencia_w'] for k2,v in flow['disipacion'].items()}
+    return dict(vias_bajo_la_almohadilla=len(vias),cobre_rtn_inferior_mm2=round(area,1),poligonos=len(polys),
+        estimacion=dict(clasificacion=e['clasificacion'],modelo=e['modelo'],supuestos={k2:e[k2] for k2 in ('dielectrico_mm','conductividad_fr4_w_mk','conductividad_cobre_w_mk','conveccion_w_m2k','espesor_placa_mm')},
+            tramos_c_w=dict(union_a_almohadilla=jc,almohadilla_a_plano_gnd=round(r_pad,1),vias=round(r_vias,1),cobre_inferior_a_plano_3v3=round(r_bottom,1),placa_al_aire=round(r_board,1)),
+            sin_vias_ni_cobre_c_w=round(before,1),con_vias_y_cobre_c_w=round(after,1),reduccion_pct=round(100*(1-after/before)),
+            calentamiento_c={a:dict(sin_vias_ni_cobre=round(p*before,1),con_vias_y_cobre=round(p*after,1)) for a,p in power.items()},
+            no_incluye=['Calor que sale por los pines y las pistas de 1 mm','Resistencia de reparto en los planos','Caja cerrada y calor de otros componentes']),
+        criterios=dict(vias_declaradas=len(vias)==len(c['vias_mm']),un_solo_poligono=len(polys)==1,area_minima=area>=c['area_min_mm2'],sin_cobre_ajeno_en_el_area=not foreign))
+
 def fabricacion(q,pcb):
     f=q['perfil_fabricacion_supuesto'];tracks=[x for x in pcb if isinstance(x,list) and x[0]=='segment'];vias=[x for x in pcb if isinstance(x,list) and x[0]=='via']
     size={float(get(v,'size')[1]) for v in vias};drill={float(get(v,'drill')[1]) for v in vias}
@@ -198,8 +224,8 @@ def fabricacion(q,pcb):
 def main():
     q=resolve();f=read('data/fichas-proteccion-q7.json')
     pcb=parse((EDA/'gtwind-c3-q7.kicad_pcb').read_text());route=json.loads((OUT/'ruteo.json').read_text());pads=json.loads((EDA/'pads-redes.json').read_text())
-    th=umbrales(q,f)
-    report=dict(revision='C3-Q7',naturaleza='Márgenes calculados de ficha y de la placa ruteada; sin lecturas',umbrales_entrada=th,corriente_entrada=corriente(q,f),
+    th=umbrales(q,f);flow=corriente(q,f)
+    report=dict(revision='C3-Q7',naturaleza='Márgenes calculados de ficha y de la placa ruteada; sin lecturas',umbrales_entrada=th,corriente_entrada=flow,termica_entrada=termica(q,f,pcb,pads,flow),
         tvs=tvs(q,f,th),rail_5v=rail_5v(q,f,th),tacometro=tacometro(q,f),cobre=cobre(q,pcb,route),planos=planos(q,pcb,pads),fabricacion=fabricacion(q,pcb))
     failed=sorted(a+'.'+k for a,b in report.items() if isinstance(b,dict) for k,v in b.get('criterios',{}).items() if v is not True)
     failed+=sorted('planos.'+l+'.'+k for l,b in report['planos'].items() for k,v in b['criterios'].items() if v is not True)

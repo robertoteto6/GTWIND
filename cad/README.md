@@ -13,12 +13,17 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | Simulador A8 | `generar_simulacion_humo.py`, `preparar_simulacion_proyecto.py`, `flujo3d.js`, `*_humo*.js`, `simulador_humo.html` |
 | Aire A9–A15 | `simulacion_m12_a9.py`, `mejora_trazas_a10.py`, `orientacion_trazas_a11.py`, sus `calcular_*.cjs` y `flujo3d_a*.js`; `circuito_aire_a12.py`, `geometria_cfd_a12.py`, `openfoam_a12.py`, `postproceso_cfd_a12.py`, `instalar_cfd_a12.py`; `revision_circuito_a13.py` (A13, reutiliza los módulos de A12 sin modificarlos); `peine_trazas_a14.py` (A14, reutiliza los de A12 y A13); `carroceria_huracan_malla.py` y `coche_real_a15.py` (A15, reutiliza los de A12–A14) |
 | Electrónica C3-E1 | `*_electronica_c3.py`, `preparar_contrato_electrico_c3.py`, `compilar_control_c3.py`, `preparar_entrega_c3_e1.py`, `reproducir_c3_e1.py` |
+| Electrónica modular Q8 | `electronica_modular_q8.py` (flujo, documentos y esquema), `cableado_modular_q8.py` (contrato y análisis del cableado) |
 | Control Q1–Q7 | `control_niebla_q1.py`, `supervision_grove_q2.py`, `grove_q3.py` y `*_grove_q3.py`, `corte_independiente_q4.py`, `control_coordinado_q5.py`, `compilar_control_q5.py`, `corte_circuito_q6.py` y `*_corte_q6.py`, `electronica_q*_base.py`, `huellas_q6/`, `proteccion_potencia_q7.py` y `*_proteccion_q7.py`, `huellas_q7/` |
 | Antecedentes fijados por huella | `generar_compacta.py` y `generar_*_c3.py` de D1–M10, `preparar_recorridos_c3.py`, `preparar_placa_arnes_c2.py`, `verificar_espacio_e6.py`. No son ejecutables: ver [antecedentes](#antecedentes-c3-d1-a-m10-r1-n1-y-n2). |
 | Visores | `visor_*.html`, `visor_humo.js`; cada entrega lleva su copia generada en `outputs/` |
 
 Las secciones siguientes describen cada revisión, de la más reciente a la más antigua.
 
+
+## Electrónica modular sin soldadura · C3-Q8
+
+`python3 gtwind.py electronica-modular --reproducir` comprueba el cableado declarado, genera lista de compra, conexiones, esquema y puesta en marcha, ejecuta las pruebas de lógica y compila los dos perfiles. `cad/cableado_modular_q8.py` resuelve la configuración y analiza redes, tensiones, corrientes, ventana del bus y fases; `cad/electronica_modular_q8.py` escribe los documentos y conduce el flujo. Sólo biblioteca estándar; no necesita KiCad ni el entorno CAD. [Guía Q8](../docs/55-electronica-modular-c3-q8.md). Sin compras ni hardware; niebla OFF.
 
 ## Protección de potencia · C3-Q7
 

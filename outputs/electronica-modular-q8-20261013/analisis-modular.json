@@ -1,0 +1,271 @@
+{
+  "revision": "C3-Q8",
+  "resultado": "superado",
+  "criterios_no_cumplidos": [],
+  "pendientes": [
+    "Alojamiento: los módulos ocupan 99 % de la planta exterior de la caja seca de M12; hace falta una bandeja nueva de 2 niveles o más",
+    "Envolventes de los módulos: supuestas, medir al recibir",
+    "La ventana del bus no se contrasta con las tensiones máximas de ventilador y tira LED: no están registradas",
+    "Medir antes de conectar: FAN:3_TACH (tach_en_vacio_v)",
+    "Medir antes de conectar: FAN:4_PWM (pwm_en_vacio_v)",
+    "Sección del hilo propio C01 (F12:A): lleva 1.13 A",
+    "Sección del hilo propio C02 (F12:B): lleva 1.13 A",
+    "Sección del hilo propio C03 (U5:IN+): lleva 0.37 A",
+    "Sección del hilo propio C12 (U5:IN-): lleva 0.37 A",
+    "Sección del hilo propio C13 (U5:OUT-): lleva 0.65 A",
+    "Sección del hilo propio C17 (FAN:1_GND): lleva 0.33 A",
+    "Sección del hilo propio C26 (U5:OUT+): lleva 0.65 A",
+    "Sección del hilo propio C29 (FAN:2_12V): lleva 0.33 A",
+    "Sección del hilo propio C44 (FMIST:A): lleva 0.40 A",
+    "Sección del hilo propio C45 (FMIST:B): lleva 0.40 A",
+    "Sección del hilo propio C46 (MIST:VCC): lleva 0.40 A",
+    "Sección del hilo propio C48 (MIST:GND): lleva 0.40 A",
+    "Tensión máxima no publicada: FAN en +12V_FAN (12.36 V)",
+    "Tensión máxima no publicada: LED en +12V_LED (12.36 V)"
+  ],
+  "alcance": "Contrato de cableado declarado y cálculo nominal; sin hardware, sin lecturas",
+  "modulos": 15,
+  "terminales": 60,
+  "conductores": 48,
+  "redes": 18,
+  "conductores_por_tipo": {
+    "AWG22": 17,
+    "dupont": 4,
+    "propio": 27
+  },
+  "conductores_fase_niebla": [
+    "C43",
+    "C44",
+    "C45",
+    "C46",
+    "C47",
+    "C48"
+  ],
+  "empalmes": {
+    "N12A": {
+      "modelo": "221-415",
+      "posiciones": 5,
+      "usadas": 5,
+      "red": "+12V_BUS",
+      "conductores": [
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06"
+      ]
+    },
+    "N12B": {
+      "modelo": "221-413",
+      "posiciones": 3,
+      "usadas": 3,
+      "red": "+12V_BUS",
+      "conductores": [
+        "C06",
+        "C07",
+        "C08"
+      ]
+    },
+    "NVIN": {
+      "modelo": "221-412",
+      "posiciones": 2,
+      "usadas": 2,
+      "red": "VIN_CTRL",
+      "conductores": [
+        "C09",
+        "C10"
+      ]
+    },
+    "NGA": {
+      "modelo": "221-415",
+      "posiciones": 5,
+      "usadas": 5,
+      "red": "GND",
+      "conductores": [
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15"
+      ]
+    },
+    "NGB": {
+      "modelo": "221-415",
+      "posiciones": 5,
+      "usadas": 5,
+      "red": "GND",
+      "conductores": [
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C48"
+      ]
+    },
+    "NGL": {
+      "modelo": "221-415",
+      "posiciones": 5,
+      "usadas": 5,
+      "red": "GND",
+      "conductores": [
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22"
+      ]
+    },
+    "N5": {
+      "modelo": "221-413",
+      "posiciones": 3,
+      "usadas": 3,
+      "red": "+5V",
+      "conductores": [
+        "C26",
+        "C27",
+        "C28"
+      ]
+    },
+    "NLED": {
+      "modelo": "221-415",
+      "posiciones": 5,
+      "usadas": 5,
+      "red": "+12V_LED",
+      "conductores": [
+        "C30",
+        "C31",
+        "C32",
+        "C33",
+        "C34"
+      ]
+    },
+    "NMIST": {
+      "modelo": "221-413",
+      "posiciones": 3,
+      "usadas": 3,
+      "red": "+5V_MIST",
+      "conductores": [
+        "C45",
+        "C46",
+        "C47"
+      ]
+    }
+  },
+  "empalmes_por_modelo": {
+    "221-412": 1,
+    "221-413": 3,
+    "221-415": 5
+  },
+  "corrientes_a": {
+    "entrada_12v_seca_a": 0.9049,
+    "entrada_12v_con_niebla_a": 1.1321,
+    "rail_5v_seca_a": 0.25,
+    "rail_5v_con_niebla_a": 0.65,
+    "atomizador_a": 0.4,
+    "retorno_por_masa_a": 1.1321
+  },
+  "corriente_por_conductor_a": {
+    "C01": 1.1321,
+    "C02": 1.1321,
+    "C03": 0.3693,
+    "C04": 0.33,
+    "C05": 0.3325,
+    "C06": 0.1003,
+    "C07": 0.0003,
+    "C08": 0.1,
+    "C09": 0.1,
+    "C10": 0.1,
+    "C11": 1.1321,
+    "C12": 0.3693,
+    "C13": 0.65,
+    "C14": 0.1003,
+    "C15": 1.3125,
+    "C16": 0.25,
+    "C17": 0.33,
+    "C18": 0.3325,
+    "C19": 0.0831,
+    "C20": 0.0831,
+    "C21": 0.0831,
+    "C22": 0.0831,
+    "C23": 0.0003,
+    "C24": 0.0,
+    "C25": 0.0,
+    "C26": 0.65,
+    "C27": 0.25,
+    "C28": 0.4,
+    "C29": 0.33,
+    "C30": 0.3325,
+    "C31": 0.0831,
+    "C32": 0.0831,
+    "C33": 0.0831,
+    "C34": 0.0831,
+    "C35": 0.0,
+    "C36": 0.0,
+    "C37": 0.0,
+    "C38": 0.0,
+    "C39": 0.0,
+    "C40": 0.0,
+    "C41": 0.0,
+    "C42": 0.0,
+    "C43": 0.0,
+    "C44": 0.4,
+    "C45": 0.4,
+    "C46": 0.4,
+    "C47": 0.0,
+    "C48": 0.4
+  },
+  "uso_del_fusible": 0.5661,
+  "clasificacion_corrientes": "Nominales de ficha y supuestos declarados en cargas; ninguna medida",
+  "bus": {
+    "ventana_nominal_v": {
+      "min": 9.5,
+      "max": 14.5
+    },
+    "umbral_bajo_real_v": [
+      8.7621,
+      10.2835
+    ],
+    "umbral_alto_real_v": [
+      13.3738,
+      15.6959
+    ],
+    "margen_inferior_v": 0.7165,
+    "margen_superior_v": 1.0138,
+    "tension_en_el_adc_en_el_umbral_alto_v": 2.9,
+    "clasificacion": "Divisor de un módulo genérico sin ficha y calibración de fábrica del ADC sin contrastar: tolerancias supuestas"
+  },
+  "riesgos_declarados": [
+    {
+      "terminal": "FAN:4_PWM",
+      "red": "PWM_FAN",
+      "tension_impuesta_v": 5.25,
+      "limite_de_la_red_v": 3.3,
+      "medida_pendiente": "pwm_en_vacio_v",
+      "mitigacion": "El ventilador sólo recibe 12 V a través del relé 1, que el programa cierra después de configurar D9 como salida; con el Nano apagado o en reinicio el relé está abierto y el pin PWM no tiene tensión."
+    },
+    {
+      "terminal": "FAN:3_TACH",
+      "red": "TACH",
+      "tension_impuesta_v": null,
+      "limite_de_la_red_v": 3.3,
+      "medida_pendiente": "tach_en_vacio_v",
+      "mitigacion": "Se mide antes de conectarlo: si el pin supera 3,3 V con el ventilador girando no se une a D7."
+    }
+  ],
+  "serigrafia_del_adaptador_distinta_en_nano_esp32": {
+    "3 AREF": "BOOT0",
+    "12 VUSB": "VBUS",
+    "13 RST": "BOOT1"
+  },
+  "alojamiento": {
+    "planta_modulos_mm2": 15705.4,
+    "planta_caja_exterior_mm2": 15860.0,
+    "ocupacion": 0.9903,
+    "niveles_estimados": 2,
+    "encaje_comprobado": false,
+    "clasificacion": "Medidas típicas supuestas de módulos genéricos; medir al recibir"
+  },
+  "niebla": "OFF",
+  "fabricacion_liberada": false,
+  "ensayos_fisicos": 0
+}

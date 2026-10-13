@@ -132,7 +132,8 @@
     "capacidad_entrada_con_tvs_uf": 1.0,
     "pendiente_bajada_max_v_us": 20,
     "rtn": "RTN es la referencia interna; unir RTN a GND anula la protección de inversión y destruye el dispositivo con entrada invertida (9.3.5.5, 10.4)",
-    "termica": "RθJA de la tabla 7.4 corresponde a la placa JEDEC con la almohadilla soldada a un plano RTN con vías; Q7 no tiene ese plano"
+    "termica": "RθJA de la tabla 7.4 corresponde a la placa JEDEC con la almohadilla soldada a un plano RTN con vías; 12.1 pide ese plano bajo el dispositivo y admite cobre en la cara inferior",
+    "rth_jc_inferior_c_w": 1.5
   },
   "proteccion_5v": {
     "componente": "TPS25200",
@@ -263,7 +264,7 @@
   "restricciones": [
     "Los valores de ficha describen condiciones de ensayo del fabricante; no son umbrales ni tiempos instalados.",
     "El límite de corriente con 6,04 kΩ se calcula con la ecuación 3 y la tolerancia relativa de la fila de 5,36 kΩ; no es una fila garantizada.",
-    "La resistencia térmica de ambos interruptores es la de la placa de ensayo del fabricante; Q7 no reproduce su cobre.",
+    "La resistencia térmica de ambos interruptores es la de la placa de ensayo del fabricante; Q7 da al de entrada vías y cobre RTN inferior, pero no reproduce esa placa.",
     "El zener sólo tiene garantizada la fuga a 2 V; el nivel alto real del tacómetro queda por medir.",
     "La ficha del TVS da la limitación para la onda 10/1000 µs; no se ha definido la sobretensión que debe soportar la entrada."
   ],

@@ -74,6 +74,53 @@
       "condensadores_minimos": true
     }
   },
+  "termica_entrada": {
+    "vias_bajo_la_almohadilla": 9,
+    "cobre_rtn_inferior_mm2": 41.5,
+    "poligonos": 1,
+    "estimacion": {
+      "clasificacion": "Supuestos de orden de magnitud; apilado sin fabricante y sin medida",
+      "modelo": "Unión → almohadilla → (dieléctrico al plano GND) en paralelo con (vías → cobre RTN inferior → dieléctrico al plano de 3,3 V) → placa completa por ambas caras al aire",
+      "supuestos": {
+        "dielectrico_mm": 0.2,
+        "conductividad_fr4_w_mk": 0.3,
+        "conductividad_cobre_w_mk": 385,
+        "conveccion_w_m2k": 10,
+        "espesor_placa_mm": 1.6
+      },
+      "tramos_c_w": {
+        "union_a_almohadilla": 1.5,
+        "almohadilla_a_plano_gnd": 61.2,
+        "vias": 18.1,
+        "cobre_inferior_a_plano_3v3": 16.1,
+        "placa_al_aire": 19.6
+      },
+      "sin_vias_ni_cobre_c_w": 82.3,
+      "con_vias_y_cobre_c_w": 43.0,
+      "reduccion_pct": 48,
+      "calentamiento_c": {
+        "1.0": {
+          "sin_vias_ni_cobre": 20.6,
+          "con_vias_y_cobre": 10.8
+        },
+        "2.115": {
+          "sin_vias_ni_cobre": 92.0,
+          "con_vias_y_cobre": 48.1
+        }
+      },
+      "no_incluye": [
+        "Calor que sale por los pines y las pistas de 1 mm",
+        "Resistencia de reparto en los planos",
+        "Caja cerrada y calor de otros componentes"
+      ]
+    },
+    "criterios": {
+      "vias_declaradas": true,
+      "un_solo_poligono": true,
+      "area_minima": true,
+      "sin_cobre_ajeno_en_el_area": true
+    }
+  },
   "tvs": {
     "tension_reposo_v": 26,
     "limitacion_max_v": 42.1,
@@ -153,14 +200,14 @@
           1.0
         ],
         "calentamiento_c": 9.6,
-        "vias": 1,
+        "vias": 3,
         "calentamiento_via_c": 16.2,
         "enlaces_mas_estrechos": [
           {
             "desde": "DTVS:1",
             "hasta": "paso:DTVS:1",
             "ancho_mm": 0.5,
-            "longitud_mm": 8.14,
+            "longitud_mm": 11.7,
             "lleva_corriente_de_carga": false,
             "calentamiento_c": null
           },
@@ -168,7 +215,7 @@
             "desde": "paso:DTVS:1",
             "hasta": "JENT:1",
             "ancho_mm": 0.5,
-            "longitud_mm": 5.97,
+            "longitud_mm": 5.2,
             "lleva_corriente_de_carga": false,
             "calentamiento_c": null
           },
@@ -224,7 +271,7 @@
             "desde": "COUT12:1",
             "hasta": "UIN:16",
             "ancho_mm": 0.5,
-            "longitud_mm": 12.08,
+            "longitud_mm": 12.25,
             "lleva_corriente_de_carga": false,
             "calentamiento_c": null
           }
@@ -252,8 +299,8 @@
           0.5
         ],
         "calentamiento_c": 4.3,
-        "vias": 2,
-        "calentamiento_via_c": 2.3,
+        "vias": 0,
+        "calentamiento_via_c": null,
         "enlaces_mas_estrechos": [],
         "camino_de_carga_a_ancho_completo": true
       },
@@ -265,8 +312,8 @@
           0.5
         ],
         "calentamiento_c": 10.9,
-        "vias": 1,
-        "calentamiento_via_c": 5.8,
+        "vias": 0,
+        "calentamiento_via_c": null,
         "enlaces_mas_estrechos": [],
         "camino_de_carga_a_ancho_completo": true
       },
@@ -279,7 +326,7 @@
           0.5
         ],
         "calentamiento_c": 0.9,
-        "vias": 4,
+        "vias": 5,
         "calentamiento_via_c": 0.5,
         "enlaces_mas_estrechos": [
           {
@@ -302,14 +349,14 @@
           0.5
         ],
         "calentamiento_c": 0.9,
-        "vias": 1,
+        "vias": 7,
         "calentamiento_via_c": 0.5,
         "enlaces_mas_estrechos": [
           {
             "desde": "RDIS:1",
             "hasta": "QFAN:D",
             "ancho_mm": 0.18,
-            "longitud_mm": 7.18,
+            "longitud_mm": 7.36,
             "lleva_corriente_de_carga": false,
             "calentamiento_c": null
           },
@@ -317,7 +364,7 @@
             "desde": "RTACH:1",
             "hasta": "QFAN:D",
             "ancho_mm": 0.18,
-            "longitud_mm": 17.85,
+            "longitud_mm": 20.68,
             "lleva_corriente_de_carga": false,
             "calentamiento_c": null
           }
@@ -357,7 +404,7 @@
           0.4
         ],
         "calentamiento_c": 11.3,
-        "vias": 6,
+        "vias": 8,
         "calentamiento_via_c": 4.2,
         "enlaces_mas_estrechos": [
           {
@@ -388,7 +435,7 @@
             "desde": "RFAULTUP:1",
             "hasta": "ISOPWM:8",
             "ancho_mm": 0.18,
-            "longitud_mm": 47.44,
+            "longitud_mm": 46.99,
             "lleva_corriente_de_carga": false,
             "calentamiento_c": null
           }
@@ -457,10 +504,10 @@
     "In1.Cu": {
       "red": "GND",
       "poligonos": 1,
-      "terminales": 61,
-      "vias": 55,
+      "terminales": 62,
+      "vias": 56,
       "pads_pasantes": 6,
-      "paso_garantizado_mm": 0.8,
+      "paso_garantizado_mm": 0.7,
       "explorado_hasta_mm": 4.0,
       "primeros_terminales_aislados_al_estrechar_mas": [
         "vía",
@@ -472,7 +519,7 @@
       ],
       "radios_por_pad_pasante": {
         "min": 3,
-        "max": 6
+        "max": 7
       },
       "pads_sin_alivio": [],
       "criterios": {
@@ -485,8 +532,8 @@
     "In2.Cu": {
       "red": "+3V3_LOGICA",
       "poligonos": 1,
-      "terminales": 36,
-      "vias": 35,
+      "terminales": 31,
+      "vias": 30,
       "pads_pasantes": 1,
       "paso_garantizado_mm": 0.8,
       "explorado_hasta_mm": 4.0,

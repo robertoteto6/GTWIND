@@ -1,0 +1,147 @@
+{
+  "revision": "C3-Q8",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "control",
+      "superado": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "etapa": "Fuente cambiada",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "json_invalido",
+      "rechazado": true,
+      "etapa": "configuración ilegible",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "niebla_habilitada",
+      "rechazado": true,
+      "etapa": "Q8 referencias o permisos",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "compra_declarada_sin_registro",
+      "rechazado": true,
+      "etapa": "Q8 referencias o permisos",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "lectura_en_la_configuracion",
+      "rechazado": true,
+      "etapa": "Q8: lecturas",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "firmware_de_ciclo_alterado",
+      "rechazado": true,
+      "etapa": "Firmware Q8",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "gpio_cambiado",
+      "rechazado": true,
+      "etapa": "GPIO firmware Q8",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "doce_voltios_a_un_gpio",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "red.+12V_BUS.terminales_declarados",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "mando_de_niebla_en_el_montaje_seco",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "fases.conductor.C43",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "empalme_saturado",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "empalme.N12B.posiciones",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "puente_fino_en_potencia",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "conductor.C27.tipo_compatible_con_sus_extremos",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fusible_mayor_que_el_cable",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "corrientes.fusible_protege_el_cable",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "ventilador_sin_rele",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "ventilador.alimentado_solo_por_rele",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "terminal_para_soldar",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "terminales.sin_soldadura",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "ventana_dentro_del_rail",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "bus.rail_estudiado_dentro_de_la_ventana",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "pwm_invertido",
+      "rechazado": true,
+      "etapa": "compilacion-pruebas fallido",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "herramienta_ausente",
+      "rechazado": true,
+      "etapa": "Falta Arduino CLI",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

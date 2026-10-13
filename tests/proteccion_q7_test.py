@@ -84,7 +84,9 @@ def electrica():
     pcb=parse((eda/'gtwind-c3-q7.kicad_pcb').read_text())
     copper=[str(x[1]) for x in get(pcb,'layers')[1:] if str(x[1]).endswith('.Cu')];assert copper==['F.Cu','In1.Cu','In2.Cu','B.Cu'],copper
     zones={str(get(z,'layer')[1]):z for z in pcb if isinstance(z,list) and z[0]=='zone'}
-    assert {l:str(get(z,'net')[1]) for l,z in zones.items()}=={'In1.Cu':'/GND','In2.Cu':'/+3V3_LOGICA'}
+    assert {l:str(get(z,'net')[1]) for l,z in zones.items()}=={'In1.Cu':'/GND','In2.Cu':'/+3V3_LOGICA','B.Cu':'/UIN_RTN'}
+    # The bottom RTN area is heat-sinking copper of the switch reference, never part of ground.
+    bottom=zones.pop('B.Cu');assert sum(1 for x in bottom if isinstance(x,list) and x[0]=='filled_polygon')==1 and route['vias_termicas']==len(q['termica_entrada']['vias_mm'])==9
     islands={l:sum(1 for x in z if isinstance(x,list) and x[0]=='filled_polygon') for l,z in zones.items()};assert islands=={'In1.Cu':1,'In2.Cu':1},islands
     # Through-hole pads join the planes by thermal spokes; the setting must survive KiCad's own save.
     assert all(str(get(z,'connect_pads')[1])=='thru_hole_only' for z in zones.values())
@@ -117,9 +119,11 @@ def margenes():
     assert a['tvs']['criterios']['no_conduce_hasta_el_corte'] and a['rail_5v']['limitacion_salida_v']['max']==5.55 and a['tacometro']['tension_falta_max_v']==5.4
     c=a['cobre'];assert all(n['calentamiento_c']<=q['cobre']['calentamiento_max_c'] and n['camino_de_carga_a_ancho_completo'] for n in c['redes'].values())
     assert c['redes']['LED_NEG_CONMUTADO']['anchos_ruteados_mm']==[0.5]
+    heat=a['termica_entrada'];assert heat['vias_bajo_la_almohadilla']==9 and heat['cobre_rtn_inferior_mm2']>=q['termica_entrada']['area_min_mm2']
+    assert heat['estimacion']['con_vias_y_cobre_c_w']<heat['estimacion']['sin_vias_ni_cobre_c_w'] and set(a['planos'])=={'In1.Cu','In2.Cu'}
     for plane in a['planos'].values():assert plane['paso_garantizado_mm']>=q['planos']['paso_minimo_mm'] and not plane['pads_sin_alivio'] and plane['poligonos']==1
     return dict(sobretension_subida_v=th['sobretension_subida_v'],sobretension_bajada_v=th['sobretension_bajada_v'],subtension_subida_v=th['subtension_subida_v'],
-        limite_a=lim,rampa_ms=a['corriente_entrada']['rampa_ms'],limitacion_5v=a['rail_5v']['limitacion_salida_v'],
+        limite_a=lim,rampa_ms=a['corriente_entrada']['rampa_ms'],termica_entrada=dict(vias=heat['vias_bajo_la_almohadilla'],cobre_rtn_inferior_mm2=heat['cobre_rtn_inferior_mm2'],estimacion_c_w=[heat['estimacion']['sin_vias_ni_cobre_c_w'],heat['estimacion']['con_vias_y_cobre_c_w']]),limitacion_5v=a['rail_5v']['limitacion_salida_v'],
         calentamiento_max_c=max(n['calentamiento_c'] for n in c['redes'].values()),paso_planos_mm={l:p['paso_garantizado_mm'] for l,p in a['planos'].items()},
         criterios_comprobados=sum(len(b['criterios']) for b in a.values() if isinstance(b,dict) and 'criterios' in b)+sum(len(p['criterios']) for p in a['planos'].values()),
         naturaleza='Cotas calculadas de ficha y de la placa; sin lecturas')

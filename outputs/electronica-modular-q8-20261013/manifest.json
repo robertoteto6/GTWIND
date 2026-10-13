@@ -1,0 +1,251 @@
+{
+  "revision": "C3-Q8",
+  "archivos": [
+    {
+      "ruta": "cad/cableado_modular_q8.py",
+      "sha256": "315ea1bf6c70cebfe3c8888fc5f18e55b27cb731228fef87a108913f4b1c5e83"
+    },
+    {
+      "ruta": "cad/electronica_modular_q8.py",
+      "sha256": "138b36b0a710a095a535138eba79b3bfb92af9a96e563782a30ccad5aeb7c601"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/electronica-modular-q8.json",
+      "sha256": "5dffa24ffd0905eb0c0881cfc97a77ab7c24fa1b40b812f8264f9772d324b97e"
+    },
+    {
+      "ruta": "data/fichas-modular-q8.json",
+      "sha256": "7017e5ce097b757363bc953e4dbec3badbd1f32bdd72c80ebd6f4cb9ec2e0b01"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/1n5819.pdf",
+      "sha256": "4465c825da3be36cc8a180c252d5d80e7651d9dc237cd3d09822a759f39c970b"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/adaptador-bornas-asx00037.pdf",
+      "sha256": "f18978ad9f7d1c585c27f166393097268be347175a6bc9635a28233b1a4f8893"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/arctic-p12-pro-pst.pdf",
+      "sha256": "3bb155ab6c747b731b8fa19847c0e19d9089e66cd29eaa98d9c483d9503d98ae"
+    },
+    {
+      "ruta": "docs/55-electronica-modular-c3-q8.md",
+      "sha256": "54c7f4ea3be602342ce68aca89d4a5815dc68aac93ab3f4dedfbc84e6b8216c7"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/README.md",
+      "sha256": "ebbf84c3541c48bd1b398f1a092911e2ac5d41771be621eea99ad596d9586ab2"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/ajustes_q8.h",
+      "sha256": "d8efa28e1cb4eb2707b49c7602d05893421ec8a68c58a1fd6302696d9ff71e42"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/gtwind_c3_q8.ino",
+      "sha256": "9d2c5e476639e698d739a0606dc6409c859deefa1c5135d3416a2a92fce262ea"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/modular.h",
+      "sha256": "b64c7041d1392c92fe11711400de3033be0c91ea4be738e16bc93a204f9ae32c"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q8/perfil.h",
+      "sha256": "c59c60ecd05a5c1a62823ca87aa7c5d762d493f6fe33315abeeaa88435ce49d2"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/LEEME.md",
+      "sha256": "54c7f4ea3be602342ce68aca89d4a5815dc68aac93ab3f4dedfbc84e6b8216c7"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/analisis-modular.json",
+      "sha256": "a7149b73c9954bf81f2e49d100f722f62c20a1458d007b8a3599aa6d0c83911d"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/cables.csv",
+      "sha256": "1fc8dcee7f0d0e7151b7d04713c5016222600f8b3be9ba128b737405933a49a1"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/compilacion-n16r8.txt",
+      "sha256": "513d2656f9b4fcf2e8e77e6c6daa4d8ec8ec6f662d3b72b7161970c7823ae005"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/compilacion-nano.txt",
+      "sha256": "c01fc040928645caf860fc3e0a3fccfc4e6494d3ccd510c4b42ac581bef27e55"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/compilacion-pruebas.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/compilaciones.json",
+      "sha256": "3c1125851f2e2d3e86d8caa9e6c47f95ab7aaaf1f20054964a1d28512cf01883"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/conexiones.md",
+      "sha256": "37dc709f842a97ad6807570c79c929ddd024fa71aacc34817d6cf23771d5e5a2"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/esquema-cableado.svg",
+      "sha256": "4c4d523a73a3b3c9e86d1acea456f6b65122607207232caa5bd598507cb03a6b"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/boot_app0.bin",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.bin",
+      "sha256": "b8b5a546d1e73f96a65556d244f5f8320590754c2433bf737b22eaa864d573af"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.bootloader.bin",
+      "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.elf",
+      "sha256": "84fe683f90f6490832f5dc995c70d48b1a263a88cb8bf873b7ac6a186b325906"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.map",
+      "sha256": "54962ea2a5e0e2d80532e5f25d1e1f5b9bf500fcecbb7fa4637d0370d9917a72"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.merged.bin",
+      "sha256": "3bff4ee3deae5d327a961d782e6dc02c865e5b165809f7a2ba7a5868684e5a79"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/n16r8/gtwind_c3_q8.ino.partitions.bin",
+      "sha256": "ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/boot_app0.bin",
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.bin",
+      "sha256": "84bc43a5ac55dea0d18ce01fefdc08186341d6fa05d9d55a167c1b9ea99795c0"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.bootloader.bin",
+      "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.elf",
+      "sha256": "d12025262a5bd5171f21f946e7d4b92bc138eff52914e2d59dc1d2e2b6e9ed4c"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.map",
+      "sha256": "0cc61e83ce871ef6ad0a8bc0ca10e082c8fb3921fe0d49a653a80e4c55613e26"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.merged.bin",
+      "sha256": "77251b367fa069d85dd46738edf0cf06bfc37839d7e87574b138b3b5607653fd"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/firmware/nano/gtwind_c3_q8.ino.partitions.bin",
+      "sha256": "a8ed437803d579ea4db97d60e6b2eac9fc8a8ffadf6cfdcd2493130b17144e40"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/lista-compra.csv",
+      "sha256": "0d6e6de836afd28e1200c9eeb640664a1285039511d053853dfc9fa9d933947f"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/lista-compra.md",
+      "sha256": "2e49a3042de804a6b8c6114a98f814769a81701fdf2f9899d237f71fc07ae86f"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/plantilla-comprobaciones.json",
+      "sha256": "88c95083b82b5bc873bd67f910e2747ebfd4b265925eabd702e54c9dba82ce01"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/pruebas-fallos.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/pruebas-logicas.txt",
+      "sha256": "f4df4a197d1be234484817476e10ae7e453ebf11b545eedecafc67ca1e64668a"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/pruebas.txt",
+      "sha256": "fb7ccb894d14c3d65d4c925bfbb3b6aac18cca0f5fe85547179f1e62e57a23c4"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/puesta-en-marcha.md",
+      "sha256": "bc9bdd3f21d55f79fc747fb73defe8f66afa982e686fa8576803e44ce3571cc7"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/reconstruccion.txt",
+      "sha256": "18615ea87bbdd3bacd0d33709df55da897c6957ef4ccb86c72e9d0ce920e159a"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/verificacion-fallos.json",
+      "sha256": "43a45813d505fe87e28edfef77943e1f9c882cf2c5f250274b22e5f3264ebbfe"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/verificacion-flujo.json",
+      "sha256": "58c01fb8ac6ca4334a0fb90bc65b661a11a3146e3861097ec089bec5a6cd49b1"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/verificacion-logica.json",
+      "sha256": "fafc7863df1dd8578dd25f0c86100d19e97acada083abb9b194a7386fe035cf5"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/verificacion-q8.json",
+      "sha256": "5bb8152f56cd84ef9524e556c384df6fd6d7c65b19230acf0de1380ea69562fc"
+    },
+    {
+      "ruta": "outputs/electronica-modular-q8-20261013/verificacion-reproduccion.json",
+      "sha256": "542f7300d3cf8d7630c1c73a87dcff13ab931de5fd88a24de2bee961c2b6ee1a"
+    },
+    {
+      "ruta": "tests/control_modular_q8_test.cpp",
+      "sha256": "648782738735832f815ec407c4752a22ade788a537a5d7c8edfead154174228e"
+    },
+    {
+      "ruta": "tests/electronica_modular_q8_fallos_test.py",
+      "sha256": "3761f0f7be8a56ae5b2db76938c087aec36073fc5dea17bce15eb4a70755163d"
+    },
+    {
+      "ruta": "tests/electronica_modular_q8_test.py",
+      "sha256": "053306d4de37d0dcbb3d85d1bbad23c71281d4f307aa19ec6bd180ab63c98976"
+    }
+  ],
+  "niebla": "OFF",
+  "fabricacion_liberada": false
+}

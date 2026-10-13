@@ -539,10 +539,10 @@
         "hasta": "JENT:1",
         "ancho_mm": 0.5,
         "vias": true,
-        "funcion": "TVS unido al pad de entrada, no a un pin del interruptor; pasa por la capa inferior bajo el integrado para no ocupar el canal de sus pines",
+        "funcion": "TVS unido al pad de entrada, no a un pin del interruptor; rodea por la capa inferior el canal de pines y el cobre RTN",
         "paso_mm": [
-          12.6,
-          20.4
+          5.3,
+          24.0
         ]
       },
       {
@@ -782,7 +782,7 @@
     },
     {
       "ruta": "data/fichas-proteccion-q7.json",
-      "sha256": "1563e87c323ca6a0ce4f75e08423ffc8930878dd8395aa49759ee0bce0054d27"
+      "sha256": "0c6447e748da81c489af1c4870e1cbb5fc0592bfd495b5ff0a806b807b6313ce"
     },
     {
       "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
@@ -920,5 +920,63 @@
       "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TSR-1.kicad_mod",
       "sha256": "c2ef3bce5e591cd4ca4d1afbbc107ed98fb273d4b69d78f4389f4fc13536dc67"
     }
-  ]
+  ],
+  "termica_entrada": {
+    "pad": "UIN:17",
+    "vias_mm": [
+      [
+        -1.1,
+        -1.1
+      ],
+      [
+        0,
+        -1.1
+      ],
+      [
+        1.1,
+        -1.1
+      ],
+      [
+        -1.1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1.1,
+        0
+      ],
+      [
+        -1.1,
+        1.1
+      ],
+      [
+        0,
+        1.1
+      ],
+      [
+        1.1,
+        1.1
+      ]
+    ],
+    "cobre_inferior_mm": [
+      11.7,
+      19.0,
+      17.9,
+      25.7
+    ],
+    "area_min_mm2": 38,
+    "origen": "Ejemplo de huella PWP0016A: vías a 1,1 mm bajo la almohadilla; aquí 0,6/0,3 mm como el resto de la placa",
+    "estimacion": {
+      "clasificacion": "Supuestos de orden de magnitud; apilado sin fabricante y sin medida",
+      "dielectrico_mm": 0.2,
+      "conductividad_fr4_w_mk": 0.3,
+      "conductividad_cobre_w_mk": 385,
+      "conveccion_w_m2k": 10,
+      "espesor_placa_mm": 1.6,
+      "modelo": "Unión → almohadilla → (dieléctrico al plano GND) en paralelo con (vías → cobre RTN inferior → dieléctrico al plano de 3,3 V) → placa completa por ambas caras al aire"
+    }
+  }
 }
