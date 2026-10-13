@@ -1,0 +1,750 @@
+{
+  "revision": "C3-Q7",
+  "capas_cobre": 4,
+  "planos_interiores": {
+    "GND": "In1.Cu",
+    "+3V3_LOGICA": "In2.Cu"
+  },
+  "rejilla_mm": 0.1,
+  "pista_mm": 0.18,
+  "anchos_por_red_mm": {
+    "+12V_ENTRADA": 1.0,
+    "+12V_PROTEGIDO": 1.0,
+    "+12V_LED": 0.5,
+    "LED_NEG_CONMUTADO": 0.5,
+    "+12V_BUCK": 0.5,
+    "+12V_FAN_PRE_CORTE": 0.5,
+    "+12V_FAN": 0.5,
+    "+5V_BUCK_BRUTO": 0.5,
+    "+5V_BUCK": 0.4,
+    "+5V_MIST": 0.3
+  },
+  "terminales_finos_mm": {
+    "UIN:2": 0.18,
+    "UIN:15": 0.18,
+    "CIN12:2": 0.5,
+    "RUV1:1": 0.18,
+    "COUT12:1": 0.5,
+    "RSUPH:1": 0.18,
+    "RFAULTUP:1": 0.18,
+    "UOVP5:1": 0.3,
+    "TP5V:1": 0.18,
+    "RTACH:1": 0.18,
+    "RDIS:1": 0.18,
+    "RFANH:1": 0.18
+  },
+  "enlaces_directos": [
+    {
+      "desde": "JENT:1",
+      "hasta": "UIN:1",
+      "net": "+12V_ENTRADA",
+      "ancho_mm": 1.0,
+      "vias": 0,
+      "capas": [
+        "F.Cu"
+      ],
+      "longitud_mm": 3.78
+    },
+    {
+      "desde": "JPROT:1",
+      "hasta": "UIN:16",
+      "net": "+12V_PROTEGIDO",
+      "ancho_mm": 1.0,
+      "vias": 0,
+      "capas": [
+        "F.Cu"
+      ],
+      "longitud_mm": 2.87
+    },
+    {
+      "desde": "DTVS:1",
+      "hasta": "paso:DTVS:1",
+      "net": "+12V_ENTRADA",
+      "ancho_mm": 0.5,
+      "vias": 1,
+      "capas": [
+        "B.Cu"
+      ],
+      "longitud_mm": 8.14
+    },
+    {
+      "desde": "paso:DTVS:1",
+      "hasta": "JENT:1",
+      "net": "+12V_ENTRADA",
+      "ancho_mm": 0.5,
+      "vias": 0,
+      "capas": [
+        "B.Cu"
+      ],
+      "longitud_mm": 5.97
+    },
+    {
+      "desde": "CIN5:1",
+      "hasta": "DCDC:3",
+      "net": "+5V_BUCK_BRUTO",
+      "ancho_mm": 0.5,
+      "vias": 1,
+      "capas": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "longitud_mm": 19.82
+    },
+    {
+      "desde": "UOVP5:6",
+      "hasta": "CIN5:1",
+      "net": "+5V_BUCK_BRUTO",
+      "ancho_mm": 0.3,
+      "vias": 0,
+      "capas": [
+        "F.Cu"
+      ],
+      "longitud_mm": 3.37
+    }
+  ],
+  "enlaces_de_potencia": [
+    {
+      "net": "+12V_ENTRADA",
+      "desde": "JENT:1",
+      "hasta": "UIN:1",
+      "ancho_mm": 1.0,
+      "vias": 0,
+      "longitud_mm": 3.78
+    },
+    {
+      "net": "+12V_PROTEGIDO",
+      "desde": "JPROT:1",
+      "hasta": "UIN:16",
+      "ancho_mm": 1.0,
+      "vias": 0,
+      "longitud_mm": 2.87
+    },
+    {
+      "net": "+12V_ENTRADA",
+      "desde": "DTVS:1",
+      "hasta": "paso:DTVS:1",
+      "ancho_mm": 0.5,
+      "vias": 1,
+      "longitud_mm": 8.14
+    },
+    {
+      "net": "+12V_ENTRADA",
+      "desde": "paso:DTVS:1",
+      "hasta": "JENT:1",
+      "ancho_mm": 0.5,
+      "vias": 0,
+      "longitud_mm": 5.97
+    },
+    {
+      "net": "+5V_BUCK_BRUTO",
+      "desde": "CIN5:1",
+      "hasta": "DCDC:3",
+      "ancho_mm": 0.5,
+      "vias": 1,
+      "longitud_mm": 19.82
+    },
+    {
+      "net": "+5V_BUCK_BRUTO",
+      "desde": "UOVP5:6",
+      "hasta": "CIN5:1",
+      "ancho_mm": 0.3,
+      "vias": 0,
+      "longitud_mm": 3.37
+    },
+    {
+      "net": "+12V_LED",
+      "desde": "JLEDPCB:1",
+      "hasta": "JPOWER:4",
+      "ancho_mm": 0.5,
+      "vias": 0,
+      "longitud_mm": 7.82
+    },
+    {
+      "net": "+12V_PROTEGIDO",
+      "desde": "UIN:15",
+      "hasta": "UIN:16",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 0.7
+    },
+    {
+      "net": "+12V_FAN",
+      "desde": "JFAN:2",
+      "hasta": "QFAN:D",
+      "ancho_mm": 0.5,
+      "vias": 1,
+      "longitud_mm": 7.86
+    },
+    {
+      "net": "+12V_FAN",
+      "desde": "RDIS:1",
+      "hasta": "QFAN:D",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 7.18
+    },
+    {
+      "net": "+12V_FAN",
+      "desde": "RTACH:1",
+      "hasta": "QFAN:D",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 17.85
+    },
+    {
+      "net": "+12V_ENTRADA",
+      "desde": "UIN:2",
+      "hasta": "UIN:1",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 0.7
+    },
+    {
+      "net": "+12V_ENTRADA",
+      "desde": "CIN12:2",
+      "hasta": "JENT:1",
+      "ancho_mm": 0.5,
+      "vias": 0,
+      "longitud_mm": 2.3
+    },
+    {
+      "net": "+12V_FAN_PRE_CORTE",
+      "desde": "RFANH:1",
+      "hasta": "QFAN:S",
+      "ancho_mm": 0.18,
+      "vias": 2,
+      "longitud_mm": 3.94
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "CPWM2:1",
+      "hasta": "ISOPWM:8",
+      "ancho_mm": 0.4,
+      "vias": 0,
+      "longitud_mm": 7.82
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "UMIST:1",
+      "hasta": "CINM:1",
+      "ancho_mm": 0.4,
+      "vias": 0,
+      "longitud_mm": 2.04
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "CLED:1",
+      "hasta": "CINM:1",
+      "ancho_mm": 0.4,
+      "vias": 2,
+      "longitud_mm": 16.13
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "BUFLED:5",
+      "hasta": "CLED:1",
+      "ancho_mm": 0.4,
+      "vias": 0,
+      "longitud_mm": 4.87
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "TP5V:1",
+      "hasta": "CPWM2:1",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 1.6
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "UOVP5:1",
+      "hasta": "BUFLED:5",
+      "ancho_mm": 0.3,
+      "vias": 0,
+      "longitud_mm": 3.48
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "RSUPH:1",
+      "hasta": "ISOPWM:8",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 7.39
+    },
+    {
+      "net": "LED_NEG_CONMUTADO",
+      "desde": "JLEDPCB:2",
+      "hasta": "QLED:D",
+      "ancho_mm": 0.5,
+      "vias": 2,
+      "longitud_mm": 36.81
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "RFAULTUP:1",
+      "hasta": "ISOPWM:8",
+      "ancho_mm": 0.18,
+      "vias": 2,
+      "longitud_mm": 47.44
+    },
+    {
+      "net": "+12V_PROTEGIDO",
+      "desde": "COUT12:1",
+      "hasta": "UIN:16",
+      "ancho_mm": 0.5,
+      "vias": 2,
+      "longitud_mm": 12.08
+    },
+    {
+      "net": "+12V_ENTRADA",
+      "desde": "RUV1:1",
+      "hasta": "UIN:1",
+      "ancho_mm": 0.18,
+      "vias": 0,
+      "longitud_mm": 18.65
+    },
+    {
+      "net": "+12V_BUCK",
+      "desde": "JPOWER:3",
+      "hasta": "DCDC:1",
+      "ancho_mm": 0.5,
+      "vias": 1,
+      "longitud_mm": 10.39
+    },
+    {
+      "net": "+5V_MIST",
+      "desde": "COUTM:1",
+      "hasta": "UMIST:6",
+      "ancho_mm": 0.3,
+      "vias": 0,
+      "longitud_mm": 5.22
+    },
+    {
+      "net": "+5V_MIST",
+      "desde": "CBUF:1",
+      "hasta": "BUFMIST:6",
+      "ancho_mm": 0.3,
+      "vias": 2,
+      "longitud_mm": 2.93
+    },
+    {
+      "net": "+5V_MIST",
+      "desde": "UMIST:6",
+      "hasta": "CBUF:1",
+      "ancho_mm": 0.3,
+      "vias": 0,
+      "longitud_mm": 5.02
+    },
+    {
+      "net": "+5V_MIST",
+      "desde": "JMIST:2",
+      "hasta": "COUTM:1",
+      "ancho_mm": 0.3,
+      "vias": 0,
+      "longitud_mm": 5.8
+    },
+    {
+      "net": "+5V_BUCK",
+      "desde": "CINM:1",
+      "hasta": "CPWM2:1",
+      "ancho_mm": 0.4,
+      "vias": 2,
+      "longitud_mm": 7.24
+    },
+    {
+      "net": "+12V_FAN_PRE_CORTE",
+      "desde": "JPOWER:2",
+      "hasta": "QFAN:S",
+      "ancho_mm": 0.5,
+      "vias": 3,
+      "longitud_mm": 92.06
+    }
+  ],
+  "alivio_termico_pasantes": true,
+  "separacion_objetivo_mm": 0.15,
+  "via_mm": [
+    0.6,
+    0.3
+  ],
+  "pads": 321,
+  "segmentos": 2759,
+  "vias": 238,
+  "pendientes_primera_pasada": 11,
+  "retiradas_y_reruteos": 156,
+  "retiradas_max": 1500,
+  "enlaces": [
+    {
+      "net": "+3V3_LOGICA",
+      "plano_interior": true,
+      "capa": "In2.Cu",
+      "pads_smd_con_via": 44,
+      "vias_al_plano": 35,
+      "pads_pasantes": 1
+    },
+    {
+      "net": "GND",
+      "plano_interior": true,
+      "capa": "In1.Cu",
+      "pads_smd_con_via": 71,
+      "vias_al_plano": 55,
+      "pads_pasantes": 6
+    },
+    {
+      "net": "+12V_LED",
+      "enlaces": 1,
+      "ancho_mm": 0.5,
+      "vias": 0
+    },
+    {
+      "net": "+12V_BUCK",
+      "enlaces": 1,
+      "ancho_mm": 0.5,
+      "vias": 1
+    },
+    {
+      "net": "+12V_PROTEGIDO",
+      "enlaces": 3,
+      "ancho_mm": 1.0,
+      "vias": 2
+    },
+    {
+      "net": "+5V_MIST",
+      "enlaces": 4,
+      "ancho_mm": 0.3,
+      "vias": 2
+    },
+    {
+      "net": "LED_NEG_CONMUTADO",
+      "enlaces": 1,
+      "ancho_mm": 0.5,
+      "vias": 2
+    },
+    {
+      "net": "+12V_FAN",
+      "enlaces": 3,
+      "ancho_mm": 0.5,
+      "vias": 1
+    },
+    {
+      "net": "+5V_BUCK_BRUTO",
+      "enlaces": 2,
+      "ancho_mm": 0.5,
+      "vias": 1
+    },
+    {
+      "net": "+12V_ENTRADA",
+      "enlaces": 6,
+      "ancho_mm": 1.0,
+      "vias": 1
+    },
+    {
+      "net": "+12V_FAN_PRE_CORTE",
+      "enlaces": 2,
+      "ancho_mm": 0.5,
+      "vias": 4
+    },
+    {
+      "net": "+5V_BUCK",
+      "enlaces": 9,
+      "ancho_mm": 0.4,
+      "vias": 6
+    },
+    {
+      "net": "CUAL_CT",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "WD_CWD",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "UIN_ILIM",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "WDO_N",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "OVP5_ILIM",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "REARME_RAW",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "REARME_ALIM",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 1
+    },
+    {
+      "net": "SENSE_3V3",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 4
+    },
+    {
+      "net": "UIN_DVDT",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "PERMISO",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "GROVE_FAULT_N",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 1
+    },
+    {
+      "net": "REPOSO",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "REARME",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 6
+    },
+    {
+      "net": "CLK_REARME",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "UIN_MODE",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "WDO_RAW_N",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "UIN_IMON",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 6
+    },
+    {
+      "net": "CUAL_MR_N",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "UIN_UVLO",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "FAN_PERMISO",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 3
+    },
+    {
+      "net": "UIN_OVP",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 6
+    },
+    {
+      "net": "VALIDO",
+      "enlaces": 4,
+      "ancho_mm": 0.18,
+      "vias": 6
+    },
+    {
+      "net": "CUALIFICADO",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 4
+    },
+    {
+      "net": "REARME_FILT",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "UIN_RTN",
+      "enlaces": 6,
+      "ancho_mm": 0.18,
+      "vias": 5
+    },
+    {
+      "net": "WDI",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "GROVE_REQ",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "PG_LOGICA",
+      "enlaces": 4,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "MIST_MANDO",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 6
+    },
+    {
+      "net": "MIST_SIG",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "MIST_ILIM",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "FAN_GATE_N",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "FAN_GATE_P",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "PWM_GATE",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "BUCK_SENSE",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 3
+    },
+    {
+      "net": "LED_GATE",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "FAN_PERMISO_AND",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 4
+    },
+    {
+      "net": "FAN_GATE_RETORNO",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "LED_BUFFER",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "PG_RAW",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 4
+    },
+    {
+      "net": "PWM_SALIDA_AISLADOR",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 2
+    },
+    {
+      "net": "PWM_FAN",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "TACH_FILTRADO",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 4
+    },
+    {
+      "net": "TACH_RAW",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 5
+    },
+    {
+      "net": "TACH_LOGICA",
+      "enlaces": 1,
+      "ancho_mm": 0.18,
+      "vias": 1
+    },
+    {
+      "net": "GROVE_EN",
+      "enlaces": 3,
+      "ancho_mm": 0.18,
+      "vias": 8
+    },
+    {
+      "net": "GROVE_FAULT_RAW_N",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 7
+    },
+    {
+      "net": "LED_MANDO",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 0
+    },
+    {
+      "net": "PWM_MANDO_INVERTIDO",
+      "enlaces": 2,
+      "ancho_mm": 0.18,
+      "vias": 6
+    }
+  ],
+  "fallos": [],
+  "ruteada": true,
+  "validacion_nativa_pendiente": true
+}

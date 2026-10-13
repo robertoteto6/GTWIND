@@ -1,0 +1,1 @@
+Q7: 103 componentes, 321 pads; Q6, Q3 y E1 preservados

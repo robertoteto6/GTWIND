@@ -1,0 +1,128 @@
+id,referencia_placa,referencia,cantidad,especificacion,fuente
+PS12,,MEAN WELL GST25E12-P1J,1,"12 V / 2,08 A, adaptador externo europeo",https://www.meanwell.com/Upload/PDF/GST25E/GST25E-SPEC.PDF
+USB,,,1,USB-C Nano ESP32 para programación; banco N16R8 por su USB propio,
+MCU,,Arduino Nano ESP32 ABX00083,1,"Desmontable; VIN 12 V protegido; GPIO 3,3 V; VBUS no conectado a cargas",https://docs.arduino.cc/resources/datasheets/ABX00083-datasheet.pdf
+FAN,,ARCTIC P12 Pro PST ACFAN00306A,1,"120 × 120 × 25 mm, 12 V, 0,33 A; salida tach pin 3",https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf
+MIST,,"Seeed 101020090, driver y transductor originales",1,"5 V / máximo 2 W; driver, transductor y cable originales",https://wiki.seeedstudio.com/Grove-Water_Atomization/
+LED,,Adafruit 5864,1,"Cuatro cortes nominales de 87,5 mm en paralelo, 350 mm instalados; mando común",https://www.adafruit.com/product/5864
+QLED,Q1,Infineon IRLZ44NPBF,1,MOSFET N de nivel lógico TO-220; LED por lado bajo,https://www.infineon.com/cms/de/product/power/mosfet/n-channel/irlz44n/?redirId=107346
+QPWM,Q2,Alpha & Omega AO3400A,1,"AO3400A SOT23: pin 1 G, 2 S/GND, 3 D/PWM_FAN; inversor de drenador abierto",https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf
+RG,R1,,1,"330 Ω / 1 %, 0805 candidato para señal gate; revisar potencia frente a la reserva histórica 0,25 W",
+RB,,,1,"RGPWM: 1,5 kΩ / 1 %, salida ISO7710 a puerta QPWM; sustituye RB 1 kΩ",
+RPULL,,,3,"3 × 10 kΩ: RSIG, RGATE y RPWMGATE a GND; RTACH sustituido por divisor C2-E5",
+POT,,,1,Potenciómetro lineal 10 kΩ,
+BUTTON,,Adafruit 1445,1,"Pulsador momentáneo normalmente abierto, panel 16 mm",https://www.adafruit.com/product/1445
+F12,,Littelfuse 0229002.MXP,1,"Fusible lento 2 A / 2AG; sustituye 1,5 A preliminar",https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b
+FFAN,,Littelfuse 0229.500MXP,1,"Fusible lento 0,5 A / 2AG",https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b
+FLED,,Littelfuse 0229001.MXP,1,Fusible lento 1 A / 2AG,https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b
+WIRE,,,,"Cobre flexible AWG22 / 0,33 mm² para JST SM; diámetro de aislamiento 1,2–1,8 mm. Longitud y capacidad térmica pendientes",
+HARNESS,,,1,"Tres parejas SM de 2/3/4 vías, Grove, ventilador y entrada 12 V. Excluye cable, fusibles, portafusibles y placa, cotizados aparte; E6 añade cuatro grupos de pads de soldadura y retención por seleccionar",
+CAR,,,1,"Maisto 31391, referencia y medidas pendientes",docs/06-vitrina-completa-digital.md
+ACR,,,1,"Vidrio transparente nominal 3 mm; tres paneles C3-M10 conservados, dimensiones en catálogo M10",docs/06-vitrina-completa-digital.md
+PRINT,,,1,Catálogo C3-M11; impresión sin liberar,docs/06-vitrina-completa-digital.md
+SCREW,,,1,Desglosar conforme al catálogo C2-D1; no son 134 tornillos por contar recorridos,docs/06-vitrina-completa-digital.md
+TUBE,,,1,Cinco ramales y alimentación común 6/4 mm; recorridos M10 conservados,docs/06-vitrina-completa-digital.md
+VESSEL,,,1,Reserva CAD Ø50 × 70 mm; vaso y apoyo reales sin elegir,docs/06-vitrina-completa-digital.md
+SEAL,,,1,"Capota, ventanas, retención de cables y limpieza; selección pendiente",docs/06-vitrina-completa-digital.md
+MARGIN,,,,Asignar una cantidad y coste explícitos al cerrar el presupuesto,docs/06-vitrina-completa-digital.md
+DCDC,U1,TRACO POWER TSR 1-2450,1,"5 V fijos / 1 A; entrada 6,5–36 V; SIP3; no ajustable",https://www.mouser.com/datasheet/2/687/tsr1_datasheet-3049675.pdf
+FBUCK,,Littelfuse 022901.5MXP,1,"Lento 1,5 A / 2AG; candidato de aplicación, distinto de los 1,6 A recomendados para el TSR",https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b
+HFS,,Littelfuse 01500274Z,5,"Cinco portafusibles 2AG: F12/FFAN/FLED/FBUCK/FCTRL, transición AWG16 a AWG22 pendiente",https://www.littelfuse.com/assetdocs/fuse-holder-150-datasheet?assetguid=662e5ae4-2c3a-4d7a-8642-e7d9db02703d
+BUFMIST,U3,TI SN74LVC1T45DBVR,1,"VCCA 3,3 V; VCCB +5V_MIST; DIR 3,3 V; A GPIO6, B Grove SIG; aislamiento cuando un rail=0 V",https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf
+CBUF,C1,,1,"100 nF cerámico, ≥10 V, junto a BUFMIST; referencia pendiente",https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf
+RIN,R6,,1,"10 kΩ / 0,25 W, entrada A a GND; referencia pendiente",
+PBOARD,,,1,"PCB C3-E1 85×30×1,6 mm, dos caras; diseño digital con validación nativa",
+UMIST,U4,TI TPS2553DBVR-1,1,"DBV 6 pines; EN alto, bloqueo tras sobrecorriente sostenida. No confundir con TPS2553DBVR sin -1",https://www.ti.com/lit/ds/symlink/tps2553.pdf
+RILIM,R7,,1,"49,9 kΩ / 1 % entre ILIM y GND; candidato con arranque desconocido",https://www.ti.com/lit/ds/symlink/tps2553.pdf
+CINM,C2,,1,100 nF cerámico ≥10 V junto a IN/GND; valor efectivo mínimo 100 nF por verificar,https://www.ti.com/lit/ds/symlink/tps2553.pdf
+COUTM,C3,,1,1 µF cerámico ≥10 V candidato; capacidad real de Grove y transitorios pendientes,https://www.ti.com/lit/ds/symlink/tps2553.pdf
+ISOPWM,U2,TI ISO7710D,1,"ISO7710D: VCC1 3,3 V Nano, VCC2 +5V_BUCK; GND comunes, sin aislamiento de sistema",https://www.ti.com/lit/ds/symlink/iso7710.pdf
+CPWM1,C4,,1,100 nF cerámico ≥10 V junto a VCC1/GND1,https://www.ti.com/lit/ds/symlink/iso7710.pdf
+CPWM2,C5,,1,100 nF cerámico ≥10 V junto a VCC2/GND2,https://www.ti.com/lit/ds/symlink/iso7710.pdf
+RPWMIN,R8,,1,10 kΩ de IN de ISO7710 a +3V3_LOGICA; reset alto por defecto,https://www.ti.com/lit/ds/symlink/iso7710.pdf
+USUP,U5,TI TPS3808G01DBVR,1,"VDD/MR 3,3 V Nano; SENSE divisor 100k/10k desde buck 5 V; CT abierto",https://www.ti.com/lit/ds/symlink/tps3808.pdf
+UBUF,U7,TI SN74LVC2G17DBVR,1,"Canal 1 /RESET a PG; canal 2 TACH filtrado a D7; alimentación 3,3 V Nano",https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf
+UAND,U8,TI SN74LVC1G08DBVR,1,"D5 AND PG; alimentación 3,3 V Nano; salida a QEN",https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+QFAN,Q3,AOS AO3401A,1,"P-MOS: S a FFAN, D al fan; G por divisor 47k/47k hacia QEN",https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf
+QEN,Q4,AOS AO3400A,1,"N-MOS: S GND, D al divisor QFAN, G a UAND por 330 Ω",https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf
+RSUPH,R9,,1,"100 kΩ / 0,1 % desde +5V_BUCK",https://www.ti.com/lit/ds/symlink/tps3808.pdf
+RSUPL,R10,,1,"10 kΩ / 0,1 % a GND",https://www.ti.com/lit/ds/symlink/tps3808.pdf
+RPG,R11,,1,10 kΩ a +3V3_LOGICA; antes de Schmitt,https://www.ti.com/lit/ds/symlink/tps3808.pdf
+REN,R12,,1,10 kΩ de D5 a GND,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+RGEN,R13,,1,330 Ω / 1 %,
+RGPEN,R14,,1,10 kΩ / 1 % a GND,
+RFANH,R15,,1,47 kΩ / 1 %,https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf
+RFANL,R16,,1,47 kΩ / 1 %; limita |VGS| nominal a ~6 V,https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf
+RDIS,R17,,1,100 kΩ entre +12V_FAN y GND; sin tiempo de descarga validado,
+RTACH,R18,,1,33 kΩ / 1 % desde +12V_FAN conmutado; sin pull-up USB,
+RTACHL,R19,,1,18 kΩ / 1 % a GND,
+RTACHS,R20,,1,10k 1% (C3-Q7),
+CTACH,C6,,1,"1 nF C0G ≥25 V / 5 % a GND, candidato; ruido real pendiente",
+CSUP,C7,,1,100 nF X7R ≥10 V; referencia/capacidad efectiva pendientes,https://www.ti.com/lit/ds/symlink/tps3808.pdf
+CBUF2,C8,,1,100 nF X7R ≥10 V,https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf
+CAND,C9,,1,100 nF X7R ≥10 V,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+USUP3V3,U6,TI TPS3808G01DBVR,1,"VDD/MR desde 3,3 V Nano; divisor 64,9k/10k 0,1 %; CT abierto",https://www.ti.com/lit/ds/symlink/tps3808.pdf
+CUSB,C10,,1,100 nF X7R ≥10 V; referencia y capacidad efectiva pendientes,https://www.ti.com/lit/ds/symlink/tps3808.pdf
+DCTRL,,Vishay 1N5819-E3/54,1,"Diodo Schottky serie externo a PCB: A desde FCTRL, K (banda) hacia VIN; evita retorno USB hacia cargas 12 V",https://www.vishay.com/docs/88525/1n5817.pdf
+BUFLED,U9,TI SN74AHCT1G125DBVR,1,"Gate QLED a 5 V desde mando 3,3 V; OE a GND",https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf
+CLED,C11,,1,100 nF X7R ≥10 V junto a BUFLED,
+RLEDIN,R21,,1,10 kΩ de mando luz a GND,
+R3H,R22,,1,"64,9 kΩ, 0,1 %, divisor superior de 3,3 V",
+R3L,R23,,1,"10 kΩ, 0,1 %, divisor inferior de 3,3 V",
+FCTRL,,Littelfuse 0229001.MXP,1,2AG lento 1 A candidato para Nano; arranque real pendiente,https://www.littelfuse.com/assetdocs/littelfuse-fuse-229-230-datasheet?assetguid=4dc83e9a-53ad-466b-a4c5-6d892a1e349b
+FAULTBUF,U11,TI SN74LVC1G17DBVR,1,SN74LVC1G17DBVR,
+RREQ,R24,,1,10k 1%,
+RGENLOW,R25,,1,10k 1%,
+RFAULTUP,R26,,1,10k 1%,
+RFAULTLOW,R27,,1,10k 1%,
+CGROVEAND,C12,,1,100n,
+CFAULTBUF,C13,,1,100n,
+CMISTLOGIC,C14,,1,100n,
+UEN,U10,TI SN74LVC1G11DBVR,1,EN = PERMISO AND VALIDO AND petición; sustituye la AND de dos entradas de Q3,
+UWD,U12,TI TPS3431 (DRB),1,Vigilante: CWD 10 kΩ a VDD y SET1 alto (170/200/230 ms); EN fijo alto; ENOUT sin conectar; sufijo de pedido sin confirmar,
+UQ,U13,TI TPS3808G01DBVR,1,"Temporizador de cualificación: SENSE = VALIDO, /MR = reposo filtrado, CT 220 nF",
+USCH,U14,TI SN74LVC2G17DBVR,1,"Schmitt: canal 1 /WDO, canal 2 pulsador de rearme",
+UVALID,U15,TI SN74LVC1G11DBVR,1,VALIDO = /WDO AND PG AND /FAULT,
+ULATCH,U16,TI SN74LVC1G74DCTR,1,"Memoria de permiso: D y /PRE altos, /CLR = VALIDO, CLK = pulso de rearme cualificado",
+UIDLE,U17,TI SN74LVC1G02DBVR,1,"REPOSO = NOR(petición, rearme)",
+UCLK,U18,TI SN74LVC1G08DBVR,1,CLK = CUALIFICADO AND rearme,
+RCWD,R28,,1,10k 1%,
+RWDO,R29,,1,10k 1%,
+RWDI,R30,,1,10k 1%,
+RQ,R31,,1,10k 1%,
+RMR,R32,,1,10k 1%,
+RARMSRC,R33,,1,1k 1%,
+RARMLOW,R34,,1,10k 1%,
+RARMS,R35,,1,10k 1%,
+CWDD,C15,,1,100n,
+CQD,C16,,1,100n,
+CQT,C17,,1,220n X7R 10%,
+CSCH,C18,,1,100n,
+CLAT,C19,,1,100n,
+CLOG,C20,,1,100n,
+CMR,C21,,1,1n C0G 5%,
+CARM,C22,,1,100n,
+TPPERM,TP1,,1,PERMISO,
+UIN,U19,TI TPS26600PWPR,1,"Interruptor de entrada 12 V: inversión hasta −60 V, corte por sobretensión y subtensión, límite 2 A y rampa de arranque",https://www.ti.com/lit/ds/symlink/tps2660.pdf
+DTVS,D1,Vishay SMAJ26CA,1,TVS bidireccional 26 V entre entrada y GND,https://www.vishay.com/docs/88390/smaj50a.pdf
+CIN12,C23,,1,"Desacoplo de entrada IN–GND, 50 V",
+COUT12,C24,,1,"Desacoplo de salida OUT–GND, 50 V",
+RUV1,R36,,1,Divisor de umbrales: IN–UVLO,
+RUV2,R37,,1,Divisor de umbrales: UVLO–OVP,
+RUV3,R38,,1,Divisor de umbrales: OVP–RTN,
+RILIM12,R39,,1,"Límite de corriente de entrada: 12/6,04 kΩ",
+CDVDT,C25,,1,Rampa de salida dVdT–RTN,
+RMODE,R40,,1,MODE–RTN: limitación con enclavamiento,
+RIMON,R41,,1,"IMON–RTN: 0,78 V/A nominales",
+TPIMON,TP2,,1,Punto de prueba de UIN_IMON,
+UOVP5,U20,TI TPS25200DRVR,1,"Protección del rail de 5 V: limita la salida a 5,4 V y corta por encima de 7,6 V; soporta 20 V en la entrada",https://www.ti.com/lit/ds/symlink/tps25200.pdf
+CIN5,C26,,1,Desacoplo IN–GND del TPS25200,
+RILIM5,R42,,1,"Límite de corriente del rail de 5 V: fila de 80,6 kΩ de la ficha",
+DTACH,D2,Nexperia BZX84-C5V1,1,"Limitador de la entrada del Schmitt del tacómetro: ánodo (1) a GND, cátodo (3) a TACH_FILTRADO, pin 2 sin conexión",https://assets.nexperia.com/documents/data-sheet/BZX84_SER.pdf
+TPVAL,TP3,,1,Punto de prueba de VALIDO,
+TPCUAL,TP4,,1,Punto de prueba de CUALIFICADO,
+TPEN,TP5,,1,Punto de prueba de GROVE_EN,
+TPWDO,TP6,,1,Punto de prueba de WDO_N,
+TPPG,TP7,,1,Punto de prueba de PG_LOGICA,
+TP5V,TP8,,1,Punto de prueba de +5V_BUCK,
+TPGND,TP9,,1,Punto de prueba de GND,

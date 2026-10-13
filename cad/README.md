@@ -13,12 +13,16 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | Simulador A8 | `generar_simulacion_humo.py`, `preparar_simulacion_proyecto.py`, `flujo3d.js`, `*_humo*.js`, `simulador_humo.html` |
 | Aire A9–A15 | `simulacion_m12_a9.py`, `mejora_trazas_a10.py`, `orientacion_trazas_a11.py`, sus `calcular_*.cjs` y `flujo3d_a*.js`; `circuito_aire_a12.py`, `geometria_cfd_a12.py`, `openfoam_a12.py`, `postproceso_cfd_a12.py`, `instalar_cfd_a12.py`; `revision_circuito_a13.py` (A13, reutiliza los módulos de A12 sin modificarlos); `peine_trazas_a14.py` (A14, reutiliza los de A12 y A13); `carroceria_huracan_malla.py` y `coche_real_a15.py` (A15, reutiliza los de A12–A14) |
 | Electrónica C3-E1 | `*_electronica_c3.py`, `preparar_contrato_electrico_c3.py`, `compilar_control_c3.py`, `preparar_entrega_c3_e1.py`, `reproducir_c3_e1.py` |
-| Control Q1–Q6 | `control_niebla_q1.py`, `supervision_grove_q2.py`, `grove_q3.py` y `*_grove_q3.py`, `corte_independiente_q4.py`, `control_coordinado_q5.py`, `compilar_control_q5.py`, `corte_circuito_q6.py` y `*_corte_q6.py`, `electronica_q*_base.py`, `huellas_q6/` |
+| Control Q1–Q7 | `control_niebla_q1.py`, `supervision_grove_q2.py`, `grove_q3.py` y `*_grove_q3.py`, `corte_independiente_q4.py`, `control_coordinado_q5.py`, `compilar_control_q5.py`, `corte_circuito_q6.py` y `*_corte_q6.py`, `electronica_q*_base.py`, `huellas_q6/`, `proteccion_potencia_q7.py` y `*_proteccion_q7.py`, `huellas_q7/` |
 | Antecedentes fijados por huella | `generar_compacta.py` y `generar_*_c3.py` de D1–M10, `preparar_recorridos_c3.py`, `preparar_placa_arnes_c2.py`, `verificar_espacio_e6.py`. No son ejecutables: ver [antecedentes](#antecedentes-c3-d1-a-m10-r1-n1-y-n2). |
 | Visores | `visor_*.html`, `visor_humo.js`; cada entrega lleva su copia generada en `outputs/` |
 
 Las secciones siguientes describen cada revisión, de la más reciente a la más antigua.
 
+
+## Protección de potencia · C3-Q7
+
+`python3 gtwind.py proteccion-potencia --reproducir` parte de la configuración de Q6 y añade la protección de entrada, de 5 V y del tacómetro. Generadores en `cad/preparar_proteccion_q7.py`, `cad/contrato_proteccion_q7.py` y `cad/proteccion_potencia_q7.py`; huellas nuevas en `cad/huellas_q7/`. `cad/rutear_proteccion_q7.py` rutea con ancho por corriente y enlaces declarados, `cad/analisis_proteccion_q7.py` calcula márgenes, calentamiento del cobre y paso de los planos, y `cad/normalizar_proteccion_q7.py` se ejecuta con el Python de KiCad. [Guía Q7](../docs/54-proteccion-potencia-c3-q7.md). Fabricación sin liberar.
 
 ## Circuito de corte · C3-Q6
 

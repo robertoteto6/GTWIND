@@ -1,0 +1,159 @@
+(footprint "SMA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMA DO-214AC; Vishay 88390 mounting pad layout: pads 1.7x1.7 (1.52x1.68 min), gap 1.88, 5.28 overall; body 4.5x2.79 max")
+	(tags "GTWIND C3-Q7")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.Fab")
+		(uuid "c3d3e0b2-6fdb-4add-9aa2-ba10bd4799ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SMA"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "6cbd9bf3-1cab-4402-b6b1-d49b4292fba7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1affc96b-b26f-4ad9-9004-d8af13213643")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2d3ffbe-2500-4052-9c59-489244e343f6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "GTWIND_ID" "DTVS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e262c72b-df81-4ada-a466-4374efbbd90f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.9 -1.65)
+		(end 2.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1d02e7d1-7b43-434c-845b-bdfed17cfe99")
+	)
+	(fp_line
+		(start -2.9 1.65)
+		(end -2.9 -1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c9efa0de-0c4c-4f3a-9dee-b235ab9fcb1e")
+	)
+	(fp_line
+		(start 2.9 -1.65)
+		(end 2.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "376600c6-620d-4260-9d54-8b1ec0ee57f5")
+	)
+	(fp_line
+		(start 2.9 1.65)
+		(end -2.9 1.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "57bf4730-0cf5-4686-94bd-ad4092e375da")
+	)
+	(fp_line
+		(start -2.25 -1.4)
+		(end 2.25 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7084a5aa-8506-40d7-9b5f-c48b257c7cba")
+	)
+	(fp_line
+		(start -2.25 1.4)
+		(end -2.25 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e34c011-9966-4885-b1a6-8271e8d4d2fe")
+	)
+	(fp_line
+		(start 2.25 -1.4)
+		(end 2.25 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85cbc762-35ec-434f-8231-ef1d7d736bbf")
+	)
+	(fp_line
+		(start 2.25 1.4)
+		(end -2.25 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4d6bb3db-83a7-4eeb-b72e-d848322356b0")
+	)
+	(pad "1" smd rect
+		(at -1.79 0)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6709f044-8211-49bc-9684-cb04d2f6a5ca")
+	)
+	(pad "2" smd rect
+		(at 1.79 0)
+		(size 1.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2df4d557-fcc4-45ef-b7b4-d83b8a96f42b")
+	)
+	(embedded_fonts no)
+)

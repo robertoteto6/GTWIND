@@ -1,0 +1,118 @@
+{
+  "revision": "C3-Q7",
+  "electrica": {
+    "componentes": 103,
+    "componentes_nuevos": 23,
+    "componentes_q6_conservados": 80,
+    "revalorados": [
+      "RTACHS"
+    ],
+    "recolocados": [
+      "RILIM"
+    ],
+    "pads": 321,
+    "redes_nuevas": [
+      "+12V_ENTRADA",
+      "+12V_PROTEGIDO",
+      "+5V_BUCK_BRUTO",
+      "OVP5_ILIM",
+      "UIN_DVDT",
+      "UIN_ILIM",
+      "UIN_IMON",
+      "UIN_MODE",
+      "UIN_OVP",
+      "UIN_RTN",
+      "UIN_UVLO"
+    ],
+    "redes_q6_sin_cambios": 46,
+    "netlist_nativa_coincide": true,
+    "pines_contra_ficha": 25,
+    "gpio_sin_cambios": true,
+    "firmware_q5_con_permisos_off": true,
+    "ERC_placa": 0,
+    "ERC_sistema": 0,
+    "exclusiones": 0,
+    "tamano_mm": [
+      85,
+      30
+    ],
+    "placa_ruteada": true,
+    "capas_cobre": 4,
+    "DRC_ejecutado": true,
+    "DRC": {
+      "infracciones": 0,
+      "sin_conectar": 0,
+      "paridad": 0,
+      "exclusiones": 0,
+      "planos": {
+        "In1.Cu": 1,
+        "In2.Cu": 1
+      },
+      "segmentos": 2759,
+      "vias": 238
+    },
+    "alivio_termico_pasantes": true,
+    "caminos_de_carga": [
+      {
+        "desde": "JENT:1",
+        "hasta": "UIN:1",
+        "net": "+12V_ENTRADA",
+        "ancho_mm": 1.0,
+        "vias": 0,
+        "capas": [
+          "F.Cu"
+        ],
+        "longitud_mm": 3.78
+      },
+      {
+        "desde": "JPROT:1",
+        "hasta": "UIN:16",
+        "net": "+12V_PROTEGIDO",
+        "ancho_mm": 1.0,
+        "vias": 0,
+        "capas": [
+          "F.Cu"
+        ],
+        "longitud_mm": 2.87
+      }
+    ],
+    "encaje_arnes": false,
+    "ensayos_fisicos": 0,
+    "fabricacion_liberada": false
+  },
+  "margenes": {
+    "sobretension_subida_v": {
+      "min": 14.344,
+      "typ": 14.86,
+      "max": 15.581
+    },
+    "sobretension_bajada_v": {
+      "min": 13.302,
+      "typ": 13.736,
+      "max": 14.309
+    },
+    "subtension_subida_v": {
+      "min": 9.7,
+      "typ": 9.998,
+      "max": 10.476
+    },
+    "limite_a": {
+      "min": 1.861,
+      "typ": 1.987,
+      "max": 2.115
+    },
+    "rampa_ms": 2.18,
+    "limitacion_5v": {
+      "min": 5.25,
+      "typ": 5.4,
+      "max": 5.55
+    },
+    "calentamiento_max_c": 11.3,
+    "paso_planos_mm": {
+      "In1.Cu": 0.8,
+      "In2.Cu": 0.8
+    },
+    "criterios_comprobados": 44,
+    "naturaleza": "Cotas calculadas de ficha y de la placa; sin lecturas"
+  }
+}

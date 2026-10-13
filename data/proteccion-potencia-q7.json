@@ -1,0 +1,924 @@
+{
+  "revision": "C3-Q7",
+  "fecha": "2026-10-12",
+  "mecanica": "C3-M12",
+  "electronica_referencia": "C3-E1",
+  "continua_candidatos": [
+    "C3-Q3",
+    "C3-Q4",
+    "C3-Q5",
+    "C3-Q6"
+  ],
+  "sustituye_referencia": false,
+  "salida": "outputs/proteccion-potencia-q7-20261012",
+  "eda": "electronica/c3-q7",
+  "firmware": "firmware/gtwind_c3_q5",
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "habilitar_banco_seco": false,
+  "habilitar_wdi": false,
+  "alimentacion_estudiada": {
+    "tension_v": {
+      "min": 11.0,
+      "max": 12.36
+    },
+    "clasificacion": "Rango del rail de 12 V ya estudiado en C3-E1 para el tacómetro; tolerancia de la fuente GST25E12 sin contrastar con su ficha",
+    "corriente_fuente_a": 2.08,
+    "fusible_entrada_a": 2.0,
+    "ramas_a": {
+      "+12V_FAN_PRE_CORTE": 0.5,
+      "+12V_LED": 1.0,
+      "+12V_BUCK": 1.5,
+      "+12V_CTRL": 1.0
+    },
+    "limites_aguas_abajo_v": {
+      "TPS25200_IN_absoluto": 20,
+      "Nano_VIN_ficha": 21,
+      "TSR_1_2450_entrada": 36,
+      "QFAN_puerta_con_divisor_47k_47k": 24,
+      "ventilador": null,
+      "tiras_LED": null
+    },
+    "nota_limites": "Nano y TSR según las guías C3-E1; QFAN: VGS = VIN/2 frente a ±12 V del AO3401A; ventilador y LED sin dato registrado (null)"
+  },
+  "entrada": {
+    "componente": "TPS26600PWPR",
+    "divisor_ohm": {
+      "RUV1": 100000,
+      "RUV2": 4420,
+      "RUV3": 9090
+    },
+    "tolerancia_resistencias": 0.01,
+    "rilim_ohm": 6040,
+    "cdvdt_nf": 22,
+    "rmode_ohm": 402000,
+    "rimon_ohm": 10000,
+    "tvs": "SMAJ26CA",
+    "modo": "402 kΩ de MODE a RTN: limitación activa con enclavamiento; se rearma retirando la alimentación",
+    "shdn": "Sin conectar: la fuente interna lo mantiene alto (2–3,4 V a 0,1 µA) y el interruptor queda habilitado",
+    "flt": "Sin conectar: la ficha permite dejarlo flotante y pide cautela al llevarlo a lógica con entrada invertida"
+  },
+  "rail_5v": {
+    "componente": "TPS25200DRVR",
+    "rilim_ohm": 80600,
+    "en": "+3V3_LOGICA: EN no puede unirse a IN porque IN alcanzaría 12 V con el convertidor en corto",
+    "fault": "Sin conectar; el supervisor de 5 V existente baja PG al cortar"
+  },
+  "tacometro": {
+    "serie_ohm": 10000,
+    "serie_anterior_ohm": 1000,
+    "zener": "BZX84-C5V1",
+    "pullup_ohm": 33000,
+    "bajada_ohm": 18000,
+    "condensador_nf": 1
+  },
+  "valores": {
+    "RTACHS": "10k 1%"
+  },
+  "recolocaciones": {
+    "RILIM": [
+      22.4,
+      16.0
+    ]
+  },
+  "componentes": [
+    {
+      "id": "UIN",
+      "kind": "HTSSOP-16-PWP",
+      "value": "TPS26600PWPR",
+      "at": [
+        13.6,
+        21.6
+      ],
+      "referencia": "TI TPS26600PWPR",
+      "especificacion": "Interruptor de entrada 12 V: inversión hasta −60 V, corte por sobretensión y subtensión, límite 2 A y rampa de arranque",
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps2660.pdf"
+    },
+    {
+      "id": "DTVS",
+      "kind": "SMA",
+      "value": "SMAJ26CA",
+      "at": [
+        15.7,
+        28.05
+      ],
+      "referencia": "Vishay SMAJ26CA",
+      "especificacion": "TVS bidireccional 26 V entre entrada y GND",
+      "fuente": "https://www.vishay.com/docs/88390/smaj50a.pdf"
+    },
+    {
+      "id": "CIN12",
+      "kind": "C-0805",
+      "value": "1u 50V X7R",
+      "at": [
+        6.0,
+        21.8
+      ],
+      "especificacion": "Desacoplo de entrada IN–GND, 50 V"
+    },
+    {
+      "id": "COUT12",
+      "kind": "C-0805",
+      "value": "1u 50V X7R",
+      "at": [
+        17.1,
+        8.85
+      ],
+      "especificacion": "Desacoplo de salida OUT–GND, 50 V"
+    },
+    {
+      "id": "RUV1",
+      "kind": "R-0805",
+      "value": "100k 1%",
+      "at": [
+        22.4,
+        10.15
+      ],
+      "especificacion": "Divisor de umbrales: IN–UVLO"
+    },
+    {
+      "id": "RUV2",
+      "kind": "R-0805",
+      "value": "4k42 1%",
+      "at": [
+        22.4,
+        12.1
+      ],
+      "especificacion": "Divisor de umbrales: UVLO–OVP"
+    },
+    {
+      "id": "RUV3",
+      "kind": "R-0805",
+      "value": "9k09 1%",
+      "at": [
+        14.45,
+        25.4
+      ],
+      "especificacion": "Divisor de umbrales: OVP–RTN"
+    },
+    {
+      "id": "RILIM12",
+      "kind": "R-0805",
+      "value": "6k04 1%",
+      "at": [
+        17.9,
+        25.4
+      ],
+      "especificacion": "Límite de corriente de entrada: 12/6,04 kΩ"
+    },
+    {
+      "id": "CDVDT",
+      "kind": "C-0805",
+      "value": "22n X7R",
+      "at": [
+        20.6,
+        27.45
+      ],
+      "especificacion": "Rampa de salida dVdT–RTN"
+    },
+    {
+      "id": "RMODE",
+      "kind": "R-0805",
+      "value": "402k 1%",
+      "at": [
+        22.4,
+        14.05
+      ],
+      "especificacion": "MODE–RTN: limitación con enclavamiento"
+    },
+    {
+      "id": "RIMON",
+      "kind": "R-0805",
+      "value": "10k 1%",
+      "at": [
+        13.6,
+        8.85
+      ],
+      "especificacion": "IMON–RTN: 0,78 V/A nominales"
+    },
+    {
+      "id": "TPIMON",
+      "kind": "TP-1mm",
+      "value": "UIN_IMON",
+      "at": [
+        19.0,
+        23.0
+      ],
+      "especificacion": "Punto de prueba de UIN_IMON"
+    },
+    {
+      "id": "UOVP5",
+      "kind": "WSON-6-DRV",
+      "value": "TPS25200DRVR",
+      "at": [
+        26.0,
+        3.2
+      ],
+      "referencia": "TI TPS25200DRVR",
+      "especificacion": "Protección del rail de 5 V: limita la salida a 5,4 V y corta por encima de 7,6 V; soporta 20 V en la entrada",
+      "fuente": "https://www.ti.com/lit/ds/symlink/tps25200.pdf"
+    },
+    {
+      "id": "CIN5",
+      "kind": "C-0805",
+      "value": "1u 25V X7R",
+      "at": [
+        31.2,
+        2.2
+      ],
+      "especificacion": "Desacoplo IN–GND del TPS25200"
+    },
+    {
+      "id": "RILIM5",
+      "kind": "R-0805",
+      "value": "80k6 1%",
+      "at": [
+        31.2,
+        4.4
+      ],
+      "especificacion": "Límite de corriente del rail de 5 V: fila de 80,6 kΩ de la ficha"
+    },
+    {
+      "id": "DTACH",
+      "kind": "SOT-23",
+      "value": "BZX84-C5V1",
+      "at": [
+        35.0,
+        14.4
+      ],
+      "referencia": "Nexperia BZX84-C5V1",
+      "especificacion": "Limitador de la entrada del Schmitt del tacómetro: ánodo (1) a GND, cátodo (3) a TACH_FILTRADO, pin 2 sin conexión",
+      "fuente": "https://assets.nexperia.com/documents/data-sheet/BZX84_SER.pdf"
+    },
+    {
+      "id": "TPVAL",
+      "kind": "TP-1mm",
+      "value": "VALIDO",
+      "at": [
+        70.6,
+        17.1
+      ],
+      "especificacion": "Punto de prueba de VALIDO"
+    },
+    {
+      "id": "TPCUAL",
+      "kind": "TP-1mm",
+      "value": "CUALIFICADO",
+      "at": [
+        50.1,
+        11.9
+      ],
+      "especificacion": "Punto de prueba de CUALIFICADO"
+    },
+    {
+      "id": "TPEN",
+      "kind": "TP-1mm",
+      "value": "GROVE_EN",
+      "at": [
+        77.1,
+        21.8
+      ],
+      "especificacion": "Punto de prueba de GROVE_EN"
+    },
+    {
+      "id": "TPWDO",
+      "kind": "TP-1mm",
+      "value": "WDO_N",
+      "at": [
+        68.1,
+        11.9
+      ],
+      "especificacion": "Punto de prueba de WDO_N"
+    },
+    {
+      "id": "TPPG",
+      "kind": "TP-1mm",
+      "value": "PG_LOGICA",
+      "at": [
+        58.9,
+        6.1
+      ],
+      "especificacion": "Punto de prueba de PG_LOGICA"
+    },
+    {
+      "id": "TP5V",
+      "kind": "TP-1mm",
+      "value": "+5V_BUCK",
+      "at": [
+        26.4,
+        15.0
+      ],
+      "especificacion": "Punto de prueba de +5V_BUCK"
+    },
+    {
+      "id": "TPGND",
+      "kind": "TP-1mm",
+      "value": "GND",
+      "at": [
+        45.0,
+        15.8
+      ],
+      "especificacion": "Punto de prueba de GND"
+    }
+  ],
+  "traslados": {
+    "F12:salida": "+12V_ENTRADA",
+    "FFAN:entrada": "+12V_PROTEGIDO",
+    "FLED:entrada": "+12V_PROTEGIDO",
+    "FBUCK:entrada": "+12V_PROTEGIDO",
+    "FCTRL:entrada": "+12V_PROTEGIDO",
+    "DCDC:3": "+5V_BUCK_BRUTO"
+  },
+  "redes": {
+    "+12V_ENTRADA": [
+      "UIN:1",
+      "UIN:2",
+      "CIN12:2",
+      "DTVS:1",
+      "RUV1:1"
+    ],
+    "+12V_PROTEGIDO": [
+      "UIN:15",
+      "UIN:16",
+      "COUT12:1"
+    ],
+    "UIN_UVLO": [
+      "UIN:3",
+      "RUV1:2",
+      "RUV2:1"
+    ],
+    "UIN_OVP": [
+      "UIN:5",
+      "RUV2:2",
+      "RUV3:1"
+    ],
+    "UIN_RTN": [
+      "UIN:8",
+      "UIN:17",
+      "RUV3:2",
+      "RMODE:2",
+      "RILIM12:2",
+      "RIMON:2",
+      "CDVDT:2"
+    ],
+    "UIN_MODE": [
+      "UIN:6",
+      "RMODE:1"
+    ],
+    "UIN_ILIM": [
+      "UIN:11",
+      "RILIM12:1"
+    ],
+    "UIN_IMON": [
+      "UIN:10",
+      "RIMON:1",
+      "TPIMON:1"
+    ],
+    "UIN_DVDT": [
+      "UIN:12",
+      "CDVDT:1"
+    ],
+    "+5V_BUCK_BRUTO": [
+      "UOVP5:6",
+      "CIN5:1"
+    ],
+    "OVP5_ILIM": [
+      "UOVP5:2",
+      "RILIM5:1"
+    ]
+  },
+  "ampliaciones": {
+    "GND": [
+      "UIN:9",
+      "CIN12:1",
+      "DTVS:2",
+      "COUT12:2",
+      "UOVP5:5",
+      "UOVP5:7",
+      "CIN5:2",
+      "RILIM5:2",
+      "DTACH:1",
+      "TPGND:1"
+    ],
+    "+5V_BUCK": [
+      "UOVP5:1",
+      "TP5V:1"
+    ],
+    "+3V3_LOGICA": [
+      "UOVP5:4"
+    ],
+    "TACH_FILTRADO": [
+      "DTACH:3"
+    ],
+    "VALIDO": [
+      "TPVAL:1"
+    ],
+    "CUALIFICADO": [
+      "TPCUAL:1"
+    ],
+    "GROVE_EN": [
+      "TPEN:1"
+    ],
+    "WDO_N": [
+      "TPWDO:1"
+    ],
+    "PG_LOGICA": [
+      "TPPG:1"
+    ]
+  },
+  "puertos": {
+    "JENT": {
+      "ref": "J8",
+      "at": [
+        7.0,
+        19.5
+      ],
+      "vertical": false,
+      "nets": [
+        "+12V_ENTRADA"
+      ],
+      "correspondencia": [
+        "F12:salida"
+      ]
+    },
+    "JPROT": {
+      "ref": "J9",
+      "at": [
+        19.2,
+        19.7
+      ],
+      "vertical": false,
+      "nets": [
+        "+12V_PROTEGIDO"
+      ],
+      "correspondencia": [
+        "FFAN:entrada | FLED:entrada | FBUCK:entrada | FCTRL:entrada"
+      ]
+    }
+  },
+  "terminales_nc": [
+    "UIN:4",
+    "UIN:7",
+    "UIN:13",
+    "UIN:14",
+    "UOVP5:3",
+    "DTACH:2"
+  ],
+  "cobre": {
+    "espesor_exterior_um": 35,
+    "clasificacion_espesor": "Supuesto, como en C3-E1; apilado sin fabricante",
+    "metodo": "IPC-2221, capa exterior: I = 0,048 · ΔT^0,44 · A^0,725 (A en mil²)",
+    "calentamiento_max_c": 20,
+    "redes": {
+      "+12V_ENTRADA": {
+        "ancho_mm": 1.0,
+        "corriente_a": 2.35,
+        "origen": "Límite máximo calculado del TPS26600"
+      },
+      "+12V_PROTEGIDO": {
+        "ancho_mm": 1.0,
+        "corriente_a": 2.35,
+        "origen": "Límite máximo calculado del TPS26600"
+      },
+      "+12V_LED": {
+        "ancho_mm": 0.5,
+        "corriente_a": 1.0,
+        "origen": "FLED"
+      },
+      "LED_NEG_CONMUTADO": {
+        "ancho_mm": 0.5,
+        "corriente_a": 1.0,
+        "origen": "FLED; en Q6 iba a 0,18 mm"
+      },
+      "+12V_BUCK": {
+        "ancho_mm": 0.5,
+        "corriente_a": 1.5,
+        "origen": "FBUCK"
+      },
+      "+12V_FAN_PRE_CORTE": {
+        "ancho_mm": 0.5,
+        "corriente_a": 0.5,
+        "origen": "FFAN"
+      },
+      "+12V_FAN": {
+        "ancho_mm": 0.5,
+        "corriente_a": 0.5,
+        "origen": "FFAN"
+      },
+      "+5V_BUCK_BRUTO": {
+        "ancho_mm": 0.5,
+        "corriente_a": 1.3,
+        "origen": "Límite máximo del TPS25200 con 80,6 kΩ"
+      },
+      "+5V_BUCK": {
+        "ancho_mm": 0.4,
+        "corriente_a": 1.3,
+        "origen": "Límite máximo del TPS25200 con 80,6 kΩ; en Q6 iba a 0,18 mm"
+      },
+      "+5V_MIST": {
+        "ancho_mm": 0.3,
+        "corriente_a": 0.565,
+        "origen": "Límite máximo del TPS2553 con 49,9 kΩ; en Q6 iba a 0,18 mm"
+      }
+    },
+    "enlaces_directos": [
+      {
+        "desde": "JENT:1",
+        "hasta": "UIN:1",
+        "vias": false,
+        "funcion": "Camino de carga de entrada"
+      },
+      {
+        "desde": "JPROT:1",
+        "hasta": "UIN:16",
+        "vias": false,
+        "funcion": "Camino de carga de salida"
+      },
+      {
+        "desde": "DTVS:1",
+        "hasta": "JENT:1",
+        "ancho_mm": 0.5,
+        "vias": true,
+        "funcion": "TVS unido al pad de entrada, no a un pin del interruptor; pasa por la capa inferior bajo el integrado para no ocupar el canal de sus pines",
+        "paso_mm": [
+          12.6,
+          20.4
+        ]
+      },
+      {
+        "desde": "CIN5:1",
+        "hasta": "DCDC:3",
+        "vias": true,
+        "funcion": "Salida del convertidor hasta el desacoplo de la protección de 5 V"
+      },
+      {
+        "desde": "UOVP5:6",
+        "hasta": "CIN5:1",
+        "ancho_mm": 0.3,
+        "vias": false,
+        "funcion": "Cuello corto hasta el pin IN de paso 0,65 mm"
+      }
+    ],
+    "terminales_finos": {
+      "UIN:2": 0.18,
+      "UIN:15": 0.18,
+      "CIN12:2": 0.5,
+      "RUV1:1": 0.18,
+      "COUT12:1": 0.5,
+      "RSUPH:1": 0.18,
+      "RFAULTUP:1": 0.18,
+      "UOVP5:1": 0.3,
+      "TP5V:1": 0.18,
+      "RTACH:1": 0.18,
+      "RDIS:1": 0.18,
+      "RFANH:1": 0.18
+    },
+    "nota_finos": "Derivaciones sin corriente de carga y cuellos cortos en pines de paso 0,65 mm; un terminal fino es siempre un extremo, nunca el paso hacia otro",
+    "via_mm": [
+      0.6,
+      0.3
+    ],
+    "metalizado_via_um": 25,
+    "clasificacion_metalizado": "Supuesto",
+    "cuello_max_mm": 1.0,
+    "terminales_de_carga": {
+      "+12V_ENTRADA": [
+        "JENT:1",
+        "UIN:1",
+        "UIN:2"
+      ],
+      "+12V_PROTEGIDO": [
+        "UIN:16",
+        "UIN:15",
+        "JPROT:1"
+      ],
+      "+12V_LED": [
+        "JPOWER:4",
+        "JLEDPCB:1"
+      ],
+      "LED_NEG_CONMUTADO": [
+        "JLEDPCB:2",
+        "QLED:D"
+      ],
+      "+12V_BUCK": [
+        "JPOWER:3",
+        "DCDC:1"
+      ],
+      "+12V_FAN_PRE_CORTE": [
+        "JPOWER:2",
+        "QFAN:S"
+      ],
+      "+12V_FAN": [
+        "QFAN:D",
+        "JFAN:2"
+      ],
+      "+5V_BUCK_BRUTO": [
+        "DCDC:3",
+        "UOVP5:6"
+      ],
+      "+5V_BUCK": [
+        "UOVP5:1",
+        "UMIST:1",
+        "ISOPWM:8",
+        "BUFLED:5"
+      ],
+      "+5V_MIST": [
+        "UMIST:6",
+        "JMIST:2"
+      ]
+    },
+    "nota_cuello": "Puente entre pines contiguos de un mismo terminal: la fórmula de pista larga no le aplica"
+  },
+  "planos": {
+    "alivio_termico_pasantes": true,
+    "separacion_alivio_mm": 0.3,
+    "ancho_radio_mm": 0.4,
+    "paso_minimo_mm": 0.3,
+    "resolucion_mm": 0.05,
+    "criterio": "Todo terminal de un plano debe seguir unido al resto tras estrechar el cobre el paso mínimo"
+  },
+  "perfil_fabricacion_supuesto": {
+    "clasificacion": "Supuesto genérico de cuatro capas; fabricante sin elegir",
+    "pista_min_mm": 0.127,
+    "separacion_min_mm": 0.127,
+    "taladro_min_mm": 0.3,
+    "corona_min_mm": 0.13,
+    "borde_min_mm": 0.25
+  },
+  "medidas": {
+    "umbral_sobretension_v": null,
+    "umbral_subtension_v": null,
+    "limite_corriente_a": null,
+    "rampa_arranque_ms": null,
+    "consumo_total_a": null,
+    "tension_limitada_5v": null,
+    "nivel_alto_tacometro_v": null,
+    "calentamiento_interruptor_c": null
+  },
+  "puntos_de_medida": {
+    "tension_entrada": "J8 (+12V_ENTRADA)",
+    "tension_protegida": "J9 (+12V_PROTEGIDO)",
+    "corriente_total": "TPIMON respecto a RTN (≈ GND): 0,78 V/A nominales",
+    "rail_5v": "TP5V",
+    "GND": "TPGND",
+    "PG_LOGICA": "TPPG",
+    "WDO_N": "TPWDO",
+    "VALIDO": "TPVAL",
+    "CUALIFICADO": "TPCUAL",
+    "PERMISO": "TP1 (TPPERM, Q6)",
+    "GROVE_EN": "TPEN",
+    "GROVE_FAULT_N": "J6 pad 2",
+    "WDI": "J7 pad 1",
+    "tension_carga": "J3 pad 2 (+5V_MIST)"
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/compilar_control_c3.py",
+      "sha256": "517ed71278154529b7301ae850fc4c95633f68ec72c6792eede13dd9cf9fd7d7"
+    },
+    {
+      "ruta": "cad/corte_independiente_q4.py",
+      "sha256": "553359ea59a9232b70044726c7d9ee98a8c164505530602c12ce6bfa506dc49d"
+    },
+    {
+      "ruta": "cad/huellas_q6/SM8-DCT.kicad_mod",
+      "sha256": "3751634722acf5d082ff420585d36df4b923f3df49e76c94521a46f2fb9590f5"
+    },
+    {
+      "ruta": "cad/huellas_q6/TP-1mm.kicad_mod",
+      "sha256": "590f8bf23a6f3aab0484b88b08518909c34420873699be185fce25f1e62a8116"
+    },
+    {
+      "ruta": "cad/huellas_q6/VSON-8-DRB.kicad_mod",
+      "sha256": "d3a3c2322ae75d69ded92a624bda1325b4a09ec4fbe1a740b94c6641a21af6dd"
+    },
+    {
+      "ruta": "cad/huellas_q7/HTSSOP-16-PWP.kicad_mod",
+      "sha256": "bc3064bc8e43a37123b9af5a70af446914b79b6bc40e91b8b933b48c4e561f9d"
+    },
+    {
+      "ruta": "cad/huellas_q7/SMA.kicad_mod",
+      "sha256": "e3bf4dec915f26aa7701dcb6419c7bbc480ce1369f7e6e7a8c7fef5ab95689dd"
+    },
+    {
+      "ruta": "cad/huellas_q7/WSON-6-DRV.kicad_mod",
+      "sha256": "7c1f214825b97da4e98733f71a3387e91e70b536f349f7d34acbf98166f62a07"
+    },
+    {
+      "ruta": "cad/normalizar_electronica_c3.py",
+      "sha256": "050a6c45b82eb009e5b220cdd1df057422cf79f78156dbda79c28a13263197a4"
+    },
+    {
+      "ruta": "cad/preparar_contrato_electrico_c3.py",
+      "sha256": "7458068ee6685d854fe1908035d0a594e172809dcd50e9201f3b37bc7ecbf917"
+    },
+    {
+      "ruta": "cad/preparar_corte_q6.py",
+      "sha256": "2c6aeb55335bae14c0c06ee5cb03edd36cc6c1d39d4f5accec083c9aa4fe098a"
+    },
+    {
+      "ruta": "cad/preparar_electronica_c3.py",
+      "sha256": "2fc9f9ee9702b3c65e33b2d63254ddec1f000d47a4f43d5896b09d59d87f353f"
+    },
+    {
+      "ruta": "cad/preparar_grove_q3.py",
+      "sha256": "d79db391585b00ded2d1533c239fdded42f989cbc1b850a1ea03f36565b49d3b"
+    },
+    {
+      "ruta": "cad/preparar_placa_arnes_c2.py",
+      "sha256": "025e89515f7f6bb0e0cb671a79a112075fab4e92680cc813148abcbcec3a62c5"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "cad/rutear_electronica_c3.py",
+      "sha256": "c9386069a45f082ad70461816f75f9f1253d5129f9c17610a87f6ba580040ec2"
+    },
+    {
+      "ruta": "cad/supervision_grove_q2.py",
+      "sha256": "cf3aa882bf75fe7741b9e311556a62095dda1974c07c8cb6d90883b9719b8ca2"
+    },
+    {
+      "ruta": "data/c3-electronica.json",
+      "sha256": "70b669689708148b8139355e13edb9904f93bb7b43b3669cd49fdd618f0886ab"
+    },
+    {
+      "ruta": "data/control-coordinado-q5.json",
+      "sha256": "fc4036cc604f98c3bd0e4de1e4ce0d89337362badcdaa5a8898442bcb29f940e"
+    },
+    {
+      "ruta": "data/corte-circuito-q6.json",
+      "sha256": "b07859d2705e24ce5240cf72443ef06f07e5063b0f9dc14a5fc96f85074d3540"
+    },
+    {
+      "ruta": "data/corte-independiente-q4.json",
+      "sha256": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8"
+    },
+    {
+      "ruta": "data/electronica-grove-q3.json",
+      "sha256": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f"
+    },
+    {
+      "ruta": "data/fichas-control-niebla-q1.json",
+      "sha256": "b166f27dd6ac31eb45c36f9371ce9bc13cc8419bfb75a0c07900a30ab4e7e43c"
+    },
+    {
+      "ruta": "data/fichas-corte-q4.json",
+      "sha256": "3ca8a2ed0ad4899bfb1f55282c2cb8ee3b69a6ed64cc1304ab34b9ca679d839c"
+    },
+    {
+      "ruta": "data/fichas-corte-q6.json",
+      "sha256": "9e44c1da56704544567dab46247ae6a2a46f25fa164bd1a8ad72acb0de32e7fb"
+    },
+    {
+      "ruta": "data/fichas-grove-q3.json",
+      "sha256": "1a856c51e5c5224d1c7f2dcca7f86c34c80c8b295e5fd704a969fd58895055f9"
+    },
+    {
+      "ruta": "data/fichas-proteccion-q7.json",
+      "sha256": "1563e87c323ca6a0ce4f75e08423ffc8930878dd8395aa49759ee0bce0054d27"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/sn74lvc1g74.pdf",
+      "sha256": "e46a5a867fec742290000dca5ed3b291535f3c4418ef2ae267acc4ab51b26d8a"
+    },
+    {
+      "ruta": "data/fuentes/c3-q4/tps3431.pdf",
+      "sha256": "99bf5dbfffe06e8f85d9a86cfb777a0151e85b4a103033bc025f4897a0bdc6f3"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc1g02.pdf",
+      "sha256": "38895735614b7fee3e6ccee1c02026dc1256ff83da5375cdcc4022ad84460d0f"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc1g11.pdf",
+      "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/sn74lvc2g17.pdf",
+      "sha256": "624dbe55679d2fed4123b0d7708cd0d295efcc78de395e71a0caf5cd13cbc216"
+    },
+    {
+      "ruta": "data/fuentes/c3-q6/tps3808.pdf",
+      "sha256": "74d889c0f68af88032f1633c26381817cc03e10d9fd3b4c177a044ad3ed86eed"
+    },
+    {
+      "ruta": "data/fuentes/c3-q7/bzx84.pdf",
+      "sha256": "e6278027e055c1b077d2fb733903d60f3fd66724e45a310a7501c69edb99ddb9"
+    },
+    {
+      "ruta": "data/fuentes/c3-q7/smaj.pdf",
+      "sha256": "b8617e715805bb3293892c4636279eac57c1ef18e8c87a481cec1b802731b72d"
+    },
+    {
+      "ruta": "data/fuentes/c3-q7/tps25200.pdf",
+      "sha256": "fafdb867c456a2b24ef4fe5908e7d6da75703c0f24a36f984864d1d2daf9cd4a"
+    },
+    {
+      "ruta": "data/fuentes/c3-q7/tps2660.pdf",
+      "sha256": "b781cbce51984715771bde540df2b36404b4fae4b41e27166c84c19b6598e1de"
+    },
+    {
+      "ruta": "data/supervision-grove-q2.json",
+      "sha256": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42"
+    },
+    {
+      "ruta": "electronica/c3-e1/colocacion.json",
+      "sha256": "955565eed187f3be94766783716fe48d1a445ce215a859a74a0698290957792f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/boton.h",
+      "sha256": "f0da4a1abcc4fd816539e8fc25b19c8d653801a44a4807a93f28a6f63525f010"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/control.h",
+      "sha256": "cf3a7d6ec0899d41de7908c31aa7f847612341f8417adef8d42cd47f08ccae1f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/gtwind_c3_e1.ino",
+      "sha256": "65f57593c301a20a7c2fecd6b9a27367c89edb98fd5072da89d4a17abec59318"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_e1/perfil.h",
+      "sha256": "f91ada93b84be87b12b1093efcf196402bd7755dceb5239abf3c488b701027ef"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/README.md",
+      "sha256": "eb050d33a8e8034ac783d4d20ebc9935325f574f1c0d108ba8a754d20c55b9ca"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/ajustes_q5.h",
+      "sha256": "97808246642bc2ad228dfab49d300c055db4e06a508c53bccf17899b2e3dc92f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/control.h",
+      "sha256": "d1493254660d363c8b75bb81a6830b1e6e1362f68ede39416ae6262e4f7f7381"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/coordinador.h",
+      "sha256": "950ec300806f1c8274edbc1dd7984059c178a079744a1dbe7e8c8a03fa688b53"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/gtwind_c3_q5.ino",
+      "sha256": "aba3b13ab88cc8844891e31d1f6f01eac3e47e711d6ae7d624570863397e1cf4"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/latido.h",
+      "sha256": "e94c587dbad248418e63eba06c7a77eb12316943aa82031a4d83e5d976487426"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/perfil.h",
+      "sha256": "1b5840c9e510f2d44fddeed24bf043b35d847bf6d10b6b8d798977d584ed898a"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/C-0805.kicad_mod",
+      "sha256": "99fff2e6692af4126feb9f9ebdfd454834bf414b13d04be0d075dffc23cfbd02"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/R-0805.kicad_mod",
+      "sha256": "34ef5a7238e8aa2622071b1ded0ce1aaaf9fd5fd2fa2d5e9914f8ee250ac3f7c"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOIC-8.kicad_mod",
+      "sha256": "c11287038ffba034da8faed0c90c4ef9d7d34bb728d370c841215c275677dcaf"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-5.kicad_mod",
+      "sha256": "559f4c60fd9a2f3b575b5c4efb9bcb51863ea2c8e3837c27504059c8fa704827"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23-6.kicad_mod",
+      "sha256": "fa43b3b798136815af9733d3fe45e1547111765e49c0274d86c8ea7942f8e63b"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/SOT-23.kicad_mod",
+      "sha256": "db5b998f0d36708205a4b8edc0db1501deb0246a81b52e9cb036cfd58b7570d3"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TO-220.kicad_mod",
+      "sha256": "d736a000415c944a7f1f47f396c126a4b78c9a96d6f81223ba1df51c9352f2af"
+    },
+    {
+      "ruta": "outputs/c2-placa-arnes-20261003/fuentes/TSR-1.kicad_mod",
+      "sha256": "c2ef3bce5e591cd4ca4d1afbbc107ed98fb273d4b69d78f4389f4fc13536dc67"
+    }
+  ]
+}

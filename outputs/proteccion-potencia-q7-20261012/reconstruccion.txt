@@ -1,0 +1,1 @@
+{"revision": "C3-Q7", "resultado": "superado", "paquete": "outputs/proteccion-potencia-q7-20261012/proteccion-potencia-c3-q7.zip", "reconstruccion": false, "placa_ruteada": true, "DRC": 0, "niebla": "OFF"}

@@ -1,0 +1,271 @@
+{
+  "revision": "C3-Q7",
+  "consulta": "2026-10-12",
+  "tipo": "DATOS_DE_FABRICANTE_Y_LIMITES_DE_APLICACION",
+  "interruptor_entrada": {
+    "componente": "TPS26600",
+    "referencia_pedido": "TPS26600PWPR",
+    "documento": "SLVSDG2G",
+    "secciones": [
+      "6",
+      "7.1",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "9.3.1",
+      "9.3.2",
+      "9.3.3",
+      "9.3.4",
+      "9.3.5",
+      "10.4",
+      "11.1",
+      "12.1"
+    ],
+    "archivo": "data/fuentes/c3-q7/tps2660.pdf",
+    "pinout_pwp": {
+      "1": "IN",
+      "2": "IN",
+      "3": "UVLO",
+      "4": "NC",
+      "5": "OVP",
+      "6": "MODE",
+      "7": "SHDN",
+      "8": "RTN",
+      "9": "GND",
+      "10": "IMON",
+      "11": "ILIM",
+      "12": "dVdT",
+      "13": "NC",
+      "14": "FLT",
+      "15": "OUT",
+      "16": "OUT",
+      "17": "PowerPAD, RTN"
+    },
+    "entrada_absoluta_v": {
+      "min": -60,
+      "max": 62
+    },
+    "entrada_recomendada_v": {
+      "min": -55,
+      "max": 60
+    },
+    "operacion_v": {
+      "min": 4.2,
+      "max": 60
+    },
+    "uvlo_subida_v": {
+      "min": 1.175,
+      "typ": 1.19,
+      "max": 1.225
+    },
+    "uvlo_bajada_v": {
+      "min": 1.08,
+      "typ": 1.1,
+      "max": 1.125
+    },
+    "ovp_subida_v": {
+      "min": 1.17,
+      "typ": 1.19,
+      "max": 1.225
+    },
+    "ovp_bajada_v": {
+      "min": 1.085,
+      "typ": 1.1,
+      "max": 1.125
+    },
+    "fuga_uvlo_ovp_na": 100,
+    "ovp_externo_max_v": 55,
+    "retardo_corte_ovp_us": 6,
+    "limite_formula": "I(OL) = 12 / R(ILIM) con R en kΩ (ecuación 3)",
+    "limite_filas_a": {
+      "12000": {
+        "min": 0.95,
+        "typ": 1.0,
+        "max": 1.05
+      },
+      "8000": {
+        "min": 1.425,
+        "typ": 1.5,
+        "max": 1.575
+      },
+      "5360": {
+        "min": 2.11,
+        "typ": 2.23,
+        "max": 2.35
+      }
+    },
+    "rilim_ohm": {
+      "min": 5360,
+      "max": 120000
+    },
+    "disparo_rapido": "1,87 × I(OL) + 0,015 A",
+    "ron_mohm": {
+      "a_25c_max": 160,
+      "a_85c_max": 210,
+      "menos40_a_125c_max": 250,
+      "typ": 150
+    },
+    "rampa_formula": "tdVdT = 8 × 10³ × V(IN) × C(dVdT) (ecuación 2)",
+    "cdvdt_min_nf": 10,
+    "imon_ua_por_a": {
+      "min": 72,
+      "typ": 78.28,
+      "max": 85
+    },
+    "imon_rango": "0,1 A ≤ I(OUT) ≤ 2 A; tensión máxima útil min(VIN − 1,5 V, 4 V)",
+    "shdn_salida_v": {
+      "min": 2.0,
+      "typ": 2.7,
+      "max": 3.4
+    },
+    "shdn_habilita_v": 1.0,
+    "modo": {
+      "abierto": "Disyuntor con reintento (TPS26600)",
+      "a_RTN": "Limitación activa con reintento",
+      "402k_a_RTN": "Limitación activa con enclavamiento"
+    },
+    "reintento_termico_ms": 512,
+    "corte_termico_c": 157,
+    "rth_ja_pwp_c_w": 38.6,
+    "capacidad_externa_min_uf": 0.1,
+    "capacidad_entrada_con_tvs_uf": 1.0,
+    "pendiente_bajada_max_v_us": 20,
+    "rtn": "RTN es la referencia interna; unir RTN a GND anula la protección de inversión y destruye el dispositivo con entrada invertida (9.3.5.5, 10.4)",
+    "termica": "RθJA de la tabla 7.4 corresponde a la placa JEDEC con la almohadilla soldada a un plano RTN con vías; Q7 no tiene ese plano"
+  },
+  "proteccion_5v": {
+    "componente": "TPS25200",
+    "referencia_pedido": "TPS25200DRVR",
+    "documento": "SLVSCJ0F",
+    "secciones": [
+      "4",
+      "5.1",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6"
+    ],
+    "archivo": "data/fuentes/c3-q7/tps25200.pdf",
+    "pinout_drv": {
+      "1": "OUT",
+      "2": "ILIM",
+      "3": "FAULT",
+      "4": "EN",
+      "5": "GND",
+      "6": "IN",
+      "7": "PowerPAD, GND"
+    },
+    "entrada_absoluta_v": 20,
+    "salida_en_ilim_fault_absoluta_v": 7,
+    "operacion_v": {
+      "min": 2.5,
+      "max": 6.5
+    },
+    "limitacion_salida_v": {
+      "min": 5.25,
+      "typ": 5.4,
+      "max": 5.55
+    },
+    "corte_sobretension_v": {
+      "min": 6.8,
+      "typ": 7.6,
+      "max": 8.45
+    },
+    "retardo_corte_us_referencia": 0.6,
+    "en_subida_max_v": 1.9,
+    "en_bajada_min_v": 0.6,
+    "en": "No puede quedar flotante; si se une a VIN debe limitarse por debajo del máximo absoluto",
+    "rds_mohm": {
+      "typ": 60,
+      "a_25c_max": 70,
+      "menos40_a_125c_max": 99
+    },
+    "rilim_ohm": {
+      "min": 33000,
+      "max": 1100000
+    },
+    "limite_filas_ma": {
+      "80600": {
+        "min": 1110,
+        "typ": 1206,
+        "max": 1300
+      },
+      "150000": {
+        "min": 590,
+        "typ": 647,
+        "max": 710
+      },
+      "56000": {
+        "min": 1620,
+        "typ": 1740,
+        "max": 1860
+      }
+    },
+    "descarga_ohm": {
+      "typ": 480,
+      "max": 625
+    },
+    "subtension_v": {
+      "typ": 2.35,
+      "max": 2.45
+    },
+    "rth_ja_c_w": 66.5,
+    "nota": "Compatible pin a pin con TPS2553 según la ficha, en encapsulado DRV; Q7 lo añade aguas arriba y conserva el TPS2553DBVR-1"
+  },
+  "tvs": {
+    "componente": "SMAJ26CA",
+    "documento": "Vishay 88390, 09-ene-2024",
+    "archivo": "data/fuentes/c3-q7/smaj.pdf",
+    "bidireccional": true,
+    "tension_reposo_v": 26,
+    "ruptura_v": {
+      "min": 28.9,
+      "max": 31.9
+    },
+    "corriente_ensayo_ma": 1.0,
+    "fuga_max_ua": 1.0,
+    "pico_10_1000_a": 9.5,
+    "limitacion_max_v": 42.1,
+    "potencia_pico_w": 400,
+    "nota": "Fila SMAJ26A; el sufijo CA aplica las mismas características en ambos sentidos"
+  },
+  "zener_tacometro": {
+    "componente": "BZX84-C5V1",
+    "documento": "Nexperia BZX84_SER rev. 7, 1-ene-2023",
+    "archivo": "data/fuentes/c3-q7/bzx84.pdf",
+    "pinout_sot23": {
+      "1": "ánodo",
+      "2": "sin conexión",
+      "3": "cátodo"
+    },
+    "vz_5ma_v": {
+      "min": 4.8,
+      "max": 5.4
+    },
+    "rdif_1ma_ohm_max": 480,
+    "fuga_ua_max": 2,
+    "fuga_a_v": 2,
+    "nota": "La ficha sólo garantiza la fuga a 2 V y 25 °C; entre 2 V y la tensión de trabajo el codo no tiene dato garantizado"
+  },
+  "schmitt_tacometro": {
+    "componente": "SN74LVC2G17",
+    "origen": "data/fichas-corte-q6.json",
+    "vt_mas_max_v_3v0": 2.0,
+    "entrada_max_recomendada_v": 5.5,
+    "origen_entrada": "Guías C3-E1 y fichas Q3: entradas LVC tolerantes hasta 5,5 V"
+  },
+  "huellas": {
+    "HTSSOP-16-PWP": "PWP0016A, ejemplo de huella 4214868/A en SLVSDG2G: 16 × 1,5 × 0,45 mm, filas a 5,8 mm, paso 0,65 mm; almohadilla térmica simplificada a la abertura expuesta de 3,3 × 3,3 mm, sin el metal cubierto ni vías",
+    "WSON-6-DRV": "DRV0006A, ejemplo de huella 4222173/C en SLVSCJ0F: 6 × 0,45 × 0,3 mm, filas a 1,95 mm, paso 0,65 mm; almohadilla térmica 1,0 × 1,6 mm sin vías",
+    "SMA": "DO-214AC, disposición de pads de Vishay 88390: pads 1,7 × 1,7 mm (mínimos 1,52 × 1,68), separación 1,88 mm, 5,28 mm de extremo a extremo"
+  },
+  "restricciones": [
+    "Los valores de ficha describen condiciones de ensayo del fabricante; no son umbrales ni tiempos instalados.",
+    "El límite de corriente con 6,04 kΩ se calcula con la ecuación 3 y la tolerancia relativa de la fila de 5,36 kΩ; no es una fila garantizada.",
+    "La resistencia térmica de ambos interruptores es la de la placa de ensayo del fabricante; Q7 no reproduce su cobre.",
+    "El zener sólo tiene garantizada la fuga a 2 V; el nivel alto real del tacómetro queda por medir.",
+    "La ficha del TVS da la limitación para la onda 10/1000 µs; no se ha definido la sobretensión que debe soportar la entrada."
+  ],
+  "datos_medidos": null
+}

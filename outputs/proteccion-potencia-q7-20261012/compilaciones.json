@@ -1,0 +1,142 @@
+{
+  "revision": "C3-Q7",
+  "firmware": "C3-Q5 sin modificar",
+  "arduino_cli": "arduino-cli  Version: 1.5.1 Commit: 01f3d4f2b Date: 2026-06-05T10:21:41Z",
+  "core_esp32": "3.3.11",
+  "perfiles": {
+    "nano": {
+      "fqbn": "esp32:esp32:nano_nora:PinNumbers=byGPIONumber",
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "opciones_sdk_efectivas": [
+        "#define CONFIG_IDF_TARGET_ARCH_XTENSA 1",
+        "#define CONFIG_IDF_TARGET_ARCH \"xtensa\"",
+        "#define CONFIG_IDF_INIT_VERSION \"5.5.5\"",
+        "#define CONFIG_IDF_TARGET_ESP32S3 1",
+        "#define CONFIG_SPIRAM_MODE_OCT 1"
+      ],
+      "sdk_seleccionado": "esp32s3-libs/3.3.11/qio_opi/include/sdkconfig.h",
+      "sdk_sha256": "9918badd7ca474090cc8bc86d1437163b4a793f58d4c6eaffba3923f1c5b0966",
+      "resultado": "Sketch uses 360198 bytes (11%) of program storage space. Maximum is 3145728 bytes.\nGlobal variables use 55332 bytes (16%) of dynamic memory, leaving 272348 bytes for local variables. Maximum is 327680 bytes.",
+      "artefactos": [
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/boot_app0.bin",
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.bin",
+          "sha256": "fac75d7c84bc220ed4ca1a8367ae0d203614bf05a8b1ae8aaed6f2313e709869"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.bootloader.bin",
+          "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.elf",
+          "sha256": "f41c3e9e35c019b0a6116afffa7f1036bde4079143a2007e467399a35a227b30"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.map",
+          "sha256": "b67b225cc36f956780a4c0f5ffeda9e3cd09c313fb6b8e781dcb32a5f1148339"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.merged.bin",
+          "sha256": "d2e47c7eab941c7134129e9bead2ed8c4070cf4ab5791ada6af43657ec31b3e2"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/nano/gtwind_c3_q5.ino.partitions.bin",
+          "sha256": "a8ed437803d579ea4db97d60e6b2eac9fc8a8ffadf6cfdcd2493130b17144e40"
+        }
+      ],
+      "compilacion_superada": true
+    },
+    "n16r8": {
+      "fqbn": "esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi,PartitionScheme=app3M_fat9M_16MB,FlashMode=qio,CDCOnBoot=cdc",
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "opciones_sdk_efectivas": [
+        "#define CONFIG_IDF_TARGET_ARCH_XTENSA 1",
+        "#define CONFIG_IDF_TARGET_ARCH \"xtensa\"",
+        "#define CONFIG_IDF_INIT_VERSION \"5.5.5\"",
+        "#define CONFIG_IDF_TARGET_ESP32S3 1",
+        "#define CONFIG_SPIRAM_MODE_OCT 1"
+      ],
+      "sdk_seleccionado": "esp32s3-libs/3.3.11/qio_opi/include/sdkconfig.h",
+      "sdk_sha256": "9918badd7ca474090cc8bc86d1437163b4a793f58d4c6eaffba3923f1c5b0966",
+      "resultado": "Sketch uses 322955 bytes (10%) of program storage space. Maximum is 3145728 bytes.\nGlobal variables use 23260 bytes (7%) of dynamic memory, leaving 304420 bytes for local variables. Maximum is 327680 bytes.",
+      "artefactos": [
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/boot_app0.bin",
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.bin",
+          "sha256": "e5c457b11b220a004ef7f62377974055b7f66719052fbed3078c3b65715a5468"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.bootloader.bin",
+          "sha256": "31b3c1be45dc5a76aa85c82540d6787b675e711eaf11021a5eea7e36f469c6de"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.elf",
+          "sha256": "073c2463ae880063fd003a94898b3d77f030e24a51653e9e77c2cf49b1fb3c7e"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.map",
+          "sha256": "afcc25d8dd43e6ab218f1858790eaa29b5bc5578c06de28a3b61459a63417399"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.merged.bin",
+          "sha256": "2d1ab91daa6a31984e36fba6ffdb7793acf3ebf4dc62d44a6af3aa85f986cf0c"
+        },
+        {
+          "archivo": "outputs/proteccion-potencia-q7-20261012/firmware/n16r8/gtwind_c3_q5.ino.partitions.bin",
+          "sha256": "ace02503447d0f470692e65fa76002f2d77a92dc81cd3813d8aa66718d716da9"
+        }
+      ],
+      "compilacion_superada": true
+    }
+  },
+  "fuentes": [
+    {
+      "ruta": "firmware/gtwind_c3_q5/ajustes_q5.h",
+      "sha256": "97808246642bc2ad228dfab49d300c055db4e06a508c53bccf17899b2e3dc92f"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/alimentacion.h",
+      "sha256": "d9501f768ccd58733d82174565cfbea1f3d9a8e086ac1ca4237fd761c4522ccb"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/boton.h",
+      "sha256": "207e9e72829700ebb5602e9685538ec740595093f7bff5b197a3d3143812b050"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/control.h",
+      "sha256": "d1493254660d363c8b75bb81a6830b1e6e1362f68ede39416ae6262e4f7f7381"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/coordinador.h",
+      "sha256": "950ec300806f1c8274edbc1dd7984059c178a079744a1dbe7e8c8a03fa688b53"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/gtwind_c3_q5.ino",
+      "sha256": "aba3b13ab88cc8844891e31d1f6f01eac3e47e711d6ae7d624570863397e1cf4"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/latido.h",
+      "sha256": "e94c587dbad248418e63eba06c7a77eb12316943aa82031a4d83e5d976487426"
+    },
+    {
+      "ruta": "firmware/gtwind_c3_q5/perfil.h",
+      "sha256": "1b5840c9e510f2d44fddeed24bf043b35d847bf6d10b6b8d798977d584ed898a"
+    }
+  ],
+  "programa_cargado": false,
+  "niebla": false,
+  "wifi": false,
+  "bluetooth": false,
+  "wdi_habilitado": false,
+  "banco_seco_habilitado": false,
+  "circuito_q7": "esquema y placa candidatos; sin hardware",
+  "alcance": "Compilación sin conexión física a placas; no valida controlador real, memoria montada ni watchdog físico"
+}

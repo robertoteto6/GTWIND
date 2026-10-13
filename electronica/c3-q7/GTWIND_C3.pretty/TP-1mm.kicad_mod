@@ -1,0 +1,113 @@
+(footprint "TP-1mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bare 1.0 mm SMD test pad for bench probing; no part fitted")
+	(tags "GTWIND C3-Q6")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(layer "F.Fab")
+		(uuid "7f99d07c-0ab1-406b-8a37-deeedaced138")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TP-1mm"
+		(at 0 1.4 0)
+		(layer "F.Fab")
+		(uuid "1d026c8f-dfb7-4c80-a460-80d9cc0a31ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94ccd922-c5d6-4c5b-a71f-cf532f9fe88c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48530885-3174-43e0-82f9-de23254f3338")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "GTWIND_ID" "TPPERM"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "177e02f9-7fb4-4c25-8ea8-500ce814dc8b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.75 -0.75)
+		(end 0.75 -0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "21c8b4cc-9984-41a1-aebb-d4e14ae7a70d")
+	)
+	(fp_line
+		(start -0.75 0.75)
+		(end -0.75 -0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "84373e14-bdc6-49e6-9995-cb8761dff72e")
+	)
+	(fp_line
+		(start 0.75 -0.75)
+		(end 0.75 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "56583706-2d30-4618-832e-f09099ba2651")
+	)
+	(fp_line
+		(start 0.75 0.75)
+		(end -0.75 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a63cbde4-c715-4a92-a41e-c716802a5dc2")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(uuid "bb5c18b4-cc85-4ba1-b12e-d866f5f5224c")
+	)
+	(embedded_fonts no)
+)

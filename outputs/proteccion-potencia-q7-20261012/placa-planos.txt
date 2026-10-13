@@ -1,0 +1,2 @@
+Plotted to '/Users/robertoteto6/Documents/GTWIND/outputs/proteccion-potencia-q7-20261012/placa-planos.svg'.
+Done.

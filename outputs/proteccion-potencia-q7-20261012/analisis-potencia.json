@@ -1,0 +1,539 @@
+{
+  "revision": "C3-Q7",
+  "naturaleza": "Márgenes calculados de ficha y de la placa ruteada; sin lecturas",
+  "umbrales_entrada": {
+    "sobretension_subida_v": {
+      "min": 14.344,
+      "typ": 14.86,
+      "max": 15.581
+    },
+    "sobretension_bajada_v": {
+      "min": 13.302,
+      "typ": 13.736,
+      "max": 14.309
+    },
+    "subtension_subida_v": {
+      "min": 9.7,
+      "typ": 9.998,
+      "max": 10.476
+    },
+    "subtension_bajada_v": {
+      "min": 8.916,
+      "typ": 9.242,
+      "max": 9.62
+    },
+    "corriente_divisor_ua": 108.9,
+    "error_por_fuga_pct": 0.21,
+    "criterios": {
+      "arranca_con_tension_minima": true,
+      "no_corta_con_tension_maxima": true,
+      "se_recupera_con_tension_maxima": true,
+      "corta_antes_de_cada_limite_registrado": true,
+      "dentro_del_ajuste_externo": true,
+      "fuga_despreciable": true
+    },
+    "limite_mas_bajo_registrado_v": 20,
+    "limites_sin_dato": [
+      "tiras_LED",
+      "ventilador"
+    ]
+  },
+  "corriente_entrada": {
+    "limite_a": {
+      "min": 1.861,
+      "typ": 1.987,
+      "max": 2.115
+    },
+    "tolerancia_relativa_tomada_de_fila_5k36": 0.0538,
+    "disparo_rapido_a": 3.73,
+    "rampa_ms": 2.18,
+    "capacidad_arrancable_uf": 328,
+    "caida_a_limite_max_v": 0.529,
+    "disipacion": {
+      "1.0": {
+        "potencia_w": 0.25,
+        "calentamiento_c_placa_de_ficha": 9.7
+      },
+      "2.115": {
+        "potencia_w": 1.118,
+        "calentamiento_c_placa_de_ficha": 43.2
+      }
+    },
+    "imon_v_por_a": {
+      "min": 0.72,
+      "typ": 0.783,
+      "max": 0.85
+    },
+    "imon_v_a_limite_max": 1.8,
+    "suma_fusibles_de_rama_a": 4.0,
+    "criterios": {
+      "rilim_en_rango": true,
+      "limite_no_supera_la_fuente": true,
+      "cdvdt_admitido": true,
+      "imon_dentro_de_rango_lineal": true,
+      "condensadores_minimos": true
+    }
+  },
+  "tvs": {
+    "tension_reposo_v": 26,
+    "limitacion_max_v": 42.1,
+    "pico_a": 9.5,
+    "margen_a_maximo_absoluto_v": 19.9,
+    "criterios": {
+      "no_conduce_hasta_el_corte": true,
+      "limita_bajo_el_maximo_absoluto": true,
+      "limita_invertido_bajo_el_maximo_absoluto": true,
+      "bidireccional": true
+    }
+  },
+  "rail_5v": {
+    "limitacion_salida_v": {
+      "min": 5.25,
+      "typ": 5.4,
+      "max": 5.55
+    },
+    "corte_v": {
+      "min": 6.8,
+      "typ": 7.6,
+      "max": 8.45
+    },
+    "limite_ma": {
+      "min": 1110,
+      "typ": 1206,
+      "max": 1300
+    },
+    "salida_buck_max_calculada_v": 5.13,
+    "caida_a_limite_max_v": 0.129,
+    "salida_minima_a_limite_v": 4.771,
+    "criterios": {
+      "entrada_soporta_la_tension_de_corte_de_12v": true,
+      "buck_sano_bajo_la_limitacion": true,
+      "salida_limitada_bajo_el_maximo_de_salida": true,
+      "en_a_3v3_supera_el_umbral": true,
+      "limite_por_encima_del_interruptor_grove": true,
+      "rilim_en_rango": true,
+      "supervisor_sigue_valido_a_limite": true
+    },
+    "limites_de_las_cargas_de_5v": null,
+    "nota": "Tensiones máximas de TPS2553, ISO7710, SN74AHCT1G125 y transductor no registradas en las fichas del proyecto"
+  },
+  "tacometro": {
+    "nivel_alto_sin_carga_v": [
+      3.882,
+      4.362
+    ],
+    "corriente_falta_ma": 0.756,
+    "tension_falta_max_v": 5.4,
+    "potencia_falta_mw": 4.08,
+    "corriente_disponible_a_2v_ua": 86.9,
+    "constante_filtro_us": 10.0,
+    "criterios": {
+      "falta_bajo_el_maximo_recomendado": true,
+      "sin_zener_la_entrada_veria_12v": true,
+      "nivel_alto_supera_el_umbral_con_fuga_garantizada": true
+    },
+    "sin_dato": [
+      "Fuga del zener entre 2 V y el nivel alto",
+      "Umbral del Schmitt por encima de 3,0 V de alimentación",
+      "Tipo de salida del tacómetro del ventilador"
+    ]
+  },
+  "cobre": {
+    "metodo": "IPC-2221, capa exterior: I = 0,048 · ΔT^0,44 · A^0,725 (A en mil²)",
+    "espesor_um": 35,
+    "seccion_via_mm2": 0.0255,
+    "redes": {
+      "+12V_ENTRADA": {
+        "ancho_declarado_mm": 1.0,
+        "corriente_a": 2.35,
+        "origen": "Límite máximo calculado del TPS26600",
+        "anchos_ruteados_mm": [
+          0.18,
+          0.5,
+          1.0
+        ],
+        "calentamiento_c": 9.6,
+        "vias": 1,
+        "calentamiento_via_c": 16.2,
+        "enlaces_mas_estrechos": [
+          {
+            "desde": "DTVS:1",
+            "hasta": "paso:DTVS:1",
+            "ancho_mm": 0.5,
+            "longitud_mm": 8.14,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "paso:DTVS:1",
+            "hasta": "JENT:1",
+            "ancho_mm": 0.5,
+            "longitud_mm": 5.97,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "UIN:2",
+            "hasta": "UIN:1",
+            "ancho_mm": 0.18,
+            "longitud_mm": 0.7,
+            "lleva_corriente_de_carga": true,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "CIN12:2",
+            "hasta": "JENT:1",
+            "ancho_mm": 0.5,
+            "longitud_mm": 2.3,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "RUV1:1",
+            "hasta": "UIN:1",
+            "ancho_mm": 0.18,
+            "longitud_mm": 18.65,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          }
+        ],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+12V_PROTEGIDO": {
+        "ancho_declarado_mm": 1.0,
+        "corriente_a": 2.35,
+        "origen": "Límite máximo calculado del TPS26600",
+        "anchos_ruteados_mm": [
+          0.18,
+          0.5,
+          1.0
+        ],
+        "calentamiento_c": 9.6,
+        "vias": 2,
+        "calentamiento_via_c": 16.2,
+        "enlaces_mas_estrechos": [
+          {
+            "desde": "UIN:15",
+            "hasta": "UIN:16",
+            "ancho_mm": 0.18,
+            "longitud_mm": 0.7,
+            "lleva_corriente_de_carga": true,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "COUT12:1",
+            "hasta": "UIN:16",
+            "ancho_mm": 0.5,
+            "longitud_mm": 12.08,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          }
+        ],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+12V_LED": {
+        "ancho_declarado_mm": 0.5,
+        "corriente_a": 1.0,
+        "origen": "FLED",
+        "anchos_ruteados_mm": [
+          0.5
+        ],
+        "calentamiento_c": 4.3,
+        "vias": 0,
+        "calentamiento_via_c": null,
+        "enlaces_mas_estrechos": [],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "LED_NEG_CONMUTADO": {
+        "ancho_declarado_mm": 0.5,
+        "corriente_a": 1.0,
+        "origen": "FLED; en Q6 iba a 0,18 mm",
+        "anchos_ruteados_mm": [
+          0.5
+        ],
+        "calentamiento_c": 4.3,
+        "vias": 2,
+        "calentamiento_via_c": 2.3,
+        "enlaces_mas_estrechos": [],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+12V_BUCK": {
+        "ancho_declarado_mm": 0.5,
+        "corriente_a": 1.5,
+        "origen": "FBUCK",
+        "anchos_ruteados_mm": [
+          0.5
+        ],
+        "calentamiento_c": 10.9,
+        "vias": 1,
+        "calentamiento_via_c": 5.8,
+        "enlaces_mas_estrechos": [],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+12V_FAN_PRE_CORTE": {
+        "ancho_declarado_mm": 0.5,
+        "corriente_a": 0.5,
+        "origen": "FFAN",
+        "anchos_ruteados_mm": [
+          0.18,
+          0.5
+        ],
+        "calentamiento_c": 0.9,
+        "vias": 4,
+        "calentamiento_via_c": 0.5,
+        "enlaces_mas_estrechos": [
+          {
+            "desde": "RFANH:1",
+            "hasta": "QFAN:S",
+            "ancho_mm": 0.18,
+            "longitud_mm": 3.94,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          }
+        ],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+12V_FAN": {
+        "ancho_declarado_mm": 0.5,
+        "corriente_a": 0.5,
+        "origen": "FFAN",
+        "anchos_ruteados_mm": [
+          0.18,
+          0.5
+        ],
+        "calentamiento_c": 0.9,
+        "vias": 1,
+        "calentamiento_via_c": 0.5,
+        "enlaces_mas_estrechos": [
+          {
+            "desde": "RDIS:1",
+            "hasta": "QFAN:D",
+            "ancho_mm": 0.18,
+            "longitud_mm": 7.18,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "RTACH:1",
+            "hasta": "QFAN:D",
+            "ancho_mm": 0.18,
+            "longitud_mm": 17.85,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          }
+        ],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+5V_BUCK_BRUTO": {
+        "ancho_declarado_mm": 0.5,
+        "corriente_a": 1.3,
+        "origen": "Límite máximo del TPS25200 con 80,6 kΩ",
+        "anchos_ruteados_mm": [
+          0.3,
+          0.5
+        ],
+        "calentamiento_c": 7.8,
+        "vias": 1,
+        "calentamiento_via_c": 4.2,
+        "enlaces_mas_estrechos": [
+          {
+            "desde": "UOVP5:6",
+            "hasta": "CIN5:1",
+            "ancho_mm": 0.3,
+            "longitud_mm": 3.37,
+            "lleva_corriente_de_carga": true,
+            "calentamiento_c": 18.2
+          }
+        ],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+5V_BUCK": {
+        "ancho_declarado_mm": 0.4,
+        "corriente_a": 1.3,
+        "origen": "Límite máximo del TPS25200 con 80,6 kΩ; en Q6 iba a 0,18 mm",
+        "anchos_ruteados_mm": [
+          0.18,
+          0.3,
+          0.4
+        ],
+        "calentamiento_c": 11.3,
+        "vias": 6,
+        "calentamiento_via_c": 4.2,
+        "enlaces_mas_estrechos": [
+          {
+            "desde": "TP5V:1",
+            "hasta": "CPWM2:1",
+            "ancho_mm": 0.18,
+            "longitud_mm": 1.6,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "UOVP5:1",
+            "hasta": "BUFLED:5",
+            "ancho_mm": 0.3,
+            "longitud_mm": 3.48,
+            "lleva_corriente_de_carga": true,
+            "calentamiento_c": 18.2
+          },
+          {
+            "desde": "RSUPH:1",
+            "hasta": "ISOPWM:8",
+            "ancho_mm": 0.18,
+            "longitud_mm": 7.39,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          },
+          {
+            "desde": "RFAULTUP:1",
+            "hasta": "ISOPWM:8",
+            "ancho_mm": 0.18,
+            "longitud_mm": 47.44,
+            "lleva_corriente_de_carga": false,
+            "calentamiento_c": null
+          }
+        ],
+        "camino_de_carga_a_ancho_completo": true
+      },
+      "+5V_MIST": {
+        "ancho_declarado_mm": 0.3,
+        "corriente_a": 0.565,
+        "origen": "Límite máximo del TPS2553 con 49,9 kΩ; en Q6 iba a 0,18 mm",
+        "anchos_ruteados_mm": [
+          0.3
+        ],
+        "calentamiento_c": 2.7,
+        "vias": 2,
+        "calentamiento_via_c": 0.6,
+        "enlaces_mas_estrechos": [],
+        "camino_de_carga_a_ancho_completo": true
+      }
+    },
+    "caminos_de_carga": [
+      {
+        "desde": "JENT:1",
+        "hasta": "UIN:1",
+        "net": "+12V_ENTRADA",
+        "ancho_mm": 1.0,
+        "vias": 0,
+        "capas": [
+          "F.Cu"
+        ],
+        "longitud_mm": 3.78
+      },
+      {
+        "desde": "JPROT:1",
+        "hasta": "UIN:16",
+        "net": "+12V_PROTEGIDO",
+        "ancho_mm": 1.0,
+        "vias": 0,
+        "capas": [
+          "F.Cu"
+        ],
+        "longitud_mm": 2.87
+      },
+      {
+        "desde": "UOVP5:6",
+        "hasta": "CIN5:1",
+        "net": "+5V_BUCK_BRUTO",
+        "ancho_mm": 0.3,
+        "vias": 0,
+        "capas": [
+          "F.Cu"
+        ],
+        "longitud_mm": 3.37
+      }
+    ],
+    "criterios": {
+      "calentamiento_dentro_de_criterio": true,
+      "caminos_de_carga_a_ancho_declarado": true,
+      "estrechamientos_declarados": true,
+      "caminos_de_carga_sin_vias": true,
+      "redes_ruteadas": true
+    },
+    "limite": "Fórmula de pista aislada en aire en reposo; no incluye el calor de los componentes ni la caja cerrada. El calentamiento de vía supone que toda la corriente de la red pasa por una sola"
+  },
+  "planos": {
+    "In1.Cu": {
+      "red": "GND",
+      "poligonos": 1,
+      "terminales": 61,
+      "vias": 55,
+      "pads_pasantes": 6,
+      "paso_garantizado_mm": 0.8,
+      "explorado_hasta_mm": 4.0,
+      "primeros_terminales_aislados_al_estrechar_mas": [
+        "vía",
+        "vía",
+        "vía",
+        "vía",
+        "vía",
+        "vía"
+      ],
+      "radios_por_pad_pasante": {
+        "min": 3,
+        "max": 6
+      },
+      "pads_sin_alivio": [],
+      "criterios": {
+        "un_solo_poligono": true,
+        "paso_minimo": true,
+        "alivio_en_todos_los_pasantes": true,
+        "dos_radios_o_mas": true
+      }
+    },
+    "In2.Cu": {
+      "red": "+3V3_LOGICA",
+      "poligonos": 1,
+      "terminales": 36,
+      "vias": 35,
+      "pads_pasantes": 1,
+      "paso_garantizado_mm": 0.8,
+      "explorado_hasta_mm": 4.0,
+      "primeros_terminales_aislados_al_estrechar_mas": [
+        "vía",
+        "vía",
+        "vía",
+        "vía",
+        "vía",
+        "vía"
+      ],
+      "radios_por_pad_pasante": {
+        "min": 4,
+        "max": 4
+      },
+      "pads_sin_alivio": [],
+      "criterios": {
+        "un_solo_poligono": true,
+        "paso_minimo": true,
+        "alivio_en_todos_los_pasantes": true,
+        "dos_radios_o_mas": true
+      }
+    }
+  },
+  "fabricacion": {
+    "pista_min_mm": 0.18,
+    "separacion_regla_mm": 0.15,
+    "taladro_min_mm": 0.3,
+    "corona_via_mm": 0.15,
+    "borde_regla_mm": 0.25,
+    "perfil": {
+      "clasificacion": "Supuesto genérico de cuatro capas; fabricante sin elegir",
+      "pista_min_mm": 0.127,
+      "separacion_min_mm": 0.127,
+      "taladro_min_mm": 0.3,
+      "corona_min_mm": 0.13,
+      "borde_min_mm": 0.25
+    },
+    "criterios": {
+      "reglas_presentes": true,
+      "pista": true,
+      "separacion": true,
+      "taladro": true,
+      "corona": true,
+      "borde": true
+    }
+  },
+  "criterios_no_cumplidos": [],
+  "resultado": "superado"
+}

@@ -3,6 +3,10 @@
 `proyecto-activo.json` es el registro de referencias vigentes y estudios; cada estudio tiene su configuración aquí con sus fuentes fijadas por SHA-256. Los `*-referencia.json` conservan cotas extraídas de M12, los `ficha*.json` datos de fabricante y `fuentes/` sus PDF. La base de miniaturas 1:18 se describe desde [Catálogo de investigación inicial](#catálogo-de-investigación-inicial). Las secciones van de la revisión más reciente a la más antigua.
 
 
+## Protección de potencia · C3-Q7
+
+`python3 gtwind.py proteccion-potencia --reproducir` genera esquemas y placa de cuatro capas sobre Q6 y comprueba ERC, DRC, netlist, márgenes, cobre, planos y compilación. Configuración en `data/proteccion-potencia-q7.json`, datos de fabricante en `data/fichas-proteccion-q7.json` y fichas con huella en `data/fuentes/c3-q7/`. `data/c3-electronica-q7-resuelta.json` es un resultado generado. [Guía Q7](../docs/54-proteccion-potencia-c3-q7.md). Fabricación sin liberar; niebla, carga seca y WDI OFF.
+
 ## Circuito de corte · C3-Q6
 
 `python3 gtwind.py corte-circuito --reproducir` genera esquemas y placa de cuatro capas, comprueba ERC, DRC, netlist, modelo frente a Q4 y compilación. Configuración en `data/corte-circuito-q6.json`, datos de fabricante en `data/fichas-corte-q6.json` y fichas con huella en `data/fuentes/c3-q6/`. `data/c3-electronica-q6-resuelta.json` es un resultado generado. [Guía Q6](../docs/46-circuito-corte-c3-q6.md). Fabricación sin liberar; niebla, carga seca y WDI OFF.

@@ -189,6 +189,24 @@
     "capas_cobre": 4,
     "drc_nativo_superado": true
   },
+  "proteccion_potencia_candidata": {
+    "revision": "C3-Q7",
+    "configuracion": "data/proteccion-potencia-q7.json",
+    "salida": "outputs/proteccion-potencia-q7-20261012",
+    "sustituye_referencia": false,
+    "eda": "electronica/c3-q7",
+    "firmware": "firmware/gtwind_c3_q5",
+    "continua": "C3-Q6",
+    "placa_ruteada": true,
+    "banco_seco_habilitado": false,
+    "wdi_habilitado": false,
+    "hardware_construido": false,
+    "capas_cobre": 4,
+    "drc_nativo_superado": true,
+    "proteccion_inversion": true,
+    "corte_sobretension": true,
+    "alivio_termico_pasantes": true
+  },
   "estudio_revision_circuito": {
     "revision": "A13-C3",
     "configuracion": "data/revision-circuito-a13.json",

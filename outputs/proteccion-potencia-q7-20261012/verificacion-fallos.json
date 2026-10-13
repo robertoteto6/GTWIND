@@ -1,0 +1,74 @@
+{
+  "revision": "C3-Q7",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "control",
+      "superado": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "etapa": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "json_invalido",
+      "rechazado": true,
+      "etapa": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fallo_herramienta",
+      "rechazado": true,
+      "etapa": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "permiso_wdi",
+      "rechazado": true,
+      "etapa": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "rtn_a_masa",
+      "rechazado": true,
+      "etapa": "pruebas fallido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "divisor_debil",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "retorno_led_fino",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "planos_sin_alivio",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "ruteo_incompleto",
+      "rechazado": true,
+      "etapa": "ruteo fallido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

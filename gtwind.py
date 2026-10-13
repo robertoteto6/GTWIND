@@ -58,7 +58,8 @@ def current_status():
             ('estudio_peine_trazas', 'A14-C3', 'mecanica'),
             ('estudio_coche_real', 'A15-C3', 'mecanica'),
             ('control_coordinado_candidato', 'C3-Q5', 'mecanica'),
-            ('circuito_corte_candidato', 'C3-Q6', 'mecanica')):
+            ('circuito_corte_candidato', 'C3-Q6', 'mecanica'),
+            ('proteccion_potencia_candidata', 'C3-Q7', 'mecanica')):
         if key not in active:
             continue
         candidate = read(checked_path(active[key]['configuracion']))
@@ -68,9 +69,9 @@ def current_status():
                 or candidate['fabricacion_liberada'] is not False
                 or candidate['niebla_habilitada'] is not False):
             raise ValueError(revision + ': referencias o permisos incompatibles')
-        if revision == 'C3-Q6':
+        if revision in ('C3-Q6', 'C3-Q7'):
             if any(candidate[k] is not False for k in ('sustituye_referencia', 'habilitar_banco_seco', 'habilitar_wdi')):
-                raise ValueError('Q6: referencia y permisos deben permanecer OFF')
+                raise ValueError(revision[3:] + ': referencia y permisos deben permanecer OFF')
             proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
             result[key] = dict(revision=revision, fuentes_verificadas=True,
                 sustituye_referencia=False, niebla='OFF', banco_seco_habilitado=False,
@@ -436,6 +437,7 @@ ACTIONS = {
     'corte-independiente': ('C3-Q4', 'corte_independiente_q4', True, False),
     'control-coordinado': ('C3-Q5', 'control_coordinado_q5', False, False),
     'corte-circuito': ('C3-Q6', 'corte_circuito_q6', False, True),
+    'proteccion-potencia': ('C3-Q7', 'proteccion_potencia_q7', False, True),
 }
 
 
