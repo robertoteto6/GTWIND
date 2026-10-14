@@ -29,9 +29,10 @@ COMPARADOS = ('analisis-modular.json', 'lista-compra.md', 'lista-compra.csv', 'c
 
 # Build order of the dry assembly: every conductor outside the fog branch belongs to exactly one stage.
 ETAPAS = (
-    dict(id='A', titulo='Entrada de 12 V y convertidor de 5 V', conductores=('C01', 'C02', 'C03', 'C11', 'C12', 'C13', 'C26'),
+    dict(id='A', titulo='Entrada de 12 V y convertidor de 5 V', conductores=('C49', 'C01', 'C02', 'C03', 'C11', 'C12', 'C13', 'C26'),
          pasos=['Pon el fusible T2A en el portafusibles F12.',
-                'Monta los siete conductores de la tabla. El positivo de salida del convertidor queda solo en el empalme N5.',
+                'El cable positivo del jack, ya marcado, y un cable del portafusibles se unen en el empalme NENT; el negativo del jack va al empalme NGA.',
+                'Monta los ocho conductores de la tabla. El positivo de salida del convertidor queda solo en el empalme N5.',
                 'Enchufa la fuente y mide. Los empalmes WAGO tienen un orificio de prueba para la punta del multímetro.']),
     dict(id='B', titulo='Alimentación del Nano', conductores=('C06', 'C08', 'C09', 'C10', 'C14'),
          pasos=['Sujeta el diodo por sus patillas entre los empalmes N12B y NVIN, con la banda hacia NVIN, y fija los dos empalmes juntos para que el diodo no cargue peso.',
@@ -62,7 +63,7 @@ ETAPAS = (
 )
 # Reading -> (stage, what to measure, expected). The keys are the unknowns declared in the configuration.
 MEDIDAS = {
-    'fuente_en_vacio_v': ('Recepción', 'Fuente de 12 V en vacío, medida en las bornas del jack', '11,4 a 12,6 V, positivo en la borna +'),
+    'fuente_en_vacio_v': ('Recepción', 'Fuente de 12 V en vacío, medida entre los dos cables del jack', '11,4 a 12,6 V, positivo en la borna +'),
     'pwm_en_vacio_v': ('Recepción', 'Pin 4 (PWM) del ventilador respecto a GND, con 12 V sólo en los pines 1 y 2', '5,25 V o menos'),
     'tach_en_vacio_v': ('Recepción', 'Pin 3 (tacómetro) del ventilador respecto a GND, girando y con el pin al aire', '3,3 V o menos; si es más, no montar C38'),
     'hilos_propios_seccion_mm2': ('Recepción', 'Sección de los hilos del convertidor, portafusibles, alargador, clips LED y cable Grove', 'Anotar; 0,14 mm² o más para los empalmes'),
@@ -130,8 +131,15 @@ def lista_compra(c, a):
              'Las dos piezas de la fase de niebla se pueden pedir ya, pero no se instalan hasta que la niebla esté autorizada.', '',
              '## Requisitos al elegir cada anuncio', '']
     for m in modulos:
-        medida = m.get('medidas_maximas_mm')
+        medida, lateral, panel = m.get('medidas_maximas_mm'), m.get('altura_lateral_max_mm'), m.get('montaje_en_panel')
         hueco = ['- No mayor de %s mm de largo, ancho y alto: es el hueco que tiene reservado en la caja' % ' × '.join(numero(x, 0) for x in medida)] if medida else []
+        if lateral:
+            hueco.append('- Bornas de %s mm de alto como máximo sobre la base de la placa: quedan bajo los resaltes de la tapa' % numero(lateral, 0))
+        if panel:
+            corto = lambda x: ('%g' % x).replace('.', ',')
+            hueco += ['- Rosca %s con tuerca, para el taladro de %s mm que la base ya tiene; debe admitir un panel de %s mm' % (panel['rosca'], corto(panel['taladro_mm']), corto(panel['panel_mm'])),
+                      '- Cuerpo de %s mm de diámetro como máximo, tuerca incluida, y %s mm de fondo como máximo tras la cara exterior de la base, con los cables ya doblados'
+                      % (corto(panel['cuerpo_diametro_max_mm']), corto(panel['fondo_max_mm']))]
         texto += ['**%s · %s**' % (m['id'], m['nombre']), ''] + ['- ' + r for r in m['requisitos']] + hueco + ['']
     texto += ['## Cable, empalmes y consumibles', '',
               tabla(['Material', 'Cantidad', 'Texto de búsqueda'], [[x['nombre'], x['cantidad'], '`' + x['buscar'] + '`'] for x in c['consumibles']]), '',
@@ -252,7 +260,7 @@ DIBUJO = {
     'FMIST': (930, 600, 170, ['A'], ['B']), 'MIST': (1270, 580, 200, ['VCC', 'SIG', 'GND'], []),
     'BUTTON': (1270, 800, 200, ['1', '2'], []),
 }
-EMPALMES = {'N12A': (330, 70), 'N12B': (330, 190), 'NGA': (330, 290), 'N5': (330, 410), 'NVIN': (330, 510),
+EMPALMES = {'NENT': (252, 166), 'N12A': (330, 70), 'N12B': (330, 190), 'NGA': (330, 290), 'N5': (330, 410), 'NVIN': (330, 510),
             'NLED': (1100, 190), 'NGL': (1100, 300), 'NGB': (1100, 410), 'NMIST': (1150, 625)}
 PASO = 26
 

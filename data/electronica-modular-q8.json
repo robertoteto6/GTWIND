@@ -25,7 +25,12 @@
       "latiguillo",
       "patilla"
     ],
-    "disparo_reles": "nivel alto"
+    "disparo_reles": "nivel alto",
+    "mandos_de_panel": [
+      "JDC",
+      "POT",
+      "BUTTON"
+    ]
   },
   "alimentacion": {
     "tension_nominal_v": 12.0,
@@ -85,33 +90,37 @@
     },
     {
       "id": "JDC",
-      "nombre": "Adaptador de jack hembra a bornas",
+      "nombre": "Jack hembra de panel con cables",
       "cantidad": 1,
       "clasificacion": "generico",
-      "referencia": "Jack hembra 5,5 × 2,1 mm con dos bornas de tornillo",
-      "buscar": "DC female jack 5.5x2.1 screw terminal adapter",
+      "referencia": "Jack hembra de panel 5,5 × 2,1 mm con rosca M8 y tuerca (tipo DC-022B), con sus dos cables ya montados",
+      "buscar": "DC-022B 5.5x2.1 panel mount DC jack with wire",
       "requisitos": [
         "Mismo tamaño de clavija que la fuente",
-        "Bornas marcadas + y −"
+        "Con sus dos cables ya montados, de 15 cm o más y de 0,5 mm² (AWG20) o más: el jack de panel suelto trae patillas para soldar y no sirve"
       ],
       "comprobar": [
-        "Con la fuente enchufada, el multímetro marca tensión positiva con la punta roja en la borna +"
+        "Continuidad entre el contacto central del jack y uno de sus dos cables: ese es el positivo; marcarlo, sin fiarse del color",
+        "Con la fuente enchufada, el multímetro marca tensión positiva con la punta roja en el cable marcado como positivo"
       ],
       "terminales": {
         "+": [
-          "borna",
+          "latiguillo",
           30
         ],
         "-": [
-          "borna",
+          "latiguillo",
           30
         ]
       },
-      "envolvente_mm": [
-        38,
-        14,
-        12
-      ]
+      "envolvente_mm": null,
+      "montaje_en_panel": {
+        "taladro_mm": 8.3,
+        "rosca": "M8",
+        "cuerpo_diametro_max_mm": 13,
+        "fondo_max_mm": 30,
+        "panel_mm": 3.0
+      }
     },
     {
       "id": "F12",
@@ -254,7 +263,8 @@
       "buscar": "Arduino Nano Screw Terminal Adapter ASX00037 (o «Nano terminal adapter» con zócalo y bornas)",
       "requisitos": [
         "Zócalo para enchufar el Nano y una borna por pin, ya montados",
-        "Si es un adaptador genérico: comprobar que no trae los componentes sueltos"
+        "Si es un adaptador genérico: comprobar que no trae los componentes sueltos",
+        "El original mide 70 × 50,5 mm y la placa superior de la bandeja lleva sus cuatro taladros de fijación; uno genérico se sujeta con bridas"
       ],
       "comprobar": [
         "Enchufar el Nano con el USB hacia el lado que marca la serigrafía",
@@ -327,7 +337,8 @@
         74,
         54,
         26
-      ]
+      ],
+      "altura_lateral_max_mm": 15
     },
     {
       "id": "KREL",
@@ -549,38 +560,44 @@
     },
     {
       "id": "POT",
-      "nombre": "Módulo de potenciómetro",
+      "nombre": "Potenciómetro de panel con cables",
       "cantidad": 1,
       "clasificacion": "generico",
-      "referencia": "Módulo de potenciómetro giratorio lineal de 10 kΩ con tres pines",
-      "buscar": "rotary potentiometer module 10K 3 pin arduino",
+      "referencia": "Potenciómetro giratorio lineal de 10 kΩ de panel (tipo WH148 o RV16), con eje de 6 mm, casquillo roscado M7 con tuerca y sus tres cables ya montados",
+      "buscar": "WH148 B10K potentiometer with wire 3 pin cable + knob 6mm",
       "requisitos": [
-        "Lineal, 10 kΩ",
-        "Tres pines ya montados: GND, VCC y salida"
+        "Lineal (B), 10 kΩ",
+        "Con sus tres cables ya montados, de 15 cm o más: el potenciómetro suelto trae patillas para soldar y no sirve",
+        "Un botón de mando para eje de 6 mm"
       ],
       "comprobar": [
-        "Unos 10 kΩ entre GND y VCC",
-        "Entre GND y la salida, la resistencia cambia al girar"
+        "Unos 10 kΩ entre los dos cables de los extremos",
+        "Entre un extremo y el cable central, la resistencia cambia al girar: el central es el cursor",
+        "Marcar los tres cables: GND, cursor y 3V3",
+        "Si trae pestaña antigiro, se dobla o se quita con unos alicates para que asiente plano en la pared"
       ],
       "terminales": {
         "GND": [
-          "pin",
+          "latiguillo",
           3.3
         ],
         "VCC": [
-          "pin",
+          "latiguillo",
           3.3
         ],
         "OUT": [
-          "pin",
+          "latiguillo",
           3.3
         ]
       },
-      "envolvente_mm": [
-        26,
-        16,
-        25
-      ]
+      "envolvente_mm": null,
+      "montaje_en_panel": {
+        "taladro_mm": 8.3,
+        "rosca": "M7",
+        "cuerpo_diametro_max_mm": 16.5,
+        "fondo_max_mm": 30,
+        "panel_mm": 3.0
+      }
     },
     {
       "id": "BUTTON",
@@ -591,8 +608,7 @@
       "buscar": "pulsador momentaneo 16mm con cable normalmente abierto",
       "requisitos": [
         "Momentáneo, no enclavado",
-        "Taladro de 16 mm, como el de M12",
-        "Con cables o con zócalo de cables; sin terminales para soldar",
+        "Con cables de 15 cm o más, o con zócalo de cables; sin terminales para soldar",
         "Si trae LED, sus hilos quedan sin conectar y aislados"
       ],
       "comprobar": [
@@ -608,7 +624,14 @@
           30
         ]
       },
-      "envolvente_mm": null
+      "envolvente_mm": null,
+      "montaje_en_panel": {
+        "taladro_mm": 16.2,
+        "rosca": "M16",
+        "cuerpo_diametro_max_mm": 22,
+        "fondo_max_mm": 38,
+        "panel_mm": 6.2
+      }
     },
     {
       "id": "MIST",
@@ -673,11 +696,6 @@
         65,
         14,
         14
-      ],
-      "medidas_maximas_mm": [
-        70,
-        16,
-        16
       ]
     }
   ],
@@ -690,6 +708,11 @@
     ]
   ],
   "empalmes": [
+    {
+      "id": "NENT",
+      "modelo": "221-412",
+      "red": "+12V_ENTRADA"
+    },
     {
       "id": "N12A",
       "modelo": "221-415",
@@ -949,7 +972,14 @@
       "id": "C01",
       "red": "+12V_ENTRADA",
       "de": "F12:A",
-      "a": "JDC:+",
+      "a": "@NENT",
+      "tipo": "propio"
+    },
+    {
+      "id": "C49",
+      "red": "+12V_ENTRADA",
+      "de": "JDC:+",
+      "a": "@NENT",
       "tipo": "propio"
     },
     {
@@ -1025,8 +1055,7 @@
       "red": "GND",
       "de": "JDC:-",
       "a": "@NGA",
-      "tipo": "AWG22",
-      "color": "negro"
+      "tipo": "propio"
     },
     {
       "id": "C12",
@@ -1122,8 +1151,7 @@
       "red": "GND",
       "de": "POT:GND",
       "a": "ADP:GND2",
-      "tipo": "dupont",
-      "color": "negro"
+      "tipo": "propio"
     },
     {
       "id": "C25",
@@ -1240,16 +1268,14 @@
       "red": "AJUSTE",
       "de": "POT:OUT",
       "a": "ADP:A0",
-      "tipo": "dupont",
-      "color": "verde"
+      "tipo": "propio"
     },
     {
       "id": "C41",
       "red": "+3V3",
       "de": "POT:VCC",
       "a": "ADP:3V3",
-      "tipo": "dupont",
-      "color": "rojo"
+      "tipo": "propio"
     },
     {
       "id": "C42",
@@ -1511,7 +1537,9 @@
     },
     "margen_para_cables": 0.6,
     "encaje_comprobado": false,
-    "medidas_maximas": "Largo, ancho y alto del hueco que C3-P11 reserva a cada módulo en la caja seca; la pieza comprada no debe superarlos"
+    "medidas_maximas": "Largo, ancho y alto del hueco que C3-P11 reserva a cada módulo en la bandeja; la pieza comprada no debe superarlos",
+    "mandos_de_panel": "Taladro que M12 ya tiene en la pared frontal de la base y cuerpo máximo que C3-P11 reserva tras ella a jack, potenciómetro y pulsador",
+    "perfil_del_adaptador": "Altura máxima de las bornas del adaptador sobre su base: quedan bajo los resaltes de la tapa, entre los que sólo pasa el Nano"
   },
   "herramientas": [
     "Multímetro con escala de diodos y continuidad",
@@ -1523,7 +1551,7 @@
   "consumibles": [
     {
       "nombre": "Conectores de palanca WAGO 221",
-      "cantidad": "221-415 × 5, 221-413 × 3, 221-412 × 1, más repuesto",
+      "cantidad": "221-415 × 5, 221-413 × 3, 221-412 × 2, más repuesto",
       "buscar": "WAGO 221-415 221-413 221-412 (originales)"
     },
     {
@@ -1533,7 +1561,7 @@
     },
     {
       "nombre": "Cables puente hembra-macho de 20 cm",
-      "cantidad": "10",
+      "cantidad": "5",
       "buscar": "dupont jumper female male 20cm"
     },
     {
@@ -1598,7 +1626,7 @@
     },
     {
       "ruta": "data/fichas-modular-q8.json",
-      "sha256": "7017e5ce097b757363bc953e4dbec3badbd1f32bdd72c80ebd6f4cb9ec2e0b01"
+      "sha256": "e62185c9aa43407fc56e5efac1dae487717c4bc30add0f626a64f6f71f2b6701"
     },
     {
       "ruta": "data/fuentes/c3-q8/1n5819.pdf",

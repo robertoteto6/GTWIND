@@ -120,6 +120,14 @@
       "registro_preservado": true
     },
     {
+      "caso": "potenciometro_con_pines_para_soldar",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "panel.POT.con_cables_montados",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
       "caso": "ventana_dentro_del_rail",
       "rechazado": true,
       "etapa": "analisis fallido",

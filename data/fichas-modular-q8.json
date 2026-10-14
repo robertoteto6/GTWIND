@@ -23,16 +23,20 @@
     "url": "https://docs.arduino.cc/resources/datasheets/ASX00037_ASX00037-3P-datasheet.pdf",
     "archivo": "data/fuentes/c3-q8/adaptador-bornas-asx00037.pdf",
     "sha256": "f18978ad9f7d1c585c27f166393097268be347175a6bc9635a28233b1a4f8893",
-    "secciones": ["Description", "Features", "1.1 Compatible boards", "2.2 Headers"],
+    "secciones": ["Description", "Features", "1.1 Compatible boards", "2.1 Board Topology", "2.2 Headers", "3.1 Board Outline and Mounting Holes"],
     "sin_soldadura": true,
     "bornas_de_pines": 30,
     "bornas_de_masa_adicionales": 2,
     "taladros_fijacion_mm": 3.2,
+    "taladros_fijacion_posiciones_mm": [[3.6, 4.7], [3.6, 45.8], [66.3, 4.7], [66.3, 45.8]],
+    "origen_de_los_taladros": "Esquina del lado del USB; primero a lo largo de los 70 mm y después a lo ancho",
+    "topologia": "Una fila de bornas a lo largo de cada lado de 70 mm, el zócalo del Nano centrado entre ellas con el USB en un lado corto y la zona de prototipos en el otro extremo",
+    "altura_mm": null,
     "nano_esp32_en_tabla_de_compatibles": false,
     "j17": {"1": "D13/SCK", "2": "+3V3", "3": "AREF", "4": "A0/DAC0", "5": "A1", "6": "A2", "7": "A3", "8": "A4/SDA", "9": "A5/SCL", "10": "A6", "11": "A7", "12": "VUSB", "13": "RST", "14": "GND", "15": "VIN", "16": "TX", "17": "RX", "18": "RST", "19": "GND", "20": "D2", "21": "D3", "22": "D4", "23": "D5", "24": "D6", "25": "D7", "26": "D8", "27": "D9", "28": "D10", "29": "D11/MOSI", "30": "D12/MISO"},
     "vusb": "Normalmente sin conectar; sólo llega al conector USB si se cierra un puente",
     "calibre_bornas_awg": {"min": 30, "max": 16, "clasificacion": "Dato de distribuidor (Farnell); la ficha oficial no lo publica"},
-    "contorno_mm": null
+    "contorno_mm": [70.0, 50.5]
   },
   "ventilador": {
     "referencia": "ARCTIC P12 Pro PST",

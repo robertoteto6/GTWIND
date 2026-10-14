@@ -58,7 +58,60 @@
       "bandeja_fusibles",
       "soporte_nano_desmontable"
     ],
-    "resaltes_del_registro": "La tapa lleva cuatro resaltes de 8 mm bajo el registro, hasta z = 56: ningún hueco alto queda debajo"
+    "resaltes_del_registro": "La tapa lleva cuatro resaltes de 8 mm bajo el registro, hasta z = 56: sobre ellos sólo quedan las bornas del adaptador, y el Nano pasa entre los dos pares",
+    "pasos_de_mandos": "Dos pasos en la pared frontal de la caja, coaxiales con los taladros de M12: jack y potenciómetro se sujetan sólo a la pared de la base"
+  },
+  "frente_de_mandos": {
+    "pared_base": "base_2_1",
+    "espesor_pared_base_mm": 3.0,
+    "juego_entre_paredes_mm": 0.2,
+    "espesor_pared_caja_mm": 3.0,
+    "cara_interior_y_mm": 3.0,
+    "motivo_de_los_pasos": "Las dos paredes suman 6,2 mm: el casquillo de un potenciómetro de panel y la rosca de un jack no llegan a sujetarse a través de ambas",
+    "mandos": [
+      {
+        "id": "BUTTON",
+        "eje_mm": [
+          51,
+          47
+        ],
+        "taladro_mm": 16.2,
+        "cuerpo_diametro_max_mm": 22,
+        "fondo_max_mm": 38,
+        "panel_mm": 6.2,
+        "paso_en_caja_mm": null,
+        "holgura_mm": 1.0,
+        "sujecion": "A través de las dos paredes, con su tuerca por dentro de la caja"
+      },
+      {
+        "id": "POT",
+        "eje_mm": [
+          99,
+          52
+        ],
+        "taladro_mm": 8.3,
+        "cuerpo_diametro_max_mm": 16.5,
+        "fondo_max_mm": 30,
+        "panel_mm": 3.0,
+        "paso_en_caja_mm": 19,
+        "holgura_mm": 0.5,
+        "sujecion": "A la pared de la base, con la tuerca por fuera; el cuerpo entra por el paso de la caja"
+      },
+      {
+        "id": "JDC",
+        "eje_mm": [
+          99,
+          32
+        ],
+        "taladro_mm": 8.3,
+        "cuerpo_diametro_max_mm": 13,
+        "fondo_max_mm": 30,
+        "panel_mm": 3.0,
+        "paso_en_caja_mm": 16,
+        "holgura_mm": 1.0,
+        "sujecion": "A la pared de la base, con la tuerca dentro del paso de la caja"
+      }
+    ]
   },
   "placas": {
     "contorno_mm": {
@@ -108,18 +161,18 @@
       "posiciones_mm": [
         [
           15,
-          76
+          20
         ],
         [
           15,
-          104
+          105
         ],
         [
           84,
           10
         ],
         [
-          99,
+          103,
           80
         ]
       ],
@@ -128,7 +181,31 @@
       "clasificacion": "Separadores hexagonales M3 comerciales; ni se imprimen ni se sueldan"
     },
     "holgura_paredes_mm": 1.0,
-    "material": "Sin elegir"
+    "material": "Sin elegir",
+    "inferior": {
+      "muescas_mm": [],
+      "taladros_de_modulo": []
+    },
+    "superior": {
+      "muescas_mm": [
+        [
+          89,
+          4,
+          106.5,
+          30
+        ],
+        [
+          106.5,
+          15.5,
+          110,
+          30
+        ]
+      ],
+      "taladros_de_modulo": [
+        "ADP"
+      ],
+      "motivo": "La muesca deja sitio al jack, que queda a la altura de esta placa; los cuatro taladros son los de fijación del adaptador según su ficha"
+    }
   },
   "niveles": {
     "inferior": {
@@ -194,47 +271,43 @@
       "id": "ADP",
       "nivel": "superior",
       "cuerpo_mm": [
-        32,
-        14,
-        106,
-        68
+        43,
+        38,
+        97,
+        112
       ],
       "cables_mm": [
         [
           32,
-          4,
-          106,
-          14
+          38,
+          43,
+          112
         ],
         [
-          32,
-          68,
-          106,
-          79
+          97,
+          38,
+          108,
+          112
         ]
       ],
-      "sobre_separadores": true
-    },
-    {
-      "id": "FMIST",
-      "nivel": "superior",
-      "cuerpo_mm": [
-        20,
-        100,
-        90,
-        116
-      ],
-      "cables_mm": [],
-      "sobre_separadores": false
+      "sobre_separadores": true,
+      "perfil": {
+        "banda_alta_x_mm": [
+          58,
+          82
+        ],
+        "altura_lateral_max_mm": 15
+      },
+      "orientacion": "Lado largo en y, con el USB hacia el frente: la fila digital queda a la izquierda, junto al pulsador, y la analógica a la derecha, junto al potenciómetro y el jack"
     },
     {
       "id": "VSEN",
       "nivel": "superior",
       "cuerpo_mm": [
-        90,
-        84,
-        106,
-        116
+        20,
+        5,
+        36,
+        37
       ],
       "cables_mm": [],
       "sobre_separadores": false
@@ -248,43 +321,64 @@
         74,
         88,
         108,
-        117
+        109
       ],
-      "uso": "Empalmes de masa y de cargas; salida de cables por la abertura de la pared +x"
+      "eje_largo": "x",
+      "empalmes": [
+        "N12A",
+        "NENT",
+        "N5"
+      ],
+      "uso": "Entrada de 12 V tras el fusible y rail de 5 V: junto al portafusibles, el convertidor y los relés"
     },
     {
       "id": "empalmes_superior",
       "nivel": "superior",
       "zona_mm": [
-        22,
-        82,
-        88,
-        98
+        11,
+        39,
+        31,
+        101
       ],
-      "uso": "Empalmes de 12 V, de 5 V y diodo"
-    },
+      "eje_largo": "y",
+      "empalmes": [
+        "NGA",
+        "NGB",
+        "NGL",
+        "NLED",
+        "N12B",
+        "NVIN"
+      ],
+      "uso": "Masas, luces y alimentación del Nano, con el diodo entre N12B y NVIN; los hilos salen hacia el margen izquierdo del adaptador"
+    }
+  ],
+  "empalmes_fuera": {
+    "NMIST": "Con la rama del atomizador, fuera de la bandeja; no se instala"
+  },
+  "zonas_libres": [
     {
       "id": "usb",
       "nivel": "superior",
       "zona_mm": [
-        10,
-        14,
-        32,
-        68
+        64,
+        4.5,
+        78,
+        37
       ],
-      "uso": "Libre para el conector USB-C del Nano; con 22 mm conviene un cable acodado"
+      "uso": "Libre para el conector USB-C del Nano y su cable: 35 mm entre el hueco del adaptador y la pared"
     }
   ],
   "sin_hueco": {
-    "JDC": "La entrada de 12 V va en una pared de la base, fuera de la caja; su sitio sigue sin definir, como en C3-E1",
+    "JDC": "Pared frontal de la base, en el taladro de 8,3 mm que M12 ya tiene; su cuerpo queda reservado tras ella",
     "DCTRL": "Va entre dos empalmes, en la zona superior",
-    "POT": "Su montaje en la base sigue sin definir, como en C3-E1",
-    "BUTTON": "Taladro de panel de M12",
+    "POT": "Pared frontal de la base, en el taladro de 8,3 mm que M12 ya tiene; su cuerpo queda reservado tras ella",
+    "BUTTON": "Pared frontal, en el taladro de 16,2 mm de M12; su cuerpo queda reservado tras ella",
     "FAN": "Fuera de la caja",
     "LED": "Fuera de la caja",
     "MIST": "Driver en el módulo húmedo; no se instala",
     "PS12": "Exterior",
-    "MCU": "Enchufado en ADP; su altura cuenta en el hueco de ADP"
+    "MCU": "Enchufado en ADP; su altura cuenta en el hueco de ADP",
+    "FMIST": "En línea en el conductor que sale del relé 3 hacia el atomizador, fuera de la bandeja; su sitio se fija con esa rama y no se instala"
   },
   "salida_de_cables": {
     "pared": "+x",
@@ -306,16 +400,33 @@
     },
     "nota": "La abertura de servicio ya existe en M12; el pasillo entre las placas y la pared sube los cables de un nivel a otro"
   },
+  "montaje": {
+    "orden": [
+      "bandeja",
+      "mandos"
+    ],
+    "nota": "La bandeja baja antes de montar los mandos: la placa inferior pasa por donde después quedan sus cuerpos. Para sacarla se sueltan antes sus cables o se retiran los mandos"
+  },
   "medidas": {
     "envolventes_reales_mm": null,
     "altura_adaptador_con_nano_mm": null,
     "altura_modulo_reles_mm": null,
-    "taladros_de_cada_modulo_mm": null
+    "taladros_de_cada_modulo_mm": null,
+    "fondo_real_de_los_mandos_mm": null,
+    "altura_de_bornas_del_adaptador_mm": null
   },
   "fuentes": [
     {
       "ruta": "data/electronica-modular-q8.json",
-      "sha256": "954a60e42702439ebb83dd2d4831dab59ee4283e5932d61c5854888a7622bc16"
+      "sha256": "e8528fd86f586f524fb9d8843a23c60da5be650289711b5e7dc12a7de67df254"
+    },
+    {
+      "ruta": "data/fichas-modular-q8.json",
+      "sha256": "e62185c9aa43407fc56e5efac1dae487717c4bc30add0f626a64f6f71f2b6701"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_2_1.stl",
+      "sha256": "25f44b60482ae4d08c4944b077290ce0f1acfb6922b923cca7955a8ae79c3c0f"
     },
     {
       "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",

@@ -5,11 +5,11 @@
 
 ## Alojamiento del arnés modular · C3-P11
 
-`data/alojamiento-modular-p11.json` declara, en coordenadas locales de la caja seca de M12, el volumen que se vacía, la placa de la bandeja, sus columnas y el hueco de cada módulo de Q8 con sus márgenes de cables. Fija por huella `data/electronica-modular-q8.json`: las medidas máximas de la lista de compra son las de estos huecos. [Guía P11](../docs/56-alojamiento-modular-c3-p11.md). Medidas de módulos supuestas; fabricación sin liberar.
+`data/alojamiento-modular-p11.json` declara, en coordenadas locales de la caja seca de M12, el volumen que se vacía, los mandos del frente con su taladro de M12, su cuerpo reservado y el paso que abren en la pared de la caja, las dos placas de la bandeja, sus columnas, el hueco de cada módulo de Q8 con sus márgenes de cables y la zona de cada empalme. Fija por huella `data/electronica-modular-q8.json` y `data/fichas-modular-q8.json`: las medidas máximas de la lista de compra son las de estos huecos y mandos, y los taladros del adaptador en la placa superior son los de su ficha. [Guía P11](../docs/56-alojamiento-modular-c3-p11.md). Medidas de módulos y de mandos supuestas; fabricación sin liberar.
 
 ## Electrónica modular sin soldadura · C3-Q8
 
-`python3 gtwind.py electronica-modular --reproducir` comprueba el candidato que el usuario eligió para construir la electrónica. `data/electronica-modular-q8.json` es la fuente editable: módulos con sus requisitos de compra y comprobaciones, terminales, empalmes, redes, conductores, cargas, ventana del bus y medidas pendientes (todas `null`). Datos de fabricante en `data/fichas-modular-q8.json` y fichas con huella en `data/fuentes/c3-q8/`; los módulos genéricos no tienen ficha y figuran como supuestos. Las lecturas del montaje van a un registro nuevo, no a esta configuración. [Guía Q8](../docs/55-electronica-modular-c3-q8.md). Sin compras ni hardware; niebla OFF.
+`python3 gtwind.py electronica-modular --reproducir` comprueba el candidato que el usuario eligió para construir la electrónica. `data/electronica-modular-q8.json` es la fuente editable: módulos con sus requisitos de compra y comprobaciones, terminales, montaje en panel de jack, potenciómetro y pulsador, empalmes, redes, conductores, cargas, ventana del bus y medidas pendientes (todas `null`). Datos de fabricante en `data/fichas-modular-q8.json` y fichas con huella en `data/fuentes/c3-q8/`; los módulos genéricos no tienen ficha y figuran como supuestos. Las lecturas del montaje van a un registro nuevo, no a esta configuración. [Guía Q8](../docs/55-electronica-modular-c3-q8.md). Sin compras ni hardware; niebla OFF.
 
 ## Protección de potencia · C3-Q7
 

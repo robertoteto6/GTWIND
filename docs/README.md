@@ -14,7 +14,7 @@ Todas las guías del proyecto, agrupadas por lo que resuelven. Dentro de cada gr
 | Guía | Código | Qué resuelve | Entrega | Acción |
 | --- | --- | --- | --- | --- |
 | [55](55-electronica-modular-c3-q8.md) | C3-Q8 | Electrónica con módulos comerciales, sin placa propia y sin soldar: qué comprar, cómo se cablea y qué programa lleva. **Camino de construcción elegido.** | [carpeta](../outputs/electronica-modular-q8-20261013/) | `electronica-modular` |
-| [56](56-alojamiento-modular-c3-p11.md) | C3-P11 | Dónde va cada módulo de Q8 en la caja seca y qué medida máxima puede tener al comprarlo. | [carpeta](../outputs/alojamiento-modular-p11-20261014/) | `alojamiento-modular` |
+| [56](56-alojamiento-modular-c3-p11.md) | C3-P11 | Dónde va cada módulo y cada empalme de Q8 en la caja seca, dónde quedan los mandos del frente y qué medida máxima puede tener cada pieza al comprarla. | [carpeta](../outputs/alojamiento-modular-p11-20261014/) | `alojamiento-modular` |
 
 ## Referencia vigente
 

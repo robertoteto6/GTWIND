@@ -1,12 +1,18 @@
-P11: vaciando la caja de M12, generando la placa y midiendo la ocupación…
+P11: vaciando la caja de M12, generando las placas y midiendo ocupación y mandos…
 {
   "revision": "C3-P11",
   "resultado": "superado",
-  "alcance": "Caja derivada de la malla M12, una placa paramétrica y huecos comprobados por ocupación; sin piezas reales",
-  "huecos": 6,
+  "alcance": "Caja derivada de la malla M12, dos placas paramétricas, huecos comprobados por ocupación y mandos de panel medidos sobre las mallas; sin piezas reales",
+  "huecos": 5,
   "margen_minimo_de_altura_mm": 0.0,
   "placas": 2,
-  "taladros_por_placa": 159,
+  "taladros_por_placa": {
+    "inferior": 161,
+    "superior": 150
+  },
+  "mandos_de_panel": 3,
+  "empalmes_situados": 9,
+  "piezas_nuevas": 2,
   "piezas_m12_modificadas": 1,
   "piezas_m12_que_no_se_montan": 2,
   "fuentes_y_registros_preservados": true,

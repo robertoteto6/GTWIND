@@ -2,12 +2,14 @@
 
 13 de octubre de 2026. El usuario decidió ese día construir la electrónica con **módulos comerciales, sin placa propia y sin soldar**, para montarla una sola persona comprando en AliExpress o tiendas parecidas. Q8 es ese camino: define qué comprar, cómo se cablea y qué programa lleva. **M12/N4 y C3-E1 siguen vigentes** como referencia registrada; Q8 es un candidato y no las sustituye hasta tener alojamiento en M12 y comprobaciones propias. Las placas de Q3 a Q7 se conservan íntegras, pero dejan de ser el camino de construcción. No se ha comprado, montado ni programado nada. Niebla deshabilitada; fabricación no liberada.
 
+Revisado el 14 de octubre de 2026: jack, potenciómetro y pulsador pasan a ser piezas de panel con sus cables ya montados, para los taladros que M12 tiene en el frente de la base. El circuito no cambia.
+
 [Lista de compra](../outputs/electronica-modular-q8-20261013/lista-compra.md) · [Conexiones](../outputs/electronica-modular-q8-20261013/conexiones.md) · [Esquema de cableado](../outputs/electronica-modular-q8-20261013/esquema-cableado.svg) · [Puesta en marcha](../outputs/electronica-modular-q8-20261013/puesta-en-marcha.md)
 
 ## Qué se monta
 
 ```
-Fuente 12 V → jack con bornas → fusible 2 A → bus de 12 V ─┬─ relé 1 → ventilador (PWM y tacómetro directos al Nano)
+Fuente 12 V → jack de panel → fusible 2 A → bus de 12 V   ─┬─ relé 1 → ventilador (PWM y tacómetro directos al Nano)
                                                            ├─ relé 2 → cuatro tramos de tira LED
                                                            ├─ convertidor fijo 12→5 V ─┬─ bobinas de los relés
                                                            │                           └─ relé 3 → fusible 1 A → atomizador (no instalar)
@@ -21,14 +23,24 @@ Fuente 12 V → jack con bornas → fusible 2 A → bus de 12 V ─┬─ relé 
 | KREL | Módulo de cuatro relés de 5 V, disparo a nivel alto | Bornas |
 | U5 | Convertidor encapsulado de 12 V a 5 V fijos | Sus cuatro cables, a empalmes |
 | VSEN | Módulo divisor de tensión de 0 a 25 V | Bornas y un pin |
-| JDC, F12 | Jack hembra con bornas y portafusibles en línea | Bornas y sus cables |
+| JDC, F12 | Jack hembra de panel con sus cables y portafusibles en línea | Sus cables, a empalmes |
 | DCTRL | Diodo 1N5819 | Sus patillas, entre dos empalmes |
 | FAN | ARCTIC P12 Pro PST con un alargador de 4 pines cortado y pelado | Hilos del alargador |
 | LED | Tira de 12 V en cuatro tramos con conectores de clip | Hilos de los clips |
-| POT, BUTTON | Módulo de potenciómetro con pines y pulsador con cables | Puentes y cables propios |
+| POT, BUTTON | Potenciómetro y pulsador de panel, con sus cables | Sus cables, a las bornas del adaptador |
 | MIST, FMIST | Kit Grove de Seeed y su fusible | No se instalan |
 
-Las uniones entre varios hilos se hacen con nueve empalmes de palanca WAGO 221; el resto del cable es de 0,33 mm² (AWG22) entre bornas. En total, 48 conductores y 18 redes, de los que 27 son los cables o patillas que las piezas ya traen. Sólo cuatro puentes hembra-macho, todos de señal.
+Las uniones entre varios hilos se hacen con diez empalmes de palanca WAGO 221; el resto del cable es de 0,33 mm² (AWG22) entre bornas. En total, 49 conductores y 18 redes, de los que 32 son los cables o patillas que las piezas ya traen. Sólo queda un puente hembra-macho, el de la lectura del bus.
+
+## Mandos de panel
+
+Jack, potenciómetro y pulsador van en la pared frontal de la base, en los taladros que M12 ya tiene: dos de 8,3 mm y uno de 16,2 mm. Sueltas, las tres piezas de panel traen patillas para soldar; por eso se piden **con sus cables ya montados**, de 15 cm o más, y el flujo rechaza cualquier otro terminal en ellas.
+
+- El jack sustituye al adaptador de jack a bornas: no tenía dónde sujetarse. Su cable positivo se une al del portafusibles en un empalme nuevo de dos vías, NENT, y el negativo va directo al empalme de masa.
+- El potenciómetro deja de ser un módulo con pines: sus tres cables van a las bornas 3V3, A0 y GND del adaptador.
+- El pulsador no cambia de conexión.
+
+La lista de compra da a cada uno la rosca, el taladro, el espesor de panel que debe admitir y el cuerpo y el fondo máximos que [C3-P11](56-alojamiento-modular-c3-p11.md) le reserva tras la pared.
 
 ## Qué cambia respecto a C3-E1
 
@@ -86,6 +98,8 @@ El divisor es de un módulo genérico sin ficha y el ADC se usa con su calibraci
 
 **Corrientes.** Con los consumos nominales declarados, la fuente entrega 0,90 A en el montaje seco y 1,13 A con la rama de niebla: el 57 % del fusible. El rail de 5 V lleva 0,65 A. El conductor más cargado es el puente de masa entre empalmes, con 1,31 A frente a los 3 A admitidos. La corriente que vuelve por masa se calcula aparte y coincide con la de entrada.
 
+**Mandos.** Jack, potenciómetro y pulsador declaran taladro, rosca, cuerpo, fondo y panel, y todos sus terminales son cables propios. El contorno del adaptador de bornas es el de su ficha.
+
 **Fases.** Los seis conductores que llegan al atomizador están marcados como rama de niebla y los documentos los listan aparte con «no instalar».
 
 **Programa.** Los ajustes del sketch se contrastan con la configuración en cada ejecución. 23 historias en el ordenador recorren la ventana del bus, el ciclo seco, la cancelación, la pérdida y vuelta del bus, la falta de giro, la pausa de control, el botón y el indicador. Los perfiles Nano ESP32 y N16R8 compilan.
@@ -94,7 +108,7 @@ El divisor es de un módulo genérico sin ficha y el ADC se usa con su calibraci
 
 Valores, documento y sección en `data/fichas-modular-q8.json`; PDF con SHA-256 en `data/fuentes/c3-q8/`. Fuentes primarias: [Nano ESP32](https://docs.arduino.cc/resources/datasheets/ABX00083-datasheet.pdf), [adaptador de bornas](https://docs.arduino.cc/resources/datasheets/ASX00037_ASX00037-3P-datasheet.pdf), [ARCTIC P12 Pro PST](https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf), [Seeed Grove](https://wiki.seeedstudio.com/Grove-Water_Atomization/), [1N5819](https://www.vishay.com/docs/88525/1n5817.pdf) y [WAGO 221](https://www.wago.com/global/installation-terminal-blocks-and-connectors/splicing-connector-with-levers/p/221-413).
 
-La ficha de ARCTIC da 12 V, 0,33 A, parada por debajo del 5 % de PWM y el orden de los pines; no da el nivel del PWM ni el tipo de salida del tacómetro. La ficha del adaptador no incluye el Nano ESP32 en su tabla de placas compatibles; la correspondencia de bornas se ha contrastado posición a posición con la tabla de pines del Nano. El calibre que admiten sus bornas es dato de distribuidor.
+La ficha de ARCTIC da 12 V, 0,33 A, parada por debajo del 5 % de PWM y el orden de los pines; no da el nivel del PWM ni el tipo de salida del tacómetro. La ficha del adaptador no incluye el Nano ESP32 en su tabla de placas compatibles; la correspondencia de bornas se ha contrastado posición a posición con la tabla de pines del Nano. Publica su contorno, 70 × 50,5 mm, y sus cuatro taladros de fijación, pero no su altura. El calibre que admiten sus bornas es dato de distribuidor.
 
 Relés, convertidor, divisor, portafusibles, jack, potenciómetro, pulsador, tira y clips son genéricos sin ficha. Sus requisitos de compra y su comprobación al recibirlos están en la lista de compra y en la puesta en marcha.
 
@@ -106,7 +120,8 @@ Relés, convertidor, divisor, portafusibles, jack, potenciómetro, pulsador, tir
 - **Nivel del PWM.** Se supone el de los ventiladores de cuatro hilos, hasta 5,25 V en vacío. El relé garantiza que el ventilador sólo tiene tensión con el Nano gobernando el pin; la lectura queda pendiente.
 - **Hilos propios.** La sección de los cables del convertidor, portafusibles, alargador, clips y cable Grove no se conoce hasta recibirlos. Doce de ellos llevan más de 0,1 A.
 - **Tira LED.** No se ha comprobado que la tira de E1 admita conectores de clip. Tira y clips se compran a juego, de 6 mm de ancho o menos.
-- **Alojamiento.** Con envolventes supuestas, los módulos ocupan el 99 % de la planta exterior de la caja seca de M12: no caben en un nivel. [C3-P11](56-alojamiento-modular-c3-p11.md) plantea una bandeja de dos niveles en esa caja y da a relés, adaptador, convertidor, divisor y portafusibles la medida máxima que figura en la lista de compra; relés y adaptador con el Nano quedan sin margen de altura. Los recorridos de M12 tampoco contemplan este arnés.
+- **Alojamiento.** Con envolventes supuestas, los módulos ocupan el 97 % de la planta exterior de la caja seca de M12: no caben en un nivel. [C3-P11](56-alojamiento-modular-c3-p11.md) plantea una bandeja de dos niveles en esa caja y da a relés, adaptador, convertidor, divisor y portafusibles de entrada la medida máxima que figura en la lista de compra, y a los tres mandos su cuerpo máximo; relés y adaptador con el Nano quedan sin margen de altura. El portafusibles del atomizador no tiene sitio en la bandeja. Los recorridos de M12 tampoco contemplan este arnés.
+- **Mandos con cables.** Jack y potenciómetro de panel se venden sobre todo con patillas para soldar; no se ha comprobado cuánta oferta hay con los cables montados ni la sección de esos cables. El del jack lleva toda la corriente de entrada.
 - **Ruido de relés.** Cada ciclo se oye al empezar y al acabar.
 - **Banco N16R8.** El perfil compila, pero su placa sigue sin identificar; vale lo dicho en E1.
 
@@ -119,7 +134,7 @@ python3 gtwind.py electronica-modular --reproducir
 
 Usa la biblioteca estándar de Python, el compilador de C++ del sistema y Arduino CLI con el core ESP32 existentes; admite `GTWIND_ARDUINO_CLI` y `GTWIND_CXX`. No instala nada, no enumera puertos y no carga ninguna placa.
 
-El flujo rechaza fuentes alteradas, archiva el ZIP anterior con huella y borra las aprobaciones antes de regenerar. Diecisiete inyecciones en carpetas temporales deben fallar, entre ellas: 12 V llevados a una borna del Nano, el mando de niebla dentro del montaje seco, un empalme saturado, un puente fino en un conductor de potencia, un fusible mayor que lo que admite el cable, el ventilador sin relé, un terminal para soldar, una ventana que corta dentro del rail, el PWM invertido, un GPIO cambiado y una lectura escrita en la configuración. `--reproducir` extrae el ZIP, borra lo generado, repite todo y compara diez artefactos deterministas.
+El flujo rechaza fuentes alteradas, archiva el ZIP anterior con huella y borra las aprobaciones antes de regenerar. Dieciocho inyecciones en carpetas temporales deben fallar, entre ellas: 12 V llevados a una borna del Nano, un potenciómetro con patillas para soldar, el mando de niebla dentro del montaje seco, un empalme saturado, un puente fino en un conductor de potencia, un fusible mayor que lo que admite el cable, el ventilador sin relé, un terminal para soldar, una ventana que corta dentro del rail, el PWM invertido, un GPIO cambiado y una lectura escrita en la configuración. `--reproducir` extrae el ZIP, borra lo generado, repite todo y compara diez artefactos deterministas.
 
 ## Próximos pasos
 

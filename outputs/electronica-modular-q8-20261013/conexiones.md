@@ -6,7 +6,7 @@ Generado desde `data/electronica-modular-q8.json`; el esquema está en `esquema-
 
 | Id | Pieza |
 | --- | --- |
-| JDC | Adaptador de jack hembra a bornas |
+| JDC | Jack hembra de panel con cables |
 | F12 | Portafusibles en línea y fusible de entrada |
 | DCTRL | Diodo de la alimentación del Nano |
 | U5 | Convertidor de 12 V a 5 V |
@@ -15,7 +15,7 @@ Generado desde `data/electronica-modular-q8.json`; el esquema está en `esquema-
 | VSEN | Módulo divisor de tensión |
 | FAN | Ventilador y alargador de cuatro pines |
 | LED | Tira LED de 12 V y conectores de clip |
-| POT | Módulo de potenciómetro |
+| POT | Potenciómetro de panel con cables |
 | BUTTON | Pulsador con cables |
 | MIST | Kit de atomización Grove |
 | FMIST | Portafusibles en línea y fusible del atomizador |
@@ -24,10 +24,11 @@ Generado desde `data/electronica-modular-q8.json`; el esquema está en `esquema-
 
 | Cable | De | A | Tipo | Color | Red | Corriente |
 | --- | --- | --- | --- | --- | --- | --- |
-| C01 | F12 · latiguillo A | JDC · borna + | Hilo propio | — | +12V_ENTRADA | 1,13 A |
+| C49 | JDC · latiguillo + | Empalme NENT (WAGO 221-412) | Hilo propio | — | +12V_ENTRADA | 1,13 A |
+| C01 | F12 · latiguillo A | Empalme NENT (WAGO 221-412) | Hilo propio | — | +12V_ENTRADA | 1,13 A |
 | C02 | F12 · latiguillo B | Empalme N12A (WAGO 221-415) | Hilo propio | — | +12V_BUS | 1,13 A |
 | C03 | U5 · latiguillo IN+ | Empalme N12A (WAGO 221-415) | Hilo propio | — | +12V_BUS | 0,37 A |
-| C11 | JDC · borna - | Empalme NGA (WAGO 221-415) | Cable AWG22 | negro | GND | 1,13 A |
+| C11 | JDC · latiguillo - | Empalme NGA (WAGO 221-415) | Hilo propio | — | GND | 1,13 A |
 | C12 | U5 · latiguillo IN- | Empalme NGA (WAGO 221-415) | Hilo propio | — | GND | 0,37 A |
 | C13 | U5 · latiguillo OUT- | Empalme NGA (WAGO 221-415) | Hilo propio | — | GND | 0,65 A |
 | C26 | U5 · latiguillo OUT+ | Empalme N5 (WAGO 221-413) | Hilo propio | — | +5V | 0,65 A |
@@ -69,9 +70,9 @@ Generado desde `data/electronica-modular-q8.json`; el esquema está en `esquema-
 | C36 | ADP · borna D4 | KREL · borna IN2 | Cable AWG22 | amarillo | LUZ_MANDO | señal |
 | C39 | BUTTON · latiguillo 1 | ADP · borna D2 | Hilo propio | — | PULSADOR | señal |
 | C25 | BUTTON · latiguillo 2 | ADP · borna GND3 | Hilo propio | — | GND | señal |
-| C24 | POT · pin GND | ADP · borna GND2 | Puente hembra-macho | negro | GND | señal |
-| C40 | POT · pin OUT | ADP · borna A0 | Puente hembra-macho | verde | AJUSTE | señal |
-| C41 | POT · pin VCC | ADP · borna 3V3 | Puente hembra-macho | rojo | +3V3 | señal |
+| C24 | POT · latiguillo GND | ADP · borna GND2 | Hilo propio | — | GND | señal |
+| C40 | POT · latiguillo OUT | ADP · borna A0 | Hilo propio | — | AJUSTE | señal |
+| C41 | POT · latiguillo VCC | ADP · borna 3V3 | Hilo propio | — | +3V3 | señal |
 
 ## Etapa F · Ventilador
 
@@ -114,6 +115,7 @@ Generado desde `data/electronica-modular-q8.json`; el esquema está en `esquema-
 
 | Empalme | Modelo | Red | Posiciones | Conductores |
 | --- | --- | --- | --- | --- |
+| NENT | 221-412 | +12V_ENTRADA | 2 de 2 | C01, C49 |
 | N12A | 221-415 | +12V_BUS | 5 de 5 | C02, C03, C04, C05, C06 |
 | N12B | 221-413 | +12V_BUS | 3 de 3 | C06, C07, C08 |
 | NVIN | 221-412 | VIN_CTRL | 2 de 2 | C09, C10 |
@@ -134,7 +136,7 @@ Generado desde `data/electronica-modular-q8.json`; el esquema está en `esquema-
 | Permiso fan | D5 | 8 | PERMISO_FAN | KREL · borna IN1 |
 | Tacometro | D7 | 10 | TACH | FAN · latiguillo 3_TACH |
 | Pwm | D9 | 18 | PWM_FAN | FAN · latiguillo 4_PWM |
-| Ajuste | A0 | 1 | AJUSTE | POT · pin OUT |
+| Ajuste | A0 | 1 | AJUSTE | POT · latiguillo OUT |
 | Bus | A1 | 2 | BUS_SENSE | VSEN · pin S |
 
 No usar las bornas que en el Nano ESP32 tienen otra función que la serigrafiada: AREF (posición 3) es BOOT0, VUSB (posición 12) es VBUS, RST (posición 13) es BOOT1. El RST del lado digital sí es el reinicio.

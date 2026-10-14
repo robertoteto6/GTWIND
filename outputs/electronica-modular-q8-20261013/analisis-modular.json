@@ -3,7 +3,7 @@
   "resultado": "superado",
   "criterios_no_cumplidos": [],
   "pendientes": [
-    "Alojamiento: los módulos ocupan 99 % de la planta exterior de la caja seca de M12; hace falta una bandeja de 2 niveles o más, que plantea C3-P11",
+    "Alojamiento: los módulos ocupan 97 % de la planta exterior de la caja seca de M12; hace falta una bandeja de 2 niveles o más, que plantea C3-P11",
     "Envolventes de los módulos: supuestas, medir al recibir",
     "La ventana del bus no se contrasta con las tensiones máximas de ventilador y tira LED: no están registradas",
     "Medir antes de conectar: FAN:3_TACH (tach_en_vacio_v)",
@@ -11,6 +11,7 @@
     "Sección del hilo propio C01 (F12:A): lleva 1.13 A",
     "Sección del hilo propio C02 (F12:B): lleva 1.13 A",
     "Sección del hilo propio C03 (U5:IN+): lleva 0.37 A",
+    "Sección del hilo propio C11 (JDC:-): lleva 1.13 A",
     "Sección del hilo propio C12 (U5:IN-): lleva 0.37 A",
     "Sección del hilo propio C13 (U5:OUT-): lleva 0.65 A",
     "Sección del hilo propio C17 (FAN:1_GND): lleva 0.33 A",
@@ -20,18 +21,19 @@
     "Sección del hilo propio C45 (FMIST:B): lleva 0.40 A",
     "Sección del hilo propio C46 (MIST:VCC): lleva 0.40 A",
     "Sección del hilo propio C48 (MIST:GND): lleva 0.40 A",
+    "Sección del hilo propio C49 (JDC:+): lleva 1.13 A",
     "Tensión máxima no publicada: FAN en +12V_FAN (12.36 V)",
     "Tensión máxima no publicada: LED en +12V_LED (12.36 V)"
   ],
   "alcance": "Contrato de cableado declarado y cálculo nominal; sin hardware, sin lecturas",
   "modulos": 15,
   "terminales": 60,
-  "conductores": 48,
+  "conductores": 49,
   "redes": 18,
   "conductores_por_tipo": {
-    "AWG22": 17,
-    "dupont": 4,
-    "propio": 27
+    "AWG22": 16,
+    "dupont": 1,
+    "propio": 32
   },
   "conductores_fase_niebla": [
     "C43",
@@ -42,6 +44,16 @@
     "C48"
   ],
   "empalmes": {
+    "NENT": {
+      "modelo": "221-412",
+      "posiciones": 2,
+      "usadas": 2,
+      "red": "+12V_ENTRADA",
+      "conductores": [
+        "C01",
+        "C49"
+      ]
+    },
     "N12A": {
       "modelo": "221-415",
       "posiciones": 5,
@@ -152,7 +164,7 @@
     }
   },
   "empalmes_por_modelo": {
-    "221-412": 1,
+    "221-412": 2,
     "221-413": 3,
     "221-415": 5
   },
@@ -212,7 +224,8 @@
     "C45": 0.4,
     "C46": 0.4,
     "C47": 0.0,
-    "C48": 0.4
+    "C48": 0.4,
+    "C49": 1.1321
   },
   "uso_del_fusible": 0.5661,
   "clasificacion_corrientes": "Nominales de ficha y supuestos declarados en cargas; ninguna medida",
@@ -258,12 +271,35 @@
     "13 RST": "BOOT1"
   },
   "alojamiento": {
-    "planta_modulos_mm2": 15705.4,
+    "planta_modulos_mm2": 15417.06,
     "planta_caja_exterior_mm2": 15860.0,
-    "ocupacion": 0.9903,
+    "ocupacion": 0.9721,
     "niveles_estimados": 2,
     "encaje_comprobado": false,
     "clasificacion": "Medidas típicas supuestas de módulos genéricos; medir al recibir"
+  },
+  "mandos_de_panel": {
+    "JDC": {
+      "taladro_mm": 8.3,
+      "rosca": "M8",
+      "cuerpo_diametro_max_mm": 13,
+      "fondo_max_mm": 30,
+      "panel_mm": 3.0
+    },
+    "POT": {
+      "taladro_mm": 8.3,
+      "rosca": "M7",
+      "cuerpo_diametro_max_mm": 16.5,
+      "fondo_max_mm": 30,
+      "panel_mm": 3.0
+    },
+    "BUTTON": {
+      "taladro_mm": 16.2,
+      "rosca": "M16",
+      "cuerpo_diametro_max_mm": 22,
+      "fondo_max_mm": 38,
+      "panel_mm": 6.2
+    }
   },
   "niebla": "OFF",
   "fabricacion_liberada": false,

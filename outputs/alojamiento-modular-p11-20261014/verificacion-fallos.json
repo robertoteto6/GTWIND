@@ -48,7 +48,7 @@
       "registro_preservado": true
     },
     {
-      "caso": "placa_contra_los_resaltes",
+      "caso": "placa_contra_los_postes",
       "rechazado": true,
       "etapa": "analisis fallido",
       "criterio": "placa.inferior.baja_desde_arriba_con_holgura",
@@ -56,7 +56,15 @@
       "registro_preservado": true
     },
     {
-      "caso": "adaptador_bajo_el_registro",
+      "caso": "nano_bajo_un_resalte",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "hueco.ADP.bajo_la_tapa",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "bornas_altas_bajo_los_resaltes",
       "rechazado": true,
       "etapa": "analisis fallido",
       "criterio": "hueco.ADP.bajo_la_tapa",
@@ -84,6 +92,70 @@
       "rechazado": true,
       "etapa": "analisis fallido",
       "criterio": "hueco.KREL.libre_de_columnas",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "adaptador_contra_el_pulsador",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "mando.BUTTON.libre_de_huecos.ADP",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "placa_superior_sin_muesca_del_jack",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "mando.JDC.libre_de_placas",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "paso_del_potenciometro_estrecho",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "mando.POT.paso_mayor_que_el_cuerpo",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "potenciometro_grande_junto_al_poste",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "mando.POT.cuerpo_libre_de_caja_y_tapa",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "mando_distinto_de_la_lista_de_compra",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "mando.JDC.igual_a_la_lista_de_compra",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "taladro_que_m12_no_tiene",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "mando.JDC.taladro_de_m12_en_la_base",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "empalme_sin_zona",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "zonas.cada_empalme_seco_en_una_zona",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "empalmes_que_no_caben",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "zona.empalmes_superior.empalmes_caben_apilados",
       "aprobaciones_eliminadas": true,
       "registro_preservado": true
     }

@@ -24,11 +24,11 @@ Las secciones siguientes describen cada revisión, de la más reciente a la más
 
 ## Alojamiento del arnés modular · C3-P11
 
-`python3 gtwind.py alojamiento-modular --reproducir` vacía el interior de la caja seca de M12 (malla derivada con trimesh y manifold3d), genera la placa perforada de la bandeja como sólido CadQuery y comprueba placas, columnas y huecos de los módulos de Q8 sobre la ocupación de las mallas en celdas de 1 mm. Es independiente de la cadena P1–P10. [Guía P11](../docs/56-alojamiento-modular-c3-p11.md). Medidas de módulos supuestas; fabricación sin liberar.
+`python3 gtwind.py alojamiento-modular --reproducir` vacía el interior de la caja seca de M12 y abre dos pasos en su pared frontal (malla derivada con trimesh y manifold3d), genera las dos placas perforadas de la bandeja como sólidos CadQuery y comprueba placas, columnas, huecos de los módulos y zonas de empalmes de Q8 sobre la ocupación de las mallas en celdas de 1 mm. Los taladros del frente de la base y el cuerpo de pulsador, potenciómetro y jack, más finos que una celda, se miden con rectas que atraviesan las mallas. Es independiente de la cadena P1–P10. [Guía P11](../docs/56-alojamiento-modular-c3-p11.md). Medidas de módulos y de mandos supuestas; fabricación sin liberar.
 
 ## Electrónica modular sin soldadura · C3-Q8
 
-`python3 gtwind.py electronica-modular --reproducir` comprueba el cableado declarado, genera lista de compra, conexiones, esquema y puesta en marcha, ejecuta las pruebas de lógica y compila los dos perfiles. `cad/cableado_modular_q8.py` resuelve la configuración y analiza redes, tensiones, corrientes, ventana del bus y fases; `cad/electronica_modular_q8.py` escribe los documentos y conduce el flujo. Sólo biblioteca estándar; no necesita KiCad ni el entorno CAD. [Guía Q8](../docs/55-electronica-modular-c3-q8.md). Sin compras ni hardware; niebla OFF.
+`python3 gtwind.py electronica-modular --reproducir` comprueba el cableado declarado, genera lista de compra, conexiones, esquema y puesta en marcha, ejecuta las pruebas de lógica y compila los dos perfiles. `cad/cableado_modular_q8.py` resuelve la configuración y analiza redes, tensiones, corrientes, ventana del bus, fases y mandos de panel; `cad/electronica_modular_q8.py` escribe los documentos y conduce el flujo. Sólo biblioteca estándar; no necesita KiCad ni el entorno CAD. [Guía Q8](../docs/55-electronica-modular-c3-q8.md). Sin compras ni hardware; niebla OFF.
 
 ## Protección de potencia · C3-Q7
 

@@ -308,6 +308,19 @@ def analyze(c, fichas, e1, catalog):
             # Plan dimensions in either orientation, then height: the slot the housing study reserves.
             need(bool(size) and all(a <= b for a, b in zip(sorted(size[:2], reverse=True) + size[2:], limit)),
                  'alojamiento.%s.envolvente_dentro_de_la_medida_maxima' % m['id'])
+    # The adapter is the one module with a published outline: its envelope is that outline, not a guess.
+    board = next(m for m in c['modulos'] if m['id'] == 'ADP')
+    need(adapter['contorno_mm'] == board['envolvente_mm'][:2], 'alojamiento.ADP.contorno_segun_ficha')
+    need(0 < board.get('altura_lateral_max_mm', 0) < board['medidas_maximas_mm'][2], 'alojamiento.ADP.altura_de_bornas_declarada')
+    # Panel parts go through the front wall of the base: a bare panel jack, pot or button brings solder lugs,
+    # so each must come with its leads fitted and with the hole and body the housing study reserves for it.
+    panel = {m['id']: m for m in c['modulos'] if 'montaje_en_panel' in m}
+    need(set(panel) == set(c['criterios']['mandos_de_panel']), 'panel.mandos_declarados')
+    for name, m in panel.items():
+        spec = m['montaje_en_panel']
+        need(bool(m['terminales']) and all(t[0] == 'latiguillo' for t in m['terminales'].values()), 'panel.%s.con_cables_montados' % name)
+        need(all(isinstance(spec.get(k), (int, float)) and spec[k] > 0 for k in ('taladro_mm', 'cuerpo_diametro_max_mm', 'fondo_max_mm', 'panel_mm'))
+             and bool(spec.get('rosca')) and float(spec['rosca'][1:]) <= spec['taladro_mm'] < spec['cuerpo_diametro_max_mm'], 'panel.%s.taladro_y_cuerpo_declarados' % name)
 
     def r(x):
         return round(x, 4)
@@ -332,4 +345,5 @@ def analyze(c, fichas, e1, catalog):
         serigrafia_del_adaptador_distinta_en_nano_esp32=renamed,
         alojamiento=dict(planta_modulos_mm2=r(footprint), planta_caja_exterior_mm2=r(floor), ocupacion=r(footprint / floor),
                          niveles_estimados=levels, encaje_comprobado=False, clasificacion=housing['clasificacion_envolventes']),
+        mandos_de_panel={name: m['montaje_en_panel'] for name, m in panel.items()},
         niebla='OFF', fabricacion_liberada=False, ensayos_fisicos=0)

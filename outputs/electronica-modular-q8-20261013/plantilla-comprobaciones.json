@@ -8,7 +8,7 @@
   "lecturas": {
     "fuente_en_vacio_v": {
       "etapa": "Recepción",
-      "que_medir": "Fuente de 12 V en vacío, medida en las bornas del jack",
+      "que_medir": "Fuente de 12 V en vacío, medida entre los dos cables del jack",
       "esperado": "11,4 a 12,6 V, positivo en la borna +",
       "lectura": null
     },

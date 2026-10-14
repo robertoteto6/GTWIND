@@ -227,9 +227,10 @@
     "salida": "outputs/alojamiento-modular-p11-20261014",
     "sustituye_montaje": false,
     "electronica_candidata": "C3-Q8",
-    "piezas_nuevas": 1,
+    "piezas_nuevas": 2,
     "piezas_m12_modificadas": 1,
-    "medidas_de_modulos": "supuestas"
+    "medidas_de_modulos": "supuestas",
+    "mandos_de_panel": 3
   },
   "estudio_revision_circuito": {
     "revision": "A13-C3",

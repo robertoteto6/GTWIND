@@ -104,7 +104,7 @@ def current_status():
                 cinco_boquillas_simultaneas=True, encaje_cad_validado=False,
                 diseno_seleccionado=None, validacion_fisica=False, niebla='OFF')
     if 'alojamiento_modular_candidato' in active:
-        # Housing of the Q8 harness: one new plate and the M12 dry box with its E1 internals removed.
+        # Housing of the Q8 harness: two new plates and the M12 dry box with its E1 internals removed.
         candidate = read(checked_path(active['alojamiento_modular_candidato']['configuracion']))
         check_sources(candidate['fuentes'])
         if (candidate['revision'] != 'C3-P11' or candidate['referencia'] != result['mecanica']
@@ -113,7 +113,7 @@ def current_status():
             raise ValueError('C3-P11 debe conservar M12/E1 y permisos OFF')
         proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
         result['alojamiento_modular_candidato'] = dict(revision='C3-P11', fuentes_verificadas=True,
-            electronica_candidata=candidate['electronica_candidata'], piezas_nuevas=1, piezas_m12_modificadas=1,
+            electronica_candidata=candidate['electronica_candidata'], piezas_nuevas=2, piezas_m12_modificadas=1,
             medidas_de_modulos='supuestas', sustituye_montaje=False, niebla='OFF',
             estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),

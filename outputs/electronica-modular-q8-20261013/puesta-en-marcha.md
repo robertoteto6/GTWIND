@@ -17,9 +17,10 @@
 - En vacío: entre 11,4 y 12,6 V
 - Polaridad: positivo en el contacto central
 
-**JDC · Adaptador de jack hembra a bornas**
+**JDC · Jack hembra de panel con cables**
 
-- Con la fuente enchufada, el multímetro marca tensión positiva con la punta roja en la borna +
+- Continuidad entre el contacto central del jack y uno de sus dos cables: ese es el positivo; marcarlo, sin fiarse del color
+- Con la fuente enchufada, el multímetro marca tensión positiva con la punta roja en el cable marcado como positivo
 
 **F12 · Portafusibles en línea y fusible de entrada**
 
@@ -68,10 +69,12 @@
 - Cada tramo enciende con 12 V en su clip, desde el jack y con el portafusibles en el positivo
 - Marcar en cada clip qué hilo es el positivo
 
-**POT · Módulo de potenciómetro**
+**POT · Potenciómetro de panel con cables**
 
-- Unos 10 kΩ entre GND y VCC
-- Entre GND y la salida, la resistencia cambia al girar
+- Unos 10 kΩ entre los dos cables de los extremos
+- Entre un extremo y el cable central, la resistencia cambia al girar: el central es el cursor
+- Marcar los tres cables: GND, cursor y 3V3
+- Si trae pestaña antigiro, se dobla o se quita con unos alicates para que asiente plano en la pared
 
 **BUTTON · Pulsador con cables**
 
@@ -88,7 +91,7 @@
 
 | Qué medir | Esperado | Clave | Lectura |
 | --- | --- | --- | --- |
-| Fuente de 12 V en vacío, medida en las bornas del jack | 11,4 a 12,6 V, positivo en la borna + | `fuente_en_vacio_v` |  |
+| Fuente de 12 V en vacío, medida entre los dos cables del jack | 11,4 a 12,6 V, positivo en la borna + | `fuente_en_vacio_v` |  |
 | Pin 4 (PWM) del ventilador respecto a GND, con 12 V sólo en los pines 1 y 2 | 5,25 V o menos | `pwm_en_vacio_v` |  |
 | Pin 3 (tacómetro) del ventilador respecto a GND, girando y con el pin al aire | 3,3 V o menos; si es más, no montar C38 | `tach_en_vacio_v` |  |
 | Sección de los hilos del convertidor, portafusibles, alargador, clips LED y cable Grove | Anotar; 0,14 mm² o más para los empalmes | `hilos_propios_seccion_mm2` |  |
@@ -96,11 +99,12 @@
 
 ## Etapa A · Entrada de 12 V y convertidor de 5 V
 
-Conductores: C01 (F12 · latiguillo A → JDC · borna +), C02 (F12 · latiguillo B → Empalme N12A (WAGO 221-415)), C03 (U5 · latiguillo IN+ → Empalme N12A (WAGO 221-415)), C11 (JDC · borna - → Empalme NGA (WAGO 221-415)), C12 (U5 · latiguillo IN- → Empalme NGA (WAGO 221-415)), C13 (U5 · latiguillo OUT- → Empalme NGA (WAGO 221-415)), C26 (U5 · latiguillo OUT+ → Empalme N5 (WAGO 221-413)).
+Conductores: C49 (JDC · latiguillo + → Empalme NENT (WAGO 221-412)), C01 (F12 · latiguillo A → Empalme NENT (WAGO 221-412)), C02 (F12 · latiguillo B → Empalme N12A (WAGO 221-415)), C03 (U5 · latiguillo IN+ → Empalme N12A (WAGO 221-415)), C11 (JDC · latiguillo - → Empalme NGA (WAGO 221-415)), C12 (U5 · latiguillo IN- → Empalme NGA (WAGO 221-415)), C13 (U5 · latiguillo OUT- → Empalme NGA (WAGO 221-415)), C26 (U5 · latiguillo OUT+ → Empalme N5 (WAGO 221-413)).
 
 1. Pon el fusible T2A en el portafusibles F12.
-2. Monta los siete conductores de la tabla. El positivo de salida del convertidor queda solo en el empalme N5.
-3. Enchufa la fuente y mide. Los empalmes WAGO tienen un orificio de prueba para la punta del multímetro.
+2. El cable positivo del jack, ya marcado, y un cable del portafusibles se unen en el empalme NENT; el negativo del jack va al empalme NGA.
+3. Monta los ocho conductores de la tabla. El positivo de salida del convertidor queda solo en el empalme N5.
+4. Enchufa la fuente y mide. Los empalmes WAGO tienen un orificio de prueba para la punta del multímetro.
 
 | Qué medir | Esperado | Clave | Lectura |
 | --- | --- | --- | --- |
@@ -163,7 +167,7 @@ Con sólo el USB conectado el bus de 12 V no tiene tensión: si más adelante pu
 
 ## Etapa E · Mandos: relés, pulsador y ajuste
 
-Conductores: C35 (ADP · borna D5 → KREL · borna IN1), C36 (ADP · borna D4 → KREL · borna IN2), C39 (BUTTON · latiguillo 1 → ADP · borna D2), C25 (BUTTON · latiguillo 2 → ADP · borna GND3), C24 (POT · pin GND → ADP · borna GND2), C40 (POT · pin OUT → ADP · borna A0), C41 (POT · pin VCC → ADP · borna 3V3).
+Conductores: C35 (ADP · borna D5 → KREL · borna IN1), C36 (ADP · borna D4 → KREL · borna IN2), C39 (BUTTON · latiguillo 1 → ADP · borna D2), C25 (BUTTON · latiguillo 2 → ADP · borna GND3), C24 (POT · latiguillo GND → ADP · borna GND2), C40 (POT · latiguillo OUT → ADP · borna A0), C41 (POT · latiguillo VCC → ADP · borna 3V3).
 
 1. Con el programa ya cargado, monta los siete conductores con todo desenchufado.
 2. El potenciómetro va entre 3V3 y GND; nunca a 5 V ni a 12 V.

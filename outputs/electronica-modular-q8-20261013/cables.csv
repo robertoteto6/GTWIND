@@ -1,5 +1,6 @@
 cable,de,a,tipo,color,red,corriente_nominal_a,fase
-C01,F12:A,JDC:+,propio,,+12V_ENTRADA,1.1321,seca
+C01,F12:A,@NENT,propio,,+12V_ENTRADA,1.1321,seca
+C49,JDC:+,@NENT,propio,,+12V_ENTRADA,1.1321,seca
 C02,F12:B,@N12A,propio,,+12V_BUS,1.1321,seca
 C03,U5:IN+,@N12A,propio,,+12V_BUS,0.3693,seca
 C04,@N12A,KREL:COM1,AWG22,rojo,+12V_BUS,0.33,seca
@@ -9,7 +10,7 @@ C07,@N12B,VSEN:VCC,AWG22,rojo,+12V_BUS,0.0003,seca
 C08,DCTRL:A,@N12B,propio,,+12V_BUS,0.1,seca
 C09,DCTRL:K,@NVIN,propio,,VIN_CTRL,0.1,seca
 C10,@NVIN,ADP:VIN,AWG22,rojo,VIN_CTRL,0.1,seca
-C11,JDC:-,@NGA,AWG22,negro,GND,1.1321,seca
+C11,JDC:-,@NGA,propio,,GND,1.1321,seca
 C12,U5:IN-,@NGA,propio,,GND,0.3693,seca
 C13,U5:OUT-,@NGA,propio,,GND,0.65,seca
 C14,@NGA,ADP:GND1,AWG22,negro,GND,0.1003,seca
@@ -22,7 +23,7 @@ C20,LED:2-,@NGL,propio,,GND,0.0831,seca
 C21,LED:3-,@NGL,propio,,GND,0.0831,seca
 C22,LED:4-,@NGL,propio,,GND,0.0831,seca
 C23,VSEN:GND,ADP:GND4,AWG22,negro,GND,0.0003,seca
-C24,POT:GND,ADP:GND2,dupont,negro,GND,0.0,seca
+C24,POT:GND,ADP:GND2,propio,,GND,0.0,seca
 C25,BUTTON:2,ADP:GND3,propio,,GND,0.0,seca
 C26,U5:OUT+,@N5,propio,,+5V,0.65,seca
 C27,@N5,KREL:DC+,AWG22,naranja,+5V,0.25,seca
@@ -38,8 +39,8 @@ C36,ADP:D4,KREL:IN2,AWG22,amarillo,LUZ_MANDO,0.0,seca
 C37,FAN:4_PWM,ADP:D9,propio,,PWM_FAN,0.0,seca
 C38,FAN:3_TACH,ADP:D7,propio,,TACH,0.0,seca
 C39,BUTTON:1,ADP:D2,propio,,PULSADOR,0.0,seca
-C40,POT:OUT,ADP:A0,dupont,verde,AJUSTE,0.0,seca
-C41,POT:VCC,ADP:3V3,dupont,rojo,+3V3,0.0,seca
+C40,POT:OUT,ADP:A0,propio,,AJUSTE,0.0,seca
+C41,POT:VCC,ADP:3V3,propio,,+3V3,0.0,seca
 C42,VSEN:S,ADP:A1,dupont,blanco,BUS_SENSE,0.0,seca
 C43,ADP:D3,KREL:IN3,AWG22,blanco,NIEBLA_MANDO,0.0,niebla
 C44,FMIST:A,KREL:NO3,propio,,+5V_MIST_FUS,0.4,niebla

@@ -3,7 +3,7 @@
   "archivos": [
     {
       "ruta": "cad/alojamiento_modular_p11.py",
-      "sha256": "ee0b3d60e30a00da8129f23ec52bfa9005847d7e2cbf0f53d528e0558108c210"
+      "sha256": "1aef9cf6e4ccd4bd0668fb27a69df6d04e37f63f42f783330611d7f1ad70c0fa"
     },
     {
       "ruta": "cad/proyecto.py",
@@ -11,39 +11,51 @@
     },
     {
       "ruta": "data/alojamiento-modular-p11.json",
-      "sha256": "1d27abdc97ce883ac811daa20aaee36e5a4ee8273a499b9073e17c63ac1eb433"
+      "sha256": "5626c022882938940f76a5f5e2cffbe6b011e1c3bbb51c65c888fd0263e66ea4"
     },
     {
       "ruta": "data/electronica-modular-q8.json",
-      "sha256": "954a60e42702439ebb83dd2d4831dab59ee4283e5932d61c5854888a7622bc16"
+      "sha256": "e8528fd86f586f524fb9d8843a23c60da5be650289711b5e7dc12a7de67df254"
+    },
+    {
+      "ruta": "data/fichas-modular-q8.json",
+      "sha256": "e62185c9aa43407fc56e5efac1dae487717c4bc30add0f626a64f6f71f2b6701"
     },
     {
       "ruta": "docs/56-alojamiento-modular-c3-p11.md",
-      "sha256": "15a7231f0e32be81b10e3dd53b78da055f9cae8dacd78384b79184d03e8f2243"
+      "sha256": "6c5f55c381246f16d0d2234128e95f3becea086efeee12fd8b2fe31838aeef47"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/LEEME.md",
-      "sha256": "15a7231f0e32be81b10e3dd53b78da055f9cae8dacd78384b79184d03e8f2243"
+      "sha256": "6c5f55c381246f16d0d2234128e95f3becea086efeee12fd8b2fe31838aeef47"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/analisis-alojamiento.json",
-      "sha256": "95193a03a21f8ce91d4bed084cf3a4b9218691ee3ee655db95d868f5721c23bd"
+      "sha256": "ea72027af4903949fd75b065428d8870ef0b220f42fa96b81f0df7989a0dcd22"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/caja_control_modular.stl",
-      "sha256": "c4ba554633ee2a555fac150a15340bafc32c0cdd009b21f67209a6aca68033b8"
+      "sha256": "a322a06ca68717948c4dd09b1ff47be093625f115f972af2234e40e2ccad2a8e"
     },
     {
-      "ruta": "outputs/alojamiento-modular-p11-20261014/placa_bandeja.step",
-      "sha256": "7389042846acc405af54bb1eef6383de8fbaaf7182f9c601015891c3553284a0"
+      "ruta": "outputs/alojamiento-modular-p11-20261014/placa_inferior.step",
+      "sha256": "35c5c29433c2449d52d9bac6924fb74561e99b39a867711c79fa46bca6c76640"
     },
     {
-      "ruta": "outputs/alojamiento-modular-p11-20261014/placa_bandeja.stl",
-      "sha256": "863a3480de1d4cb149804aa183a6ada59da9fd6fceeb1a7220bbe8265386fa3d"
+      "ruta": "outputs/alojamiento-modular-p11-20261014/placa_inferior.stl",
+      "sha256": "b7ebb008ac4f01f1bee950a2e83f5f052ca6a7419093ccc10709517aa426bdca"
+    },
+    {
+      "ruta": "outputs/alojamiento-modular-p11-20261014/placa_superior.step",
+      "sha256": "a86475b47db2a6b8770331572d8f105a8e903a54406a8091317c698f65a1a405"
+    },
+    {
+      "ruta": "outputs/alojamiento-modular-p11-20261014/placa_superior.stl",
+      "sha256": "764cead1dee27efb3d3689c62fc53938e5c87632a92f0ac23602102f90eee3f2"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/plano-alojamiento.svg",
-      "sha256": "1415790b203d3f5f136032540b8093103c3dd91349aede21a61d4826a8c4ec54"
+      "sha256": "c13fbec65e7e111ae76e3e227dbebba6a51a58b11722c2de2beb81ffcc8aaacc"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/pruebas-fallos.txt",
@@ -51,27 +63,31 @@
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/pruebas.txt",
-      "sha256": "063d4f565f74e936335af23522cdfee4c1a98521bf4f9edf3959a5a07bc304a8"
+      "sha256": "ce2c83d639f0a559543b6308c5821cc2128c68a8419f76e6bcf61fb1a2b83fa7"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/reconstruccion.txt",
-      "sha256": "41365a2612b7a2bb37a2cd8d49bb64d0fde4d1315963f2c6ef064ecb30d10954"
+      "sha256": "6c422aef8db192f69f5b8361602833d327e2831356c2ff0f1001912e33551ebe"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/verificacion-fallos.json",
-      "sha256": "d07d0c939ddcdc8bc2feca84796c38f5b529bdc889df803825c9ed9711ec8b0c"
+      "sha256": "bf47c7c8b7062ea8ffffe8d928e75ee3ad84d0c1d48ca90696172abf55ba3a75"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/verificacion-flujo.json",
-      "sha256": "bdba41eff4ce4d96399ed7fa072af83b0755fb0b4021346680714f38cdaa28a0"
+      "sha256": "0f95844db6d3e9397f70735b16f9f2d2b6aa1486f2c186f95dbfb6d9b5927840"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/verificacion-p11.json",
-      "sha256": "0d166a70a2786d6e73dd19798c76153173f6afd4132725ae0de1f1c4c858e1fc"
+      "sha256": "0a0af100ca8bcaf756dc889ebf7e8be47e3c48f4f55430b0d7dc0bffa7e2c264"
     },
     {
       "ruta": "outputs/alojamiento-modular-p11-20261014/verificacion-reproduccion.json",
       "sha256": "9f43a24b1ffdc402c84e378ff63ced9d6f1cdb8405e3ac65b1c2b9f02eecc677"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/base_2_1.stl",
+      "sha256": "25f44b60482ae4d08c4944b077290ce0f1acfb6922b923cca7955a8ae79c3c0f"
     },
     {
       "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",
@@ -91,7 +107,7 @@
     },
     {
       "ruta": "tests/alojamiento_p11_test.py",
-      "sha256": "3a8f6d8b6a43c85a46f012d512248f779c92bac8f600ae12170a76de22dcfa1b"
+      "sha256": "603bda231df0a4e0a4cb11e664fc9bc606b2bc188c4bd46da17ce13751dc0a81"
     }
   ],
   "niebla": "OFF",

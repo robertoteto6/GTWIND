@@ -28,6 +28,8 @@ CIRCUITO = {
 GPIO = {'D2': ('BUTTON', 5), 'D3': ('MIST', 6), 'D4': ('LIGHT', 7), 'D5': ('FAN_ENABLE', 8), 'D7': ('TACH', 10), 'D9': ('FAN', 18),
         'A0': ('SPEED', 1), 'A1': ('BUS_SENSE', 2)}
 NIEBLA = ['C43', 'C44', 'C45', 'C46', 'C47', 'C48']
+# Hole in the front wall of the base, largest body, largest depth behind the outer face and panel clamped, in mm.
+PANEL = {'JDC': (8.3, 13, 30, 3.0), 'POT': (8.3, 16.5, 30, 3.0), 'BUTTON': (16.2, 22, 38, 6.2)}
 # Terminals that carry 5 V or 12 V: none may share a net with a Nano signal terminal.
 POTENCIA = re.compile(r'^(JDC:\+|F12:|DCTRL:A|U5:(IN|OUT)\+|KREL:(COM|NO|DC\+)|VSEN:VCC|FAN:2_12V|LED:\d\+|FMIST:|MIST:(VCC|SIG))')
 
@@ -113,8 +115,17 @@ def main():
     assert [r['id'] for r in shopping if r['id']] == [m['id'] for m in c['modulos']] and all(r['precio_unitario_eur'] == '' for r in shopping)
     listing = (out / 'lista-compra.md').read_text()
     limits = {m['id']: m['medidas_maximas_mm'] for m in c['modulos'] if m.get('medidas_maximas_mm')}
-    assert set(limits) == {'KREL', 'ADP', 'U5', 'VSEN', 'F12', 'FMIST'} and listing.count('No mayor de') == len(limits)
+    assert set(limits) == {'KREL', 'ADP', 'U5', 'VSEN', 'F12'} and listing.count('No mayor de') == len(limits)
     assert all('No mayor de %d × %d × %d mm' % tuple(v) in listing for v in limits.values())
+    # Panel parts: hole and body stated here, apart from the configuration, and printed for each one.
+    panel = {m['id']: m for m in c['modulos'] if 'montaje_en_panel' in m}
+    assert {k: (v['montaje_en_panel']['taladro_mm'], v['montaje_en_panel']['cuerpo_diametro_max_mm'], v['montaje_en_panel']['fondo_max_mm'],
+                v['montaje_en_panel']['panel_mm']) for k, v in panel.items()} == PANEL
+    assert listing.count('para el taladro de') == 3 and listing.count('de fondo como máximo') == 3 and a['mandos_de_panel'].keys() == PANEL.keys()
+    for m in panel.values():
+        assert all(t[0] == 'latiguillo' for t in m['terminales'].values()) and any('15 cm' in r for r in m['requisitos']), m['id']
+        assert all(w['tipo'] == 'propio' for w in wires if m['id'] + ':' in w['de'] + w['a']), m['id']
+    assert read(FICHAS)['adaptador']['contorno_mm'] == [70.0, 50.5] and 'Bornas de 15 mm de alto como máximo' in listing
     commissioning = (out / 'puesta-en-marcha.md').read_text()
     assert 'Hoja sin ejecutar' in commissioning and 'no lo carga' in commissioning and ', '.join(NIEBLA) in commissioning
     assert all('`%s`' % k in commissioning for k in c['medidas'])
@@ -122,7 +133,7 @@ def main():
     assert template['estado'] == 'NO EJECUTADA' and set(template['lecturas']) == set(c['medidas'])
     assert all(v['lectura'] is None for v in template['lecturas'].values()) and template['fecha'] is None
     used = {k: v for k, v in a['empalmes_por_modelo'].items()}
-    assert used == {'221-415': 5, '221-413': 3, '221-412': 1} and all(e['usadas'] <= e['posiciones'] for e in a['empalmes'].values())
+    assert used == {'221-415': 5, '221-413': 3, '221-412': 2} and all(e['usadas'] <= e['posiciones'] for e in a['empalmes'].values())
     assert all('%s × %d' % (k, v) in c['consumibles'][0]['cantidad'] for k, v in used.items())
     drawing = ET.fromstring((out / 'esquema-cableado.svg').read_text())
     ns = '{http://www.w3.org/2000/svg}'
