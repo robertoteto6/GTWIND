@@ -1,0 +1,343 @@
+{
+  "revision": "C3-P11",
+  "fecha": "2026-10-14",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "electronica_candidata": "C3-Q8",
+  "unidades": "mm",
+  "salida": "outputs/alojamiento-modular-p11-20261014",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "piezas_impresas": 0,
+  "coordenadas": "Locales de caja_control_seca.stl; mundo = local + [112, 3.2, 3]",
+  "caja": {
+    "pieza": "caja_control_seca",
+    "tapa": "tapa_control",
+    "registro": "registro_caja",
+    "tapa_a_local_mm": [
+      6,
+      0,
+      56
+    ],
+    "registro_a_local_mm": [
+      37.2,
+      70,
+      64
+    ],
+    "cavidad_mm": {
+      "x": [
+        9,
+        116
+      ],
+      "y": [
+        3,
+        119
+      ],
+      "z": [
+        4,
+        64
+      ]
+    },
+    "vaciado_mm": {
+      "x": [
+        9,
+        116
+      ],
+      "y": [
+        3,
+        119
+      ],
+      "z": [
+        4,
+        47
+      ]
+    },
+    "motivo_vaciado": "Retira lo que la caja lleva para C3-E1: apoyos de la placa y del Nano, estantes y pared de los conectores LED y repisas de la bandeja de fusibles. Por encima de z = 47 no se toca: ahí están los resaltes de la tapa.",
+    "piezas_m12_que_no_se_montan": [
+      "bandeja_fusibles",
+      "soporte_nano_desmontable"
+    ],
+    "resaltes_del_registro": "La tapa lleva cuatro resaltes de 8 mm bajo el registro, hasta z = 56: ningún hueco alto queda debajo"
+  },
+  "placas": {
+    "contorno_mm": {
+      "x": [
+        10,
+        110
+      ],
+      "y": [
+        4,
+        118
+      ]
+    },
+    "espesor_mm": 2.4,
+    "muescas_mm": [
+      [
+        10,
+        4,
+        18.5,
+        15.5
+      ],
+      [
+        10,
+        109.5,
+        18.5,
+        118
+      ],
+      [
+        106.5,
+        4,
+        110,
+        15.5
+      ],
+      [
+        106.5,
+        109.5,
+        110,
+        118
+      ]
+    ],
+    "rejilla": {
+      "paso_mm": 8,
+      "taladro_mm": 3.4,
+      "margen_mm": 5
+    },
+    "inferior_z_mm": 4,
+    "columnas": {
+      "posiciones_mm": [
+        [
+          15,
+          76
+        ],
+        [
+          15,
+          104
+        ],
+        [
+          84,
+          10
+        ],
+        [
+          99,
+          80
+        ]
+      ],
+      "longitud_mm": 25,
+      "exterior_mm": 6,
+      "clasificacion": "Separadores hexagonales M3 comerciales; ni se imprimen ni se sueldan"
+    },
+    "holgura_paredes_mm": 1.0,
+    "material": "Sin elegir"
+  },
+  "niveles": {
+    "inferior": {
+      "separador_mm": 3,
+      "holgura_superior_mm": 1.0
+    },
+    "superior": {
+      "separador_mm": 3,
+      "holgura_superior_mm": 1.2
+    }
+  },
+  "huecos": [
+    {
+      "id": "KREL",
+      "nivel": "inferior",
+      "cuerpo_mm": [
+        21,
+        6,
+        78,
+        86
+      ],
+      "cables_mm": [
+        [
+          10,
+          6,
+          21,
+          86
+        ],
+        [
+          78,
+          6,
+          89,
+          86
+        ]
+      ],
+      "sobre_separadores": true
+    },
+    {
+      "id": "F12",
+      "nivel": "inferior",
+      "cuerpo_mm": [
+        90,
+        6,
+        106,
+        76
+      ],
+      "cables_mm": [],
+      "sobre_separadores": false
+    },
+    {
+      "id": "U5",
+      "nivel": "inferior",
+      "cuerpo_mm": [
+        22,
+        88,
+        72,
+        117
+      ],
+      "cables_mm": [],
+      "sobre_separadores": false
+    },
+    {
+      "id": "ADP",
+      "nivel": "superior",
+      "cuerpo_mm": [
+        32,
+        14,
+        106,
+        68
+      ],
+      "cables_mm": [
+        [
+          32,
+          4,
+          106,
+          14
+        ],
+        [
+          32,
+          68,
+          106,
+          79
+        ]
+      ],
+      "sobre_separadores": true
+    },
+    {
+      "id": "FMIST",
+      "nivel": "superior",
+      "cuerpo_mm": [
+        20,
+        100,
+        90,
+        116
+      ],
+      "cables_mm": [],
+      "sobre_separadores": false
+    },
+    {
+      "id": "VSEN",
+      "nivel": "superior",
+      "cuerpo_mm": [
+        90,
+        84,
+        106,
+        116
+      ],
+      "cables_mm": [],
+      "sobre_separadores": false
+    }
+  ],
+  "zonas_de_empalmes": [
+    {
+      "id": "empalmes_inferior",
+      "nivel": "inferior",
+      "zona_mm": [
+        74,
+        88,
+        108,
+        117
+      ],
+      "uso": "Empalmes de masa y de cargas; salida de cables por la abertura de la pared +x"
+    },
+    {
+      "id": "empalmes_superior",
+      "nivel": "superior",
+      "zona_mm": [
+        22,
+        82,
+        88,
+        98
+      ],
+      "uso": "Empalmes de 12 V, de 5 V y diodo"
+    },
+    {
+      "id": "usb",
+      "nivel": "superior",
+      "zona_mm": [
+        10,
+        14,
+        32,
+        68
+      ],
+      "uso": "Libre para el conector USB-C del Nano; con 22 mm conviene un cable acodado"
+    }
+  ],
+  "sin_hueco": {
+    "JDC": "La entrada de 12 V va en una pared de la base, fuera de la caja; su sitio sigue sin definir, como en C3-E1",
+    "DCTRL": "Va entre dos empalmes, en la zona superior",
+    "POT": "Su montaje en la base sigue sin definir, como en C3-E1",
+    "BUTTON": "Taladro de panel de M12",
+    "FAN": "Fuera de la caja",
+    "LED": "Fuera de la caja",
+    "MIST": "Driver en el módulo húmedo; no se instala",
+    "PS12": "Exterior",
+    "MCU": "Enchufado en ADP; su altura cuenta en el hueco de ADP"
+  },
+  "salida_de_cables": {
+    "pared": "+x",
+    "ventana_mm": {
+      "y": [
+        47,
+        111
+      ],
+      "z": [
+        23,
+        45
+      ]
+    },
+    "pasillo_mm": {
+      "x": [
+        110,
+        116
+      ]
+    },
+    "nota": "La abertura de servicio ya existe en M12; el pasillo entre las placas y la pared sube los cables de un nivel a otro"
+  },
+  "medidas": {
+    "envolventes_reales_mm": null,
+    "altura_adaptador_con_nano_mm": null,
+    "altura_modulo_reles_mm": null,
+    "taladros_de_cada_modulo_mm": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/electronica-modular-q8.json",
+      "sha256": "954a60e42702439ebb83dd2d4831dab59ee4283e5932d61c5854888a7622bc16"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",
+      "sha256": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/registro_caja.stl",
+      "sha256": "771e9bf6cb0410ce5ae3928abce3a598bc71cb9ba8ab13a7f360767a6821a252"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_control.stl",
+      "sha256": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    }
+  ],
+  "resolucion": {
+    "planta_mm": 1.0,
+    "altura_mm": 0.2,
+    "holgura_de_huecos_mm": 1.0,
+    "nota": "Las celdas de 1 mm no ven interferencias menores: cada hueco se comprueba ensanchado la holgura más media celda"
+  }
+}

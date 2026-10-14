@@ -1,0 +1,11 @@
+{
+  "revision": "C3-P11",
+  "resultado": "superado",
+  "huecos_contrastados": 6,
+  "volumen_retirado_cm3": 21.56,
+  "taladros_por_placa": 159,
+  "margen_minimo_de_altura_mm": 0.0,
+  "hallazgos_caja_sin_vaciar": 7,
+  "tipo_evidencia": "geometría exportada y cuentas independientes; medidas de módulos supuestas",
+  "ensayos_fisicos": 0
+}

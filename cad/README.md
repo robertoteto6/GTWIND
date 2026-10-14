@@ -7,6 +7,7 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | Área | Archivos |
 | --- | --- |
 | Común | `proyecto.py` (parámetros, huellas y `estado`; fijado por Q6), `recorridos_c3.py`, `requirements*.txt`. Punto de entrada: `../gtwind.py`. |
+| Alojamiento P11 | `alojamiento_modular_p11.py` (caja de M12 vaciada, placa de la bandeja y huecos de Q8 por ocupación de mallas) |
 | Paramétrico P1–P10 (CadQuery) | `boquillas_parametricas.py`, `preparar_piloto.py`, `campana_parametrica.py`, `humedo_p3.py`, `conjunto_parametrico_p4.py`, `distribuidor_parametrico_p5.py`, `soportes_parametricos_p6.py`, `mastiles_parametricos_p7.py`, `extremos_parametricos_p8.py`, `base_suelo_parametricos_p9.py`, `estructura_parametrica_p10.py` |
 | Montaje C3 M11–M12 (mallas) | `generar_niebla_m12.py`, `preparar_niebla_m12.py`, `empaquetar_niebla_m12.py` (M12); `generar_electromontaje_c3.py` (M11) |
 | Niebla N3–N4 | `analizar_niebla_n3.py`, `preparar_niebla_n3.py`, `empaquetar_niebla_n3.py`, `niebla_n3.html`; `analizar_reparto_c3.py` (red N1 que reutilizan N3 y P1) |
@@ -20,6 +21,10 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 
 Las secciones siguientes describen cada revisión, de la más reciente a la más antigua.
 
+
+## Alojamiento del arnés modular · C3-P11
+
+`python3 gtwind.py alojamiento-modular --reproducir` vacía el interior de la caja seca de M12 (malla derivada con trimesh y manifold3d), genera la placa perforada de la bandeja como sólido CadQuery y comprueba placas, columnas y huecos de los módulos de Q8 sobre la ocupación de las mallas en celdas de 1 mm. Es independiente de la cadena P1–P10. [Guía P11](../docs/56-alojamiento-modular-c3-p11.md). Medidas de módulos supuestas; fabricación sin liberar.
 
 ## Electrónica modular sin soldadura · C3-Q8
 

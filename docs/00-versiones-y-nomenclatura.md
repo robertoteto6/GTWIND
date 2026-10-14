@@ -6,15 +6,17 @@ La **vitrina compacta C3-M12 / N4** continúa M11: 400 × 240 × 210 mm, entrada
 
 La electrónica vigente **C3-E1** usa Nano ESP32 definitivo y ESP32-S3 N16R8 de banco externo, una fuente de 12 V y lógica de 3,3 V. Dos esquemas y placa ruteada pasan ERC/DRC nativos; los dos perfiles compilan con niebla OFF y radios sin iniciar. **C2-E6** y **C3-M10** son antecedentes: de sus entregas quedan sólo las entradas que E1, N3 y los candidatos Q fijan por huella. No deben mezclarse sus asignaciones eléctricas de 5 V/Uno con C3-E1.
 
-Para **construir** la electrónica el usuario eligió el 13 de octubre de 2026 el candidato modular **C3-Q8**, sin placa propia y sin soldar. E1 sigue siendo la referencia registrada hasta que Q8 tenga alojamiento en M12 y comprobaciones propias; las placas de Q3 a Q7 se conservan, pero no son el camino de construcción.
+Para **construir** la electrónica el usuario eligió el 13 de octubre de 2026 el candidato modular **C3-Q8**, sin placa propia y sin soldar. E1 sigue siendo la referencia registrada hasta que Q8 tenga alojamiento en M12 y comprobaciones propias; **C3-P11** plantea ese alojamiento con medidas de módulos aún supuestas; las placas de Q3 a Q7 se conservan, pero no son el camino de construcción.
 
 El antecedente **C3-R1** estudia nueve recorridos curvos sobre M8 sin cambiar piezas. Cuatro candidatos LED quedan nominalmente libres; cinco candidatos de tubo tienen interferencias. No sustituye M8 ni cierra el arnés o sus conexiones. Consulta la [guía de recorridos](23-recorridos-cables-y-tubos-c3.md).
 
 ## Estudios y candidatos registrados
 
-Del más reciente al más antiguo. Ninguno sustituye la referencia vigente. `python3 gtwind.py --help` lista la acción que reproduce cada uno; `python3 gtwind.py estado` comprueba sus huellas y permisos.
+Del más reciente al más antiguo. Ninguno sustituye la referencia vigente. `python3 gtwind.py --help` lista la acción que reproduce cada uno; `python3 gtwind.py estado` comprueba sus huellas y permisos y `python3 gtwind.py resumen` da el resultado en una tabla.
 
-**C3-Q8** es el camino que el usuario eligió para construir la electrónica: módulos comerciales, sin placa propia y sin soldar. Un Nano ESP32 sobre su adaptador de bornas gobierna un módulo de cuatro relés que conmuta ventilador, luces y atomizador; un convertidor fijo da los 5 V y un divisor permite al programa vigilar el bus de 12 V. El flujo comprueba el cableado declarado como una netlist —48 conductores, 18 redes y nueve empalmes de palanca—, la tensión que tolera cada terminal, las corrientes nominales (57 % del fusible de 2 A) y la ventana del bus; genera lista de compra, tabla de conexiones, esquema y hoja de puesta en marcha. El programa conserva el ciclo de E1 byte a byte, deja de invertir el PWM y compila en los dos perfiles. La rama del atomizador queda fuera del montaje seco. Pierde los fusibles por rama, los supervisores y las protecciones de Q6 y Q7. Sin compras, hardware ni lecturas; módulos genéricos sin ficha, y el arnés no cabe en un nivel de la caja seca de M12: su bandeja está por diseñar. No sustituye E1; niebla OFF. [Guía Q8](55-electronica-modular-c3-q8.md).
+**C3-P11** da sitio al arnés de Q8 en la caja seca de M12 y fija con ello la medida máxima de cada módulo que se compre. Mide el interior de la caja sobre su malla (107 × 116 × 60 mm) y comprueba que con los apoyos, estantes y repisas de E1 el arnés no entra. Propone la misma caja con el interior vacío —exterior, fijaciones y tapa intactos— y una bandeja de dos niveles: una placa perforada de 100 × 114 mm, dos unidades, sobre separadores M3 comerciales, que se arma en la mesa y baja entera. Seis huecos comprobados por ocupación en celdas de 1 mm, con sus márgenes de cables, columnas y resaltes de la tapa; relés y adaptador con el Nano quedan sin margen de altura (21 y 26 mm). La caja es una malla derivada, no un sólido paramétrico; medidas de módulos supuestas; entrada de 12 V, potenciómetro y recorridos exteriores sin resolver. No sustituye M12/E1; fabricación sin liberar. [Guía P11](56-alojamiento-modular-c3-p11.md).
+
+**C3-Q8** es el camino que el usuario eligió para construir la electrónica: módulos comerciales, sin placa propia y sin soldar. Un Nano ESP32 sobre su adaptador de bornas gobierna un módulo de cuatro relés que conmuta ventilador, luces y atomizador; un convertidor fijo da los 5 V y un divisor permite al programa vigilar el bus de 12 V. El flujo comprueba el cableado declarado como una netlist —48 conductores, 18 redes y nueve empalmes de palanca—, la tensión que tolera cada terminal, las corrientes nominales (57 % del fusible de 2 A) y la ventana del bus; genera lista de compra, tabla de conexiones, esquema y hoja de puesta en marcha. El programa conserva el ciclo de E1 byte a byte, deja de invertir el PWM y compila en los dos perfiles. La rama del atomizador queda fuera del montaje seco. Pierde los fusibles por rama, los supervisores y las protecciones de Q6 y Q7. Sin compras, hardware ni lecturas; módulos genéricos sin ficha, y el arnés no cabe en un nivel de la caja seca de M12: su alojamiento lo plantea C3-P11. No sustituye E1; niebla OFF. [Guía Q8](55-electronica-modular-c3-q8.md).
 
 **C3-Q7** añade a la placa de Q6 la protección de potencia pendiente y corrige sus límites de fabricación. Un TPS26600 entre F12 y los fusibles de rama bloquea la inversión, corta por sobretensión y subtensión, limita a 2 A y arranca en rampa, con un TVS en la entrada; un TPS25200 limita y corta la sobretensión del rail de 5 V; un zener protege la entrada del tacómetro. La placa de cuatro capas declara el ancho de cada red de alimentación por su corriente, une los pads pasantes a los planos con alivio térmico, mide el paso de cobre garantizado en los planos, añade ocho puntos de prueba y da al interruptor de entrada nueve vías térmicas y cobre RTN en la cara inferior. Dos ERC y el DRC nativos sin incidencias; el circuito de corte de Q6 y el firmware Q5 no cambian. Márgenes calculados de ficha, sin lecturas; térmica del interruptor de entrada sólo estimada y dos hilos nuevos de 2 A sin recorrido en M12. No sustituye E1/Q6; niebla, carga seca y WDI OFF. [Guía Q7](54-proteccion-potencia-c3-q7.md).
 
@@ -82,6 +84,7 @@ Del más reciente al más antiguo. Ninguno sustituye la referencia vigente. `pyt
 | **Q1–Q8** | Estudios y candidatos de control y electrónica C3 | Q1–Q2 estudian la rama Grove; Q3 es la placa candidata; Q4 el contrato de corte; Q5 el firmware coordinado; Q6 el circuito de corte en esquema y placa de cuatro capas; Q7 la protección de potencia y la fabricabilidad de esa placa; Q8 la electrónica modular sin soldadura, elegida para construir. Ninguno sustituye C3-E1. |
 | **C2-E1–E6 / C3-E1** | Revisiones eléctricas, con numeración local por familia | C3-E1 es la referencia vigente ESP32-S3; E6 se conserva como antecedente AVR. |
 | **M1, M2…** | Incrementos mecánicos | El contexto importa: C2-M1 actualiza la caja de control; C3-M1–M12 revisan el montaje de la vitrina compacta. |
+| **P11** | Alojamiento del arnés modular Q8 | Caja seca de M12 con el interior vacío y bandeja de dos niveles con una placa perforada; fija las medidas máximas de compra de Q8. No sustituye M12. |
 | **P1–P10** | Candidatos CAD paramétricos C3 y estudio del módulo húmedo | P1 boquillas, P2 campana, P3 estudio húmedo sin piezas, P4–P10 conjuntos que integran distribuidor, soportes, guías, mástiles, extremos de aire, base, suelo y estructura bajo el suelo con las mallas M12 restantes. Ninguno sustituye C3-M12. |
 | **A1–A15** | Estudios de aerodinámica y simulación | A8 conserva M6. A9 registra cámara y salidas M12; A10 y A11 comparan posiciones y orientación propuestas sobre esa caja y coche supuesto, con cinco fuentes N4 simultáneas; A12 diagnostica el circuito completo de aire, A13 compara sobre él revisiones candidatas de entrada y salida A14 compara sobre E1S1 soportes y reparto de las salidas de humo y A15 repite dos de ellos con la carrocería del Huracán reconstruida de una malla aportada. Cada cálculo declara su geometría y alcance; no sustituye ensayos físicos. |
 | **R1** | Estudio de recorridos y conexiones C3 | C3-R1 analiza candidatos sobre M8; no es una revisión de piezas ni una liberación eléctrica. |
@@ -117,7 +120,7 @@ Para reconstruir el montaje vigente, usa las referencias y paquetes indicados en
 Desde el 11 de octubre de 2026 `outputs/` guarda sólo lo vigente y se versiona en Git:
 
 - **Referencias, completas:** `c3-entrada-boquillas-20261007` (M12/N4), `c3-niebla-20261007` (cálculo N3/N4), `c3-electronica-20261006` (E1) y `c3-electromontaje-20261006` (M11, fuente de M12 y montaje eléctrico de E1).
-- **Estudios y candidatos registrados:** una carpeta por cada entrada de `data/proyecto-activo.json` (P1–P10, Q1–Q8, A9–A15) y el simulador exploratorio A8.
+- **Estudios y candidatos registrados:** una carpeta por cada entrada de `data/proyecto-activo.json` (P1–P11, Q1–Q8, A9–A15) y el simulador exploratorio A8.
 - **Entradas fijadas por huella de entregas retiradas:** ocho huellas KiCad de C2-E6 (`c2-placa-arnes-20261003/fuentes`), catálogo, comprobaciones y GLB de M10 (`c3-integracion-20261006`) y los catálogos y secciones M5/M6 que lee A8 (`c3-servicios-20261004`, `c3-modulos-20261005`).
 
 Las demás entregas —B0, C1, C2, C3-D1 a M10, R1, N1, N2 y A1 a A7— se retiraron por decisión del usuario, y con ellas las fuentes que sólo servían para generarlas o comprobarlas: empaquetadores, planos, pruebas, el calculador A1–A3, el firmware C1 y C2-E1 y las configuraciones C1/C2. Quedan sus guías, como historia del diseño, y los generadores y configuraciones que los estudios vigentes fijan por huella, que sin esas entregas ya no se ejecutan ([tabla en `cad/README.md`](../cad/README.md#antecedentes-c3-d1-a-m10-r1-n1-y-n2)). Los enlaces de las guías antiguas a `outputs/` y a los scripts retirados no resuelven; lo retirado sigue en el historial de Git hasta el commit `a2ebf9d`.
@@ -133,45 +136,6 @@ Git no incluye lo que cada acción regenera: el paquete ZIP y el visor con el mo
 ## Documentos principales
 
 - [Resumen y estado del proyecto](../README.md).
-- [Electrónica modular sin soldadura C3-Q8](55-electronica-modular-c3-q8.md).
-- [Protección de potencia C3-Q7](54-proteccion-potencia-c3-q7.md).
-- [Coche real sobre E1S1 A15](53-coche-real-a15.md).
-- [Peine de trazas sobre E1S1 A14](52-peine-de-trazas-a14.md).
-- [Estructura bajo el suelo paramétrica C3-P10](51-estructura-parametrica-c3-p10.md).
-- [Base y suelo paramétricos C3-P9](50-base-y-suelo-parametricos-c3-p9.md).
-- [Extremos de aire paramétricos C3-P8](49-extremos-parametricos-c3-p8.md).
-- [Mástiles paramétricos C3-P7](48-mastiles-parametricos-c3-p7.md).
-- [Revisión candidata del circuito de aire A13](47-revision-circuito-aire-a13.md).
-- [Circuito de corte C3-Q6](46-circuito-corte-c3-q6.md).
-- [Circuito completo de aire A12](45-circuito-aire-a12.md).
-- [Control coordinado C3-Q5](44-control-coordinado-c3-q5.md).
-- [Orientación de T2 A11](43-orientacion-trazas-a11.md).
-- [Mejora de aire y trazas antes del CAD A10](42-mejora-aire-y-trazas-a10.md).
-- [Soportes y guías paramétricos C3-P6](41-soportes-parametricos-c3-p6.md).
-- [Distribuidor paramétrico C3-P5](40-distribuidor-parametrico-c3-p5.md).
-- [Conjunto paramétrico C3-P4](39-conjunto-parametrico-c3-p4.md).
-- [Flujo M12 con cinco salidas A9](38-flujo-m12-cinco-boquillas-a9.md).
-- [Corte independiente C3-Q4](37-corte-independiente-c3-q4.md).
-- [Supervisión eléctrica Grove C3-Q3](36-electronica-grove-c3-q3.md).
-- [Supervisión Grove C3-Q2](35-supervision-grove-c3-q2.md).
-- [Electrónica y niebla C3-Q1](34-control-electronica-y-niebla-c3-q1.md).
-- [Módulo húmedo C3-P3](33-modulo-humedo-c3-p3.md).
-- [Campana paramétrica C3-P2](32-campana-parametrica-c3-p2.md).
+- [Índice de guías](README.md): todas las guías, agrupadas por lo que resuelven, con su entrega y su acción.
+- [Historia del proyecto y decisiones registradas](historia-del-proyecto.md).
 - [Flujo de trabajo y piloto C3-P1](31-flujo-codex-y-cad-parametrico.md).
-- [Base dimensional C3-D1](14-vitrina-40cm.md).
-- [Entrada y boquillas C3-M12/N4](30-entrada-aire-y-boquillas-c3.md).
-- [Electrónica y montaje C3-E1/M11](28-electronica-compacta-c3.md).
-- [Niebla, equilibrio y arranque C3-N3](29-niebla-y-equilibrado-c3.md).
-- [Antecedente mecánico C3-M10](27-integracion-conexiones-c3.md).
-- [Antecedente mecánico C3-M9](24-distribuidor-y-boquillas-c3.md).
-- [Reparto de niebla C3-N1](25-reparto-de-niebla-c3.md).
-- [Conexiones desmontables candidatas C3-N2](26-conexiones-desmontables-c3.md).
-- [Antecedente C3-M8](22-organizacion-interior-vitrina-40cm.md).
-- [Recorridos de cables y tubos C3-R1](23-recorridos-cables-y-tubos-c3.md).
-- [Retención C3-M7](21-tiras-led-y-guias-desmontables-40cm.md).
-- [Módulos C3-M6](20-caja-y-deposito-vitrina-40cm.md).
-- [Servicios C3-M5](19-luces-boquillas-y-pasos-40cm.md).
-- [Extremos C3-M4](18-extremos-y-juntas-vitrina-40cm.md).
-- [Caja de control C2-M1](13-caja-desmontable-c2.md).
-- [Electrónica C2-E6](12-placa-arnes-y-fallos-c2.md).
-- [Aerodinámica y pruebas del proyecto A8-C3](aerodinamica/README.md).

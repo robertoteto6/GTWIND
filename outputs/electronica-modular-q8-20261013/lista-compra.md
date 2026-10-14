@@ -42,6 +42,7 @@ Generada desde `data/electronica-modular-q8.json`. **No es un pedido ni un presu
 - Latiguillos de 0,5 mm² (AWG20) o más
 - Fusibles de vidrio 5 × 20 mm de 2 A lentos (marcados T2A); comprar varios
 - Equivalente documentado en C3-E1: Littelfuse 0229002.MXP
+- No mayor de 70 × 16 × 16 mm de largo, ancho y alto: es el hueco que tiene reservado en la caja
 
 **DCTRL · Diodo de la alimentación del Nano**
 
@@ -55,6 +56,7 @@ Generada desde `data/electronica-modular-q8.json`. **No es un pedido ni un presu
 - Entrada admisible de 20 V o más
 - No aislado: negativo de entrada y de salida unidos
 - Con latiguillos o con bornas; nunca con pads para soldar
+- No mayor de 50 × 29 × 16 mm de largo, ancho y alto: es el hueco que tiene reservado en la caja
 
 **MCU · Arduino Nano ESP32 con pines**
 
@@ -65,6 +67,7 @@ Generada desde `data/electronica-modular-q8.json`. **No es un pedido ni un presu
 
 - Zócalo para enchufar el Nano y una borna por pin, ya montados
 - Si es un adaptador genérico: comprobar que no trae los componentes sueltos
+- No mayor de 74 × 54 × 26 mm de largo, ancho y alto: es el hueco que tiene reservado en la caja
 
 **KREL · Módulo de cuatro relés**
 
@@ -72,11 +75,13 @@ Generada desde `data/electronica-modular-q8.json`. **No es un pedido ni un presu
 - Disparo a nivel alto, con los puentes en H si es seleccionable
 - El vendedor declara que se activa con 3,3 V
 - Bornas de tornillo también para DC+, DC− y las entradas IN
+- No mayor de 80 × 57 × 21 mm de largo, ancho y alto: es el hueco que tiene reservado en la caja
 
 **VSEN · Módulo divisor de tensión**
 
 - Divisor resistivo de relación 5:1
 - Bornas VCC y GND y pines S, + y −
+- No mayor de 32 × 16 × 16 mm de largo, ancho y alto: es el hueco que tiene reservado en la caja
 
 **FAN · Ventilador y alargador de cuatro pines**
 
@@ -110,6 +115,7 @@ Generada desde `data/electronica-modular-q8.json`. **No es un pedido ni un presu
 **FMIST · Portafusibles en línea y fusible del atomizador**
 
 - Igual que el de entrada, con fusible lento de 1 A (T1A)
+- No mayor de 70 × 16 × 16 mm de largo, ancho y alto: es el hueco que tiene reservado en la caja
 
 ## Cable, empalmes y consumibles
 

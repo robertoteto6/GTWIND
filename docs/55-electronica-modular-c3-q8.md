@@ -106,7 +106,7 @@ Relés, convertidor, divisor, portafusibles, jack, potenciómetro, pulsador, tir
 - **Nivel del PWM.** Se supone el de los ventiladores de cuatro hilos, hasta 5,25 V en vacío. El relé garantiza que el ventilador sólo tiene tensión con el Nano gobernando el pin; la lectura queda pendiente.
 - **Hilos propios.** La sección de los cables del convertidor, portafusibles, alargador, clips y cable Grove no se conoce hasta recibirlos. Doce de ellos llevan más de 0,1 A.
 - **Tira LED.** No se ha comprobado que la tira de E1 admita conectores de clip. Tira y clips se compran a juego, de 6 mm de ancho o menos.
-- **Alojamiento.** Con envolventes supuestas, los módulos ocupan el 99 % de la planta exterior de la caja seca de M12: no caben en un nivel. Hace falta una bandeja nueva de dos niveles, que se diseñará con las medidas reales de las piezas. Los recorridos de M12 tampoco contemplan este arnés.
+- **Alojamiento.** Con envolventes supuestas, los módulos ocupan el 99 % de la planta exterior de la caja seca de M12: no caben en un nivel. [C3-P11](56-alojamiento-modular-c3-p11.md) plantea una bandeja de dos niveles en esa caja y da a relés, adaptador, convertidor, divisor y portafusibles la medida máxima que figura en la lista de compra; relés y adaptador con el Nano quedan sin margen de altura. Los recorridos de M12 tampoco contemplan este arnés.
 - **Ruido de relés.** Cada ciclo se oye al empezar y al acabar.
 - **Banco N16R8.** El perfil compila, pero su placa sigue sin identificar; vale lo dicho en E1.
 
@@ -123,8 +123,8 @@ El flujo rechaza fuentes alteradas, archiva el ZIP anterior con huella y borra l
 
 ## Próximos pasos
 
-1. **Comprar.** Es decisión y acción del usuario; la lista no tiene precios cotizados.
+1. **Comprar**, respetando la medida máxima de cada pieza. Es decisión y acción del usuario; la lista no tiene precios cotizados.
 2. **Comprobar cada pieza al recibirla** y apuntar las lecturas en una copia de la plantilla, sobre todo los dos pines del ventilador, la prueba de los relés con 3,3 V y las medidas de cada módulo.
 3. **Montaje seco** por etapas y prueba del ciclo sin niebla.
-4. **Bandeja para M12** con las medidas reales, como candidato mecánico propio.
+4. **Cerrar el alojamiento de C3-P11** con las medidas reales de cada pieza.
 5. **Niebla**, sólo con autorización expresa: revisión del programa, rama del atomizador y su prueba.

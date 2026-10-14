@@ -111,6 +111,10 @@ def main():
     assert [r['cable'] for r in rows] == [w['id'] for w in wires] and sum(r['fase'] == 'niebla' for r in rows) == 6
     shopping = list(csv.DictReader((out / 'lista-compra.csv').read_text().splitlines()))
     assert [r['id'] for r in shopping if r['id']] == [m['id'] for m in c['modulos']] and all(r['precio_unitario_eur'] == '' for r in shopping)
+    listing = (out / 'lista-compra.md').read_text()
+    limits = {m['id']: m['medidas_maximas_mm'] for m in c['modulos'] if m.get('medidas_maximas_mm')}
+    assert set(limits) == {'KREL', 'ADP', 'U5', 'VSEN', 'F12', 'FMIST'} and listing.count('No mayor de') == len(limits)
+    assert all('No mayor de %d × %d × %d mm' % tuple(v) in listing for v in limits.values())
     commissioning = (out / 'puesta-en-marcha.md').read_text()
     assert 'Hoja sin ejecutar' in commissioning and 'no lo carga' in commissioning and ', '.join(NIEBLA) in commissioning
     assert all('`%s`' % k in commissioning for k in c['medidas'])

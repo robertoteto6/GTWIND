@@ -1,0 +1,18 @@
+{
+  "revision": "C3-P11",
+  "resultado": "superado",
+  "alcance": "Caja derivada de la malla M12, una placa paramétrica y huecos comprobados por ocupación; sin piezas reales",
+  "huecos": 6,
+  "margen_minimo_de_altura_mm": 0.0,
+  "placas": 2,
+  "taladros_por_placa": 159,
+  "piezas_m12_modificadas": 1,
+  "piezas_m12_que_no_se_montan": 2,
+  "fuentes_y_registros_preservados": true,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "inyeccion_de_fallos": true,
+  "reconstruccion_desde_zip": true
+}

@@ -299,9 +299,15 @@ def analyze(c, fichas, e1, catalog):
     boxes += [housing['envolvente_empalmes_mm'][e['modelo']] for e in c['empalmes']]
     footprint, floor = sum(b[0] * b[1] for b in boxes), box[0] * box[1]
     levels = math.ceil(footprint / (floor * housing['margen_para_cables']))
-    pending.append('Alojamiento: los módulos ocupan %.0f %% de la planta exterior de la caja seca de M12; hace falta una bandeja nueva de %d niveles o más'
+    pending.append('Alojamiento: los módulos ocupan %.0f %% de la planta exterior de la caja seca de M12; hace falta una bandeja de %d niveles o más, que plantea C3-P11'
                    % (100 * footprint / floor, levels))
     pending.append('Envolventes de los módulos: supuestas, medir al recibir')
+    for m in c['modulos']:
+        limit, size = m.get('medidas_maximas_mm'), m.get('envolvente_mm')
+        if limit:
+            # Plan dimensions in either orientation, then height: the slot the housing study reserves.
+            need(bool(size) and all(a <= b for a, b in zip(sorted(size[:2], reverse=True) + size[2:], limit)),
+                 'alojamiento.%s.envolvente_dentro_de_la_medida_maxima' % m['id'])
 
     def r(x):
         return round(x, 4)

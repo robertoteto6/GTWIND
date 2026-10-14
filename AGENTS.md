@@ -10,7 +10,7 @@
 ## Referencia y continuidad
 - Consultar `data/proyecto-activo.json` y `docs/00-versiones-y-nomenclatura.md` al empezar.
 - M12/N4 y C3-E1 son las referencias vigentes. El piloto P1 de CadQuery es un candidato independiente; no sustituye piezas del montaje.
-- C3-Q8 es el camino de construcción de la electrónica y sigue siendo un candidato: E1 no se sustituye hasta que Q8 tenga alojamiento en M12 y comprobaciones propias. Módulos, cableado y pines de Q8 se cambian en `data/electronica-modular-q8.json`; los documentos de `outputs/` se regeneran, no se editan. La rama del atomizador no se instala y las lecturas del usuario van a un registro nuevo, nunca a la configuración. Q3–Q7 se conservan sin ser el camino de construcción.
+- C3-Q8 es el camino de construcción de la electrónica y sigue siendo un candidato: E1 no se sustituye hasta que Q8 tenga alojamiento en M12 y comprobaciones propias. C3-P11 plantea ese alojamiento con medidas de módulos supuestas y fija las medidas máximas de la lista de compra: fija por huella la configuración de Q8, así que al cambiarla hay que actualizar esa huella y repetir `alojamiento-modular`. Módulos, cableado y pines de Q8 se cambian en `data/electronica-modular-q8.json`; los documentos de `outputs/` se regeneran, no se editan. La rama del atomizador no se instala y las lecturas del usuario van a un registro nuevo, nunca a la configuración. Q3–Q7 se conservan sin ser el camino de construcción.
 - El usuario eligió el circuito de aire E1S1 de A13 como base a desarrollar (11-oct-2026). Sigue siendo un candidato: M12 no se sustituye hasta que exista una revisión de montaje con piezas, encaje y comprobaciones propias.
 - Coche de los estudios de aire nuevos (decisión del usuario, 12-oct-2026, tras A15): la carrocería que `cad/carroceria_huracan_malla.py` reconstruye de `Miniatura-Geometria/huracan/huracan.obj`. Es una malla de terceros escalada al largo publicado, no una medición: la miniatura sigue sin medir. A12–A14 conservan el coche supuesto de A6.
 - A8 conserva M6. No presentar sus trayectorias como resultados del montaje M12 ni cambiar su etiqueta sin recalcular su geometría y comprobarla.
@@ -24,11 +24,17 @@
 - Distinguir datos medidos, nominales de fabricante, supuestos y resultados calculados. `null` significa desconocido; no reemplazarlo por cero.
 
 ## Comprobaciones
-- Ejecutar `python gtwind.py estado` para revisar referencias y `python gtwind.py piloto` con el entorno CAD para generar, recalcular, comprobar y empaquetar el candidato.
+- Ejecutar `python gtwind.py estado` (o `resumen`, en tabla) para revisar referencias y `python gtwind.py piloto` con el entorno CAD para generar, recalcular, comprobar y empaquetar el candidato.
 - No confundir comprobación de sólidos, huecos o ERC/DRC con validación física. Mantener fabricación no liberada y niebla OFF hasta evidencia y autorización específicas.
 - Para CAD comprobar sólidos, STEP recargado, dimensiones, pasos interiores, paridad de exportaciones y diferencias respecto a la referencia. Si cambia el montaje, añadir comprobaciones de encaje y mantenimiento pertinentes.
 - Preservar todos los registros de ensayos existentes. Nunca introducir lecturas ficticias en las entregas; los datos de prueba pertenecen a carpetas temporales.
 - Una comprobación fallida debe detener la entrega y producir un resultado fallido; no usar un informe antiguo como prueba del cambio actual.
+
+## Documentación
+- `README.md` es la entrada del proyecto: estado, cómo construir y mapa del repositorio. No lleva el detalle de cada estudio ni la historia.
+- Al registrar un estudio o candidato: su guía `docs/NN-…`, una fila en `docs/README.md`, su párrafo en `docs/00-versiones-y-nomenclatura.md` y su sección en `cad/README.md` y `data/README.md`. La tabla de estado del `README.md` sólo cambia si cambia lo vigente o el camino de construcción.
+- Las decisiones del usuario se anotan aquí y, con su fecha, en `docs/historia-del-proyecto.md`.
+- Las guías anteriores a M11 son historia: no se corrigen sus enlaces a entregas retiradas.
 
 ## Entorno e historial
 - Instalar dependencias en `.venv-cad`, usando `cad/requirements-piloto.lock.txt`. No modificar Python global.

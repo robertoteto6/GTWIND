@@ -142,6 +142,11 @@
         65,
         14,
         14
+      ],
+      "medidas_maximas_mm": [
+        70,
+        16,
+        16
       ]
     },
     {
@@ -216,6 +221,11 @@
         46,
         27,
         14
+      ],
+      "medidas_maximas_mm": [
+        50,
+        29,
+        16
       ]
     },
     {
@@ -312,6 +322,11 @@
         70,
         50.5,
         25
+      ],
+      "medidas_maximas_mm": [
+        74,
+        54,
+        26
       ]
     },
     {
@@ -391,6 +406,11 @@
         75,
         55,
         20
+      ],
+      "medidas_maximas_mm": [
+        80,
+        57,
+        21
       ]
     },
     {
@@ -430,6 +450,11 @@
         27,
         14,
         12
+      ],
+      "medidas_maximas_mm": [
+        32,
+        16,
+        16
       ]
     },
     {
@@ -648,6 +673,11 @@
         65,
         14,
         14
+      ],
+      "medidas_maximas_mm": [
+        70,
+        16,
+        16
       ]
     }
   ],
@@ -1480,7 +1510,8 @@
       ]
     },
     "margen_para_cables": 0.6,
-    "encaje_comprobado": false
+    "encaje_comprobado": false,
+    "medidas_maximas": "Largo, ancho y alto del hueco que C3-P11 reserva a cada módulo en la caja seca; la pieza comprada no debe superarlos"
   },
   "herramientas": [
     "Multímetro con escala de diodos y continuidad",

@@ -3,7 +3,7 @@
   "resultado": "superado",
   "criterios_no_cumplidos": [],
   "pendientes": [
-    "Alojamiento: los módulos ocupan 99 % de la planta exterior de la caja seca de M12; hace falta una bandeja nueva de 2 niveles o más",
+    "Alojamiento: los módulos ocupan 99 % de la planta exterior de la caja seca de M12; hace falta una bandeja de 2 niveles o más, que plantea C3-P11",
     "Envolventes de los módulos: supuestas, medir al recibir",
     "La ventana del bus no se contrasta con las tensiones máximas de ventilador y tira LED: no están registradas",
     "Medir antes de conectar: FAN:3_TACH (tach_en_vacio_v)",

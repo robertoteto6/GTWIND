@@ -130,7 +130,9 @@ def lista_compra(c, a):
              'Las dos piezas de la fase de niebla se pueden pedir ya, pero no se instalan hasta que la niebla esté autorizada.', '',
              '## Requisitos al elegir cada anuncio', '']
     for m in modulos:
-        texto += ['**%s · %s**' % (m['id'], m['nombre']), ''] + ['- ' + r for r in m['requisitos']] + ['']
+        medida = m.get('medidas_maximas_mm')
+        hueco = ['- No mayor de %s mm de largo, ancho y alto: es el hueco que tiene reservado en la caja' % ' × '.join(numero(x, 0) for x in medida)] if medida else []
+        texto += ['**%s · %s**' % (m['id'], m['nombre']), ''] + ['- ' + r for r in m['requisitos']] + hueco + ['']
     texto += ['## Cable, empalmes y consumibles', '',
               tabla(['Material', 'Cantidad', 'Texto de búsqueda'], [[x['nombre'], x['cantidad'], '`' + x['buscar'] + '`'] for x in c['consumibles']]), '',
               'El montaje usa %d empalmes: %s. Todos quedan llenos, así que conviene tener alguno de más.' % (

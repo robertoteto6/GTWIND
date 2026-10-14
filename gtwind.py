@@ -103,6 +103,19 @@ def current_status():
             result[key] = dict(revision=revision, fuentes_verificadas=True,
                 cinco_boquillas_simultaneas=True, encaje_cad_validado=False,
                 diseno_seleccionado=None, validacion_fisica=False, niebla='OFF')
+    if 'alojamiento_modular_candidato' in active:
+        # Housing of the Q8 harness: one new plate and the M12 dry box with its E1 internals removed.
+        candidate = read(checked_path(active['alojamiento_modular_candidato']['configuracion']))
+        check_sources(candidate['fuentes'])
+        if (candidate['revision'] != 'C3-P11' or candidate['referencia'] != result['mecanica']
+                or candidate['electronica'] != result['electronica']
+                or any(candidate[k] is not False for k in ('sustituye_montaje', 'fabricacion_liberada', 'niebla_habilitada'))):
+            raise ValueError('C3-P11 debe conservar M12/E1 y permisos OFF')
+        proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
+        result['alojamiento_modular_candidato'] = dict(revision='C3-P11', fuentes_verificadas=True,
+            electronica_candidata=candidate['electronica_candidata'], piezas_nuevas=1, piezas_m12_modificadas=1,
+            medidas_de_modulos='supuestas', sustituye_montaje=False, niebla='OFF',
+            estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
                             ('estudio_revision_circuito', 'verificacion-cribado.json'),
                             ('estudio_peine_trazas', 'verificacion-cribado.json'),
@@ -140,6 +153,22 @@ def current_status():
             coche_para_estudios_nuevos=active['estudio_coche_real']['coche_para_estudios_nuevos'],
             miniatura_medida=False)
     return result
+
+
+def summary():
+    """One line per reference and per registered study, from the same checks as estado."""
+    status = current_status()
+    lines = ['GTWIND · mecánica ' + status['mecanica'] + ' · electrónica ' + status['electronica'] +
+             ' · fabricación ' + ('liberada' if status['fabricacion_liberada'] else 'no liberada'), '']
+    by_revision = {v['revision']: v for v in status.values() if isinstance(v, dict) and 'revision' in v}
+    for name, (revision, *_) in ACTIONS.items():
+        entry = by_revision.get(revision, {})
+        state = entry.get('estado_calculo') or entry.get('estado_verificacion') or (
+            'referencia' if revision == status['mecanica'] else 'fuentes verificadas' if entry.get('fuentes_verificadas') else 'registrado')
+        note = 'camino de construcción elegido' if entry.get('camino_de_construccion_elegido') else ''
+        lines.append(f'  {revision:<8}{name:<26}{state:<21}{note}'.rstrip())
+    lines += ['', 'Niebla OFF en todos. Detalle: python3 gtwind.py estado']
+    return '\n'.join(lines)
 
 
 def comb_base(car):
@@ -435,6 +464,7 @@ ACTIONS = {
     'extremos-parametricos': ('C3-P8', 'extremos_parametricos_p8', True, True),
     'base-suelo-parametricos': ('C3-P9', 'base_suelo_parametricos_p9', True, True),
     'estructura-parametrica': ('C3-P10', 'estructura_parametrica_p10', True, True),
+    'alojamiento-modular': ('C3-P11', 'alojamiento_modular_p11', False, True),
     'simulacion-m12': ('A9-C3', 'simulacion_m12_a9', True, False),
     'mejora-trazas': ('A10-C3', 'mejora_trazas_a10', True, False),
     'orientacion-trazas': ('A11-C3', 'orientacion_trazas_a11', True, False),
@@ -457,13 +487,17 @@ def main():
     listing = '\n'.join(f'  {name:<26}{revision}' for name, (revision, *_) in ACTIONS.items())
     parser = argparse.ArgumentParser(description='GTWIND: estado y candidato CAD reproducible',
         formatter_class=argparse.RawDescriptionHelpFormatter,
-        epilog='acciones:\n  ' + f"{'estado':<26}" + 'referencias y estudios registrados\n' + listing)
-    parser.add_argument('accion', choices=['estado', *ACTIONS], metavar='accion')
+        epilog='acciones:\n  ' + f"{'estado':<26}" + 'referencias y estudios registrados, en JSON\n  ' +
+        f"{'resumen':<26}" + 'lo mismo en una tabla\n' + listing)
+    parser.add_argument('accion', choices=['estado', 'resumen', *ACTIONS], metavar='accion')
     parser.add_argument('--navegador', action='store_true', help='Comprobar también el visor con Playwright/Chrome')
     parser.add_argument('--reproducir', action='store_true', help='Reconstruir el piloto desde el ZIP en una carpeta temporal')
     args = parser.parse_args()
     if args.accion == 'estado':
         print(json.dumps(current_status(), ensure_ascii=False, indent=2))
+        return
+    if args.accion == 'resumen':
+        print(summary())
         return
     _, run, browser, cad = ACTIONS[args.accion]
     if cad:

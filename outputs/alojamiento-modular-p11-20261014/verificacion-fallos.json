@@ -1,0 +1,91 @@
+{
+  "revision": "C3-P11",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "control",
+      "superado": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "etapa": "Fuente cambiada",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fabricacion_liberada",
+      "rechazado": true,
+      "etapa": "P11 referencias o permisos",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "lectura_en_la_configuracion",
+      "rechazado": true,
+      "etapa": "P11: lecturas",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "columnas_cortas",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "hueco.KREL.altura",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "caja_sin_vaciar_del_todo",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "placa.inferior.sin_interferencia",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "placa_contra_los_resaltes",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "placa.inferior.baja_desde_arriba_con_holgura",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "adaptador_bajo_el_registro",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "hueco.ADP.bajo_la_tapa",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "huecos_solapados",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "hueco.U5.separado_de.KREL",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "hueco_distinto_de_la_lista_de_compra",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "hueco.VSEN.planta_igual_a_la_medida_maxima",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "columna_dentro_de_un_modulo",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "hueco.KREL.libre_de_columnas",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

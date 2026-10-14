@@ -7,10 +7,10 @@
 \*---------------------------------------------------------------------------*/
 Build  : 14-a4867fc914c1
 Exec   : checkMesh -allTopology -allGeometry
-Date   : Oct 13 2026
-Time   : 22:51:17
+Date   : Oct 14 2026
+Time   : 02:17:36
 Host   : "gtwind-cfd-a12"
-PID    : 121356
+PID    : 136638
 I/O    : uncollated
 Case   : /home/ubuntu/gtwind-a12-native/f6c1eedc7b21eb5a/casos/A15-M12R
 nProcs : 1
@@ -125,5 +125,3 @@ Failed 1 mesh checks.
 
 End
 
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-E0000 00:00:1791924705.811662 2128485 init.cc:229] grpc_wait_for_shutdown_with_timeout() timed out.

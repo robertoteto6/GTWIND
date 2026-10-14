@@ -142,7 +142,7 @@
     "parametrizacion_adicional_aplazada": false,
     "validacion_fisica": false
   },
-  "fecha_actualizacion": "2026-10-13",
+  "fecha_actualizacion": "2026-10-14",
   "estudio_orientacion_trazas": {
     "revision": "A11-C3",
     "configuracion": "data/orientacion-trazas-a11.json",
@@ -220,6 +220,16 @@
     "compras_realizadas": 0,
     "hardware_construido": false,
     "encaje_en_m12_comprobado": false
+  },
+  "alojamiento_modular_candidato": {
+    "revision": "C3-P11",
+    "configuracion": "data/alojamiento-modular-p11.json",
+    "salida": "outputs/alojamiento-modular-p11-20261014",
+    "sustituye_montaje": false,
+    "electronica_candidata": "C3-Q8",
+    "piezas_nuevas": 1,
+    "piezas_m12_modificadas": 1,
+    "medidas_de_modulos": "supuestas"
   },
   "estudio_revision_circuito": {
     "revision": "A13-C3",

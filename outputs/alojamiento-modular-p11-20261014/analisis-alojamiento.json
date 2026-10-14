@@ -1,0 +1,200 @@
+{
+  "revision": "C3-P11",
+  "resultado": "superado",
+  "criterios_no_cumplidos": [],
+  "alcance": "Ocupación de mallas M12 y de un sólido nuevo en celdas de 1 mm y capas de 0,2 mm; medidas de módulos supuestas, sin piezas reales",
+  "cavidad_mm": {
+    "x": [
+      9,
+      116
+    ],
+    "y": [
+      3,
+      119
+    ],
+    "z": [
+      4,
+      64
+    ],
+    "planta": [
+      107,
+      116
+    ],
+    "altura": 60,
+    "resaltes_bajo_la_tapa_hasta_z": 56.0,
+    "celdas_bajo_resaltes": 208
+  },
+  "caja": {
+    "volumen_retirado_cm3": 21.56,
+    "volumen_original_cm3": 146.56,
+    "exterior_identico": true,
+    "piezas_m12_que_no_se_montan": [
+      "bandeja_fusibles",
+      "soporte_nano_desmontable"
+    ],
+    "malla_derivada": true,
+    "solido_parametrico": false
+  },
+  "placa": {
+    "cantidad": 2,
+    "contorno_mm": [
+      100,
+      114,
+      2.4
+    ],
+    "taladros_de_rejilla": 155,
+    "taladros_de_columna": 4,
+    "volumen_cm3": 23.32,
+    "holgura_a_paredes_mm": 1.0
+  },
+  "niveles_z_mm": {
+    "inferior": [
+      4.0,
+      6.4
+    ],
+    "superior": [
+      31.4,
+      33.8
+    ]
+  },
+  "huecos": {
+    "KREL": {
+      "nivel": "inferior",
+      "planta_mm": [
+        80,
+        57
+      ],
+      "base_z_mm": 9.4,
+      "altura_disponible_mm": 21.0,
+      "altura_maxima_q8_mm": 21,
+      "margen_de_altura_mm": 0.0
+    },
+    "F12": {
+      "nivel": "inferior",
+      "planta_mm": [
+        70,
+        16
+      ],
+      "base_z_mm": 6.4,
+      "altura_disponible_mm": 24.0,
+      "altura_maxima_q8_mm": 16,
+      "margen_de_altura_mm": 8.0
+    },
+    "U5": {
+      "nivel": "inferior",
+      "planta_mm": [
+        50,
+        29
+      ],
+      "base_z_mm": 6.4,
+      "altura_disponible_mm": 24.0,
+      "altura_maxima_q8_mm": 16,
+      "margen_de_altura_mm": 8.0
+    },
+    "ADP": {
+      "nivel": "superior",
+      "planta_mm": [
+        74,
+        54
+      ],
+      "base_z_mm": 36.8,
+      "altura_disponible_mm": 26.0,
+      "altura_maxima_q8_mm": 26,
+      "margen_de_altura_mm": 0.0
+    },
+    "FMIST": {
+      "nivel": "superior",
+      "planta_mm": [
+        70,
+        16
+      ],
+      "base_z_mm": 33.8,
+      "altura_disponible_mm": 29.0,
+      "altura_maxima_q8_mm": 16,
+      "margen_de_altura_mm": 13.0
+    },
+    "VSEN": {
+      "nivel": "superior",
+      "planta_mm": [
+        32,
+        16
+      ],
+      "base_z_mm": 33.8,
+      "altura_disponible_mm": 29.0,
+      "altura_maxima_q8_mm": 16,
+      "margen_de_altura_mm": 13.0
+    }
+  },
+  "hallazgo_caja_sin_vaciar": [
+    {
+      "placa": "inferior",
+      "choca_con_la_caja_sin_vaciar_mm3": 538.4
+    },
+    {
+      "placa": "superior",
+      "choca_con_la_caja_sin_vaciar_mm3": 2935.2
+    },
+    {
+      "hueco": "KREL",
+      "choca_con_la_caja_sin_vaciar_mm3": 310.2
+    },
+    {
+      "hueco": "F12",
+      "choca_con_la_caja_sin_vaciar_mm3": 133.2
+    },
+    {
+      "hueco": "ADP",
+      "choca_con_la_caja_sin_vaciar_mm3": 46.4
+    },
+    {
+      "hueco": "FMIST",
+      "choca_con_la_caja_sin_vaciar_mm3": 106.4
+    },
+    {
+      "hueco": "VSEN",
+      "choca_con_la_caja_sin_vaciar_mm3": 231.2
+    }
+  ],
+  "sin_hueco": {
+    "JDC": "La entrada de 12 V va en una pared de la base, fuera de la caja; su sitio sigue sin definir, como en C3-E1",
+    "DCTRL": "Va entre dos empalmes, en la zona superior",
+    "POT": "Su montaje en la base sigue sin definir, como en C3-E1",
+    "BUTTON": "Taladro de panel de M12",
+    "FAN": "Fuera de la caja",
+    "LED": "Fuera de la caja",
+    "MIST": "Driver en el módulo húmedo; no se instala",
+    "PS12": "Exterior",
+    "MCU": "Enchufado en ADP; su altura cuenta en el hueco de ADP"
+  },
+  "zonas": {
+    "empalmes_inferior": [
+      74,
+      88,
+      108,
+      117
+    ],
+    "empalmes_superior": [
+      22,
+      82,
+      88,
+      98
+    ],
+    "usb": [
+      10,
+      14,
+      32,
+      68
+    ]
+  },
+  "pendientes": [
+    "Medidas reales de cada módulo, sobre todo la altura del adaptador con el Nano y la del módulo de relés",
+    "Posición de los taladros de cada módulo: la rejilla es genérica",
+    "Entrada de 12 V y potenciómetro sin sitio en la base, como en C3-E1",
+    "La caja derivada es una malla; su sólido paramétrico queda para la migración de la caja",
+    "Recorridos de cables fuera de la caja y mantenimiento con el arnés puesto"
+  ],
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0
+}
