@@ -123,9 +123,14 @@ def main():
                 v['montaje_en_panel']['panel_mm']) for k, v in panel.items()} == PANEL
     assert listing.count('para el taladro de') == 3 and listing.count('de fondo como máximo') == 3 and a['mandos_de_panel'].keys() == PANEL.keys()
     for m in panel.values():
-        assert all(t[0] == 'latiguillo' for t in m['terminales'].values()) and any('15 cm' in r for r in m['requisitos']), m['id']
+        assert all(t[0] == 'latiguillo' for t in m['terminales'].values()) and m['longitud_cables_min_mm'] >= 150, m['id']
         assert all(w['tipo'] == 'propio' for w in wires if m['id'] + ':' in w['de'] + w['a']), m['id']
     assert read(FICHAS)['adaptador']['contorno_mm'] == [70.0, 50.5] and 'Bornas de 15 mm de alto como máximo' in listing
+    # Least lead lengths from the routes of C3-P12, printed for every part that brings its own wires.
+    leads = {m['id']: m['longitud_cables_min_mm'] for m in c['modulos'] if 'longitud_cables_min_mm' in m}
+    assert set(leads) == {'JDC', 'F12', 'U5', 'POT', 'BUTTON', 'FAN', 'LED'} and listing.count('medidos desde el cuerpo de la pieza') == len(leads)
+    assert all('Cables de %d cm o más' % (v // 10) in listing for v in leads.values()) and listing.count('es el paso que M12 dibujó') == 2
+    assert c['cables']['dupont']['longitud_mm'] == 400 and 'de 40 cm' in c['cables']['dupont']['descripcion']
     commissioning = (out / 'puesta-en-marcha.md').read_text()
     assert 'Hoja sin ejecutar' in commissioning and 'no lo carga' in commissioning and ', '.join(NIEBLA) in commissioning
     assert all('`%s`' % k in commissioning for k in c['medidas'])

@@ -97,7 +97,7 @@
       "buscar": "DC-022B 5.5x2.1 panel mount DC jack with wire",
       "requisitos": [
         "Mismo tamaño de clavija que la fuente",
-        "Con sus dos cables ya montados, de 15 cm o más y de 0,5 mm² (AWG20) o más: el jack de panel suelto trae patillas para soldar y no sirve"
+        "Con sus dos cables ya montados, de 0,5 mm² (AWG20) o más: el jack de panel suelto trae patillas para soldar y no sirve"
       ],
       "comprobar": [
         "Continuidad entre el contacto central del jack y uno de sus dos cables: ese es el positivo; marcarlo, sin fiarse del color",
@@ -120,7 +120,8 @@
         "cuerpo_diametro_max_mm": 13,
         "fondo_max_mm": 30,
         "panel_mm": 3.0
-      }
+      },
+      "longitud_cables_min_mm": 350
     },
     {
       "id": "F12",
@@ -156,7 +157,8 @@
         70,
         16,
         16
-      ]
+      ],
+      "longitud_cables_min_mm": 250
     },
     {
       "id": "DCTRL",
@@ -235,7 +237,8 @@
         50,
         29,
         16
-      ]
+      ],
+      "longitud_cables_min_mm": 300
     },
     {
       "id": "MCU",
@@ -474,10 +477,11 @@
       "cantidad": 1,
       "clasificacion": "fabricante",
       "referencia": "ARCTIC P12 Pro PST ACFAN00306A y un alargador de ventilador PWM de 4 pines",
-      "buscar": "ARCTIC P12 Pro PST + cable alargador ventilador PWM 4 pin 30 cm",
+      "buscar": "ARCTIC P12 Pro PST + cable alargador ventilador PWM 4 pin 50 cm",
       "requisitos": [
         "El alargador se corta por el extremo hembra y se pelan sus cuatro hilos: el ventilador no se toca",
-        "Identificar cada hilo por su posición en el conector, no por el color"
+        "Identificar cada hilo por su posición en el conector, no por el color",
+        "La longitud pedida es la del alargador: el cable del ventilador, de 400 mm según su ficha, llega hasta el conector reservado en M12"
       ],
       "comprobar": [
         "Marcar los cuatro hilos del alargador: pin 1 GND, pin 2 +12 V, pin 3 tacómetro, pin 4 PWM",
@@ -503,7 +507,9 @@
           null
         ]
       },
-      "envolvente_mm": null
+      "envolvente_mm": null,
+      "longitud_cables_min_mm": 500,
+      "paso_de_cable_max_mm": 4
     },
     {
       "id": "LED",
@@ -516,7 +522,8 @@
         "Tira y conectores de clip del mismo ancho, comprados a juego",
         "Ancho de 6 mm o menos: los retenedores de M12 se dibujaron para una tira de 6 × 1,8 mm",
         "Referencia de C3-E1: Adafruit 5864; no se ha comprobado que admita conectores de clip",
-        "Seis conectores o más, para tener repuesto"
+        "Seis conectores o más, para tener repuesto",
+        "Si no se encuentran con cable tan largo, conectores de clip a cable suelto sin soldar, con un cable de dos hilos cortado a esa medida"
       ],
       "comprobar": [
         "Cada tramo enciende con 12 V en su clip, desde el jack y con el portafusibles en el positivo",
@@ -556,7 +563,9 @@
           null
         ]
       },
-      "envolvente_mm": null
+      "envolvente_mm": null,
+      "longitud_cables_min_mm": 900,
+      "paso_de_cable_max_mm": 2.4
     },
     {
       "id": "POT",
@@ -567,7 +576,7 @@
       "buscar": "WH148 B10K potentiometer with wire 3 pin cable + knob 6mm",
       "requisitos": [
         "Lineal (B), 10 kΩ",
-        "Con sus tres cables ya montados, de 15 cm o más: el potenciómetro suelto trae patillas para soldar y no sirve",
+        "Con sus tres cables ya montados: el potenciómetro suelto trae patillas para soldar y no sirve",
         "Un botón de mando para eje de 6 mm"
       ],
       "comprobar": [
@@ -597,7 +606,8 @@
         "cuerpo_diametro_max_mm": 16.5,
         "fondo_max_mm": 30,
         "panel_mm": 3.0
-      }
+      },
+      "longitud_cables_min_mm": 150
     },
     {
       "id": "BUTTON",
@@ -608,7 +618,7 @@
       "buscar": "pulsador momentaneo 16mm con cable normalmente abierto",
       "requisitos": [
         "Momentáneo, no enclavado",
-        "Con cables de 15 cm o más, o con zócalo de cables; sin terminales para soldar",
+        "Con cables o con zócalo de cables; sin terminales para soldar",
         "Si trae LED, sus hilos quedan sin conectar y aislados"
       ],
       "comprobar": [
@@ -631,7 +641,8 @@
         "cuerpo_diametro_max_mm": 22,
         "fondo_max_mm": 38,
         "panel_mm": 6.2
-      }
+      },
+      "longitud_cables_min_mm": 150
     },
     {
       "id": "MIST",
@@ -772,14 +783,15 @@
       "clasificacion": "Corriente admitida en C3-E1 para este cable; conservadora"
     },
     "dupont": {
-      "descripcion": "Cable puente hembra-macho de 20 cm",
+      "descripcion": "Cable puente hembra-macho de 40 cm",
       "seccion_mm2": null,
       "corriente_max_a": 0.1,
       "terminales": [
         "pin",
         "borna"
       ],
-      "clasificacion": "Genérico sin ficha: sólo para señales de miliamperios"
+      "clasificacion": "Genérico sin ficha: sólo para señales de miliamperios",
+      "longitud_mm": 400
     },
     "propio": {
       "descripcion": "Hilo o patilla del propio componente",
@@ -1560,9 +1572,9 @@
       "buscar": "cable silicona AWG22 colores"
     },
     {
-      "nombre": "Cables puente hembra-macho de 20 cm",
+      "nombre": "Cables puente hembra-macho de 40 cm",
       "cantidad": "5",
-      "buscar": "dupont jumper female male 20cm"
+      "buscar": "dupont jumper female male 40cm"
     },
     {
       "nombre": "Cable USB-C de datos",

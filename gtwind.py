@@ -116,6 +116,19 @@ def current_status():
             electronica_candidata=candidate['electronica_candidata'], piezas_nuevas=2, piezas_m12_modificadas=1,
             medidas_de_modulos='supuestas', sustituye_montaje=False, niebla='OFF',
             estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
+    if 'arnes_modular_candidato' in active:
+        # Routes and lengths of the Q8 harness in the P11 tray: no new part, only what to cut and to ask for.
+        candidate = read(checked_path(active['arnes_modular_candidato']['configuracion']))
+        check_sources(candidate['fuentes'])
+        if (candidate['revision'] != 'C3-P12' or candidate['referencia'] != result['mecanica']
+                or candidate['electronica'] != result['electronica'] or candidate['alojamiento'] != 'C3-P11'
+                or any(candidate[k] is not False for k in ('sustituye_montaje', 'fabricacion_liberada', 'niebla_habilitada'))):
+            raise ValueError('C3-P12 debe conservar M12/E1 y permisos OFF')
+        proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
+        result['arnes_modular_candidato'] = dict(revision='C3-P12', fuentes_verificadas=True,
+            electronica_candidata=candidate['electronica_candidata'], alojamiento=candidate['alojamiento'], piezas_nuevas=0,
+            bornas_de_modulos='supuestas', sustituye_montaje=False, niebla='OFF',
+            estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
                             ('estudio_revision_circuito', 'verificacion-cribado.json'),
                             ('estudio_peine_trazas', 'verificacion-cribado.json'),
@@ -465,6 +478,7 @@ ACTIONS = {
     'base-suelo-parametricos': ('C3-P9', 'base_suelo_parametricos_p9', True, True),
     'estructura-parametrica': ('C3-P10', 'estructura_parametrica_p10', True, True),
     'alojamiento-modular': ('C3-P11', 'alojamiento_modular_p11', False, True),
+    'arnes-modular': ('C3-P12', 'arnes_modular_p12', False, True),
     'simulacion-m12': ('A9-C3', 'simulacion_m12_a9', True, False),
     'mejora-trazas': ('A10-C3', 'mejora_trazas_a10', True, False),
     'orientacion-trazas': ('A11-C3', 'orientacion_trazas_a11', True, False),

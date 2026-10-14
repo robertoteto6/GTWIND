@@ -7,7 +7,7 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | Área | Archivos |
 | --- | --- |
 | Común | `proyecto.py` (parámetros, huellas y `estado`; fijado por Q6), `recorridos_c3.py`, `requirements*.txt`. Punto de entrada: `../gtwind.py`. |
-| Alojamiento P11 | `alojamiento_modular_p11.py` (caja de M12 vaciada, placa de la bandeja y huecos de Q8 por ocupación de mallas) |
+| Alojamiento y arnés P11–P12 | `alojamiento_modular_p11.py` (caja de M12 vaciada, placa de la bandeja y huecos de Q8 por ocupación de mallas); `arnes_modular_p12.py` (recorridos y longitudes de cada cable de Q8 sobre la bandeja) |
 | Paramétrico P1–P10 (CadQuery) | `boquillas_parametricas.py`, `preparar_piloto.py`, `campana_parametrica.py`, `humedo_p3.py`, `conjunto_parametrico_p4.py`, `distribuidor_parametrico_p5.py`, `soportes_parametricos_p6.py`, `mastiles_parametricos_p7.py`, `extremos_parametricos_p8.py`, `base_suelo_parametricos_p9.py`, `estructura_parametrica_p10.py` |
 | Montaje C3 M11–M12 (mallas) | `generar_niebla_m12.py`, `preparar_niebla_m12.py`, `empaquetar_niebla_m12.py` (M12); `generar_electromontaje_c3.py` (M11) |
 | Niebla N3–N4 | `analizar_niebla_n3.py`, `preparar_niebla_n3.py`, `empaquetar_niebla_n3.py`, `niebla_n3.html`; `analizar_reparto_c3.py` (red N1 que reutilizan N3 y P1) |
@@ -21,6 +21,10 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 
 Las secciones siguientes describen cada revisión, de la más reciente a la más antigua.
 
+
+## Recorridos y longitudes del arnés modular · C3-P12
+
+`python3 gtwind.py arnes-modular --reproducir` traza cada conductor seco de Q8 por la bandeja de P11 con un Dijkstra sobre celdas de 1 mm de los dos niveles: rodea, ensanchados 1 mm, cuerpos de módulos y mandos, zonas de empalmes y del USB, columnas y paredes; sólo pasa por encima de convertidor y portafusibles, contando lo que sube, y cambia de nivel donde la placa superior deja una abertura de 3 mm o más. Suma las rutas eléctricas de M12 fuera de la caja y comprueba en su malla la ventana de servicio y el taladro del ventilador. Calcula la longitud de corte y la de cada latiguillo, la ocupación de cada paso y el sitio para doblar en cada salida, y exige que la lista de compra de Q8 pida esas longitudes. Usa numpy y trimesh de `.venv-cad`. [Guía P12](../docs/57-arnes-modular-c3-p12.md). Bornas supuestas; fabricación sin liberar.
 
 ## Alojamiento del arnés modular · C3-P11
 

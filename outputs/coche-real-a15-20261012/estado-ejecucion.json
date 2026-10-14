@@ -28033,7 +28033,7 @@
   "niebla_habilitada": false,
   "cad_piezas_candidatas": false,
   "fuentes_ejecucion": {
-    "AGENTS.md": "bc764fb41f2b31d8c78b4a8d721d8af1f2c1baa6f1f0b4e9c5a697692bae10b1",
+    "AGENTS.md": "d01ffca9e7fd2ce92429942d87b98a399d6d442b6ab2bad8d9ec37b74a49b453",
     "Miniatura-Geometria/huracan/Doc6574.pdf": "8d15ab0925ca9397bd07edecb3ceca42f9ddad2bac47e3a0eef40c0dd47e5bf7",
     "Miniatura-Geometria/huracan/huracan.mtl": "66d8854fe85d0d009efbeccc8348666c416ade6f176b39382d09ab2ed2b23374",
     "Miniatura-Geometria/huracan/huracan.obj": "7d41a42ff69387d1849ddb1b2ba918bf4c30df69d03fd8465c1696ec10a2020e",
@@ -28098,7 +28098,8 @@
     "cad/visor_peine_a14.html": "3d0e25f67897f292f9f665d64861da92c8dc5303dbd900ccce7fa9bc87187a04",
     "cad/visor_revision_a13.html": "9bb76b732492305743bcf3b0834ca05cf9a1d67359c47cb2a23a1817716f30bf",
     "cad/visor_vitrina.html": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d",
-    "data/alojamiento-modular-p11.json": "5626c022882938940f76a5f5e2cffbe6b011e1c3bbb51c65c888fd0263e66ea4",
+    "data/alojamiento-modular-p11.json": "9616e51f61b7b55971e2f64472ab7833d483a28ba86af4ba87c638e53e6348b5",
+    "data/arnes-modular-p12.json": "91f0404fc42f8e6aa7af6958513433be18e8477df18603c54fc4bef9234e1111",
     "data/atomizador-seeed-p3.json": "e187768470d1851b9c325915981c4a9054de2d3757c466310987f4739f3421e2",
     "data/base-suelo-m12-referencia.json": "15dd7d6afcbd8f734f7444df33c5b47719eef5bbfb47027135eb3ada88723393",
     "data/base-suelo-parametricos-p9.json": "f225135d18fedde77919e04cce561942140fd8fab8d2e78dfdb41ea9ec122fc4",
@@ -28122,7 +28123,7 @@
     "data/corte-independiente-q4.json": "a332259b55d77e72be54fad7a61c720d891b8302728f5a63d9d3e516d67dfda8",
     "data/distribuidor-parametrico-p5.json": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25",
     "data/electronica-grove-q3.json": "d6c358d4885598bde0665b60e7eb64b159fd2c2649fabb83c81ed50ac8160f9f",
-    "data/electronica-modular-q8.json": "e8528fd86f586f524fb9d8843a23c60da5be650289711b5e7dc12a7de67df254",
+    "data/electronica-modular-q8.json": "dac60d2b1184a9bc01d83be5e4b4fdda14df21b54d155997694e41f696171c43",
     "data/estructura-m12-referencia.json": "ccdb3ac1d22e3dfc870399419713a3b6eba23eed396a117ba2611fbabb426b18",
     "data/estructura-parametrica-p10.json": "9ce5841ba92ee39fc72d6b73611e57d94ff9e771a9d3dbab9a4119bdf7d16b13",
     "data/extremos-m12-referencia.json": "022323f7c07bb9fabee722e09c361c908ad85df2caff880f2a2bd9ffbbbde719",
@@ -28155,7 +28156,7 @@
     "data/orientacion-trazas-a11.json": "4adbd9dabeadea49fe730625c1baa991f94fc703627b04f0cc74ac94c4c0f2d9",
     "data/peine-trazas-a14.json": "ba9c4bff586551c6a3cf139fc7a28abb0decd49940b479ddf43f5c26c67c4caa",
     "data/proteccion-potencia-q7.json": "abfc97486fcf744050b0d928e78aed0f6a46744b963d4a1d4924ca700c969ee1",
-    "data/proyecto-activo.json": "63a318e7a5a72355fac44801c1295b762c2b8db38e6ac5c4fd0d03ba2c7cfa9f",
+    "data/proyecto-activo.json": "e8a66751fbddbe161cbded3f0fca77ffc68591629ef488b8da6b79a652618d16",
     "data/revision-circuito-a13.json": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122",
     "data/simulacion-humo-a6.json": "f550e5ec21cbdcaf7786e57ff38b9484d2411bbde4303b76cbb7419d3c17a7b6",
     "data/simulacion-humo-a8.json": "fe0a0636df4638bf81c753c97565fca2aaf86054ba95877bdc9470227c37508b",
@@ -28163,7 +28164,7 @@
     "data/soportes-m12-referencia.json": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96",
     "data/soportes-parametricos-p6.json": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504",
     "data/supervision-grove-q2.json": "c3c5bbe57a2bc92d9a9ea32b0363d4876e4ab54c0b6e87c38f79e248e7c45c42",
-    "docs/00-versiones-y-nomenclatura.md": "d8d97d72350c7770cf2ea6c9a848897b0f7a60819a7bc90d009176b04a838cf3",
+    "docs/00-versiones-y-nomenclatura.md": "83e83badac06aacbe0d9806032999739cc531dcdbf82b3f66442e62de5553189",
     "docs/36-electronica-grove-c3-q3.md": "434c268e050f18618b3c182fdf9a24050040116eed005c9f36b2518394aa008a",
     "docs/45-circuito-aire-a12.md": "c40ba44c2f4478990d52d421f1bd5e6d379cf5e56039b5737be0fb9627b78840",
     "docs/47-revision-circuito-aire-a13.md": "28cc98735bbaab5283906f7162c96e3e354b725096cefdad9c4152e23ada8536",
@@ -28194,7 +28195,7 @@
     "firmware/gtwind_c3_q5/gtwind_c3_q5.ino": "aba3b13ab88cc8844891e31d1f6f01eac3e47e711d6ae7d624570863397e1cf4",
     "firmware/gtwind_c3_q5/latido.h": "e94c587dbad248418e63eba06c7a77eb12316943aa82031a4d83e5d976487426",
     "firmware/gtwind_c3_q5/perfil.h": "1b5840c9e510f2d44fddeed24bf043b35d847bf6d10b6b8d798977d584ed898a",
-    "gtwind.py": "5cb04d5a158326a3e34fe4d8a78a150fc614ec541aa72793bd8fbf68f3814bd0",
+    "gtwind.py": "5a4d4b7247d021fb9f0702131b4ff071e8a80588a8e59aa7d2455ca571fe3be6",
     "outputs/c2-placa-arnes-20261003/fuentes/C-0805.kicad_mod": "99fff2e6692af4126feb9f9ebdfd454834bf414b13d04be0d075dffc23cfbd02",
     "outputs/c2-placa-arnes-20261003/fuentes/R-0805.kicad_mod": "34ef5a7238e8aa2622071b1ded0ce1aaaf9fd5fd2fa2d5e9914f8ee250ac3f7c",
     "outputs/c2-placa-arnes-20261003/fuentes/SOIC-8.kicad_mod": "c11287038ffba034da8faed0c90c4ef9d7d34bb728d370c841215c275677dcaf",
@@ -33526,7 +33527,7 @@
   },
   "avisos_celdas_sin_cortar": 204,
   "historicos": {
-    "archivos_verificados": 2961,
+    "archivos_verificados": 2986,
     "alterados": 0
   }
 }

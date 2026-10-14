@@ -2,7 +2,7 @@
 
 13 de octubre de 2026. El usuario decidió ese día construir la electrónica con **módulos comerciales, sin placa propia y sin soldar**, para montarla una sola persona comprando en AliExpress o tiendas parecidas. Q8 es ese camino: define qué comprar, cómo se cablea y qué programa lleva. **M12/N4 y C3-E1 siguen vigentes** como referencia registrada; Q8 es un candidato y no las sustituye hasta tener alojamiento en M12 y comprobaciones propias. Las placas de Q3 a Q7 se conservan íntegras, pero dejan de ser el camino de construcción. No se ha comprado, montado ni programado nada. Niebla deshabilitada; fabricación no liberada.
 
-Revisado el 14 de octubre de 2026: jack, potenciómetro y pulsador pasan a ser piezas de panel con sus cables ya montados, para los taladros que M12 tiene en el frente de la base. El circuito no cambia.
+Revisado el 14 de octubre de 2026: jack, potenciómetro y pulsador pasan a ser piezas de panel con sus cables ya montados, para los taladros que M12 tiene en el frente de la base. El circuito no cambia. Más tarde, el mismo día, [C3-P12](57-arnes-modular-c3-p12.md) trazó cada cable en la caja: la lista de compra pide desde entonces la longitud mínima del cable de siete piezas y un puente de 40 cm en lugar de 20.
 
 [Lista de compra](../outputs/electronica-modular-q8-20261013/lista-compra.md) · [Conexiones](../outputs/electronica-modular-q8-20261013/conexiones.md) · [Esquema de cableado](../outputs/electronica-modular-q8-20261013/esquema-cableado.svg) · [Puesta en marcha](../outputs/electronica-modular-q8-20261013/puesta-en-marcha.md)
 
@@ -34,13 +34,13 @@ Las uniones entre varios hilos se hacen con diez empalmes de palanca WAGO 221; e
 
 ## Mandos de panel
 
-Jack, potenciómetro y pulsador van en la pared frontal de la base, en los taladros que M12 ya tiene: dos de 8,3 mm y uno de 16,2 mm. Sueltas, las tres piezas de panel traen patillas para soldar; por eso se piden **con sus cables ya montados**, de 15 cm o más, y el flujo rechaza cualquier otro terminal en ellas.
+Jack, potenciómetro y pulsador van en la pared frontal de la base, en los taladros que M12 ya tiene: dos de 8,3 mm y uno de 16,2 mm. Sueltas, las tres piezas de panel traen patillas para soldar; por eso se piden **con sus cables ya montados**, de la longitud que calcula C3-P12, y el flujo rechaza cualquier otro terminal en ellas.
 
 - El jack sustituye al adaptador de jack a bornas: no tenía dónde sujetarse. Su cable positivo se une al del portafusibles en un empalme nuevo de dos vías, NENT, y el negativo va directo al empalme de masa.
 - El potenciómetro deja de ser un módulo con pines: sus tres cables van a las bornas 3V3, A0 y GND del adaptador.
 - El pulsador no cambia de conexión.
 
-La lista de compra da a cada uno la rosca, el taladro, el espesor de panel que debe admitir y el cuerpo y el fondo máximos que [C3-P11](56-alojamiento-modular-c3-p11.md) le reserva tras la pared.
+La lista de compra da a cada uno la rosca, el taladro, el espesor de panel que debe admitir el cuerpo y el fondo máximos que [C3-P11](56-alojamiento-modular-c3-p11.md) le reserva tras la pared y la longitud de cable que pide su recorrido: 35 cm el jack y 15 cm el potenciómetro y el pulsador.
 
 ## Qué cambia respecto a C3-E1
 
@@ -120,8 +120,8 @@ Relés, convertidor, divisor, portafusibles, jack, potenciómetro, pulsador, tir
 - **Nivel del PWM.** Se supone el de los ventiladores de cuatro hilos, hasta 5,25 V en vacío. El relé garantiza que el ventilador sólo tiene tensión con el Nano gobernando el pin; la lectura queda pendiente.
 - **Hilos propios.** La sección de los cables del convertidor, portafusibles, alargador, clips y cable Grove no se conoce hasta recibirlos. Doce de ellos llevan más de 0,1 A.
 - **Tira LED.** No se ha comprobado que la tira de E1 admita conectores de clip. Tira y clips se compran a juego, de 6 mm de ancho o menos.
-- **Alojamiento.** Con envolventes supuestas, los módulos ocupan el 97 % de la planta exterior de la caja seca de M12: no caben en un nivel. [C3-P11](56-alojamiento-modular-c3-p11.md) plantea una bandeja de dos niveles en esa caja y da a relés, adaptador, convertidor, divisor y portafusibles de entrada la medida máxima que figura en la lista de compra, y a los tres mandos su cuerpo máximo; relés y adaptador con el Nano quedan sin margen de altura. El portafusibles del atomizador no tiene sitio en la bandeja. Los recorridos de M12 tampoco contemplan este arnés.
-- **Mandos con cables.** Jack y potenciómetro de panel se venden sobre todo con patillas para soldar; no se ha comprobado cuánta oferta hay con los cables montados ni la sección de esos cables. El del jack lleva toda la corriente de entrada.
+- **Alojamiento.** Con envolventes supuestas, los módulos ocupan el 97 % de la planta exterior de la caja seca de M12: no caben en un nivel. [C3-P11](56-alojamiento-modular-c3-p11.md) plantea una bandeja de dos niveles en esa caja y da a relés, adaptador, convertidor, divisor y portafusibles de entrada la medida máxima que figura en la lista de compra, y a los tres mandos su cuerpo máximo; relés y adaptador con el Nano quedan sin margen de altura. El portafusibles del atomizador no tiene sitio en la bandeja. [C3-P12](57-arnes-modular-c3-p12.md) traza cada cable por esa bandeja y por las rutas de M12 y fija cuánto deben medir los cables de jack, portafusibles, convertidor, mandos, alargador del ventilador y conectores de la tira LED.
+- **Mandos con cables.** Jack y potenciómetro de panel se venden sobre todo con patillas para soldar; no se ha comprobado cuánta oferta hay con los cables montados ni la sección de esos cables. El del jack lleva toda la corriente de entrada y debe medir 35 cm. Tampoco se ha comprobado que haya conectores de clip con 90 cm de cable: la alternativa sin soldar es un conector de clip a cable suelto.
 - **Ruido de relés.** Cada ciclo se oye al empezar y al acabar.
 - **Banco N16R8.** El perfil compila, pero su placa sigue sin identificar; vale lo dicho en E1.
 
@@ -141,5 +141,5 @@ El flujo rechaza fuentes alteradas, archiva el ZIP anterior con huella y borra l
 1. **Comprar**, respetando la medida máxima de cada pieza. Es decisión y acción del usuario; la lista no tiene precios cotizados.
 2. **Comprobar cada pieza al recibirla** y apuntar las lecturas en una copia de la plantilla, sobre todo los dos pines del ventilador, la prueba de los relés con 3,3 V y las medidas de cada módulo.
 3. **Montaje seco** por etapas y prueba del ciclo sin niebla.
-4. **Cerrar el alojamiento de C3-P11** con las medidas reales de cada pieza.
+4. **Cerrar el alojamiento de C3-P11 y los recorridos de C3-P12** con las medidas reales de cada pieza.
 5. **Niebla**, sólo con autorización expresa: revisión del programa, rama del atomizador y su prueba.

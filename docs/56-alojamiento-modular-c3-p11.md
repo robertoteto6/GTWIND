@@ -4,6 +4,15 @@
 
 Revisado el mismo día: la primera versión no reservaba sitio al pulsador, al potenciómetro ni al jack, que M12 ya sitúa en la pared frontal y cuyos cuerpos caen justo donde iban el adaptador del Nano y la placa superior. Esta versión les da ese sitio y rehace con ello el nivel superior.
 
+Revisado otra vez el mismo día con [C3-P12](57-arnes-modular-c3-p12.md). Al trazar los cables aparecieron salidas sin sitio para doblarlos:
+
+- el latiguillo delantero del portafusibles, a 5,5 mm de la pared;
+- la entrada del convertidor, a 4 mm de los empalmes inferiores;
+- las bornas del divisor, a 4,5 mm de los empalmes superiores;
+- y la columna derecha, justo delante de las entradas del empalme N5.
+
+La zona de empalmes inferior pasa 2 mm a la derecha (x 76–110) y recibe ahora los cables por el fondo. El portafusibles (y 7–77) y la columna derecha, en (103, 81), pasan 1 mm atrás, y la zona superior pasa 1 mm al fondo (y 40–102). Las medidas máximas de compra no cambian.
+
 [Plano de los dos niveles](../outputs/alojamiento-modular-p11-20261014/plano-alojamiento.svg) · [Análisis](../outputs/alojamiento-modular-p11-20261014/analisis-alojamiento.json)
 
 ## Lo que hay en M12
@@ -70,7 +79,7 @@ Cada uno de los nueve empalmes de palanca del montaje seco tiene ahora zona asig
 
 | Zona | Nivel | Empalmes | Pilas usadas |
 | --- | --- | --- | --- |
-| Detrás, a la derecha | Inferior | N12A, NENT, N5: la entrada de 12 V tras el fusible y los 5 V, junto al portafusibles, el convertidor y los relés | 2 de 2 |
+| Detrás, a la derecha | Inferior | N12A, NENT, N5: la entrada de 12 V tras el fusible y los 5 V, junto al portafusibles, el convertidor y los relés; los cables entran por el fondo | 2 de 2 |
 | Tira izquierda | Superior | NGA, NGB, NGL, NLED, N12B, NVIN: masas, luces y alimentación del Nano, con el diodo entre N12B y NVIN | 3 de 3 |
 
 Las dos zonas quedan llenas: no hay sitio para un empalme más sin mover algo. El empalme del atomizador va con su rama, fuera de la bandeja.
@@ -118,7 +127,7 @@ Diecinueve inyecciones en carpetas temporales deben fallar: columnas cortas, caj
 - **Empalmes apilados.** Se comprueba que caben por largo y por altura, tumbados; no el volumen de sus hilos ni cómo se sujetan. Las zonas quedan llenas.
 - **Caja derivada de una malla.** Sirve para comprobar el espacio; no tiene STEP ni historial paramétrico. Su reconstrucción como sólido queda para la migración de la caja seca.
 - **Rama del atomizador.** Su portafusibles y su empalme no tienen sitio hasta que se defina esa rama y la posición del driver.
-- **Fuera de la caja.** Los recorridos de M12 hasta ventilador, luces y pulsador se dibujaron para el arnés de E1 y no se han revisado. Junto a la abertura de servicio, entre la caja y la descarga del ventilador, hay unos 26 mm libres que no se han aprovechado.
+- **Fuera de la caja.** Los recorridos de M12 hasta ventilador y luces se dibujaron para el arnés de E1; C3-P12 mide su longitud, pero no los vuelve a comprobar con estos cables. Junto a la abertura de servicio, entre la caja y la descarga del ventilador, hay unos 26 mm libres que no se han aprovechado.
 - **Mantenimiento.** Sólo se comprueba que la bandeja baja y sube en vertical con la tapa quitada y sin los mandos. No se ha estudiado el acceso con el suelo de la cámara puesto ni el paso de los cables al sacarla.
 - **Sin térmica.** El convertidor y los relés quedan en una caja cerrada; no se ha estimado su calentamiento.
 - **Circuito de aire.** La revisión E1S1 elegida para el aire cambiará la base; este alojamiento se plantea sobre M12.
@@ -136,5 +145,5 @@ Usa `.venv-cad` (CadQuery, trimesh y manifold3d). Las mallas de M12 se leen por 
 
 1. Comprar respetando las medidas máximas y medir cada pieza al recibirla, también el fondo de los tres mandos y la altura de las bornas del adaptador.
 2. Con esas medidas, recolocar huecos, añadir los taladros de relés, convertidor y divisor y decidir el material de las placas.
-3. Revisar los recorridos de cables fuera de la caja y decidir si los empalmes de las cargas se quedan en la bandeja.
+3. Con esas medidas, repetir los recorridos de C3-P12 y decidir si los empalmes de las luces se quedan en la bandeja: sus cables cruzan el nivel superior por detrás del adaptador.
 4. Reconstruir la caja como sólido paramétrico cuando se revise la base para el circuito de aire.

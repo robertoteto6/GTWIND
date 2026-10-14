@@ -1,0 +1,25 @@
+P12: trazando cada conductor de Q8 por la bandeja de P11 y midiendo latiguillos y pasos…
+{
+  "revision": "C3-P12",
+  "resultado": "superado",
+  "alcance": "Recorridos y longitudes del arnés Q8 sobre la bandeja de C3-P11 y las rutas exteriores de M12; bornas supuestas, sin piezas reales",
+  "conductores_trazados": 41,
+  "latiguillos": 7,
+  "latiguillos_con_requisito_anterior_insuficiente": [
+    "FAN",
+    "JDC"
+  ],
+  "ocupacion_maxima": {
+    "inferior": 0.101,
+    "superior": 0.174
+  },
+  "piezas_nuevas": 0,
+  "piezas_m12_modificadas": 0,
+  "fuentes_y_registros_preservados": true,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "inyeccion_de_fallos": false,
+  "reconstruccion_desde_zip": false
+}

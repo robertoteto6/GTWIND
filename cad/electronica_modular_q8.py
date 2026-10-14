@@ -140,6 +140,11 @@ def lista_compra(c, a):
             hueco += ['- Rosca %s con tuerca, para el taladro de %s mm que la base ya tiene; debe admitir un panel de %s mm' % (panel['rosca'], corto(panel['taladro_mm']), corto(panel['panel_mm'])),
                       '- Cuerpo de %s mm de diámetro como máximo, tuerca incluida, y %s mm de fondo como máximo tras la cara exterior de la base, con los cables ya doblados'
                       % (corto(panel['cuerpo_diametro_max_mm']), corto(panel['fondo_max_mm']))]
+        if m.get('longitud_cables_min_mm'):
+            hueco.append('- Cables de %s cm o más, medidos desde el cuerpo de la pieza: es lo que pide su recorrido más largo hasta su borna o su empalme (C3-P12)'
+                         % numero(m['longitud_cables_min_mm'] / 10, 0))
+        if m.get('paso_de_cable_max_mm'):
+            hueco.append('- Lo que sale de la caja debe caber en %s mm de diámetro: es el paso que M12 dibujó para este cable' % ('%g' % m['paso_de_cable_max_mm']).replace('.', ','))
         texto += ['**%s · %s**' % (m['id'], m['nombre']), ''] + ['- ' + r for r in m['requisitos']] + hueco + ['']
     texto += ['## Cable, empalmes y consumibles', '',
               tabla(['Material', 'Cantidad', 'Texto de búsqueda'], [[x['nombre'], x['cantidad'], '`' + x['buscar'] + '`'] for x in c['consumibles']]), '',

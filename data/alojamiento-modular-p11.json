@@ -173,7 +173,7 @@
         ],
         [
           103,
-          80
+          81
         ]
       ],
       "longitud_mm": 25,
@@ -248,9 +248,9 @@
       "nivel": "inferior",
       "cuerpo_mm": [
         90,
-        6,
+        7,
         106,
-        76
+        77
       ],
       "cables_mm": [],
       "sobre_separadores": false
@@ -318,9 +318,9 @@
       "id": "empalmes_inferior",
       "nivel": "inferior",
       "zona_mm": [
-        74,
+        76,
         88,
-        108,
+        110,
         109
       ],
       "eje_largo": "x",
@@ -336,9 +336,9 @@
       "nivel": "superior",
       "zona_mm": [
         11,
-        39,
+        40,
         31,
-        101
+        102
       ],
       "eje_largo": "y",
       "empalmes": [
@@ -418,7 +418,7 @@
   "fuentes": [
     {
       "ruta": "data/electronica-modular-q8.json",
-      "sha256": "e8528fd86f586f524fb9d8843a23c60da5be650289711b5e7dc12a7de67df254"
+      "sha256": "dac60d2b1184a9bc01d83be5e4b4fdda14df21b54d155997694e41f696171c43"
     },
     {
       "ruta": "data/fichas-modular-q8.json",

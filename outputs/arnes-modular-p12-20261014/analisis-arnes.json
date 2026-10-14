@@ -1,0 +1,3331 @@
+{
+  "revision": "C3-P12",
+  "resultado": "superado",
+  "criterios_no_cumplidos": [],
+  "alcance": "Recorridos ortogonales en celdas de 1 mm sobre la bandeja de C3-P11, con bornas supuestas, y rutas exteriores de M12; longitudes estimadas, no medidas",
+  "niveles": {
+    "placas_z_mm": {
+      "inferior": [
+        4.0,
+        6.4
+      ],
+      "superior": [
+        31.4,
+        33.8
+      ]
+    },
+    "alto_para_cables_mm": {
+      "inferior": [
+        6.4,
+        31.4
+      ],
+      "superior": [
+        33.8,
+        62.8
+      ]
+    },
+    "altura_de_recorrido_mm": {
+      "inferior": 18.4,
+      "superior": 45.8
+    }
+  },
+  "exteriores": {
+    "FAN": {
+      "ruta_m12": "FAN",
+      "salida": "taladro_ventilador",
+      "extremo": "Conector del ventilador en la reserva ref_conector_FAN de M12",
+      "longitud_mm": 170.5,
+      "diametro_ruta_m12_mm": 4,
+      "pared_mm": [
+        116,
+        80.8,
+        15.5
+      ]
+    },
+    "LED:1": {
+      "ruta_m12": "LED-1-1",
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz frontal 1",
+      "longitud_mm": 357.8,
+      "diametro_ruta_m12_mm": 2.4,
+      "pared_mm": [
+        116,
+        59.25,
+        40.25
+      ]
+    },
+    "LED:2": {
+      "ruta_m12": "LED-1-2",
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz frontal 2",
+      "longitud_mm": 395.7,
+      "diametro_ruta_m12_mm": 2.4,
+      "pared_mm": [
+        116,
+        59.25,
+        43.75
+      ]
+    },
+    "LED:3": {
+      "ruta_m12": "LED-2-1",
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz trasera 1",
+      "longitud_mm": 469.4,
+      "diametro_ruta_m12_mm": 2.4,
+      "pared_mm": [
+        116,
+        62.75,
+        40.25
+      ]
+    },
+    "LED:4": {
+      "ruta_m12": "LED-2-2",
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz trasera 2",
+      "longitud_mm": 507.3,
+      "diametro_ruta_m12_mm": 2.4,
+      "pared_mm": [
+        116,
+        62.75,
+        43.75
+      ]
+    }
+  },
+  "conductores": {
+    "C01": {
+      "red": "+12V_ENTRADA",
+      "tipo": "propio",
+      "color": null,
+      "de": "F12:A",
+      "a": "@NENT",
+      "pieza": "F12",
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 81.1,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 81.1,
+      "pelado_mm": 11,
+      "necesario_mm": 154.2,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 2.0,
+      "puntos": [
+        [
+          98,
+          77,
+          0
+        ],
+        [
+          107.5,
+          77,
+          0
+        ],
+        [
+          107.5,
+          77.5,
+          0
+        ],
+        [
+          111.5,
+          77.5,
+          0
+        ],
+        [
+          111.5,
+          110.5,
+          0
+        ],
+        [
+          91.5,
+          110.5,
+          0
+        ],
+        [
+          91.5,
+          109,
+          0
+        ],
+        [
+          83.55,
+          109,
+          0
+        ]
+      ]
+    },
+    "C49": {
+      "red": "+12V_ENTRADA",
+      "tipo": "propio",
+      "color": null,
+      "de": "JDC:+",
+      "a": "@NENT",
+      "pieza": "JDC",
+      "niveles": [
+        "superior",
+        "inferior"
+      ],
+      "dentro_mm": 163.5,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 163.5,
+      "pelado_mm": 11,
+      "necesario_mm": 249.0,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 2.0,
+      "puntos": [
+        [
+          99,
+          26.8,
+          1
+        ],
+        [
+          106.5,
+          26.8,
+          1
+        ],
+        [
+          106.5,
+          28.5,
+          1
+        ],
+        [
+          108.5,
+          28.5,
+          1
+        ],
+        [
+          108.5,
+          111.5,
+          1
+        ],
+        [
+          108.5,
+          111.5,
+          0
+        ],
+        [
+          108.5,
+          110.5,
+          0
+        ],
+        [
+          91.5,
+          110.5,
+          0
+        ],
+        [
+          91.5,
+          109,
+          0
+        ],
+        [
+          83.55,
+          109,
+          0
+        ]
+      ]
+    },
+    "C02": {
+      "red": "+12V_BUS",
+      "tipo": "propio",
+      "color": null,
+      "de": "F12:B",
+      "a": "@N12A",
+      "pieza": "F12",
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 149.8,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 149.8,
+      "pelado_mm": 11,
+      "necesario_mm": 233.3,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 2.0,
+      "puntos": [
+        [
+          98,
+          7,
+          0
+        ],
+        [
+          107.5,
+          7,
+          0
+        ],
+        [
+          107.5,
+          7.5,
+          0
+        ],
+        [
+          111.5,
+          7.5,
+          0
+        ],
+        [
+          111.5,
+          110.5,
+          0
+        ],
+        [
+          99.5,
+          110.5,
+          0
+        ],
+        [
+          99.5,
+          109,
+          0
+        ],
+        [
+          91.95,
+          109,
+          0
+        ]
+      ]
+    },
+    "C03": {
+      "red": "+12V_BUS",
+      "tipo": "propio",
+      "color": null,
+      "de": "U5:IN+",
+      "a": "@N12A",
+      "pieza": "U5",
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 43.8,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 43.8,
+      "pelado_mm": 11,
+      "necesario_mm": 111.3,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          72,
+          100,
+          0
+        ],
+        [
+          74.5,
+          100,
+          0
+        ],
+        [
+          74.5,
+          110.5,
+          0
+        ],
+        [
+          83.5,
+          110.5,
+          0
+        ],
+        [
+          83.5,
+          109,
+          0
+        ],
+        [
+          91.95,
+          109,
+          0
+        ]
+      ]
+    },
+    "C04": {
+      "red": "+12V_BUS",
+      "tipo": "AWG22",
+      "color": "rojo",
+      "de": "@N12A",
+      "a": "KREL:COM1",
+      "pieza": null,
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 99.8,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 99.8,
+      "pelado_mm": 17,
+      "necesario_mm": 181.7,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          91.95,
+          109,
+          0
+        ],
+        [
+          99.5,
+          109,
+          0
+        ],
+        [
+          99.5,
+          110.5,
+          0
+        ],
+        [
+          111.5,
+          110.5,
+          0
+        ],
+        [
+          111.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          77.5,
+          0
+        ],
+        [
+          89.5,
+          77.5,
+          0
+        ],
+        [
+          89.5,
+          74.5,
+          0
+        ],
+        [
+          87.5,
+          74.5,
+          0
+        ],
+        [
+          87.5,
+          74.1,
+          0
+        ],
+        [
+          78,
+          74.1,
+          0
+        ]
+      ],
+      "corte_mm": 185
+    },
+    "C05": {
+      "red": "+12V_BUS",
+      "tipo": "AWG22",
+      "color": "rojo",
+      "de": "@N12A",
+      "a": "KREL:COM2",
+      "pieza": null,
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 118.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 118.4,
+      "pelado_mm": 17,
+      "necesario_mm": 203.2,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          91.95,
+          109,
+          0
+        ],
+        [
+          99.5,
+          109,
+          0
+        ],
+        [
+          99.5,
+          110.5,
+          0
+        ],
+        [
+          111.5,
+          110.5,
+          0
+        ],
+        [
+          111.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          77.5,
+          0
+        ],
+        [
+          89.5,
+          77.5,
+          0
+        ],
+        [
+          89.5,
+          55.5,
+          0
+        ],
+        [
+          87.5,
+          55.5,
+          0
+        ],
+        [
+          87.5,
+          55.4,
+          0
+        ],
+        [
+          78,
+          55.4,
+          0
+        ]
+      ],
+      "corte_mm": 205
+    },
+    "C06": {
+      "red": "+12V_BUS",
+      "tipo": "AWG22",
+      "color": "rojo",
+      "de": "@N12A",
+      "a": "@N12B",
+      "pieza": null,
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 206.3,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 206.3,
+      "pelado_mm": 22,
+      "necesario_mm": 309.3,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          91.95,
+          109,
+          0
+        ],
+        [
+          99.5,
+          109,
+          0
+        ],
+        [
+          99.5,
+          110.5,
+          0
+        ],
+        [
+          108.5,
+          110.5,
+          0
+        ],
+        [
+          108.5,
+          111.5,
+          0
+        ],
+        [
+          108.5,
+          111.5,
+          1
+        ],
+        [
+          98.5,
+          111.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          50.5,
+          1
+        ],
+        [
+          39.5,
+          50.5,
+          1
+        ],
+        [
+          39.5,
+          49.9,
+          1
+        ],
+        [
+          31,
+          49.9,
+          1
+        ]
+      ],
+      "corte_mm": 310
+    },
+    "C07": {
+      "red": "+12V_BUS",
+      "tipo": "AWG22",
+      "color": "rojo",
+      "de": "@N12B",
+      "a": "VSEN:VCC",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 36.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 36.4,
+      "pelado_mm": 17,
+      "necesario_mm": 108.9,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          31,
+          49.9,
+          1
+        ],
+        [
+          32.5,
+          49.9,
+          1
+        ],
+        [
+          32.5,
+          37,
+          1
+        ],
+        [
+          25.5,
+          37,
+          1
+        ]
+      ],
+      "corte_mm": 110
+    },
+    "C10": {
+      "red": "VIN_CTRL",
+      "tipo": "AWG22",
+      "color": "rojo",
+      "de": "@NVIN",
+      "a": "ADP:VIN",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 141.7,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 141.7,
+      "pelado_mm": 17,
+      "necesario_mm": 229.9,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          31,
+          66.85,
+          1
+        ],
+        [
+          39.5,
+          66.85,
+          1
+        ],
+        [
+          39.5,
+          67.5,
+          1
+        ],
+        [
+          41.5,
+          67.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          98.5,
+          99.5,
+          1
+        ],
+        [
+          97,
+          99.5,
+          1
+        ]
+      ],
+      "corte_mm": 230
+    },
+    "C11": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "JDC:-",
+      "a": "@NGA",
+      "pieza": "JDC",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 234.3,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 234.3,
+      "pelado_mm": 11,
+      "necesario_mm": 330.4,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 2.0,
+      "puntos": [
+        [
+          99,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C12": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "U5:IN-",
+      "a": "@NGA",
+      "pieza": "U5",
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 184.7,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 184.7,
+      "pelado_mm": 11,
+      "necesario_mm": 273.4,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          72,
+          105,
+          0
+        ],
+        [
+          62.5,
+          105,
+          0
+        ],
+        [
+          62.5,
+          105.5,
+          0
+        ],
+        [
+          19.5,
+          105.5,
+          0
+        ],
+        [
+          19.5,
+          109.5,
+          0
+        ],
+        [
+          16.5,
+          109.5,
+          0
+        ],
+        [
+          16.5,
+          111.5,
+          0
+        ],
+        [
+          16.5,
+          111.5,
+          1
+        ],
+        [
+          16.5,
+          103.5,
+          1
+        ],
+        [
+          32.5,
+          103.5,
+          1
+        ],
+        [
+          32.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C13": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "U5:OUT-",
+      "a": "@NGA",
+      "pieza": "U5",
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 124.7,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 124.7,
+      "pelado_mm": 11,
+      "necesario_mm": 204.4,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          22,
+          105,
+          0
+        ],
+        [
+          16.5,
+          105,
+          0
+        ],
+        [
+          16.5,
+          111.5,
+          0
+        ],
+        [
+          16.5,
+          111.5,
+          1
+        ],
+        [
+          16.5,
+          103.5,
+          1
+        ],
+        [
+          32.5,
+          103.5,
+          1
+        ],
+        [
+          32.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C14": {
+      "red": "GND",
+      "tipo": "AWG22",
+      "color": "negro",
+      "de": "@NGA",
+      "a": "ADP:GND1",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 73.3,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 73.3,
+      "pelado_mm": 17,
+      "necesario_mm": 151.3,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          31,
+          55.5,
+          1
+        ],
+        [
+          41.5,
+          55.5,
+          1
+        ],
+        [
+          41.5,
+          106.0,
+          1
+        ],
+        [
+          43,
+          106.0,
+          1
+        ]
+      ],
+      "corte_mm": 155
+    },
+    "C15": {
+      "red": "GND",
+      "tipo": "AWG22",
+      "color": "negro",
+      "de": "@NGA",
+      "a": "@NGB",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 49.5,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 49.5,
+      "pelado_mm": 22,
+      "necesario_mm": 128.9,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          31,
+          55.5,
+          1
+        ],
+        [
+          32.5,
+          55.5,
+          1
+        ],
+        [
+          32.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ],
+      "corte_mm": 130
+    },
+    "C16": {
+      "red": "GND",
+      "tipo": "AWG22",
+      "color": "negro",
+      "de": "@NGB",
+      "a": "KREL:DC-",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "inferior"
+      ],
+      "dentro_mm": 156.1,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 156.1,
+      "pelado_mm": 17,
+      "necesario_mm": 246.5,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          31,
+          86.4,
+          1
+        ],
+        [
+          32.5,
+          86.4,
+          1
+        ],
+        [
+          32.5,
+          38.5,
+          1
+        ],
+        [
+          18.5,
+          38.5,
+          1
+        ],
+        [
+          18.5,
+          13.5,
+          1
+        ],
+        [
+          16.5,
+          13.5,
+          1
+        ],
+        [
+          16.5,
+          13.5,
+          0
+        ],
+        [
+          19.5,
+          13.5,
+          0
+        ],
+        [
+          19.5,
+          38.5,
+          0
+        ],
+        [
+          21,
+          38.5,
+          0
+        ]
+      ],
+      "corte_mm": 250
+    },
+    "C17": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "FAN:1_GND",
+      "a": "@NGB",
+      "pieza": "FAN",
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 182.9,
+      "fuera_mm": 170.5,
+      "recorrido_mm": 353.4,
+      "pelado_mm": 11,
+      "necesario_mm": 467.4,
+      "cambios_de_nivel": 1,
+      "exterior": "FAN",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          80.8,
+          0
+        ],
+        [
+          111.5,
+          80.8,
+          0
+        ],
+        [
+          111.5,
+          81.5,
+          0
+        ],
+        [
+          111.5,
+          81.5,
+          1
+        ],
+        [
+          98.5,
+          81.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ]
+    },
+    "C18": {
+      "red": "GND",
+      "tipo": "AWG22",
+      "color": "negro",
+      "de": "@NGB",
+      "a": "@NGL",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 42.3,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 42.3,
+      "pelado_mm": 22,
+      "necesario_mm": 120.6,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          31,
+          86.4,
+          1
+        ],
+        [
+          32.5,
+          86.4,
+          1
+        ],
+        [
+          32.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ],
+      "corte_mm": 125
+    },
+    "C19": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:1-",
+      "a": "@NGL",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 203.4,
+      "fuera_mm": 357.8,
+      "recorrido_mm": 561.2,
+      "pelado_mm": 11,
+      "necesario_mm": 706.4,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:1",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C20": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:2-",
+      "a": "@NGL",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 199.9,
+      "fuera_mm": 395.7,
+      "recorrido_mm": 595.6,
+      "pelado_mm": 11,
+      "necesario_mm": 745.9,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:2",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C21": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:3-",
+      "a": "@NGL",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 199.9,
+      "fuera_mm": 469.4,
+      "recorrido_mm": 669.4,
+      "pelado_mm": 11,
+      "necesario_mm": 830.8,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:3",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C22": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:4-",
+      "a": "@NGL",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 196.4,
+      "fuera_mm": 507.3,
+      "recorrido_mm": 703.7,
+      "pelado_mm": 11,
+      "necesario_mm": 870.2,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:4",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          55.5,
+          1
+        ],
+        [
+          31,
+          55.5,
+          1
+        ]
+      ]
+    },
+    "C23": {
+      "red": "GND",
+      "tipo": "AWG22",
+      "color": "negro",
+      "de": "VSEN:GND",
+      "a": "ADP:GND4",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 159.5,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 159.5,
+      "pelado_mm": 12,
+      "necesario_mm": 245.4,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          30.5,
+          37,
+          1
+        ],
+        [
+          39.5,
+          37,
+          1
+        ],
+        [
+          39.5,
+          37.5,
+          1
+        ],
+        [
+          41.5,
+          37.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          94.5,
+          113.5,
+          1
+        ],
+        [
+          94.5,
+          106.0,
+          1
+        ],
+        [
+          97,
+          106.0,
+          1
+        ]
+      ],
+      "corte_mm": 250
+    },
+    "C24": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "POT:GND",
+      "a": "ADP:GND2",
+      "pieza": "POT",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 80.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 80.4,
+      "pelado_mm": 6,
+      "necesario_mm": 148.5,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          99,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          96.0,
+          1
+        ],
+        [
+          97,
+          96.0,
+          1
+        ]
+      ]
+    },
+    "C25": {
+      "red": "GND",
+      "tipo": "propio",
+      "color": null,
+      "de": "BUTTON:2",
+      "a": "ADP:GND3",
+      "pieza": "BUTTON",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 69.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 69.4,
+      "pelado_mm": 6,
+      "necesario_mm": 135.8,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          51,
+          34.8,
+          1
+        ],
+        [
+          43.5,
+          34.8,
+          1
+        ],
+        [
+          43.5,
+          36.5,
+          1
+        ],
+        [
+          41.5,
+          36.5,
+          1
+        ],
+        [
+          41.5,
+          89.0,
+          1
+        ],
+        [
+          43,
+          89.0,
+          1
+        ]
+      ]
+    },
+    "C26": {
+      "red": "+5V",
+      "tipo": "propio",
+      "color": null,
+      "de": "U5:OUT+",
+      "a": "@N5",
+      "pieza": "U5",
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 105.1,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 105.1,
+      "pelado_mm": 11,
+      "necesario_mm": 181.9,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          22,
+          100,
+          0
+        ],
+        [
+          31.5,
+          100,
+          0
+        ],
+        [
+          31.5,
+          100.5,
+          0
+        ],
+        [
+          74.5,
+          100.5,
+          0
+        ],
+        [
+          74.5,
+          110.5,
+          0
+        ],
+        [
+          92.5,
+          110.5,
+          0
+        ],
+        [
+          92.5,
+          109,
+          0
+        ],
+        [
+          100.5,
+          109,
+          0
+        ]
+      ]
+    },
+    "C27": {
+      "red": "+5V",
+      "tipo": "AWG22",
+      "color": "naranja",
+      "de": "@N5",
+      "a": "KREL:DC+",
+      "pieza": null,
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 162.6,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 162.6,
+      "pelado_mm": 17,
+      "necesario_mm": 254.0,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          100.5,
+          109,
+          0
+        ],
+        [
+          92.5,
+          109,
+          0
+        ],
+        [
+          92.5,
+          110.5,
+          0
+        ],
+        [
+          74.5,
+          110.5,
+          0
+        ],
+        [
+          74.5,
+          87.5,
+          0
+        ],
+        [
+          19.5,
+          87.5,
+          0
+        ],
+        [
+          19.5,
+          33.5,
+          0
+        ],
+        [
+          21,
+          33.5,
+          0
+        ]
+      ],
+      "corte_mm": 255
+    },
+    "C28": {
+      "red": "+5V",
+      "tipo": "AWG22",
+      "color": "naranja",
+      "de": "@N5",
+      "a": "KREL:COM3",
+      "pieza": null,
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 121.5,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 121.5,
+      "pelado_mm": 17,
+      "necesario_mm": 206.7,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          100.5,
+          109,
+          0
+        ],
+        [
+          108.5,
+          109,
+          0
+        ],
+        [
+          108.5,
+          110.5,
+          0
+        ],
+        [
+          111.5,
+          110.5,
+          0
+        ],
+        [
+          111.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          77.5,
+          0
+        ],
+        [
+          89.5,
+          77.5,
+          0
+        ],
+        [
+          89.5,
+          37.5,
+          0
+        ],
+        [
+          86.5,
+          37.5,
+          0
+        ],
+        [
+          86.5,
+          36.6,
+          0
+        ],
+        [
+          78,
+          36.6,
+          0
+        ]
+      ],
+      "corte_mm": 210
+    },
+    "C29": {
+      "red": "+12V_FAN",
+      "tipo": "propio",
+      "color": null,
+      "de": "FAN:2_12V",
+      "a": "KREL:NO1",
+      "pieza": "FAN",
+      "niveles": [
+        "inferior",
+        "inferior"
+      ],
+      "dentro_mm": 53.0,
+      "fuera_mm": 170.5,
+      "recorrido_mm": 223.5,
+      "pelado_mm": 6,
+      "necesario_mm": 313.0,
+      "cambios_de_nivel": 0,
+      "exterior": "FAN",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          80.8,
+          0
+        ],
+        [
+          107.5,
+          80.8,
+          0
+        ],
+        [
+          107.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          85.5,
+          0
+        ],
+        [
+          98.5,
+          79.5,
+          0
+        ],
+        [
+          87.5,
+          79.5,
+          0
+        ],
+        [
+          87.5,
+          79.1,
+          0
+        ],
+        [
+          78,
+          79.1,
+          0
+        ]
+      ]
+    },
+    "C30": {
+      "red": "+12V_LED",
+      "tipo": "AWG22",
+      "color": "rojo",
+      "de": "KREL:NO2",
+      "a": "@NLED",
+      "pieza": null,
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 223.2,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 223.2,
+      "pelado_mm": 17,
+      "necesario_mm": 323.7,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          78,
+          60.4,
+          0
+        ],
+        [
+          87.5,
+          60.4,
+          0
+        ],
+        [
+          87.5,
+          60.5,
+          0
+        ],
+        [
+          89.5,
+          60.5,
+          0
+        ],
+        [
+          89.5,
+          77.5,
+          0
+        ],
+        [
+          98.5,
+          77.5,
+          0
+        ],
+        [
+          98.5,
+          85.5,
+          0
+        ],
+        [
+          111.5,
+          85.5,
+          0
+        ],
+        [
+          111.5,
+          85.5,
+          1
+        ],
+        [
+          98.5,
+          85.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ],
+      "corte_mm": 325
+    },
+    "C31": {
+      "red": "+12V_LED",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:1+",
+      "a": "@NLED",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 172.5,
+      "fuera_mm": 357.8,
+      "recorrido_mm": 530.3,
+      "pelado_mm": 11,
+      "necesario_mm": 670.9,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:1",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ]
+    },
+    "C32": {
+      "red": "+12V_LED",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:2+",
+      "a": "@NLED",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 169.0,
+      "fuera_mm": 395.7,
+      "recorrido_mm": 564.7,
+      "pelado_mm": 11,
+      "necesario_mm": 710.4,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:2",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.25,
+          1
+        ],
+        [
+          106.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          59.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ]
+    },
+    "C33": {
+      "red": "+12V_LED",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:3+",
+      "a": "@NLED",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 169.0,
+      "fuera_mm": 469.4,
+      "recorrido_mm": 638.5,
+      "pelado_mm": 11,
+      "necesario_mm": 795.2,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:3",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ]
+    },
+    "C34": {
+      "red": "+12V_LED",
+      "tipo": "propio",
+      "color": null,
+      "de": "LED:4+",
+      "a": "@NLED",
+      "pieza": "LED",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 165.5,
+      "fuera_mm": 507.3,
+      "recorrido_mm": 672.8,
+      "pelado_mm": 11,
+      "necesario_mm": 834.7,
+      "cambios_de_nivel": 0,
+      "exterior": "LED:4",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          62.75,
+          1
+        ],
+        [
+          107.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          63.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.5,
+          1
+        ],
+        [
+          40.5,
+          86.4,
+          1
+        ],
+        [
+          31,
+          86.4,
+          1
+        ]
+      ]
+    },
+    "C35": {
+      "red": "PERMISO_FAN",
+      "tipo": "AWG22",
+      "color": "azul",
+      "de": "ADP:D5",
+      "a": "KREL:IN1",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "inferior"
+      ],
+      "dentro_mm": 153.9,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 153.9,
+      "pelado_mm": 12,
+      "necesario_mm": 239.0,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          43,
+          75.0,
+          1
+        ],
+        [
+          41.5,
+          75.0,
+          1
+        ],
+        [
+          41.5,
+          38.5,
+          1
+        ],
+        [
+          18.5,
+          38.5,
+          1
+        ],
+        [
+          18.5,
+          13.5,
+          1
+        ],
+        [
+          16.5,
+          13.5,
+          1
+        ],
+        [
+          16.5,
+          13.5,
+          0
+        ],
+        [
+          19.5,
+          13.5,
+          0
+        ],
+        [
+          19.5,
+          43.5,
+          0
+        ],
+        [
+          21,
+          43.5,
+          0
+        ]
+      ],
+      "corte_mm": 240
+    },
+    "C36": {
+      "red": "LUZ_MANDO",
+      "tipo": "AWG22",
+      "color": "amarillo",
+      "de": "ADP:D4",
+      "a": "KREL:IN2",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "inferior"
+      ],
+      "dentro_mm": 158.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 158.4,
+      "pelado_mm": 12,
+      "necesario_mm": 244.2,
+      "cambios_de_nivel": 1,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          43,
+          78.5,
+          1
+        ],
+        [
+          32.5,
+          78.5,
+          1
+        ],
+        [
+          32.5,
+          103.5,
+          1
+        ],
+        [
+          16.5,
+          103.5,
+          1
+        ],
+        [
+          16.5,
+          111.5,
+          1
+        ],
+        [
+          16.5,
+          111.5,
+          0
+        ],
+        [
+          16.5,
+          109.5,
+          0
+        ],
+        [
+          19.5,
+          109.5,
+          0
+        ],
+        [
+          19.5,
+          48.5,
+          0
+        ],
+        [
+          21,
+          48.5,
+          0
+        ]
+      ],
+      "corte_mm": 245
+    },
+    "C37": {
+      "red": "PWM_FAN",
+      "tipo": "propio",
+      "color": null,
+      "de": "FAN:4_PWM",
+      "a": "ADP:D9",
+      "pieza": "FAN",
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 194.5,
+      "fuera_mm": 170.5,
+      "recorrido_mm": 365.0,
+      "pelado_mm": 6,
+      "necesario_mm": 475.7,
+      "cambios_de_nivel": 1,
+      "exterior": "FAN",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          80.8,
+          0
+        ],
+        [
+          111.5,
+          80.8,
+          0
+        ],
+        [
+          111.5,
+          81.5,
+          0
+        ],
+        [
+          111.5,
+          81.5,
+          1
+        ],
+        [
+          98.5,
+          81.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          61.0,
+          1
+        ],
+        [
+          43,
+          61.0,
+          1
+        ]
+      ]
+    },
+    "C38": {
+      "red": "TACH",
+      "tipo": "propio",
+      "color": null,
+      "de": "FAN:3_TACH",
+      "a": "ADP:D7",
+      "pieza": "FAN",
+      "niveles": [
+        "inferior",
+        "superior"
+      ],
+      "dentro_mm": 187.5,
+      "fuera_mm": 170.5,
+      "recorrido_mm": 358.0,
+      "pelado_mm": 6,
+      "necesario_mm": 467.7,
+      "cambios_de_nivel": 1,
+      "exterior": "FAN",
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          116,
+          80.8,
+          0
+        ],
+        [
+          111.5,
+          80.8,
+          0
+        ],
+        [
+          111.5,
+          81.5,
+          0
+        ],
+        [
+          111.5,
+          81.5,
+          1
+        ],
+        [
+          98.5,
+          81.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          41.5,
+          68.0,
+          1
+        ],
+        [
+          43,
+          68.0,
+          1
+        ]
+      ]
+    },
+    "C39": {
+      "red": "PULSADOR",
+      "tipo": "propio",
+      "color": null,
+      "de": "BUTTON:1",
+      "a": "ADP:D2",
+      "pieza": "BUTTON",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 65.9,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 65.9,
+      "pelado_mm": 6,
+      "necesario_mm": 131.8,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          51,
+          34.8,
+          1
+        ],
+        [
+          43.5,
+          34.8,
+          1
+        ],
+        [
+          43.5,
+          36.5,
+          1
+        ],
+        [
+          41.5,
+          36.5,
+          1
+        ],
+        [
+          41.5,
+          85.5,
+          1
+        ],
+        [
+          43,
+          85.5,
+          1
+        ]
+      ]
+    },
+    "C40": {
+      "red": "AJUSTE",
+      "tipo": "propio",
+      "color": null,
+      "de": "POT:OUT",
+      "a": "ADP:A0",
+      "pieza": "POT",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 45.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 45.4,
+      "pelado_mm": 6,
+      "necesario_mm": 108.2,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          99,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          61.0,
+          1
+        ],
+        [
+          97,
+          61.0,
+          1
+        ]
+      ]
+    },
+    "C41": {
+      "red": "+3V3",
+      "tipo": "propio",
+      "color": null,
+      "de": "POT:VCC",
+      "a": "ADP:3V3",
+      "pieza": "POT",
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 38.4,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 38.4,
+      "pelado_mm": 6,
+      "necesario_mm": 100.2,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          99,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          26.8,
+          1
+        ],
+        [
+          98.5,
+          54.0,
+          1
+        ],
+        [
+          97,
+          54.0,
+          1
+        ]
+      ]
+    },
+    "C42": {
+      "red": "BUS_SENSE",
+      "tipo": "dupont",
+      "color": "blanco",
+      "de": "VSEN:S",
+      "a": "ADP:A1",
+      "pieza": null,
+      "niveles": [
+        "superior",
+        "superior"
+      ],
+      "dentro_mm": 248.5,
+      "fuera_mm": 0.0,
+      "recorrido_mm": 248.5,
+      "pelado_mm": 6,
+      "necesario_mm": 341.8,
+      "cambios_de_nivel": 0,
+      "exterior": null,
+      "diametro_supuesto_mm": 1.6,
+      "puntos": [
+        [
+          28,
+          37,
+          1
+        ],
+        [
+          37.5,
+          37,
+          1
+        ],
+        [
+          37.5,
+          37.5,
+          1
+        ],
+        [
+          41.5,
+          37.5,
+          1
+        ],
+        [
+          41.5,
+          113.5,
+          1
+        ],
+        [
+          98.5,
+          113.5,
+          1
+        ],
+        [
+          98.5,
+          64.5,
+          1
+        ],
+        [
+          97,
+          64.5,
+          1
+        ]
+      ]
+    }
+  },
+  "latiguillos": {
+    "JDC": {
+      "conductores": [
+        "C11",
+        "C49"
+      ],
+      "mas_largo": "C11",
+      "recorrido_mm": 234.3,
+      "fuera_de_la_caja_mm": 0.0,
+      "necesario_mm": 330.4,
+      "pedir_min_mm": 350,
+      "q8_mm": 350,
+      "requisito_anterior_mm": 150,
+      "requisito_anterior_suficiente": false
+    },
+    "F12": {
+      "conductores": [
+        "C01",
+        "C02"
+      ],
+      "mas_largo": "C02",
+      "recorrido_mm": 149.8,
+      "fuera_de_la_caja_mm": 0.0,
+      "necesario_mm": 233.3,
+      "pedir_min_mm": 250,
+      "q8_mm": 250,
+      "requisito_anterior_mm": null,
+      "requisito_anterior_suficiente": null
+    },
+    "U5": {
+      "conductores": [
+        "C03",
+        "C12",
+        "C13",
+        "C26"
+      ],
+      "mas_largo": "C12",
+      "recorrido_mm": 184.7,
+      "fuera_de_la_caja_mm": 0.0,
+      "necesario_mm": 273.4,
+      "pedir_min_mm": 300,
+      "q8_mm": 300,
+      "requisito_anterior_mm": null,
+      "requisito_anterior_suficiente": null
+    },
+    "POT": {
+      "conductores": [
+        "C24",
+        "C40",
+        "C41"
+      ],
+      "mas_largo": "C24",
+      "recorrido_mm": 80.4,
+      "fuera_de_la_caja_mm": 0.0,
+      "necesario_mm": 148.5,
+      "pedir_min_mm": 150,
+      "q8_mm": 150,
+      "requisito_anterior_mm": 150,
+      "requisito_anterior_suficiente": true
+    },
+    "BUTTON": {
+      "conductores": [
+        "C25",
+        "C39"
+      ],
+      "mas_largo": "C25",
+      "recorrido_mm": 69.4,
+      "fuera_de_la_caja_mm": 0.0,
+      "necesario_mm": 135.8,
+      "pedir_min_mm": 150,
+      "q8_mm": 150,
+      "requisito_anterior_mm": 150,
+      "requisito_anterior_suficiente": true
+    },
+    "FAN": {
+      "conductores": [
+        "C17",
+        "C29",
+        "C37",
+        "C38"
+      ],
+      "mas_largo": "C37",
+      "recorrido_mm": 365.0,
+      "fuera_de_la_caja_mm": 170.5,
+      "necesario_mm": 475.7,
+      "pedir_min_mm": 500,
+      "q8_mm": 500,
+      "requisito_anterior_mm": 300,
+      "requisito_anterior_suficiente": false
+    },
+    "LED": {
+      "conductores": [
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C31",
+        "C32",
+        "C33",
+        "C34"
+      ],
+      "mas_largo": "C22",
+      "recorrido_mm": 703.7,
+      "fuera_de_la_caja_mm": 507.3,
+      "necesario_mm": 870.2,
+      "pedir_min_mm": 900,
+      "q8_mm": 900,
+      "requisito_anterior_mm": null,
+      "requisito_anterior_suficiente": null
+    }
+  },
+  "cable_awg22": {
+    "rojo": {
+      "conductores": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C10",
+        "C30"
+      ],
+      "total_mm": 1365,
+      "comprar_m": 2.5
+    },
+    "negro": {
+      "conductores": [
+        "C14",
+        "C15",
+        "C16",
+        "C18",
+        "C23"
+      ],
+      "total_mm": 910,
+      "comprar_m": 1.5
+    },
+    "naranja": {
+      "conductores": [
+        "C27",
+        "C28"
+      ],
+      "total_mm": 465,
+      "comprar_m": 1.0
+    },
+    "azul": {
+      "conductores": [
+        "C35"
+      ],
+      "total_mm": 240,
+      "comprar_m": 0.5
+    },
+    "amarillo": {
+      "conductores": [
+        "C36"
+      ],
+      "total_mm": 245,
+      "comprar_m": 0.5
+    }
+  },
+  "diodo": {
+    "entre": [
+      "N12B",
+      "NVIN"
+    ],
+    "separacion_mm": 16.9,
+    "necesario_mm": 44.9,
+    "alcance_mm": 50.8
+  },
+  "ocupacion": {
+    "bandeja": {
+      "inferior": {
+        "ocupacion": 0.101,
+        "celda_mm": [
+          105.5,
+          85.5
+        ],
+        "sentido": "x",
+        "ancho_libre_mm": 4.0,
+        "seccion_libre_mm2": 100.0,
+        "hilos": 5,
+        "conductores": [
+          "C04",
+          "C05",
+          "C28",
+          "C29",
+          "C30"
+        ]
+      },
+      "superior": {
+        "ocupacion": 0.174,
+        "celda_mm": [
+          94.5,
+          113.5
+        ],
+        "sentido": "x",
+        "ancho_libre_mm": 7.0,
+        "seccion_libre_mm2": 203.0,
+        "hilos": 17,
+        "conductores": [
+          "C06",
+          "C10",
+          "C11",
+          "C17",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C30",
+          "C31",
+          "C32",
+          "C33",
+          "C34",
+          "C37",
+          "C38",
+          "C42"
+        ]
+      }
+    },
+    "pasos_entre_niveles": [
+      {
+        "planta_mm": [
+          10.0,
+          4.0,
+          17.0,
+          14.0
+        ],
+        "area_libre_mm2": 70.0,
+        "hilos": 2,
+        "conductores": [
+          "C16",
+          "C35"
+        ],
+        "ocupacion": 0.057
+      },
+      {
+        "planta_mm": [
+          108.0,
+          4.0,
+          115.0,
+          118.0
+        ],
+        "area_libre_mm2": 522.0,
+        "hilos": 6,
+        "conductores": [
+          "C06",
+          "C17",
+          "C30",
+          "C37",
+          "C38",
+          "C49"
+        ],
+        "ocupacion": 0.025
+      },
+      {
+        "planta_mm": [
+          10.0,
+          111.0,
+          17.0,
+          118.0
+        ],
+        "area_libre_mm2": 49.0,
+        "hilos": 3,
+        "conductores": [
+          "C12",
+          "C13",
+          "C36"
+        ],
+        "ocupacion": 0.123
+      }
+    ],
+    "ventana": {
+      "hilos": 8,
+      "area_mm2": 1408.0,
+      "ocupacion": 0.011
+    },
+    "maxima": 0.4
+  },
+  "sitio_para_doblar": {
+    "@N12A": {
+      "hacia": "+y",
+      "libre_mm": 10.0,
+      "necesario_mm": 6.0
+    },
+    "@N12B": {
+      "hacia": "+x",
+      "libre_mm": 12.0,
+      "necesario_mm": 4.8
+    },
+    "@N5": {
+      "hacia": "+y",
+      "libre_mm": 10.0,
+      "necesario_mm": 4.8
+    },
+    "@NENT": {
+      "hacia": "+y",
+      "libre_mm": 10.0,
+      "necesario_mm": 6.0
+    },
+    "@NGA": {
+      "hacia": "+x",
+      "libre_mm": 12.0,
+      "necesario_mm": 6.0
+    },
+    "@NGB": {
+      "hacia": "+x",
+      "libre_mm": 12.0,
+      "necesario_mm": 4.8
+    },
+    "@NGL": {
+      "hacia": "+x",
+      "libre_mm": 12.0,
+      "necesario_mm": 4.8
+    },
+    "@NLED": {
+      "hacia": "+x",
+      "libre_mm": 12.0,
+      "necesario_mm": 4.8
+    },
+    "@NVIN": {
+      "hacia": "+x",
+      "libre_mm": 12.0,
+      "necesario_mm": 4.8
+    },
+    "ADP:3V3": {
+      "hacia": "+x",
+      "libre_mm": 20.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:A0": {
+      "hacia": "+x",
+      "libre_mm": 20.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:A1": {
+      "hacia": "+x",
+      "libre_mm": 20.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:D2": {
+      "hacia": "-x",
+      "libre_mm": 13.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:D4": {
+      "hacia": "-x",
+      "libre_mm": 13.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:D5": {
+      "hacia": "-x",
+      "libre_mm": 13.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:D7": {
+      "hacia": "-x",
+      "libre_mm": 13.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:D9": {
+      "hacia": "-x",
+      "libre_mm": 13.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:GND1": {
+      "hacia": "-x",
+      "libre_mm": 35.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:GND2": {
+      "hacia": "+x",
+      "libre_mm": 20.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:GND3": {
+      "hacia": "-x",
+      "libre_mm": 13.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:GND4": {
+      "hacia": "+x",
+      "libre_mm": 20.8,
+      "necesario_mm": 4.8
+    },
+    "ADP:VIN": {
+      "hacia": "+x",
+      "libre_mm": 20.8,
+      "necesario_mm": 4.8
+    },
+    "F12:A": {
+      "hacia": "+y",
+      "libre_mm": 13.5,
+      "necesario_mm": 6.0
+    },
+    "F12:B": {
+      "hacia": "-y",
+      "libre_mm": 6.5,
+      "necesario_mm": 6.0
+    },
+    "KREL:COM1": {
+      "hacia": "+x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:COM2": {
+      "hacia": "+x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:COM3": {
+      "hacia": "+x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:DC+": {
+      "hacia": "-x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:DC-": {
+      "hacia": "-x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:IN1": {
+      "hacia": "-x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:IN2": {
+      "hacia": "-x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:NO1": {
+      "hacia": "+x",
+      "libre_mm": 23.0,
+      "necesario_mm": 4.8
+    },
+    "KREL:NO2": {
+      "hacia": "+x",
+      "libre_mm": 13.0,
+      "necesario_mm": 4.8
+    },
+    "U5:IN+": {
+      "hacia": "+x",
+      "libre_mm": 6.0,
+      "necesario_mm": 4.8
+    },
+    "U5:IN-": {
+      "hacia": "+x",
+      "libre_mm": 6.0,
+      "necesario_mm": 4.8
+    },
+    "U5:OUT+": {
+      "hacia": "-x",
+      "libre_mm": 15.0,
+      "necesario_mm": 4.8
+    },
+    "U5:OUT-": {
+      "hacia": "-x",
+      "libre_mm": 6.0,
+      "necesario_mm": 4.8
+    },
+    "VSEN:GND": {
+      "hacia": "+y",
+      "libre_mm": 5.5,
+      "necesario_mm": 4.8
+    },
+    "VSEN:VCC": {
+      "hacia": "+y",
+      "libre_mm": 5.5,
+      "necesario_mm": 4.8
+    }
+  },
+  "empalmes": {
+    "N12A": {
+      "zona": "empalmes_inferior",
+      "capa": 1,
+      "caja_mm": [
+        77.0,
+        90.4,
+        106.9,
+        109.0,
+        6.4,
+        14.8
+      ]
+    },
+    "N12B": {
+      "zona": "empalmes_superior",
+      "capa": 3,
+      "caja_mm": [
+        12.4,
+        40.5,
+        31.0,
+        59.3,
+        50.6,
+        59.0
+      ]
+    },
+    "N5": {
+      "zona": "empalmes_inferior",
+      "capa": 2,
+      "caja_mm": [
+        91.1,
+        90.4,
+        109.9,
+        109.0,
+        14.8,
+        23.2
+      ]
+    },
+    "NENT": {
+      "zona": "empalmes_inferior",
+      "capa": 2,
+      "caja_mm": [
+        77.0,
+        90.4,
+        90.1,
+        109.0,
+        14.8,
+        23.1
+      ]
+    },
+    "NGA": {
+      "zona": "empalmes_superior",
+      "capa": 1,
+      "caja_mm": [
+        12.4,
+        40.5,
+        31.0,
+        70.5,
+        33.9,
+        42.1
+      ]
+    },
+    "NGB": {
+      "zona": "empalmes_superior",
+      "capa": 1,
+      "caja_mm": [
+        12.4,
+        71.5,
+        31.0,
+        101.4,
+        33.9,
+        42.1
+      ]
+    },
+    "NGL": {
+      "zona": "empalmes_superior",
+      "capa": 2,
+      "caja_mm": [
+        12.4,
+        40.5,
+        31.0,
+        70.5,
+        42.2,
+        50.5
+      ]
+    },
+    "NLED": {
+      "zona": "empalmes_superior",
+      "capa": 2,
+      "caja_mm": [
+        12.4,
+        71.5,
+        31.0,
+        101.4,
+        42.2,
+        50.5
+      ]
+    },
+    "NVIN": {
+      "zona": "empalmes_superior",
+      "capa": 3,
+      "caja_mm": [
+        12.4,
+        60.3,
+        31.0,
+        73.4,
+        50.6,
+        58.9
+      ]
+    }
+  },
+  "sin_trazar": {
+    "diodo": [
+      "C08",
+      "C09"
+    ],
+    "niebla": [
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48"
+    ]
+  },
+  "pendientes": [
+    "Posición real de las bornas de cada módulo y del adaptador",
+    "Longitud y diámetro reales de los latiguillos que traiga cada pieza",
+    "Dónde queda el sobrante del cable del ventilador y su conector: M12 sólo reserva su posición",
+    "Bridas y sujeción de los mazos; acceso con el suelo de la cámara puesto"
+  ],
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0
+}

@@ -232,6 +232,16 @@
     "medidas_de_modulos": "supuestas",
     "mandos_de_panel": 3
   },
+  "arnes_modular_candidato": {
+    "revision": "C3-P12",
+    "configuracion": "data/arnes-modular-p12.json",
+    "salida": "outputs/arnes-modular-p12-20261014",
+    "sustituye_montaje": false,
+    "electronica_candidata": "C3-Q8",
+    "alojamiento": "C3-P11",
+    "piezas_nuevas": 0,
+    "bornas_de_modulos": "supuestas"
+  },
   "estudio_revision_circuito": {
     "revision": "A13-C3",
     "configuracion": "data/revision-circuito-a13.json",

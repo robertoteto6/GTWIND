@@ -1,0 +1,103 @@
+{
+  "revision": "C3-P12",
+  "archivos": [
+    {
+      "ruta": "cad/arnes_modular_p12.py",
+      "sha256": "71bdfc923b1d433c676d01d48d66dfc75324af1b95d31079aee0b3902783bf97"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "data/alojamiento-modular-p11.json",
+      "sha256": "9616e51f61b7b55971e2f64472ab7833d483a28ba86af4ba87c638e53e6348b5"
+    },
+    {
+      "ruta": "data/arnes-modular-p12.json",
+      "sha256": "91f0404fc42f8e6aa7af6958513433be18e8477df18603c54fc4bef9234e1111"
+    },
+    {
+      "ruta": "data/electronica-modular-q8.json",
+      "sha256": "dac60d2b1184a9bc01d83be5e4b4fdda14df21b54d155997694e41f696171c43"
+    },
+    {
+      "ruta": "data/fichas-modular-q8.json",
+      "sha256": "e62185c9aa43407fc56e5efac1dae487717c4bc30add0f626a64f6f71f2b6701"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/1n5819.pdf",
+      "sha256": "4465c825da3be36cc8a180c252d5d80e7651d9dc237cd3d09822a759f39c970b"
+    },
+    {
+      "ruta": "docs/57-arnes-modular-c3-p12.md",
+      "sha256": "b7d1fc40ab3faed432d3b1cb231029a47f352b0874a587a599110c7241a07b76"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/LEEME.md",
+      "sha256": "b7d1fc40ab3faed432d3b1cb231029a47f352b0874a587a599110c7241a07b76"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/analisis-arnes.json",
+      "sha256": "ab3ce68ef078cdd257e3c06d57faf1e23dd273d8447967ac79cd2ad9dc85a10a"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/lista-cortes.csv",
+      "sha256": "be01ff8670be7c7c3ef55feff62962d790562fd6647fe6611b56febd998e1cf0"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/lista-cortes.md",
+      "sha256": "211d4dda09224b7ac1d89264709e6789c8bdb2f6979aa7f4040c597830ece5c8"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/plano-recorridos.svg",
+      "sha256": "3c1300e87703007a38938a4a8d62ec96ff28e04c04732b6389271efc6b37e70d"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/pruebas-fallos.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/pruebas.txt",
+      "sha256": "a1df1e3c4bbb16608dcee6f67396aeb0229ab5eada35080a2e933c2e6d5e6231"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/reconstruccion.txt",
+      "sha256": "8e9589d54b27c36de2b352f28a9e4c0ca6af0b323506146443029c94ea115580"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/verificacion-fallos.json",
+      "sha256": "435b0cb19474b94459f6eeea66f72c2f12d04ff26bfb6e88e543f197768014ae"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/verificacion-flujo.json",
+      "sha256": "44a7307a77b93d60c6a80026a818d5e8fac83007ca185d624291ba2adf9d6c05"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/verificacion-p12.json",
+      "sha256": "3d9c236fa0d23d533f022d2a9992541122fad26e2d55a177b51e03e71829a2e9"
+    },
+    {
+      "ruta": "outputs/arnes-modular-p12-20261014/verificacion-reproduccion.json",
+      "sha256": "3a2ca9d8c56cdb096b92ba5b169bfb25380b111bc220b1c55c8dfdcb533aa2e6"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",
+      "sha256": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_control.stl",
+      "sha256": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "tests/arnes_p12_test.py",
+      "sha256": "a451ca9cb3346ea1d330ac1c62483df93f677400ea286e73411142779046068c"
+    }
+  ],
+  "niebla": "OFF",
+  "fabricacion_liberada": false
+}

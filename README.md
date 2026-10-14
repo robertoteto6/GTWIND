@@ -11,7 +11,7 @@ Una vitrina de sobremesa con un coche deportivo **a escala 1:18** dentro y traza
 | Vitrina y mecánica | **C3-M12 / N4**, referencia vigente: 400 × 240 × 210 mm, base negra, vidrio sin marcos, cinco boquillas simultáneas, 97 piezas impresas | [30](docs/30-entrada-aire-y-boquillas-c3.md) |
 | Electrónica de referencia | **C3-E1**: Arduino Nano ESP32 y placa propia | [28](docs/28-electronica-compacta-c3.md) |
 | Electrónica que se va a construir | **C3-Q8**, candidato elegido por el usuario: módulos comerciales, sin placa propia y sin soldar | [55](docs/55-electronica-modular-c3-q8.md) |
-| Dónde va esa electrónica | **C3-P11**, candidato: bandeja de dos niveles en la caja seca y mandos en el frente de la base; fija la medida máxima de cada módulo y de cada mando | [56](docs/56-alojamiento-modular-c3-p11.md) |
+| Dónde va esa electrónica | **C3-P11**, candidato: bandeja de dos niveles en la caja seca y mandos en el frente de la base; fija la medida máxima de cada módulo y de cada mando. **C3-P12** traza en ella cada cable y fija cuánto deben medir | [56](docs/56-alojamiento-modular-c3-p11.md) · [57](docs/57-arnes-modular-c3-p12.md) |
 | Circuito de aire | **E1S1** de A13, elegido para desarrollar: entrada frontal directa y salida a todo el ancho. A14 sitúa las salidas de humo como agujas en el panal; A15 usa la carrocería real. Aún sin piezas diseñadas | [47](docs/47-revision-circuito-aire-a13.md) · [52](docs/52-peine-de-trazas-a14.md) · [53](docs/53-coche-real-a15.md) |
 | CAD paramétrico | P1–P10: 75 de las 97 piezas de M12 reconstruidas como sólidos, con los defectos de M12 que han aparecido declarados | [51](docs/51-estructura-parametrica-c3-p10.md) |
 | Miniatura | Lamborghini Huracán Performante 1:18, referencia Maisto 31391; sin medir | [03](docs/03-base-coches-1-18.md) |
@@ -22,10 +22,11 @@ Un **candidato** no sustituye a la referencia hasta tener piezas, encaje y compr
 
 Lo que hoy se puede empezar es la electrónica, en la mesa y sin soldar:
 
-1. **[Lista de compra](outputs/electronica-modular-q8-20261013/lista-compra.md):** quince piezas con su texto de búsqueda, los requisitos para elegir cada anuncio y la medida máxima que puede tener cada módulo y cada mando del frente. No tiene precios.
+1. **[Lista de compra](outputs/electronica-modular-q8-20261013/lista-compra.md):** quince piezas con su texto de búsqueda, los requisitos para elegir cada anuncio, la medida máxima que puede tener cada módulo y cada mando del frente y cuánto cable deben traer las piezas que lo traen. No tiene precios.
 2. **[Conexiones](outputs/electronica-modular-q8-20261013/conexiones.md)** y **[esquema de cableado](outputs/electronica-modular-q8-20261013/esquema-cableado.svg):** los 49 cables, uno por fila, ordenados por etapas de montaje.
 3. **[Puesta en marcha](outputs/electronica-modular-q8-20261013/puesta-en-marcha.md):** qué medir con el multímetro en cada etapa antes de seguir y cómo cargar el programa.
 4. **[Plano del alojamiento](outputs/alojamiento-modular-p11-20261014/plano-alojamiento.svg):** en qué nivel de la bandeja va cada módulo y cada empalme, y dónde quedan pulsador, potenciómetro y jack.
+5. **[Lista de cortes](outputs/arnes-modular-p12-20261014/lista-cortes.md)** y **[plano de recorridos](outputs/arnes-modular-p12-20261014/plano-recorridos.svg):** a qué medida se corta cada cable, cómo se orienta cada módulo y por dónde pasa cada cable.
 
 La rama del atomizador no se instala hasta que la niebla esté autorizada. La vitrina en sí —piezas impresas, vidrio, circuito de aire y módulo húmedo— sigue sin liberar para fabricar.
 
@@ -57,7 +58,7 @@ Las decisiones del usuario, con su fecha, están en la [historia del proyecto](d
 **De diseño**
 
 - Llevar a piezas el circuito de aire E1S1 y las salidas de humo de A14: es una revisión mecánica de la base y de la entrada de la cámara.
-- Cerrar el alojamiento de la electrónica con medidas reales, revisar los recorridos de cables fuera de la caja y dar sitio a la rama del atomizador.
+- Cerrar el alojamiento y los recorridos de la electrónica con medidas reales, sujetar el mazo y dar sitio a la rama del atomizador.
 - Módulo húmedo: nivel de agua, mecha, fijación del transductor, condensado y sellado ([P3](docs/33-modulo-humedo-c3-p3.md)).
 - Corregir los defectos de M12 que P8, P9 y P10 dejaron declarados: tuercas sin trayectoria de carga, resaltes sin unión y pasos que debilitan los puentes.
 - Cortes de vidrio, unión transparente y juntas.
@@ -76,7 +77,7 @@ Cada estudio tiene una acción que lo regenera y lo comprueba, por ejemplo `pyth
 | --- | --- |
 | `estado`, `resumen` | Python 3 |
 | Electrónica modular Q8 | Python 3, compilador de C++ y Arduino CLI con el core ESP32 |
-| CAD paramétrico y alojamiento (P1–P11) | El entorno `.venv-cad`, descrito en la [guía de flujo](docs/31-flujo-codex-y-cad-parametrico.md) |
+| CAD paramétrico, alojamiento y arnés (P1–P12) | El entorno `.venv-cad`, descrito en la [guía de flujo](docs/31-flujo-codex-y-cad-parametrico.md) |
 | Placas Q3, Q6 y Q7 | Además, KiCad |
 | Aire A12–A15 | Además, la máquina virtual con OpenFOAM de la [guía A12](docs/45-circuito-aire-a12.md) |
 

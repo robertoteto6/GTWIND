@@ -1,0 +1,14 @@
+{
+  "revision": "C3-P12",
+  "resultado": "superado",
+  "conductores_contrastados": 41,
+  "latiguillos_contrastados": 7,
+  "salidas_contrastadas": 5,
+  "longitudes_exteriores_contrastadas": 5,
+  "latiguillos_anteriores_insuficientes": [
+    "FAN",
+    "JDC"
+  ],
+  "tipo_evidencia": "recorridos y longitudes recalculados sobre la configuración, las rutas y la malla de M12; bornas supuestas",
+  "ensayos_fisicos": 0
+}

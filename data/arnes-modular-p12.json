@@ -1,0 +1,514 @@
+{
+  "revision": "C3-P12",
+  "fecha": "2026-10-14",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "electronica_candidata": "C3-Q8",
+  "alojamiento": "C3-P11",
+  "unidades": "mm",
+  "salida": "outputs/arnes-modular-p12-20261014",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "piezas_impresas": 0,
+  "coordenadas": "Locales de caja_control_seca.stl, como en C3-P11; mundo = local + [112, 3.2, 3]. En el texto, frente es −y, fondo +y y derecha +x, el lado de la ventana de servicio",
+  "origen_mundo_mm": [
+    112,
+    3.2,
+    3
+  ],
+  "orientacion_de_los_modulos": {
+    "KREL": "Relés en fila de delante atrás, con el relé 1 al fondo; las bornas de los contactos miran a la derecha, hacia el pasillo, y las de alimentación y entradas a la izquierda",
+    "F12": "De delante atrás: el latiguillo A, que viene del jack, sale por el fondo y el B, hacia el bus, por delante",
+    "U5": "De izquierda a derecha: entrada a la derecha y salida a la izquierda",
+    "VSEN": "De delante atrás: bornas de entrada al fondo; los pines S, + y − son verticales, en el extremo de delante, y el puente hembra se enchufa desde arriba",
+    "ADP": "La de C3-P11: USB al frente, fila digital a la izquierda y analógica a la derecha"
+  },
+  "bornas": {
+    "clasificacion": "Supuestas: posición típica de las bornas de cada módulo genérico con la orientación declarada; las del adaptador siguen el orden de su ficha con un paso de 3,5 mm supuesto. Ninguna está medida",
+    "KREL": {
+      "COM1": [
+        78,
+        74.1,
+        17.4
+      ],
+      "NO1": [
+        78,
+        79.1,
+        17.4
+      ],
+      "COM2": [
+        78,
+        55.4,
+        17.4
+      ],
+      "NO2": [
+        78,
+        60.4,
+        17.4
+      ],
+      "COM3": [
+        78,
+        36.6,
+        17.4
+      ],
+      "NO3": [
+        78,
+        41.6,
+        17.4
+      ],
+      "DC+": [
+        21,
+        33.5,
+        17.4
+      ],
+      "DC-": [
+        21,
+        38.5,
+        17.4
+      ],
+      "IN1": [
+        21,
+        43.5,
+        17.4
+      ],
+      "IN2": [
+        21,
+        48.5,
+        17.4
+      ],
+      "IN3": [
+        21,
+        53.5,
+        17.4
+      ]
+    },
+    "F12": {
+      "A": [
+        98,
+        77,
+        14.4
+      ],
+      "B": [
+        98,
+        7,
+        14.4
+      ]
+    },
+    "U5": {
+      "IN+": [
+        72,
+        100,
+        14.4
+      ],
+      "IN-": [
+        72,
+        105,
+        14.4
+      ],
+      "OUT+": [
+        22,
+        100,
+        14.4
+      ],
+      "OUT-": [
+        22,
+        105,
+        14.4
+      ]
+    },
+    "VSEN": {
+      "VCC": [
+        25.5,
+        37,
+        39.8
+      ],
+      "GND": [
+        30.5,
+        37,
+        39.8
+      ],
+      "S": [
+        28,
+        37,
+        57.8
+      ]
+    },
+    "ADP": {
+      "D9": [
+        43,
+        61.0,
+        42.8
+      ],
+      "D7": [
+        43,
+        68.0,
+        42.8
+      ],
+      "D5": [
+        43,
+        75.0,
+        42.8
+      ],
+      "D4": [
+        43,
+        78.5,
+        42.8
+      ],
+      "D3": [
+        43,
+        82.0,
+        42.8
+      ],
+      "D2": [
+        43,
+        85.5,
+        42.8
+      ],
+      "GND3": [
+        43,
+        89.0,
+        42.8
+      ],
+      "GND1": [
+        43,
+        106.0,
+        42.8
+      ],
+      "3V3": [
+        97,
+        54.0,
+        42.8
+      ],
+      "A0": [
+        97,
+        61.0,
+        42.8
+      ],
+      "A1": [
+        97,
+        64.5,
+        42.8
+      ],
+      "GND2": [
+        97,
+        96.0,
+        42.8
+      ],
+      "VIN": [
+        97,
+        99.5,
+        42.8
+      ],
+      "GND4": [
+        97,
+        106.0,
+        42.8
+      ]
+    }
+  },
+  "adaptador": {
+    "primera_borna_y_mm": 50.5,
+    "paso_mm": 3.5,
+    "orden_desde_el_usb": {
+      "digital": [
+        "D12",
+        "D11",
+        "D10",
+        "D9",
+        "D8",
+        "D7",
+        "D6",
+        "D5",
+        "D4",
+        "D3",
+        "D2",
+        "GND",
+        "RST",
+        "RX",
+        "TX"
+      ],
+      "analogica": [
+        "D13",
+        "3V3",
+        "AREF",
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "VUSB",
+        "RST",
+        "GND",
+        "VIN"
+      ]
+    },
+    "masas": {
+      "GND1": "Borna de masa adicional del lado digital, al fondo",
+      "GND2": "Borna GND de la fila analógica",
+      "GND3": "Borna GND de la fila digital",
+      "GND4": "Borna de masa adicional del lado analógico, al fondo"
+    },
+    "nota": "El orden es el de la ficha del adaptador (J17) leído desde el extremo del USB; el paso y la posición de las dos masas adicionales son supuestos"
+  },
+  "recorrido_sobre_modulo_mm": {
+    "VSEN:S": 36
+  },
+  "conexion_vertical": {
+    "VSEN:S": {
+      "altura_sobre_el_modulo_mm": 8,
+      "radio_de_curva_mm": 3,
+      "motivo": "El puente hembra se enchufa desde arriba en el pin S y vuelve sobre el módulo hasta su extremo de +y: el pin está a 2 mm de la pared frontal"
+    }
+  },
+  "empalmes": {
+    "clasificacion": "Posición diseñada dentro de las zonas de C3-P11: cara de entrada de los hilos, sentido en que salen y capa, contada desde la placa",
+    "capa_mm": 8.4,
+    "NGA": {
+      "zona": "empalmes_superior",
+      "entrada_mm": [
+        31,
+        55.5,
+        38.0
+      ],
+      "hacia": "+x",
+      "capa": 1
+    },
+    "NGB": {
+      "zona": "empalmes_superior",
+      "entrada_mm": [
+        31,
+        86.4,
+        38.0
+      ],
+      "hacia": "+x",
+      "capa": 1
+    },
+    "NGL": {
+      "zona": "empalmes_superior",
+      "entrada_mm": [
+        31,
+        55.5,
+        46.4
+      ],
+      "hacia": "+x",
+      "capa": 2
+    },
+    "NLED": {
+      "zona": "empalmes_superior",
+      "entrada_mm": [
+        31,
+        86.4,
+        46.4
+      ],
+      "hacia": "+x",
+      "capa": 2
+    },
+    "N12B": {
+      "zona": "empalmes_superior",
+      "entrada_mm": [
+        31,
+        49.9,
+        54.8
+      ],
+      "hacia": "+x",
+      "capa": 3
+    },
+    "NVIN": {
+      "zona": "empalmes_superior",
+      "entrada_mm": [
+        31,
+        66.85,
+        54.8
+      ],
+      "hacia": "+x",
+      "capa": 3
+    },
+    "N12A": {
+      "zona": "empalmes_inferior",
+      "entrada_mm": [
+        91.95,
+        109,
+        10.6
+      ],
+      "hacia": "+y",
+      "capa": 1
+    },
+    "NENT": {
+      "zona": "empalmes_inferior",
+      "entrada_mm": [
+        83.55,
+        109,
+        19.0
+      ],
+      "hacia": "+y",
+      "capa": 2
+    },
+    "N5": {
+      "zona": "empalmes_inferior",
+      "entrada_mm": [
+        100.5,
+        109,
+        19.0
+      ],
+      "hacia": "+y",
+      "capa": 2
+    }
+  },
+  "diodo": {
+    "id": "DCTRL",
+    "entre": [
+      "N12B",
+      "NVIN"
+    ],
+    "patilla_min_mm": 25.4,
+    "cuerpo_max_mm": 5.2,
+    "doblado_por_extremo_mm": 3,
+    "fuente": "Vishay 1N5817–1N5819, documento 88525, Package outline dimensions DO-41 (DO-204AL): patillas de 1,0 in (25,4 mm) como mínimo y cuerpo de 4,1 a 5,2 mm; PDF con huella en data/fuentes/c3-q8/1n5819.pdf"
+  },
+  "salidas": {
+    "ventana": {
+      "de": "salida_de_cables de C3-P11",
+      "cara_interior_x_mm": 116
+    },
+    "taladro_ventilador": {
+      "eje_mm": [
+        116,
+        80.8,
+        15.5
+      ],
+      "diametro_mm": 5.2,
+      "espesor_pared_mm": 3,
+      "origen": "Taladro pasante de la pared +x de la caja seca de M12, a lo largo de x, en mundo (226 a 234, 84, 18,5)"
+    }
+  },
+  "exteriores": {
+    "clasificacion": "Rutas eléctricas de M12 dibujadas para el arnés de C3-E1 y comprobadas en M12 con su diámetro; aquí sólo se miden. Los hilos de Q8 deben caber en ese diámetro",
+    "FAN": {
+      "ruta_m12": "FAN",
+      "desde_punto": 5,
+      "salida": "taladro_ventilador",
+      "extremo": "Conector del ventilador en la reserva ref_conector_FAN de M12"
+    },
+    "LED:1": {
+      "ruta_m12": "LED-1-1",
+      "tramo": 1,
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz frontal 1"
+    },
+    "LED:2": {
+      "ruta_m12": "LED-1-2",
+      "tramo": 1,
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz frontal 2"
+    },
+    "LED:3": {
+      "ruta_m12": "LED-2-1",
+      "tramo": 1,
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz trasera 1"
+    },
+    "LED:4": {
+      "ruta_m12": "LED-2-2",
+      "tramo": 1,
+      "salida": "ventana",
+      "extremo": "Inicio del tramo de luz trasera 2"
+    }
+  },
+  "cable_del_ventilador_mm": 400,
+  "trazado": {
+    "celda_mm": 1.0,
+    "holgura_a_obstaculos_mm": 1.0,
+    "altura_de_recorrido_mm": {
+      "inferior": 18.4,
+      "superior": 45.8
+    },
+    "paso_entre_niveles_min_mm": 3,
+    "por_encima_de": [
+      "F12",
+      "U5"
+    ],
+    "alto_libre_min_mm": 5,
+    "holgura_sobre_cuerpos_mm": 1,
+    "nota": "Recorrido ortogonal más corto en celdas de 1 mm por la planta de cada nivel. Rodea, ensanchados 1 mm, los cuerpos de los módulos, de los mandos, las zonas de empalmes, la del USB, las columnas y las paredes; sólo pasa por encima de los módulos bajos declarados cuando les quedan 5 mm libres, y sube y baja lo que haga falta. Por encima del adaptador y de los empalmes no pasa: taparía tornillos y palancas. Cambia de nivel donde la placa superior deja paso: pasillo +x, muescas de las esquinas y muesca del jack",
+    "alcance_de_salida_mm": 10
+  },
+  "reglas": {
+    "holgura_de_recorrido": 0.15,
+    "incertidumbre_por_extremo_mm": 10,
+    "reserva_para_conectar_mm": 30,
+    "pelado_mm": {
+      "palanca": 11,
+      "borna": 6,
+      "pin": 0,
+      "latiguillo": 0,
+      "patilla": 0
+    },
+    "redondeo_de_compra_mm": 50,
+    "redondeo_de_corte_mm": 5,
+    "repuesto_de_cable": 0.5,
+    "ocupacion_maxima": 0.4,
+    "nota": "Longitud = recorrido × (1 + holgura) + incertidumbre de los dos extremos + reserva + pelado de los dos extremos. La holgura cubre curvas y que los hilos no van por el eje; la incertidumbre, que las bornas no están medidas; la reserva, poder volver a pelar o cambiar de borna. Cada hilo sale de su borna o entra en su empalme recto y necesita delante, hasta el primer obstáculo, su radio de curva (dos diámetros) más un diámetro",
+    "radio_de_curva_en_diametros": 2
+  },
+  "diametro_hilo_mm": {
+    "clasificacion": "Supuestos: diámetro exterior típico con aislamiento de PVC o silicona",
+    "AWG22": 1.6,
+    "dupont": 1.6,
+    "propio": 1.6,
+    "propio_AWG20": 2.0,
+    "piezas_AWG20": [
+      "JDC",
+      "F12"
+    ]
+  },
+  "requisitos_previos_q8": {
+    "origen": "Lista de compra de C3-Q8 en el commit d6f4167, antes de este estudio",
+    "JDC": 150,
+    "POT": 150,
+    "BUTTON": 150,
+    "FAN": 300,
+    "LED": null,
+    "U5": null,
+    "F12": null
+  },
+  "medidas": {
+    "posicion_real_de_las_bornas_mm": null,
+    "longitud_real_de_los_latiguillos_mm": null,
+    "diametro_real_de_los_hilos_mm": null,
+    "longitud_de_corte_usada_mm": null
+  },
+  "fuentes": [
+    {
+      "ruta": "data/alojamiento-modular-p11.json",
+      "sha256": "9616e51f61b7b55971e2f64472ab7833d483a28ba86af4ba87c638e53e6348b5"
+    },
+    {
+      "ruta": "data/electronica-modular-q8.json",
+      "sha256": "dac60d2b1184a9bc01d83be5e4b4fdda14df21b54d155997694e41f696171c43"
+    },
+    {
+      "ruta": "data/fichas-modular-q8.json",
+      "sha256": "e62185c9aa43407fc56e5efac1dae487717c4bc30add0f626a64f6f71f2b6701"
+    },
+    {
+      "ruta": "data/fuentes/c3-q8/1n5819.pdf",
+      "sha256": "4465c825da3be36cc8a180c252d5d80e7651d9dc237cd3d09822a759f39c970b"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/caja_control_seca.stl",
+      "sha256": "1bf1fad9377af27b97c456e37ac4399076f73883d252f66856808f08deb95895"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/tapa_control.stl",
+      "sha256": "eade1ca8941b29d1254a788a5319b6da09e460522d97fe560bf0e3e488f72523"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    }
+  ]
+}

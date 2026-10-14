@@ -3,6 +3,10 @@
 `proyecto-activo.json` es el registro de referencias vigentes y estudios; cada estudio tiene su configuración aquí con sus fuentes fijadas por SHA-256. Los `*-referencia.json` conservan cotas extraídas de M12, los `ficha*.json` datos de fabricante y `fuentes/` sus PDF. La base de miniaturas 1:18 se describe desde [Catálogo de investigación inicial](#catálogo-de-investigación-inicial). Las secciones van de la revisión más reciente a la más antigua.
 
 
+## Recorridos y longitudes del arnés modular · C3-P12
+
+`data/arnes-modular-p12.json` declara, en las coordenadas locales de la caja de P11, la orientación de cada módulo y la posición supuesta de sus bornas, el orden de las del adaptador según su ficha, la cara de entrada y la capa de cada empalme, el diodo entre N12B y NVIN, las salidas de la caja y las rutas de M12 que siguen fuera, las reglas del trazado y de las longitudes y los requisitos de latiguillo que tenía Q8 antes del estudio. Fija por huella las configuraciones de P11 y Q8, las fichas de Q8, la del 1N5819 y el catálogo y dos mallas de M12. Las longitudes que calcula son las que pide la lista de compra de Q8. [Guía P12](../docs/57-arnes-modular-c3-p12.md). Bornas, latiguillos y diámetros supuestos.
+
 ## Alojamiento del arnés modular · C3-P11
 
 `data/alojamiento-modular-p11.json` declara, en coordenadas locales de la caja seca de M12, el volumen que se vacía, los mandos del frente con su taladro de M12, su cuerpo reservado y el paso que abren en la pared de la caja, las dos placas de la bandeja, sus columnas, el hueco de cada módulo de Q8 con sus márgenes de cables y la zona de cada empalme. Fija por huella `data/electronica-modular-q8.json` y `data/fichas-modular-q8.json`: las medidas máximas de la lista de compra son las de estos huecos y mandos, y los taladros del adaptador en la placa superior son los de su ficha. [Guía P11](../docs/56-alojamiento-modular-c3-p11.md). Medidas de módulos y de mandos supuestas; fabricación sin liberar.

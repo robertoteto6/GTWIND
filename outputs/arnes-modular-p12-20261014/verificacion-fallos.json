@@ -1,0 +1,139 @@
+{
+  "revision": "C3-P12",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "control",
+      "superado": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "etapa": "Fuente cambiada",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "fabricacion_liberada",
+      "rechazado": true,
+      "etapa": "P12 referencias o permisos",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "lectura_en_la_configuracion",
+      "rechazado": true,
+      "etapa": "P12: lecturas",
+      "criterio": null,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "empalme_fuera_de_su_zona",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "empalme.NGA.dentro_de_la_zona",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "empalmes_solapados",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "empalme.NGA.separado_de.NGB",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "empalme_contra_la_columna",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "salida.@N5.sitio_para_doblar",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "borna_fuera_de_su_hueco",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "borna.KREL:COM1.en_el_borde_de_su_hueco",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "adaptador_fuera_de_orden",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "borna.ADP:D2.orden_de_la_ficha",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "diodo_que_no_alcanza",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "diodo.alcanza_entre_sus_empalmes",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "puente_vertical_contra_la_tapa",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "conexion_vertical.VSEN:S.bajo_la_tapa",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "sin_paso_entre_niveles",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "conductor.C06.tiene_recorrido",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "taladro_que_m12_no_tiene",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "salida.taladro_del_ventilador_en_m12",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "luz_por_el_taladro",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "exterior.LED:1.sale_por_el_taladro",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "latiguillo_distinto_de_la_lista",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "latiguillo.JDC.igual_a_la_lista_de_compra",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "puente_corto",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "conductor.C42.puente_alcanza",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    },
+    {
+      "caso": "ocupacion_excesiva",
+      "rechazado": true,
+      "etapa": "analisis fallido",
+      "criterio": "ocupacion.superior.pasos_de_la_bandeja",
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

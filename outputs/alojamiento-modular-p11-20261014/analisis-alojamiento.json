@@ -256,7 +256,7 @@
     },
     {
       "hueco": "F12",
-      "choca_con_la_caja_sin_vaciar_mm3": 133.2
+      "choca_con_la_caja_sin_vaciar_mm3": 122.4
     }
   ],
   "sin_hueco": {
@@ -275,9 +275,9 @@
     "empalmes_inferior": {
       "nivel": "inferior",
       "zona_mm": [
-        74,
+        76,
         88,
-        108,
+        110,
         109
       ],
       "altura_mm": 24.0,
@@ -297,9 +297,9 @@
       "nivel": "superior",
       "zona_mm": [
         11,
-        39,
+        40,
         31,
-        101
+        102
       ],
       "altura_mm": 29.0,
       "empalmes": [

@@ -503,24 +503,24 @@
 <rect x="454.0" y="72.0" width="4.0" height="4.0" fill="#90a4ae" fill-opacity="0.85"/>
 <rect x="458.0" y="72.0" width="4.0" height="4.0" fill="#90a4ae" fill-opacity="0.85"/>
 <rect x="462.0" y="72.0" width="4.0" height="4.0" fill="#90a4ae" fill-opacity="0.85"/>
-<rect x="298.0" y="112.0" width="136.0" height="84.0" fill="#fff3e0" fill-opacity="0.8" stroke="#e67e00" stroke-dasharray="5 3"/>
-<text x="303.0" y="127.0" font-size="11" fill="#e65100" font-weight="bold">Empalmes</text>
-<text x="303.0" y="140.0" font-size="10" fill="#e65100">N12A NENT N5</text>
+<rect x="306.0" y="112.0" width="136.0" height="84.0" fill="#fff3e0" fill-opacity="0.8" stroke="#e67e00" stroke-dasharray="5 3"/>
+<text x="311.0" y="127.0" font-size="11" fill="#e65100" font-weight="bold">Empalmes</text>
+<text x="311.0" y="140.0" font-size="10" fill="#e65100">N12A NENT N5</text>
 <rect x="42.0" y="204.0" width="44.0" height="320.0" fill="#e3f2fd" stroke="#1565c0" stroke-dasharray="3 3" stroke-width="0.8"/>
 <rect x="314.0" y="204.0" width="44.0" height="320.0" fill="#e3f2fd" stroke="#1565c0" stroke-dasharray="3 3" stroke-width="0.8"/>
 <rect x="86.0" y="204.0" width="228.0" height="320.0" fill="#bbdefb" stroke="#0d47a1" stroke-width="1.5"/>
 <text x="200.0" y="362.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0d47a1">KREL</text>
 <text x="200.0" y="376.0" font-size="10.5" text-anchor="middle" fill="#0d47a1">máx. 80 × 57 × 21</text>
-<rect x="362.0" y="244.0" width="64.0" height="280.0" fill="#bbdefb" stroke="#0d47a1" stroke-width="1.5"/>
-<text x="394.0" y="382.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0d47a1" transform="rotate(-90 394.0 384.0)">F12</text>
-<text x="394.0" y="396.0" font-size="10.5" text-anchor="middle" fill="#0d47a1" transform="rotate(-90 394.0 384.0)">máx. 70 × 16 × 16</text>
+<rect x="362.0" y="240.0" width="64.0" height="280.0" fill="#bbdefb" stroke="#0d47a1" stroke-width="1.5"/>
+<text x="394.0" y="378.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0d47a1" transform="rotate(-90 394.0 380.0)">F12</text>
+<text x="394.0" y="392.0" font-size="10.5" text-anchor="middle" fill="#0d47a1" transform="rotate(-90 394.0 380.0)">máx. 70 × 16 × 16</text>
 <rect x="90.0" y="80.0" width="200.0" height="116.0" fill="#bbdefb" stroke="#0d47a1" stroke-width="1.5"/>
 <text x="190.0" y="136.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0d47a1">U5</text>
 <text x="190.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#0d47a1">máx. 50 × 29 × 16</text>
 <circle cx="62.0" cy="468.0" r="12.0" fill="#6d4c41"/>
 <circle cx="62.0" cy="128.0" r="12.0" fill="#6d4c41"/>
 <circle cx="338.0" cy="508.0" r="12.0" fill="#6d4c41"/>
-<circle cx="414.0" cy="228.0" r="12.0" fill="#6d4c41"/>
+<circle cx="414.0" cy="224.0" r="12.0" fill="#6d4c41"/>
 <rect x="372.0" y="440.8" width="52.0" height="95.2" fill="#e1bee7" fill-opacity="0.75" stroke="#6a1b9a" stroke-width="1.2" stroke-dasharray="5 3"/>
 <rect x="381.4" y="536.0" width="33.2" height="12.0" fill="#6a1b9a"/>
 <text x="398.0" y="514.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#4a148c">JDC</text>
@@ -1015,14 +1015,14 @@
 <rect x="968.0" y="72.0" width="4.0" height="4.0" fill="#90a4ae" fill-opacity="0.85"/>
 <rect x="972.0" y="72.0" width="4.0" height="4.0" fill="#90a4ae" fill-opacity="0.85"/>
 <rect x="976.0" y="72.0" width="4.0" height="4.0" fill="#90a4ae" fill-opacity="0.85"/>
-<rect x="560.0" y="144.0" width="80.0" height="248.0" fill="#fff3e0" fill-opacity="0.8" stroke="#e67e00" stroke-dasharray="5 3"/>
-<text x="565.0" y="159.0" font-size="11" fill="#e65100" font-weight="bold">Empalmes</text>
-<text x="565.0" y="172.0" font-size="10" fill="#e65100">NGA</text>
-<text x="565.0" y="185.0" font-size="10" fill="#e65100">NGB</text>
-<text x="565.0" y="198.0" font-size="10" fill="#e65100">NGL</text>
-<text x="565.0" y="211.0" font-size="10" fill="#e65100">NLED</text>
-<text x="565.0" y="224.0" font-size="10" fill="#e65100">N12B</text>
-<text x="565.0" y="237.0" font-size="10" fill="#e65100">NVIN</text>
+<rect x="560.0" y="140.0" width="80.0" height="248.0" fill="#fff3e0" fill-opacity="0.8" stroke="#e67e00" stroke-dasharray="5 3"/>
+<text x="565.0" y="155.0" font-size="11" fill="#e65100" font-weight="bold">Empalmes</text>
+<text x="565.0" y="168.0" font-size="10" fill="#e65100">NGA</text>
+<text x="565.0" y="181.0" font-size="10" fill="#e65100">NGB</text>
+<text x="565.0" y="194.0" font-size="10" fill="#e65100">NGL</text>
+<text x="565.0" y="207.0" font-size="10" fill="#e65100">NLED</text>
+<text x="565.0" y="220.0" font-size="10" fill="#e65100">N12B</text>
+<text x="565.0" y="233.0" font-size="10" fill="#e65100">NVIN</text>
 <rect x="772.0" y="400.0" width="56.0" height="130.0" fill="#fff3e0" fill-opacity="0.8" stroke="#e67e00" stroke-dasharray="5 3"/>
 <text x="777.0" y="415.0" font-size="11" fill="#e65100" font-weight="bold">USB</text>
 <rect x="644.0" y="100.0" width="44.0" height="296.0" fill="#e3f2fd" stroke="#1565c0" stroke-dasharray="3 3" stroke-width="0.8"/>
@@ -1044,7 +1044,7 @@
 <circle cx="576.0" cy="468.0" r="12.0" fill="#6d4c41"/>
 <circle cx="576.0" cy="128.0" r="12.0" fill="#6d4c41"/>
 <circle cx="852.0" cy="508.0" r="12.0" fill="#6d4c41"/>
-<circle cx="928.0" cy="228.0" r="12.0" fill="#6d4c41"/>
+<circle cx="928.0" cy="224.0" r="12.0" fill="#6d4c41"/>
 <rect x="664.0" y="264.0" width="4.0" height="4.0" fill="#ef9a9a" fill-opacity="0.85"/>
 <rect x="668.0" y="264.0" width="4.0" height="4.0" fill="#ef9a9a" fill-opacity="0.85"/>
 <rect x="672.0" y="264.0" width="4.0" height="4.0" fill="#ef9a9a" fill-opacity="0.85"/>
