@@ -1,0 +1,72 @@
+{
+  "revision": "C3-P13",
+  "resultado": "superado",
+  "pruebas_temporales": [
+    {
+      "caso": "parche_sin_efecto",
+      "rechazado": true,
+      "error": "Parche sin efecto: puentes_laterales"
+    },
+    {
+      "caso": "ruta_inexistente",
+      "rechazado": true,
+      "error": "Parche con ruta ambigua o ausente: {\"id\": \"puente_suelo_lateral_9\"}"
+    },
+    {
+      "caso": "declaracion_sin_retirar",
+      "rechazado": true,
+      "error": "Incidencias M12 sin corregir: p9:uniones/16/incidencia_m12"
+    },
+    {
+      "caso": "labio_sin_corregir",
+      "rechazado": true,
+      "error": "Pared por debajo del criterio sin declarar: zocalo_1_1_1"
+    },
+    {
+      "caso": "resalte_que_no_crece",
+      "rechazado": true,
+      "error": "Resalte sin unión suficiente: resalte_registro_3"
+    },
+    {
+      "caso": "ranuras_sin_espejo",
+      "rechazado": true,
+      "error": "Pared por debajo del criterio sin declarar: ref_paso_cable_2_2"
+    },
+    {
+      "caso": "hueco_abierto",
+      "rechazado": true,
+      "error": "Hueco heredado sin cerrar: taladro_d1_32_50"
+    },
+    {
+      "caso": "muesca_tapada",
+      "rechazado": true,
+      "error": "Muesca bloqueada: ref_paso_tubo_2_80"
+    },
+    {
+      "caso": "tuerca_de_la_descarga_sin_salida",
+      "rechazado": true,
+      "error": "Mantenimiento P8 bloqueado: [{\"id\": \"caja_fan_261_61\", \"posicion_mm\": 0.2381, \"movil\": \"ref_fijacion_caja_fan_261_61_tuerca\", \"pieza\": \"caja_descarga_ventilador"
+    },
+    {
+      "caso": "cambio_fuera_de_zona",
+      "rechazado": true,
+      "error": "Cambio fuera de las zonas declaradas: puente_suelo_lateral_1 [{\"desde_mm\": [248.667, 16.0, 76.0], \"hasta_mm\": [284.667, 17.0, 86.0], \"volumen_mm3\": 360.0}]"
+    },
+    {
+      "caso": "pieza_cambiada_sin_declarar",
+      "rechazado": true,
+      "error": "Pieza cambiada sin corrección que la declare: suelo_camara_2_2"
+    },
+    {
+      "caso": "fuente_alterada",
+      "rechazado": true,
+      "error": "Fuente cambiada o ausente: cad/base_suelo_parametricos_p9.py"
+    },
+    {
+      "caso": "fabricacion_liberada",
+      "rechazado": true,
+      "aprobaciones_eliminadas": true,
+      "registro_preservado": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+P13: reconstruyendo las 31 piezas sin cambios y las 44 de P8–P10, antes y después…
+P13: midiendo P10 tal como está registrado…
+P13: repitiendo sobre las piezas corregidas el montaje, 18 servicios, mantenimiento y las comprobaciones de P8, P9 y P10…
+P13: exportando las piezas corregidas y las secciones…
+{
+  "revision": "C3-P13",
+  "resultado": "superado",
+  "alcance": "Seis correcciones sobre las piezas paramétricas de P8, P9 y P10; montaje y comprobaciones de P8–P10 repetidos sin incidencias M12",
+  "correcciones": 6,
+  "piezas_corregidas": 15,
+  "incidencias_m12_restantes": 0,
+  "inserciones_tuercas": 78,
+  "huecos_cerrados": 6,
+  "muescas_declaradas": 1,
+  "pared_minima_mm": 1.0,
+  "union_minima_resaltes_porcentaje": 51.75,
+  "servicios": 18,
+  "exterior_mm": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      400,
+      240,
+      210
+    ]
+  ],
+  "fuentes_y_registros_preservados": true,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "inyeccion_de_fallos": false,
+  "reconstruccion_desde_zip": false
+}
+/Users/robertoteto6/Documents/GTWIND/.venv-cad/lib/python3.14/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+/Users/robertoteto6/Documents/GTWIND/.venv-cad/lib/python3.14/site-packages/trimesh/triangles.py:302: RuntimeWarning: divide by zero encountered in divide
+  center_mass = integrated[1:4] / volume
+/Users/robertoteto6/Documents/GTWIND/.venv-cad/lib/python3.14/site-packages/trimesh/triangles.py:319: RuntimeWarning: invalid value encountered in scalar multiply
+  integrated[4] + integrated[6] - (volume * (center_mass[[0, 2]] ** 2).sum())
+/Users/robertoteto6/Documents/GTWIND/.venv-cad/lib/python3.14/site-packages/trimesh/triangles.py:326: RuntimeWarning: invalid value encountered in scalar multiply
+  inertia[0, 2] = -(integrated[9] - (volume * np.prod(center_mass[[0, 2]])))

@@ -1,0 +1,5255 @@
+{
+  "revision": "C3-P13",
+  "nota": "Copias de P8, P9 y P10 con los parches aplicados; se regeneran desde data/correcciones-estructurales-p13.json, no se editan.",
+  "p8": {
+    "piezas": [
+      {
+        "id": "conducto_entrada_1",
+        "suma": [
+          [
+            [
+              21,
+              104,
+              62
+            ],
+            [
+              4,
+              16,
+              24
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              20,
+              98,
+              62
+            ],
+            [
+              2,
+              19,
+              26
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              16,
+              75
+            ]
+          ],
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              107,
+              75
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "conducto_entrada_2",
+        "suma": [
+          [
+            [
+              21,
+              104,
+              62
+            ],
+            [
+              4,
+              120,
+              24
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              20,
+              98,
+              62
+            ],
+            [
+              2,
+              123,
+              26
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              120,
+              75
+            ]
+          ],
+          [
+            [
+              10,
+              13,
+              10
+            ],
+            [
+              3,
+              211,
+              75
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "plenum_entrada_1",
+        "suma": [
+          [
+            [
+              3,
+              120,
+              110
+            ],
+            [
+              0,
+              0,
+              90
+            ]
+          ],
+          [
+            [
+              22,
+              16,
+              110
+            ],
+            [
+              3,
+              0,
+              90
+            ]
+          ],
+          [
+            [
+              12,
+              104,
+              110
+            ],
+            [
+              13,
+              16,
+              90
+            ]
+          ]
+        ],
+        "patron_resta": {
+          "hueco": [
+            14,
+            8.7,
+            8.35
+          ],
+          "origen": [
+            12,
+            19,
+            93
+          ],
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        },
+        "suma_tardia": [
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              30,
+              188
+            ]
+          ],
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              95,
+              188
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              28.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              93.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_entrada_1",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              0,
+              0,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              29,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              94,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "plenum_entrada_2",
+        "suma": [
+          [
+            [
+              3,
+              120,
+              110
+            ],
+            [
+              0,
+              120,
+              90
+            ]
+          ],
+          [
+            [
+              22,
+              16,
+              110
+            ],
+            [
+              3,
+              224,
+              90
+            ]
+          ],
+          [
+            [
+              12,
+              104,
+              110
+            ],
+            [
+              13,
+              120,
+              90
+            ]
+          ]
+        ],
+        "patron_resta": {
+          "hueco": [
+            14,
+            8.7,
+            8.35
+          ],
+          "origen": [
+            12,
+            123,
+            93
+          ],
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        },
+        "suma_tardia": [
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              135,
+              188
+            ]
+          ],
+          [
+            [
+              9,
+              10,
+              12
+            ],
+            [
+              3,
+              200,
+              188
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              133.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              -0.1,
+              198.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_entrada_2",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              0,
+              120,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              134,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              0,
+              199,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              24.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              24.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "pared_salida_1_1",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              110
+            ],
+            [
+              375,
+              0,
+              90
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              23,
+              128,
+              112
+            ],
+            [
+              375,
+              56,
+              89
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              30,
+              188
+            ]
+          ],
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              95,
+              188
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              56,
+              106
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              56,
+              176
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              28.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              93.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_salida_1",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              375,
+              0,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              29,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              94,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "pared_salida_1_2",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              110
+            ],
+            [
+              375,
+              120,
+              90
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              23,
+              128,
+              112
+            ],
+            [
+              375,
+              56,
+              89
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              135,
+              188
+            ]
+          ],
+          [
+            [
+              8,
+              10,
+              12
+            ],
+            [
+              390,
+              200,
+              188
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              176,
+              106
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              10
+            ],
+            [
+              379,
+              176,
+              176
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              133.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1.3,
+              12.4,
+              9.2
+            ],
+            [
+              398.8,
+              198.8,
+              190.8
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "tapa_salida_2",
+        "suma": [
+          [
+            [
+              25,
+              120,
+              10
+            ],
+            [
+              375,
+              120,
+              200
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              134,
+              191
+            ]
+          ],
+          [
+            [
+              1,
+              12,
+              9
+            ],
+            [
+              399,
+              199,
+              191
+            ]
+          ]
+        ],
+        "resta_final": [
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              4.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              3,
+              117
+            ],
+            [
+              374.5,
+              232.5,
+              90
+            ]
+          ],
+          [
+            [
+              1,
+              231,
+              3
+            ],
+            [
+              374.5,
+              4.5,
+              207
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "rejilla_salida_vertical",
+        "suma": [
+          [
+            [
+              4,
+              128,
+              110
+            ],
+            [
+              375,
+              56,
+              90
+            ]
+          ]
+        ],
+        "patron_resta": {
+          "hueco": [
+            6,
+            120,
+            6
+          ],
+          "origen": [
+            374,
+            60,
+            94
+          ],
+          "paso": [
+            0,
+            0,
+            9
+          ],
+          "cuenta": [
+            1,
+            1,
+            11
+          ]
+        },
+        "suma_tardia": [
+          [
+            [
+              4,
+              8,
+              110
+            ],
+            [
+              375,
+              56,
+              90
+            ]
+          ],
+          [
+            [
+              4,
+              8,
+              110
+            ],
+            [
+              375,
+              176,
+              90
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "placa_ventilador",
+        "suma": [
+          [
+            [
+              126,
+              126,
+              4
+            ],
+            [
+              257,
+              57,
+              55
+            ]
+          ]
+        ],
+        "resta_cilindros": [
+          [
+            112,
+            6,
+            [
+              320,
+              120,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              267.5,
+              67.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              267.5,
+              172.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              372.5,
+              67.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            4.3,
+            6,
+            [
+              372.5,
+              172.5,
+              54
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "cuello_colector_ventilador",
+        "suma": [
+          [
+            [
+              140,
+              134,
+              27
+            ],
+            [
+              253,
+              53,
+              59
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              134,
+              128,
+              26
+            ],
+            [
+              256,
+              56,
+              62
+            ]
+          ]
+        ],
+        "resta_cilindros": [
+          [
+            112,
+            5,
+            [
+              320,
+              120,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              253,
+              53,
+              72
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              253,
+              179,
+              72
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              385,
+              53,
+              72
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              14
+            ],
+            [
+              385,
+              179,
+              72
+            ]
+          ]
+        ],
+        "resta_final_cilindros": [
+          [
+            7.4,
+            5,
+            [
+              267.5,
+              67.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            7.4,
+            5,
+            [
+              267.5,
+              172.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            7.4,
+            5,
+            [
+              372.5,
+              67.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            7.4,
+            5,
+            [
+              372.5,
+              172.5,
+              58
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "caja_descarga_ventilador",
+        "suma": [
+          [
+            [
+              126,
+              126,
+              27
+            ],
+            [
+              257,
+              57,
+              3
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              123,
+              120,
+              26
+            ],
+            [
+              260,
+              60,
+              6
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              257,
+              57,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              257,
+              175,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              375,
+              57,
+              3
+            ]
+          ],
+          [
+            [
+              8,
+              8,
+              12
+            ],
+            [
+              375,
+              175,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "conducto_descarga",
+        "suma": [
+          [
+            [
+              14,
+              126,
+              27
+            ],
+            [
+              383,
+              57,
+              3
+            ]
+          ]
+        ],
+        "resta": [
+          [
+            [
+              16,
+              120,
+              21
+            ],
+            [
+              382,
+              60,
+              6
+            ]
+          ]
+        ],
+        "suma_tardia": [
+          [
+            [
+              12,
+              8,
+              9
+            ],
+            [
+              384,
+              57,
+              3
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              9
+            ],
+            [
+              384,
+              175,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "uniones": [
+      {
+        "grupo": "extremos_a_suelo",
+        "tipo": "ranura",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "extremo_entrada_1_1",
+            "pieza": "plenum_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_entrada_1_2",
+            "pieza": "plenum_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_entrada_2_1",
+            "pieza": "plenum_entrada_2",
+            "borde_mm": 240
+          },
+          {
+            "id": "extremo_entrada_2_2",
+            "pieza": "plenum_entrada_2",
+            "borde_mm": 240
+          },
+          {
+            "id": "extremo_salida_1_1",
+            "pieza": "pared_salida_1_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_salida_1_2",
+            "pieza": "pared_salida_1_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "extremo_salida_2_1",
+            "pieza": "pared_salida_1_2",
+            "borde_mm": 240
+          },
+          {
+            "id": "extremo_salida_2_2",
+            "pieza": "pared_salida_1_2",
+            "borde_mm": 240
+          }
+        ]
+      },
+      {
+        "grupo": "tapas_extremos",
+        "tipo": "ranura",
+        "eje_ranura": 0,
+        "fijaciones": [
+          {
+            "id": "tapa_entrada_1_1",
+            "pieza": "plenum_entrada_1",
+            "otra": "tapa_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_entrada_1_2",
+            "pieza": "plenum_entrada_1",
+            "otra": "tapa_entrada_1",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_entrada_2_1",
+            "pieza": "plenum_entrada_2",
+            "otra": "tapa_entrada_2",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_entrada_2_2",
+            "pieza": "plenum_entrada_2",
+            "otra": "tapa_entrada_2",
+            "borde_mm": 0
+          },
+          {
+            "id": "tapa_salida_1_1",
+            "pieza": "pared_salida_1_1",
+            "otra": "tapa_salida_1",
+            "borde_mm": 400
+          },
+          {
+            "id": "tapa_salida_1_2",
+            "pieza": "pared_salida_1_1",
+            "otra": "tapa_salida_1",
+            "borde_mm": 400
+          },
+          {
+            "id": "tapa_salida_2_1",
+            "pieza": "pared_salida_1_2",
+            "otra": "tapa_salida_2",
+            "borde_mm": 400
+          },
+          {
+            "id": "tapa_salida_2_2",
+            "pieza": "pared_salida_1_2",
+            "otra": "tapa_salida_2",
+            "borde_mm": 400
+          }
+        ]
+      },
+      {
+        "grupo": "rejilla_a_salida",
+        "tipo": "ranura",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "rejilla_1_1",
+            "pieza": "pared_salida_1_1",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 64
+          },
+          {
+            "id": "rejilla_1_2",
+            "pieza": "pared_salida_1_1",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 64
+          },
+          {
+            "id": "rejilla_2_1",
+            "pieza": "pared_salida_1_2",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 176
+          },
+          {
+            "id": "rejilla_2_2",
+            "pieza": "pared_salida_1_2",
+            "otra": "rejilla_salida_vertical",
+            "borde_mm": 176
+          }
+        ]
+      },
+      {
+        "grupo": "colector_a_suelo",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "colector_257_57",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 53
+          },
+          {
+            "id": "colector_257_183",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 187
+          },
+          {
+            "id": "colector_389_57",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 53
+          },
+          {
+            "id": "colector_389_183",
+            "pieza": "cuello_colector_ventilador",
+            "borde_mm": 187
+          }
+        ]
+      },
+      {
+        "grupo": "caja_fan_a_base",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "caja_fan_261_61",
+            "pieza": "caja_descarga_ventilador",
+            "borde_mm": 57
+          },
+          {
+            "id": "caja_fan_261_179",
+            "pieza": "caja_descarga_ventilador",
+            "borde_mm": 183
+          },
+          {
+            "id": "caja_fan_379_61",
+            "pieza": "caja_descarga_ventilador",
+            "borde_mm": 57
+          },
+          {
+            "id": "caja_fan_379_179",
+            "pieza": "caja_descarga_ventilador",
+            "borde_mm": 183
+          }
+        ]
+      },
+      {
+        "grupo": "descarga_a_base",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "fijaciones": [
+          {
+            "id": "descarga_61",
+            "pieza": "conducto_descarga",
+            "borde_mm": 57
+          },
+          {
+            "id": "descarga_179",
+            "pieza": "conducto_descarga",
+            "borde_mm": 183
+          }
+        ]
+      },
+      {
+        "grupo": "entrada_a_base",
+        "tipo": "axial",
+        "fondo_tuerca_mm": 6.2,
+        "taladro_inicio_mm": 1.7,
+        "taladro_longitud_mm": 10.3,
+        "fijaciones": [
+          {
+            "id": "entrada_1_25",
+            "pieza": "conducto_entrada_1"
+          },
+          {
+            "id": "entrada_1_111",
+            "pieza": "conducto_entrada_1"
+          },
+          {
+            "id": "entrada_2_129",
+            "pieza": "conducto_entrada_2"
+          },
+          {
+            "id": "entrada_2_215",
+            "pieza": "conducto_entrada_2"
+          }
+        ]
+      },
+      {
+        "grupo": "fan_a_placa",
+        "tipo": "cabeza",
+        "fijaciones": [
+          {
+            "id": "fan_267.5_67.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          },
+          {
+            "id": "fan_267.5_172.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          },
+          {
+            "id": "fan_372.5_67.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          },
+          {
+            "id": "fan_372.5_172.5",
+            "pieza": "cuello_colector_ventilador",
+            "otra": "placa_ventilador"
+          }
+        ]
+      }
+    ],
+    "pasos_aire": [
+      {
+        "id": "subida_entrada_1",
+        "piezas": [
+          "conducto_entrada_1"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            18,
+            98,
+            49
+          ],
+          [
+            4,
+            19,
+            26
+          ]
+        ]
+      },
+      {
+        "id": "subida_entrada_2",
+        "piezas": [
+          "conducto_entrada_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            18,
+            98,
+            49
+          ],
+          [
+            4,
+            123,
+            26
+          ]
+        ]
+      },
+      {
+        "id": "colector_frontal",
+        "piezas": [
+          "plenum_entrada_1",
+          "plenum_entrada_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            10,
+            208,
+            98
+          ],
+          [
+            3,
+            16,
+            90
+          ]
+        ]
+      },
+      {
+        "id": "panal_1",
+        "piezas": [
+          "plenum_entrada_1"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            12,
+            8.7,
+            8.35
+          ],
+          [
+            13,
+            19,
+            93
+          ]
+        ],
+        "patron": {
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        }
+      },
+      {
+        "id": "panal_2",
+        "piezas": [
+          "plenum_entrada_2"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            12,
+            8.7,
+            8.35
+          ],
+          [
+            13,
+            123,
+            93
+          ]
+        ],
+        "patron": {
+          "paso": [
+            0,
+            9.8,
+            9.45
+          ],
+          "cuenta": [
+            1,
+            10,
+            11
+          ]
+        }
+      },
+      {
+        "id": "rejilla",
+        "piezas": [
+          "rejilla_salida_vertical"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            4,
+            112,
+            6
+          ],
+          [
+            375,
+            64,
+            94
+          ]
+        ],
+        "patron": {
+          "paso": [
+            0,
+            0,
+            9
+          ],
+          "cuenta": [
+            1,
+            1,
+            11
+          ]
+        }
+      },
+      {
+        "id": "descenso_trasero",
+        "piezas": [
+          "pared_salida_1_1",
+          "pared_salida_1_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            19,
+            112,
+            98
+          ],
+          [
+            379,
+            64,
+            90
+          ]
+        ]
+      },
+      {
+        "id": "garganta_ventilador",
+        "piezas": [
+          "placa_ventilador",
+          "cuello_colector_ventilador"
+        ],
+        "eje": 2,
+        "diametro_mm": 112,
+        "longitud_mm": 7,
+        "origen_mm": [
+          320,
+          120,
+          55
+        ]
+      },
+      {
+        "id": "descarga",
+        "piezas": [
+          "caja_descarga_ventilador",
+          "conducto_descarga"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            137,
+            110,
+            21
+          ],
+          [
+            260,
+            65,
+            6
+          ]
+        ]
+      }
+    ],
+    "servicio": [
+      {
+        "id": "retirada_tapa_entrada_1",
+        "pieza": "tapa_entrada_1",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_entrada_1_1",
+          "tapa_entrada_1_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_entrada"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_tapa_entrada_2",
+        "pieza": "tapa_entrada_2",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_entrada_2_1",
+          "tapa_entrada_2_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_entrada"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_tapa_salida_1",
+        "pieza": "tapa_salida_1",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_salida_1_1",
+          "tapa_salida_1_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_salida"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_tapa_salida_2",
+        "pieza": "tapa_salida_2",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "tapa_salida_2_1",
+          "tapa_salida_2_2"
+        ],
+        "referencias_excluidas": [
+          "ref_junta_extremo_salida"
+        ],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; dos tornillos de la tapa retirados y junta del extremo despegada. Tuercas alojadas en la pared."
+      },
+      {
+        "id": "retirada_rejilla",
+        "pieza": "rejilla_salida_vertical",
+        "desplazamiento_mm": [
+          -15,
+          0,
+          0
+        ],
+        "tornillos_retirados": [
+          "rejilla_1_1",
+          "rejilla_1_2",
+          "rejilla_2_1",
+          "rejilla_2_2"
+        ],
+        "referencias_excluidas": [],
+        "estado": "Montaje nominal con vidrio y reserva del coche presentes; cuatro tornillos de rejilla retirados. La rejilla entra 15 mm en la cámara."
+      }
+    ]
+  },
+  "p9": {
+    "despiece": {
+      "exterior_mm": [
+        400,
+        240
+      ],
+      "modulos": [
+        3,
+        2
+      ],
+      "holgura_mm": 0.4,
+      "altura_recorte_mm": 220
+    },
+    "cuerpos": [
+      {
+        "id": "base",
+        "etapas": [
+          {
+            "revision": "C3-D1",
+            "nota": "Bandeja de 3 mm con toma frontal, descarga trasera y tres pasos de pared.",
+            "suma": [
+              [
+                [
+                  400,
+                  240,
+                  86
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  394,
+                  234,
+                  85
+                ],
+                [
+                  3,
+                  3,
+                  3
+                ]
+              ],
+              [
+                [
+                  5,
+                  202,
+                  50
+                ],
+                [
+                  -1,
+                  19,
+                  25
+                ]
+              ],
+              [
+                [
+                  5,
+                  120,
+                  21
+                ],
+                [
+                  396,
+                  60,
+                  6
+                ]
+              ]
+            ],
+            "resta_cilindros": [
+              [
+                16.2,
+                6,
+                [
+                  163,
+                  -1,
+                  50
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              [
+                8.3,
+                6,
+                [
+                  211,
+                  -1,
+                  35
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              [
+                8.3,
+                6,
+                [
+                  211,
+                  -1,
+                  55
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M1",
+            "nota": "Seis asientos en voladizo para el suelo y taladros de placas, descarga y toma.",
+            "suma": [
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  59.6667,
+                  3,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  59.6667,
+                  223,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  193,
+                  3,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  193,
+                  223,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  326.3333,
+                  3,
+                  76
+                ]
+              ],
+              [
+                [
+                  14,
+                  14,
+                  10
+                ],
+                [
+                  326.3333,
+                  223,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base",
+              "suelo_a_base",
+              "caja_fan_a_base",
+              "descarga_a_base",
+              "entrada_a_base"
+            ]
+          },
+          {
+            "revision": "C3-M6",
+            "nota": "Anclajes de la caja de control y de la bandeja del depósito.",
+            "uniones": [
+              "caja_a_base",
+              "deposito_a_base"
+            ]
+          },
+          {
+            "revision": "C3-M12",
+            "nota": "Ranura del tubo de entrada de aire al depósito.",
+            "resta": [
+              [
+                [
+                  8.4,
+                  6.2,
+                  17.4
+                ],
+                [
+                  85.8,
+                  234,
+                  72.8
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "suelo_camara",
+        "etapas": [
+          {
+            "revision": "C3-D1",
+            "nota": "Losa de 4 mm con subida frontal, bajada trasera y cinco taladros de servicio de D1.",
+            "suma": [
+              [
+                [
+                  400,
+                  240,
+                  4
+                ],
+                [
+                  0,
+                  0,
+                  86
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  18,
+                  208,
+                  6
+                ],
+                [
+                  4,
+                  16,
+                  85
+                ]
+              ],
+              [
+                [
+                  18,
+                  128,
+                  6
+                ],
+                [
+                  375,
+                  56,
+                  85
+                ]
+              ]
+            ],
+            "resta_cilindros": []
+          },
+          {
+            "revision": "C3-M1",
+            "nota": "Dos apoyos junto a la bajada trasera y tornillos a base, puentes y colector.",
+            "suma": [
+              [
+                [
+                  8,
+                  10,
+                  4
+                ],
+                [
+                  385,
+                  52,
+                  86
+                ]
+              ],
+              [
+                [
+                  8,
+                  10,
+                  4
+                ],
+                [
+                  385,
+                  178,
+                  86
+                ]
+              ]
+            ],
+            "uniones": [
+              "suelo_a_base",
+              "puentes_suelo",
+              "colector_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M3",
+            "nota": "Ranuras del vidrio y seis cajeados pasantes para los zócalos ocultos.",
+            "resta": [
+              [
+                [
+                  349.2,
+                  3.8,
+                  3.2
+                ],
+                [
+                  25.4,
+                  4.1,
+                  87
+                ]
+              ],
+              [
+                [
+                  349.2,
+                  3.8,
+                  3.2
+                ],
+                [
+                  25.4,
+                  232.1,
+                  87
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  25.4,
+                  2.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  127.5333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  136.2333,
+                  2.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  269.5667,
+                  2.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  25.4,
+                  229.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  127.5333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  136.2333,
+                  229.8,
+                  85.9
+                ]
+              ],
+              [
+                [
+                  105.0333,
+                  7.4,
+                  4.2
+                ],
+                [
+                  269.5667,
+                  229.8,
+                  85.9
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M4",
+            "uniones": [
+              "extremos_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Cuatro pasos de cable y tornillos de canales de luz y mástiles.",
+            "resta_cilindros": [
+              [
+                4.5,
+                6,
+                [
+                  38,
+                  19.75,
+                  85
+                ]
+              ],
+              [
+                4.5,
+                6,
+                [
+                  271,
+                  19.75,
+                  85
+                ]
+              ],
+              [
+                4.5,
+                6,
+                [
+                  38,
+                  220.25,
+                  85
+                ]
+              ],
+              [
+                4.5,
+                6,
+                [
+                  271,
+                  220.25,
+                  85
+                ]
+              ]
+            ],
+            "uniones": [
+              "luces_a_suelo",
+              "mastiles_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M7",
+            "nota": "Ocho cajeados ciegos para los pies de los canales de luz.",
+            "resta": [
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  75.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  96.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  308.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  329.8,
+                  24.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  75.8,
+                  205.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  96.8,
+                  205.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  308.8,
+                  205.3,
+                  86.9
+                ]
+              ],
+              [
+                [
+                  12.4,
+                  10.4,
+                  3.2
+                ],
+                [
+                  329.8,
+                  205.3,
+                  86.9
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M8",
+            "nota": "Tornillos de los peines y avellanado del peine de tubos retirado en M9.",
+            "uniones": [
+              "peines_a_suelo"
+            ],
+            "avellanados_heredados": []
+          },
+          {
+            "revision": "C3-M10",
+            "nota": "Rellenos de los pasos de M9, cinco pasos de tubo de 6,8 mm y tornillos de la cuna.",
+            "suma_cilindros": [
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  50,
+                  86
+                ]
+              ],
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  114,
+                  86
+                ]
+              ],
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  120,
+                  86
+                ]
+              ],
+              [
+                5.05,
+                4,
+                [
+                  36,
+                  190,
+                  86
+                ]
+              ]
+            ],
+            "resta_cilindros": [
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  50,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  110,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  120,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  129.5,
+                  85
+                ]
+              ],
+              [
+                6.8,
+                6,
+                [
+                  38,
+                  190,
+                  85
+                ]
+              ]
+            ],
+            "uniones": [
+              "cuna_a_suelo"
+            ]
+          }
+        ]
+      }
+    ],
+    "locales": [
+      {
+        "pieza": "suelo_camara_2_1",
+        "etapas": [
+          {
+            "revision": "C3-M11",
+            "nota": "Abertura del registro de servicio.",
+            "resta": [
+              [
+                [
+                  86,
+                  40,
+                  4.2
+                ],
+                [
+                  139,
+                  65,
+                  85.9
+                ]
+              ]
+            ]
+          },
+          {
+            "revision": "C3-M11",
+            "nota": "Cuatro resaltes bajo el suelo con alojamiento de tuerca.",
+            "suma": [
+              [
+                [
+                  13.67,
+                  12.4,
+                  8
+                ],
+                [
+                  133.53,
+                  60.8,
+                  78
+                ]
+              ],
+              [
+                [
+                  16.4,
+                  12.4,
+                  8
+                ],
+                [
+                  216.8,
+                  60.8,
+                  78
+                ]
+              ],
+              [
+                [
+                  13.67,
+                  9.4,
+                  8
+                ],
+                [
+                  133.53,
+                  96.8,
+                  78
+                ]
+              ],
+              [
+                [
+                  16.4,
+                  9.4,
+                  8
+                ],
+                [
+                  216.8,
+                  96.8,
+                  78
+                ]
+              ]
+            ],
+            "uniones": [
+              "registro_suelo"
+            ]
+          }
+        ]
+      }
+    ],
+    "uniones": [
+      {
+        "grupo": "uniones_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "suelo_a_base",
+        "cuerpo": "base",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "suelo_base_1_1",
+            "pieza": "base_1_1",
+            "borde_mm": 17
+          },
+          {
+            "id": "suelo_base_1_2",
+            "pieza": "base_1_2",
+            "borde_mm": 223
+          },
+          {
+            "id": "suelo_base_2_1",
+            "pieza": "base_2_1",
+            "borde_mm": 17
+          },
+          {
+            "id": "suelo_base_2_2",
+            "pieza": "base_2_2",
+            "borde_mm": 223
+          },
+          {
+            "id": "suelo_base_3_1",
+            "pieza": "base_3_1",
+            "borde_mm": 17
+          },
+          {
+            "id": "suelo_base_3_2",
+            "pieza": "base_3_2",
+            "borde_mm": 223
+          }
+        ]
+      },
+      {
+        "grupo": "caja_fan_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "descarga_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "entrada_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "caja_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "deposito_a_base",
+        "cuerpo": "base",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "suelo_a_base",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "puentes_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "colector_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "zocalos_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "extremos_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "luces_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "mastiles_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado",
+        "sin_asiento": [
+          "mastil_2_1",
+          "mastil_2_2"
+        ]
+      },
+      {
+        "grupo": "peines_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "cuna_a_suelo",
+        "cuerpo": "suelo_camara",
+        "tipo": "avellanado"
+      },
+      {
+        "grupo": "registro_suelo",
+        "cuerpo": "suelo_camara_2_1",
+        "tipo": "ranura",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "m11_registro_suelo_1",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 60.8
+          },
+          {
+            "id": "m11_registro_suelo_2",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 60.8
+          },
+          {
+            "id": "m11_registro_suelo_3",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 106.2
+          },
+          {
+            "id": "m11_registro_suelo_4",
+            "pieza": "suelo_camara_2_1",
+            "borde_mm": 106.2
+          }
+        ]
+      }
+    ],
+    "resaltes": [
+      {
+        "id": "asiento_suelo_1_1",
+        "pieza": "base_1_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            59.6667,
+            3,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_1_2",
+        "pieza": "base_1_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            59.6667,
+            223,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_2_1",
+        "pieza": "base_2_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            193,
+            3,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_2_2",
+        "pieza": "base_2_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            193,
+            223,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_3_1",
+        "pieza": "base_3_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            326.3333,
+            3,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "asiento_suelo_3_2",
+        "pieza": "base_3_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "caja": [
+          [
+            14,
+            14,
+            10
+          ],
+          [
+            326.3333,
+            223,
+            76
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_bajada_1",
+        "pieza": "suelo_camara_3_1",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 56
+        },
+        "caja": [
+          [
+            8,
+            6,
+            4
+          ],
+          [
+            385,
+            56,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "apoyo_bajada_2",
+        "pieza": "suelo_camara_3_2",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 184
+        },
+        "caja": [
+          [
+            8,
+            6,
+            4
+          ],
+          [
+            385,
+            178,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "resalte_registro_1",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            13.67,
+            12.4,
+            8
+          ],
+          [
+            133.53,
+            60.8,
+            78
+          ]
+        ]
+      },
+      {
+        "id": "resalte_registro_2",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            16.4,
+            12.4,
+            8
+          ],
+          [
+            216.8,
+            60.8,
+            78
+          ]
+        ]
+      },
+      {
+        "id": "resalte_registro_3",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            13.67,
+            9.4,
+            8
+          ],
+          [
+            133.53,
+            96.8,
+            78
+          ]
+        ]
+      },
+      {
+        "id": "resalte_registro_4",
+        "pieza": "suelo_camara_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            16.4,
+            9.4,
+            8
+          ],
+          [
+            216.8,
+            96.8,
+            78
+          ]
+        ]
+      }
+    ],
+    "pasos_servicio": {
+      "z_mm": [
+        85.5,
+        90.5
+      ],
+      "testigo_z_mm": 87.5
+    },
+    "aberturas": [
+      {
+        "id": "toma_ambiente",
+        "piezas": [
+          "base_1_1",
+          "base_1_2"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            3,
+            202,
+            50
+          ],
+          [
+            0,
+            19,
+            25
+          ]
+        ]
+      },
+      {
+        "id": "descarga_ambiente",
+        "piezas": [
+          "base_3_1",
+          "base_3_2"
+        ],
+        "eje": 0,
+        "abertura": [
+          [
+            3,
+            120,
+            21
+          ],
+          [
+            397,
+            60,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "paso_pared_16",
+        "piezas": [
+          "base_2_1"
+        ],
+        "eje": 1,
+        "diametro_mm": 16.2,
+        "longitud_mm": 3,
+        "origen_mm": [
+          163,
+          0,
+          50
+        ]
+      },
+      {
+        "id": "paso_pared_8_inferior",
+        "piezas": [
+          "base_2_1"
+        ],
+        "eje": 1,
+        "diametro_mm": 8.3,
+        "longitud_mm": 3,
+        "origen_mm": [
+          211,
+          0,
+          35
+        ]
+      },
+      {
+        "id": "paso_pared_8_superior",
+        "piezas": [
+          "base_2_1"
+        ],
+        "eje": 1,
+        "diametro_mm": 8.3,
+        "longitud_mm": 3,
+        "origen_mm": [
+          211,
+          0,
+          55
+        ]
+      },
+      {
+        "id": "ranura_entrada_deposito",
+        "piezas": [
+          "base_1_2"
+        ],
+        "eje": 1,
+        "abertura": [
+          [
+            8.4,
+            3,
+            13.2
+          ],
+          [
+            85.8,
+            237,
+            72.8
+          ]
+        ]
+      },
+      {
+        "id": "subida_frontal",
+        "piezas": [
+          "suelo_camara_1_1",
+          "suelo_camara_1_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            18,
+            208,
+            4
+          ],
+          [
+            4,
+            16,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "bajada_trasera",
+        "piezas": [
+          "suelo_camara_3_1",
+          "suelo_camara_3_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            10,
+            128,
+            4
+          ],
+          [
+            375,
+            56,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "bajada_trasera_entre_apoyos",
+        "piezas": [
+          "suelo_camara_3_1",
+          "suelo_camara_3_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            8,
+            116,
+            4
+          ],
+          [
+            385,
+            62,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "registro_servicio",
+        "piezas": [
+          "suelo_camara_2_1"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            86,
+            40,
+            4
+          ],
+          [
+            139,
+            65,
+            86
+          ]
+        ]
+      },
+      {
+        "id": "ranura_vidrio_1",
+        "piezas": [
+          "suelo_camara_1_1",
+          "suelo_camara_2_1",
+          "suelo_camara_3_1"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            349.2,
+            3.8,
+            3
+          ],
+          [
+            25.4,
+            4.1,
+            87
+          ]
+        ]
+      },
+      {
+        "id": "ranura_vidrio_2",
+        "piezas": [
+          "suelo_camara_1_2",
+          "suelo_camara_2_2",
+          "suelo_camara_3_2"
+        ],
+        "eje": 2,
+        "abertura": [
+          [
+            349.2,
+            3.8,
+            3
+          ],
+          [
+            25.4,
+            232.1,
+            87
+          ]
+        ]
+      }
+    ],
+    "huecos_heredados": [],
+    "servicio": [
+      {
+        "id": "retirada_registro_suelo",
+        "pieza": "registro_suelo",
+        "desplazamiento_mm": [
+          0,
+          0,
+          20
+        ],
+        "tornillos_retirados": [
+          "m11_registro_suelo_1",
+          "m11_registro_suelo_2",
+          "m11_registro_suelo_3",
+          "m11_registro_suelo_4"
+        ],
+        "referencias_excluidas": [
+          "ref_coche_reserva"
+        ],
+        "estado": "Montaje nominal con vidrio presente y coche retirado; cuatro tornillos del registro retirados. Tuercas alojadas en los resaltes del suelo."
+      }
+    ],
+    "cubierta": {
+      "id": "despegue_cubierta",
+      "componentes": [
+        "ref_panel_lateral_1",
+        "ref_panel_lateral_2",
+        "ref_panel_techo"
+      ],
+      "desplazamiento_mm": [
+        0,
+        0,
+        10
+      ],
+      "estado": "Montaje nominal completo con reserva del coche presente. La cubierta en U sube 10 mm como un cuerpo pegado y sale de sus ranuras de 3 mm. Sin adhesivo, juntas comprimidas ni rozamiento."
+    }
+  },
+  "p10": {
+    "piezas": [
+      {
+        "id": "placa_union_base_1",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  116.3333,
+                  3.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_2",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  116.3333,
+                  230.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_3",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  249.6667,
+                  3.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_4",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  34,
+                  7,
+                  10
+                ],
+                [
+                  249.6667,
+                  230.0,
+                  74.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_5",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  7,
+                  34,
+                  10
+                ],
+                [
+                  3.0,
+                  103.0,
+                  14.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "placa_union_base_6",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Placa interior que cose dos módulos de la base; la tuerca entra por la cara interior, a lo largo del tornillo.",
+            "suma": [
+              [
+                [
+                  7,
+                  34,
+                  10
+                ],
+                [
+                  390.0,
+                  103.0,
+                  34.0
+                ]
+              ]
+            ],
+            "uniones": [
+              "uniones_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_central_1",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Viga que cose las dos filas del suelo sobre la junta de X = 133,33 mm.",
+            "suma": [
+              [
+                [
+                  124.8,
+                  26,
+                  10
+                ],
+                [
+                  25,
+                  107,
+                  76
+                ]
+              ],
+              [
+                [
+                  33,
+                  2,
+                  10
+                ],
+                [
+                  25,
+                  105,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Los dos tornillos del mástil central entran por debajo y atraviesan puente, suelo y pie.",
+            "uniones": [
+              "mastiles_a_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M10",
+            "nota": "Tres pasos de tubo Ø6,8 en X = 38 mm. Los pasos de M5 y M9 y los taladros de anclaje de M8 y M9 quedaron rellenos por completo: sin efecto neto, omitidos.",
+            "resta_cilindros": [
+              [
+                6.8,
+                23,
+                [
+                  38,
+                  110,
+                  75
+                ]
+              ],
+              [
+                6.8,
+                23,
+                [
+                  38,
+                  120,
+                  75
+                ]
+              ],
+              [
+                6.8,
+                23,
+                [
+                  38,
+                  129.5,
+                  75
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  6.8,
+                  4.5,
+                  12
+                ],
+                [
+                  34.6,
+                  129.5,
+                  75
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_central_2",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Segunda viga central, entre las dos filas del módulo intermedio.",
+            "suma": [
+              [
+                [
+                  102.8,
+                  26,
+                  10
+                ],
+                [
+                  150.2,
+                  107,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_1",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Viga corta sobre la junta de X = 266,67 mm. M1 abrió las dos ranuras de tuerca hacia +Y en ambos lados, sin espejo.",
+            "suma": [
+              [
+                [
+                  36,
+                  17,
+                  10
+                ],
+                [
+                  248.6667,
+                  16,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Paso de cable Ø4,5 del canal de luz trasero, simétrico respecto al eje de la vitrina.",
+            "resta_cilindros": [
+              [
+                4.5,
+                20,
+                [
+                  271,
+                  19.75,
+                  75
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_2",
+        "etapas": [
+          {
+            "revision": "C3-M1",
+            "nota": "Viga corta sobre la junta de X = 266,67 mm. M1 abrió las dos ranuras de tuerca hacia +Y en ambos lados, sin espejo.",
+            "suma": [
+              [
+                [
+                  36,
+                  17,
+                  10
+                ],
+                [
+                  248.6667,
+                  207,
+                  76
+                ]
+              ]
+            ],
+            "uniones": [
+              "puentes_suelo"
+            ]
+          },
+          {
+            "revision": "C3-M5",
+            "nota": "Paso de cable Ø4,5 del canal de luz trasero, simétrico respecto al eje de la vitrina.",
+            "resta_cilindros": [
+              [
+                4.5,
+                20,
+                [
+                  271,
+                  220.25,
+                  75
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_1",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  25.5,
+                  3,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  39,
+                  8,
+                  81.9
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  99,
+                  8,
+                  81.9
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  25.4,
+                  4.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_2",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  127.3334,
+                  7,
+                  4
+                ],
+                [
+                  136.3333,
+                  3,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  165,
+                  8,
+                  81.9
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  229,
+                  8,
+                  81.9
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  127.5334,
+                  3.8,
+                  4
+                ],
+                [
+                  136.2333,
+                  4.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_1_3",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  269.6667,
+                  3,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  292,
+                  8,
+                  81.9
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  349,
+                  8,
+                  81.9
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  269.5667,
+                  4.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_1",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  25.5,
+                  230,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  39,
+                  217,
+                  81.9
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  99,
+                  217,
+                  81.9
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  25.4,
+                  232.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_2",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  127.3334,
+                  7,
+                  4
+                ],
+                [
+                  136.3333,
+                  230,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  165,
+                  217,
+                  81.9
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  229,
+                  217,
+                  81.9
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  127.5334,
+                  3.8,
+                  4
+                ],
+                [
+                  136.2333,
+                  232.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zocalo_oculto_2_3",
+        "etapas": [
+          {
+            "revision": "C3-M3",
+            "nota": "Carril enterrado con la ranura del vidrio y dos pestañas bajo el suelo. El avellanado del tornillo de suelo a base muerde su pared interior.",
+            "suma": [
+              [
+                [
+                  104.8333,
+                  7,
+                  4
+                ],
+                [
+                  269.6667,
+                  230,
+                  86
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  292,
+                  217,
+                  81.9
+                ]
+              ],
+              [
+                [
+                  12,
+                  15,
+                  4.1
+                ],
+                [
+                  349,
+                  217,
+                  81.9
+                ]
+              ]
+            ],
+            "resta": [
+              [
+                [
+                  105.0333,
+                  3.8,
+                  4
+                ],
+                [
+                  269.5667,
+                  232.1,
+                  87
+                ]
+              ]
+            ],
+            "uniones": [
+              "zocalos_a_suelo",
+              "suelo_a_base"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "registro_suelo",
+        "etapas": [
+          {
+            "revision": "C3-M11",
+            "nota": "Tapa del registro de servicio, 0,2 mm menor por lado que su abertura y enrasada con el suelo.",
+            "suma": [
+              [
+                [
+                  85.6,
+                  39.6,
+                  4
+                ],
+                [
+                  139.2,
+                  65.2,
+                  86
+                ]
+              ]
+            ],
+            "uniones": [
+              "registro_suelo"
+            ]
+          }
+        ]
+      }
+    ],
+    "uniones": [
+      {
+        "grupo": "uniones_base",
+        "tipo": "axial",
+        "fondo_tuerca_mm": 4.2,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "base_1_1",
+            "pieza": "placa_union_base_1"
+          },
+          {
+            "id": "base_1_2",
+            "pieza": "placa_union_base_1"
+          },
+          {
+            "id": "base_2_1",
+            "pieza": "placa_union_base_2"
+          },
+          {
+            "id": "base_2_2",
+            "pieza": "placa_union_base_2"
+          },
+          {
+            "id": "base_3_1",
+            "pieza": "placa_union_base_3"
+          },
+          {
+            "id": "base_3_2",
+            "pieza": "placa_union_base_3"
+          },
+          {
+            "id": "base_4_1",
+            "pieza": "placa_union_base_4"
+          },
+          {
+            "id": "base_4_2",
+            "pieza": "placa_union_base_4"
+          },
+          {
+            "id": "base_5_1",
+            "pieza": "placa_union_base_5"
+          },
+          {
+            "id": "base_5_2",
+            "pieza": "placa_union_base_5"
+          },
+          {
+            "id": "base_6_1",
+            "pieza": "placa_union_base_6"
+          },
+          {
+            "id": "base_6_2",
+            "pieza": "placa_union_base_6"
+          }
+        ]
+      },
+      {
+        "grupo": "puentes_suelo",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "puente_1_66_113",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 107
+          },
+          {
+            "id": "puente_1_66_127",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 133
+          },
+          {
+            "id": "puente_1_143_113",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 107
+          },
+          {
+            "id": "puente_1_143_127",
+            "pieza": "puente_suelo_central_1",
+            "borde_mm": 133
+          },
+          {
+            "id": "puente_2_230_113",
+            "pieza": "puente_suelo_central_2",
+            "borde_mm": 107
+          },
+          {
+            "id": "puente_2_230_127",
+            "pieza": "puente_suelo_central_2",
+            "borde_mm": 133
+          },
+          {
+            "id": "puente_lateral_1_257",
+            "pieza": "puente_suelo_lateral_1",
+            "borde_mm": 33
+          },
+          {
+            "id": "puente_lateral_1_275",
+            "pieza": "puente_suelo_lateral_1",
+            "borde_mm": 33
+          },
+          {
+            "id": "puente_lateral_2_257",
+            "pieza": "puente_suelo_lateral_2",
+            "borde_mm": 207
+          },
+          {
+            "id": "puente_lateral_2_275",
+            "pieza": "puente_suelo_lateral_2",
+            "borde_mm": 207
+          }
+        ]
+      },
+      {
+        "grupo": "mastiles_a_suelo",
+        "tipo": "avellanado",
+        "apoyo": true,
+        "fijaciones": [
+          {
+            "id": "mastil_2_1",
+            "pieza": "puente_suelo_central_1"
+          },
+          {
+            "id": "mastil_2_2",
+            "pieza": "puente_suelo_central_1"
+          }
+        ]
+      },
+      {
+        "grupo": "zocalos_a_suelo",
+        "tipo": "receptor",
+        "eje_ranura": 1,
+        "estado": "Pieza aislada en banco; tornillos y todos los demás componentes retirados. Trayectoria nominal de tuerca M3.",
+        "fijaciones": [
+          {
+            "id": "zocalo_1_1_1",
+            "pieza": "zocalo_oculto_1_1",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_1_2",
+            "pieza": "zocalo_oculto_1_1",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_2_1",
+            "pieza": "zocalo_oculto_1_2",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_2_2",
+            "pieza": "zocalo_oculto_1_2",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_3_1",
+            "pieza": "zocalo_oculto_1_3",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_1_3_2",
+            "pieza": "zocalo_oculto_1_3",
+            "borde_mm": 23
+          },
+          {
+            "id": "zocalo_2_1_1",
+            "pieza": "zocalo_oculto_2_1",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_1_2",
+            "pieza": "zocalo_oculto_2_1",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_2_1",
+            "pieza": "zocalo_oculto_2_2",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_2_2",
+            "pieza": "zocalo_oculto_2_2",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_3_1",
+            "pieza": "zocalo_oculto_2_3",
+            "borde_mm": 217
+          },
+          {
+            "id": "zocalo_2_3_2",
+            "pieza": "zocalo_oculto_2_3",
+            "borde_mm": 217
+          }
+        ]
+      },
+      {
+        "grupo": "suelo_a_base",
+        "tipo": "avellanado",
+        "fijaciones": [
+          {
+            "id": "suelo_base_1_1",
+            "pieza": "zocalo_oculto_1_1"
+          },
+          {
+            "id": "suelo_base_2_1",
+            "pieza": "zocalo_oculto_1_2"
+          },
+          {
+            "id": "suelo_base_3_1",
+            "pieza": "zocalo_oculto_1_3"
+          },
+          {
+            "id": "suelo_base_1_2",
+            "pieza": "zocalo_oculto_2_1"
+          },
+          {
+            "id": "suelo_base_2_2",
+            "pieza": "zocalo_oculto_2_2"
+          },
+          {
+            "id": "suelo_base_3_2",
+            "pieza": "zocalo_oculto_2_3"
+          }
+        ]
+      },
+      {
+        "grupo": "registro_suelo",
+        "tipo": "avellanado",
+        "apoyo": true,
+        "fijaciones": [
+          {
+            "id": "m11_registro_suelo_1",
+            "pieza": "registro_suelo"
+          },
+          {
+            "id": "m11_registro_suelo_2",
+            "pieza": "registro_suelo"
+          },
+          {
+            "id": "m11_registro_suelo_3",
+            "pieza": "registro_suelo"
+          },
+          {
+            "id": "m11_registro_suelo_4",
+            "pieza": "registro_suelo"
+          }
+        ]
+      }
+    ],
+    "empalmes": [
+      {
+        "id": "placa_union_base_1",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "modulos": [
+          "base_1_1",
+          "base_2_1"
+        ]
+      },
+      {
+        "id": "placa_union_base_2",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "modulos": [
+          "base_1_2",
+          "base_2_2"
+        ]
+      },
+      {
+        "id": "placa_union_base_3",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 3
+        },
+        "modulos": [
+          "base_2_1",
+          "base_3_1"
+        ]
+      },
+      {
+        "id": "placa_union_base_4",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 1,
+          "cota_mm": 237
+        },
+        "modulos": [
+          "base_2_2",
+          "base_3_2"
+        ]
+      },
+      {
+        "id": "placa_union_base_5",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 0,
+          "cota_mm": 3
+        },
+        "modulos": [
+          "base_1_1",
+          "base_1_2"
+        ]
+      },
+      {
+        "id": "placa_union_base_6",
+        "cuerpo": "base",
+        "grupo": "uniones_base",
+        "plano": {
+          "eje": 0,
+          "cota_mm": 397
+        },
+        "modulos": [
+          "base_3_1",
+          "base_3_2"
+        ]
+      },
+      {
+        "id": "puente_suelo_central_1",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_1_1",
+          "suelo_camara_1_2",
+          "suelo_camara_2_1",
+          "suelo_camara_2_2"
+        ]
+      },
+      {
+        "id": "puente_suelo_central_2",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_2_1",
+          "suelo_camara_2_2"
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_1",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_2_1",
+          "suelo_camara_3_1"
+        ]
+      },
+      {
+        "id": "puente_suelo_lateral_2",
+        "cuerpo": "suelo_camara",
+        "grupo": "puentes_suelo",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "modulos": [
+          "suelo_camara_2_2",
+          "suelo_camara_3_2"
+        ]
+      }
+    ],
+    "pasos_puentes": {
+      "z_mm": [
+        75.5,
+        86.5
+      ],
+      "testigo_z_mm": 81,
+      "incidencias_m12": {}
+    },
+    "cuellos": [
+      {
+        "id": "cuello_zocalo_1_1_1",
+        "pieza": "zocalo_oculto_1_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            39,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_1_2",
+        "pieza": "zocalo_oculto_1_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            99,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_2_1",
+        "pieza": "zocalo_oculto_1_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            165,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_2_2",
+        "pieza": "zocalo_oculto_1_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            229,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_3_1",
+        "pieza": "zocalo_oculto_1_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            292,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_1_3_2",
+        "pieza": "zocalo_oculto_1_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            349,
+            8,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_1_1",
+        "pieza": "zocalo_oculto_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            39,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_1_2",
+        "pieza": "zocalo_oculto_2_1",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            99,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_2_1",
+        "pieza": "zocalo_oculto_2_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            165,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_2_2",
+        "pieza": "zocalo_oculto_2_2",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            229,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_3_1",
+        "pieza": "zocalo_oculto_2_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            292,
+            217,
+            82.5
+          ]
+        ]
+      },
+      {
+        "id": "cuello_zocalo_2_3_2",
+        "pieza": "zocalo_oculto_2_3",
+        "plano": {
+          "eje": 2,
+          "cota_mm": 86
+        },
+        "caja": [
+          [
+            12,
+            15,
+            3.5
+          ],
+          [
+            349,
+            217,
+            82.5
+          ]
+        ]
+      }
+    ],
+    "vidrio": [
+      {
+        "id": "asiento_vidrio_1",
+        "panel": "ref_panel_lateral_1",
+        "holgura_lateral_mm": 0.4,
+        "zocalos": [
+          "zocalo_oculto_1_1",
+          "zocalo_oculto_1_2",
+          "zocalo_oculto_1_3"
+        ],
+        "suelo": [
+          "suelo_camara_1_1",
+          "suelo_camara_2_1",
+          "suelo_camara_3_1"
+        ]
+      },
+      {
+        "id": "asiento_vidrio_2",
+        "panel": "ref_panel_lateral_2",
+        "holgura_lateral_mm": 0.4,
+        "zocalos": [
+          "zocalo_oculto_2_1",
+          "zocalo_oculto_2_2",
+          "zocalo_oculto_2_3"
+        ],
+        "suelo": [
+          "suelo_camara_1_2",
+          "suelo_camara_2_2",
+          "suelo_camara_3_2"
+        ]
+      }
+    ]
+  },
+  "fijaciones_movidas": [
+    {
+      "id": "zocalo_1_1_1",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        45.0,
+        18.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        45.0,
+        18.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_1_1_1_tornillo",
+      "tuerca": "ref_fijacion_zocalo_1_1_1_tuerca"
+    },
+    {
+      "id": "zocalo_1_1_2",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        105.0,
+        18.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        105.0,
+        18.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_1_1_2_tornillo",
+      "tuerca": "ref_fijacion_zocalo_1_1_2_tuerca"
+    },
+    {
+      "id": "zocalo_1_2_1",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        171.0,
+        18.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        171.0,
+        18.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_1_2_1_tornillo",
+      "tuerca": "ref_fijacion_zocalo_1_2_1_tuerca"
+    },
+    {
+      "id": "zocalo_1_2_2",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        235.0,
+        18.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        235.0,
+        18.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_1_2_2_tornillo",
+      "tuerca": "ref_fijacion_zocalo_1_2_2_tuerca"
+    },
+    {
+      "id": "zocalo_1_3_1",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        298.0,
+        18.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        298.0,
+        18.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_1_3_1_tornillo",
+      "tuerca": "ref_fijacion_zocalo_1_3_1_tuerca"
+    },
+    {
+      "id": "zocalo_1_3_2",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        355.0,
+        18.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        355.0,
+        18.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_1_3_2_tornillo",
+      "tuerca": "ref_fijacion_zocalo_1_3_2_tuerca"
+    },
+    {
+      "id": "zocalo_2_1_1",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        45.0,
+        222.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        45.0,
+        222.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_2_1_1_tornillo",
+      "tuerca": "ref_fijacion_zocalo_2_1_1_tuerca"
+    },
+    {
+      "id": "zocalo_2_1_2",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        105.0,
+        222.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        105.0,
+        222.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_2_1_2_tornillo",
+      "tuerca": "ref_fijacion_zocalo_2_1_2_tuerca"
+    },
+    {
+      "id": "zocalo_2_2_1",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        171.0,
+        222.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        171.0,
+        222.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_2_2_1_tornillo",
+      "tuerca": "ref_fijacion_zocalo_2_2_1_tuerca"
+    },
+    {
+      "id": "zocalo_2_2_2",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        235.0,
+        222.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        235.0,
+        222.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_2_2_2_tornillo",
+      "tuerca": "ref_fijacion_zocalo_2_2_2_tuerca"
+    },
+    {
+      "id": "zocalo_2_3_1",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        298.0,
+        222.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        298.0,
+        222.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_2_3_1_tornillo",
+      "tuerca": "ref_fijacion_zocalo_2_3_1_tuerca"
+    },
+    {
+      "id": "zocalo_2_3_2",
+      "grupo": "zocalos_a_suelo",
+      "cabeza": "avellanado",
+      "longitud_mm": 8,
+      "origen_mm": [
+        355.0,
+        222.0,
+        90.0
+      ],
+      "direccion": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tuerca_inicio_mm": [
+        355.0,
+        222.0,
+        84.9
+      ],
+      "acceso_requiere": [
+        "cubierta transparente completa",
+        "coche y apoyos",
+        "retirar canales de luz",
+        "cargar tuercas de zócalos antes de instalar peines M8"
+      ],
+      "taladro_mm": 3.6,
+      "tornillo": "ref_fijacion_zocalo_2_3_2_tornillo",
+      "tuerca": "ref_fijacion_zocalo_2_3_2_tuerca"
+    }
+  ]
+}

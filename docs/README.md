@@ -42,6 +42,7 @@ Todas las guías del proyecto, agrupadas por lo que resuelven. Dentro de cada gr
 
 | Guía | Código | Qué resuelve | Entrega | Acción |
 | --- | --- | --- | --- | --- |
+| [58](58-correcciones-estructurales-c3-p13.md) | C3-P13 | Corrige los defectos de M12 que P8, P9 y P10 dejaron declarados: tuercas que no entran, resaltes sin unión, huecos sobrantes, pasos que casi cortan los puentes y labios de 0,4 mm. Cambian 15 piezas. | [carpeta](../outputs/correcciones-estructurales-p13-20261014/) | `correcciones-estructurales` |
 | [51](51-estructura-parametrica-c3-p10.md) | C3-P10 | Estructura bajo el suelo: 75 de las 97 piezas de M12 ya son sólidos paramétricos. | [carpeta](../outputs/estructura-parametrica-p10-20261011/) | `estructura-parametrica` |
 | [50](50-base-y-suelo-parametricos-c3-p9.md) | C3-P9 | Seis módulos de la base y seis del suelo de la cámara. | [carpeta](../outputs/base-suelo-parametricos-p9-20261011/) | `base-suelo-parametricos` |
 | [49](49-extremos-parametricos-c3-p8.md) | C3-P8 | Quince piezas de entrada y salida de aire. | [carpeta](../outputs/extremos-parametricos-p8-20261011/) | `extremos-parametricos` |

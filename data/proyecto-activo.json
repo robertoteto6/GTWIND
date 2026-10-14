@@ -242,6 +242,17 @@
     "piezas_nuevas": 0,
     "bornas_de_modulos": "supuestas"
   },
+  "correcciones_estructurales_candidato": {
+    "revision": "C3-P13",
+    "configuracion": "data/correcciones-estructurales-p13.json",
+    "salida": "outputs/correcciones-estructurales-p13-20261014",
+    "sustituye_montaje": false,
+    "base": "C3-P10",
+    "decision_usuario": "2026-10-14",
+    "correcciones": 6,
+    "piezas_corregidas": 15,
+    "incidencias_m12_restantes": 0
+  },
   "estudio_revision_circuito": {
     "revision": "A13-C3",
     "configuracion": "data/revision-circuito-a13.json",

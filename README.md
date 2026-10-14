@@ -60,7 +60,7 @@ Las decisiones del usuario, con su fecha, están en la [historia del proyecto](d
 - Llevar a piezas el circuito de aire E1S1 y las salidas de humo de A14: es una revisión mecánica de la base y de la entrada de la cámara.
 - Cerrar el alojamiento y los recorridos de la electrónica con medidas reales, sujetar el mazo y dar sitio a la rama del atomizador.
 - Módulo húmedo: nivel de agua, mecha, fijación del transductor, condensado y sellado ([P3](docs/33-modulo-humedo-c3-p3.md)).
-- Corregir los defectos de M12 que P8, P9 y P10 dejaron declarados: tuercas sin trayectoria de carga, resaltes sin unión y pasos que debilitan los puentes.
+- Llevar a la próxima revisión mecánica las correcciones de [C3-P13](docs/58-correcciones-estructurales-c3-p13.md), que resuelven sobre las piezas paramétricas los defectos de M12 que P8, P9 y P10 dejaron declarados, y corregir el registro de la tapa de la caja seca al migrarla.
 - Cortes de vidrio, unión transparente y juntas.
 
 ## Trabajar con el repositorio
@@ -77,7 +77,7 @@ Cada estudio tiene una acción que lo regenera y lo comprueba, por ejemplo `pyth
 | --- | --- |
 | `estado`, `resumen` | Python 3 |
 | Electrónica modular Q8 | Python 3, compilador de C++ y Arduino CLI con el core ESP32 |
-| CAD paramétrico, alojamiento y arnés (P1–P12) | El entorno `.venv-cad`, descrito en la [guía de flujo](docs/31-flujo-codex-y-cad-parametrico.md) |
+| CAD paramétrico, alojamiento, arnés y correcciones (P1–P13) | El entorno `.venv-cad`, descrito en la [guía de flujo](docs/31-flujo-codex-y-cad-parametrico.md) |
 | Placas Q3, Q6 y Q7 | Además, KiCad |
 | Aire A12–A15 | Además, la máquina virtual con OpenFOAM de la [guía A12](docs/45-circuito-aire-a12.md) |
 

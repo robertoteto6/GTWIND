@@ -1,0 +1,33 @@
+{
+  "revision": "C3-P13",
+  "resultado": "superado",
+  "alcance": "Seis correcciones sobre las piezas paramétricas de P8, P9 y P10; montaje y comprobaciones de P8–P10 repetidos sin incidencias M12",
+  "correcciones": 6,
+  "piezas_corregidas": 15,
+  "incidencias_m12_restantes": 0,
+  "inserciones_tuercas": 78,
+  "huecos_cerrados": 6,
+  "muescas_declaradas": 1,
+  "pared_minima_mm": 1.0,
+  "union_minima_resaltes_porcentaje": 51.75,
+  "servicios": 18,
+  "exterior_mm": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      400,
+      240,
+      210
+    ]
+  ],
+  "fuentes_y_registros_preservados": true,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF",
+  "ensayos_fisicos": 0,
+  "inyeccion_de_fallos": true,
+  "reconstruccion_desde_zip": true
+}

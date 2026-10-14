@@ -20,6 +20,7 @@ Las pruebas con datos inventados trabajan siempre en carpetas temporales: ningú
 | `piloto_`, `campana_`, `humedo_` | P1, P2, P3 | `piloto`, `campana`, `humedo` |
 | `conjunto_p4_` … `estructura_p10_` | P4–P10 | `conjunto-parametrico` … `estructura-parametrica` |
 | `alojamiento_p11_` | P11 | `alojamiento-modular` |
+| `correcciones_p13_` | P13 | `correcciones-estructurales` |
 | `control_niebla_q1_`, `supervision_grove_q2_`, `grove_q3_`, `corte_q4_` | Q1–Q4 | `control-niebla`, `supervision-grove`, `electronica-grove`, `corte-independiente` |
 | `control_coordinado_q5_`, `corte_q6_`, `proteccion_q7_` | Q5–Q7 | `control-coordinado`, `corte-circuito`, `proteccion-potencia` |
 | `control_modular_q8_`, `electronica_modular_q8_` | Q8 | `electronica-modular` |

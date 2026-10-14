@@ -129,6 +129,19 @@ def current_status():
             electronica_candidata=candidate['electronica_candidata'], alojamiento=candidate['alojamiento'], piezas_nuevas=0,
             bornas_de_modulos='supuestas', sustituye_montaje=False, niebla='OFF',
             estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
+    if 'correcciones_estructurales_candidato' in active:
+        # Corrections of the M12 weaknesses that P8–P10 declared, applied as patches to copies of their configurations.
+        candidate = read(checked_path(active['correcciones_estructurales_candidato']['configuracion']))
+        check_sources(candidate['fuentes'])
+        if (candidate['revision'] != 'C3-P13' or candidate['referencia'] != result['mecanica']
+                or candidate['electronica'] != result['electronica'] or candidate['base'] != 'C3-P10'
+                or any(candidate[k] is not False for k in ('sustituye_montaje', 'fabricacion_liberada', 'niebla_habilitada'))):
+            raise ValueError('C3-P13 debe conservar M12/E1 y permisos OFF')
+        proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
+        result['correcciones_estructurales_candidato'] = dict(revision='C3-P13', fuentes_verificadas=True, base='C3-P10',
+            correcciones=[f['id'] for f in candidate['correcciones']], muescas_declaradas=[m['paso'] for m in candidate['muescas']],
+            sustituye_montaje=False, niebla='OFF',
+            estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
                             ('estudio_revision_circuito', 'verificacion-cribado.json'),
                             ('estudio_peine_trazas', 'verificacion-cribado.json'),
@@ -179,7 +192,7 @@ def summary():
         state = entry.get('estado_calculo') or entry.get('estado_verificacion') or (
             'referencia' if revision == status['mecanica'] else 'fuentes verificadas' if entry.get('fuentes_verificadas') else 'registrado')
         note = 'camino de construcción elegido' if entry.get('camino_de_construccion_elegido') else ''
-        lines.append(f'  {revision:<8}{name:<26}{state:<21}{note}'.rstrip())
+        lines.append(f'  {revision:<8}{name:<28}{state:<21}{note}'.rstrip())
     lines += ['', 'Niebla OFF en todos. Detalle: python3 gtwind.py estado']
     return '\n'.join(lines)
 
@@ -479,6 +492,7 @@ ACTIONS = {
     'estructura-parametrica': ('C3-P10', 'estructura_parametrica_p10', True, True),
     'alojamiento-modular': ('C3-P11', 'alojamiento_modular_p11', False, True),
     'arnes-modular': ('C3-P12', 'arnes_modular_p12', False, True),
+    'correcciones-estructurales': ('C3-P13', 'correcciones_estructurales_p13', False, True),
     'simulacion-m12': ('A9-C3', 'simulacion_m12_a9', True, False),
     'mejora-trazas': ('A10-C3', 'mejora_trazas_a10', True, False),
     'orientacion-trazas': ('A11-C3', 'orientacion_trazas_a11', True, False),
@@ -498,11 +512,11 @@ ACTIONS = {
 
 
 def main():
-    listing = '\n'.join(f'  {name:<26}{revision}' for name, (revision, *_) in ACTIONS.items())
+    listing = '\n'.join(f'  {name:<28}{revision}' for name, (revision, *_) in ACTIONS.items())
     parser = argparse.ArgumentParser(description='GTWIND: estado y candidato CAD reproducible',
         formatter_class=argparse.RawDescriptionHelpFormatter,
-        epilog='acciones:\n  ' + f"{'estado':<26}" + 'referencias y estudios registrados, en JSON\n  ' +
-        f"{'resumen':<26}" + 'lo mismo en una tabla\n' + listing)
+        epilog='acciones:\n  ' + f"{'estado':<28}" + 'referencias y estudios registrados, en JSON\n  ' +
+        f"{'resumen':<28}" + 'lo mismo en una tabla\n' + listing)
     parser.add_argument('accion', choices=['estado', 'resumen', *ACTIONS], metavar='accion')
     parser.add_argument('--navegador', action='store_true', help='Comprobar también el visor con Playwright/Chrome')
     parser.add_argument('--reproducir', action='store_true', help='Reconstruir el piloto desde el ZIP en una carpeta temporal')

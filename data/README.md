@@ -3,6 +3,10 @@
 `proyecto-activo.json` es el registro de referencias vigentes y estudios; cada estudio tiene su configuración aquí con sus fuentes fijadas por SHA-256. Los `*-referencia.json` conservan cotas extraídas de M12, los `ficha*.json` datos de fabricante y `fuentes/` sus PDF. La base de miniaturas 1:18 se describe desde [Catálogo de investigación inicial](#catálogo-de-investigación-inicial). Las secciones van de la revisión más reciente a la más antigua.
 
 
+## Correcciones estructurales de M12 · C3-P13
+
+`data/correcciones-estructurales-p13.json` declara seis correcciones, una por cada defecto de M12 que P8, P9 y P10 dejaron declarado. Cada una lleva su texto (defecto y corrección), las piezas que cambia con las zonas donde puede cambiarlas y sus parches: ruta dentro de la configuración de P8, P9 o P10, valor nuevo o borrado de la declaración; la de los zócalos mueve además sus tuercas en una copia del catálogo. Declara también la única muesca abierta, con su motivo, y un testigo de cierre que sustituye al de P9 donde éste cae en la junta entre módulos. Fija por huella el mismo cierre de fuentes que P10 y la configuración de P10. [Guía P13](../docs/58-correcciones-estructurales-c3-p13.md). Sin ensayos; fabricación sin liberar.
+
 ## Recorridos y longitudes del arnés modular · C3-P12
 
 `data/arnes-modular-p12.json` declara, en las coordenadas locales de la caja de P11, la orientación de cada módulo y la posición supuesta de sus bornas, el orden de las del adaptador según su ficha, la cara de entrada y la capa de cada empalme, el diodo entre N12B y NVIN, las salidas de la caja y las rutas de M12 que siguen fuera, las reglas del trazado y de las longitudes y los requisitos de latiguillo que tenía Q8 antes del estudio. Fija por huella las configuraciones de P11 y Q8, las fichas de Q8, la del 1N5819 y el catálogo y dos mallas de M12. Las longitudes que calcula son las que pide la lista de compra de Q8. [Guía P12](../docs/57-arnes-modular-c3-p12.md). Bornas, latiguillos y diámetros supuestos.

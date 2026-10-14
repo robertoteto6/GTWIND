@@ -1,0 +1,1 @@
+{"revision": "C3-P13", "comprobaciones_independientes": "superadas", "piezas": 15}

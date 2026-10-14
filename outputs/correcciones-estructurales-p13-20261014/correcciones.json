@@ -1,0 +1,362 @@
+{
+  "revision": "C3-P13",
+  "referencia": "C3-M12",
+  "base": "C3-P10",
+  "correcciones": [
+    {
+      "id": "tuercas_descarga",
+      "titulo": "Tuercas de la descarga del ventilador",
+      "origen": "C3-P8",
+      "defecto": "Las cuatro tuercas M3 de la caja de descarga y las dos del conducto de descarga no pueden colocarse: su alojamiento es un hexágono abierto hacia arriba con el centro a 1 mm de la cara interior de la pared, que sigue hasta el borde superior y tapa entre 1,75 y 2,2 mm de la tuerca. Viene de C3-M1.",
+      "correccion": "Cada tuerca entra de lado, por una ranura que atraviesa la pared exterior a su altura, como los receptores de los puentes y zócalos. El tornillo y la tuerca no se mueven: no cambian la base ni el catálogo. La orejeta conserva 3,4 mm de material sobre la tuerca, que es lo que carga al apretar.",
+      "piezas": [
+        "caja_descarga_ventilador",
+        "conducto_descarga"
+      ],
+      "medidas": [
+        {
+          "id": "caja_fan_261_61",
+          "antes": "bloqueada a 3,73 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "caja_fan_261_179",
+          "antes": "bloqueada a 3,73 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "caja_fan_379_61",
+          "antes": "bloqueada a 3,73 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "caja_fan_379_179",
+          "antes": "bloqueada a 3,73 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "descarga_61",
+          "antes": "bloqueada a 3,73 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "descarga_179",
+          "antes": "bloqueada a 3,73 mm de entrar",
+          "despues": "entra libre"
+        }
+      ]
+    },
+    {
+      "id": "registro_suelo",
+      "titulo": "Resaltes del registro del suelo",
+      "origen": "C3-P9",
+      "defecto": "Los cuatro resaltes de 8,4 mm que llevan las tuercas de la tapa del registro quedan bajo la abertura y sólo comparten con la losa un labio en L de 0,2 mm (5,5 % de su sección). La ranura de carga de cada tuerca termina 0,1 mm antes de la cara del resalte. Viene de C3-M11.",
+      "correccion": "Cada resalte crece bajo la losa hacia fuera de la abertura y su ranura llega a la nueva cara. Hacia X llega hasta 233,2 mm o hasta la junta del módulo, en X = 133,53 mm; hacia Y, 8,2 mm por delante y sólo 1,2 mm por detrás, para dejar 0,8 mm libres hasta el puente central. La abertura del registro, la tapa y los tornillos no cambian.",
+      "piezas": [
+        "suelo_camara_2_1"
+      ],
+      "medidas": [
+        {
+          "id": "resalte_registro_1",
+          "antes": "5,5 % de unión",
+          "despues": "64,2 % de unión"
+        },
+        {
+          "id": "resalte_registro_2",
+          "antes": "5,5 % de unión",
+          "despues": "70,5 % de unión"
+        },
+        {
+          "id": "resalte_registro_3",
+          "antes": "5,5 % de unión",
+          "despues": "51,8 % de unión"
+        },
+        {
+          "id": "resalte_registro_4",
+          "antes": "5,5 % de unión",
+          "despues": "60,4 % de unión"
+        },
+        {
+          "id": "m11_registro_suelo_1",
+          "antes": "bloqueada a 1,00 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "m11_registro_suelo_2",
+          "antes": "bloqueada a 1,00 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "m11_registro_suelo_3",
+          "antes": "bloqueada a 1,00 mm de entrar",
+          "despues": "entra libre"
+        },
+        {
+          "id": "m11_registro_suelo_4",
+          "antes": "bloqueada a 1,00 mm de entrar",
+          "despues": "entra libre"
+        }
+      ]
+    },
+    {
+      "id": "huecos_d1",
+      "titulo": "Huecos heredados en la losa del suelo",
+      "origen": "C3-P9",
+      "defecto": "La losa del suelo conserva seis huecos que ya no sirven: tres pasos de tubo de D1 en X = 32 mm, dos pasos de LED de D1 en X = 200 mm y la corona del avellanado del peine de tubos que M9 retiró. Los dos de X = 200 mm comunican la cámara con el volumen bajo el suelo y quitan el apoyo a los dos tornillos centrales del suelo a la base, que conservan el 54 % frente al 95 % de los otros cuatro.",
+      "correccion": "Se dejan de cortar: los cinco taladros de D1 y el avellanado de M8 desaparecen de la historia de la losa. Los pasos de tubo de M10 en X = 38 mm, los de cable de M5 y los asientos de los tornillos no cambian.",
+      "piezas": [
+        "suelo_camara_1_1",
+        "suelo_camara_1_2",
+        "suelo_camara_2_1",
+        "suelo_camara_2_2"
+      ],
+      "medidas": [
+        {
+          "id": "taladro_d1_32_50",
+          "antes": "88 % abierto",
+          "despues": "cerrado: testigo lleno al 100,0 %"
+        },
+        {
+          "id": "taladro_d1_32_120",
+          "antes": "90 % abierto",
+          "despues": "cerrado: testigo lleno al 100,0 %"
+        },
+        {
+          "id": "taladro_d1_32_190",
+          "antes": "88 % abierto",
+          "despues": "cerrado: testigo lleno al 100,0 %"
+        },
+        {
+          "id": "taladro_d1_200_12",
+          "antes": "100 % abierto",
+          "despues": "cerrado: testigo lleno al 100,0 %"
+        },
+        {
+          "id": "taladro_d1_200_228",
+          "antes": "100 % abierto",
+          "despues": "cerrado: testigo lleno al 100,0 %"
+        },
+        {
+          "id": "avellanado_m8_36_114",
+          "antes": "27 % abierto",
+          "despues": "cerrado: testigo lleno al 99,8 %"
+        },
+        {
+          "id": "suelo_base_2_1",
+          "antes": "apoyo de la cabeza al 54 %",
+          "despues": "apoyo de la cabeza al 95 %"
+        },
+        {
+          "id": "suelo_base_2_2",
+          "antes": "apoyo de la cabeza al 54 %",
+          "despues": "apoyo de la cabeza al 95 %"
+        }
+      ]
+    },
+    {
+      "id": "puente_central",
+      "titulo": "Pasos de tubo del puente central",
+      "origen": "C3-P10",
+      "defecto": "Los tres pasos de tubo de M10, de Ø6,8 mm en X = 38 mm, casi cortan el puente central 1, de 26 mm de ancho: el de Y = 110 mm sobresale 0,4 mm del canto y abre una muesca de 3,2 mm, el de Y = 129,5 mm deja una piel de 0,1 mm y en X = 38 mm quedan 60 mm² de sección.",
+      "correccion": "El puente crece 2 mm por el canto delantero sólo donde están los pasos, de X = 25 a 58 mm: el paso de Y = 110 mm queda cerrado con 1,4 mm de pared. Por detrás no puede crecer porque la campana del depósito empieza justo en el canto, en Y = 133 mm; allí la piel de 0,1 mm, que no se puede imprimir, se sustituye por una muesca abierta del ancho del paso, declarada y comprobada. La sección en X = 38 mm pasa de 60 a 75 mm².",
+      "piezas": [
+        "puente_suelo_central_1"
+      ],
+      "medidas": [
+        {
+          "id": "ref_paso_tubo_2_25",
+          "antes": "pared de 0,0 mm",
+          "despues": "pared de 1,4 mm"
+        },
+        {
+          "id": "ref_paso_tubo_2_55",
+          "antes": "pared de 1,4 mm",
+          "despues": "pared de 1,4 mm"
+        },
+        {
+          "id": "ref_paso_tubo_2_80",
+          "antes": "pared de 0,1 mm",
+          "despues": "muesca abierta, pared de 1,0 mm"
+        },
+        {
+          "id": "sección mínima del puente",
+          "antes": "60 mm²",
+          "despues": "75 mm²"
+        }
+      ]
+    },
+    {
+      "id": "puentes_laterales",
+      "titulo": "Pasos de cable de los puentes laterales",
+      "origen": "C3-P10",
+      "defecto": "Los pasos de cable de Ø4,5 mm de los dos puentes laterales quedan a 0,5 mm de su canto exterior. En el del lado 2, además, M1 abrió las ranuras de tuerca hacia +Y sin espejo y el paso corta la de la tuerca puente_lateral_2_275 en un hueco de 0,5 × 2,9 × 2,6 mm.",
+      "correccion": "Cada puente lateral crece 1 mm por su canto exterior, lo que deja 1,5 mm de pared alrededor del paso, y las dos ranuras de tuerca del lado 2 se abren hacia −Y, en espejo de las del lado 1. Tornillos, tuercas y pasos no se mueven.",
+      "piezas": [
+        "puente_suelo_lateral_1",
+        "puente_suelo_lateral_2"
+      ],
+      "medidas": [
+        {
+          "id": "ref_paso_cable_1_2",
+          "antes": "pared de 0,5 mm",
+          "despues": "pared de 1,5 mm"
+        },
+        {
+          "id": "ref_paso_cable_2_2",
+          "antes": "pared de 0,0 mm",
+          "despues": "pared de 1,5 mm"
+        }
+      ]
+    },
+    {
+      "id": "labios_zocalos",
+      "titulo": "Labios sobre las tuercas de los zócalos",
+      "origen": "C3-P10",
+      "defecto": "En las doce pestañas de los zócalos ocultos que sujetan la cubierta de vidrio, entre la tuerca y el suelo queda un labio de 0,4 mm, menos que dos líneas de extrusión, y debajo un fondo de 0,5 mm. Viene de C3-M3.",
+      "correccion": "Cada pestaña crece 0,6 mm hacia abajo y su tuerca baja lo mismo: el labio pasa a 1 mm y el fondo sigue en 0,5 mm. El tornillo de 8 mm sigue atravesando la tuerca, 0,5 mm más allá de su cara inferior. Debajo de las pestañas no hay nada en el primer milímetro, salvo sus propios tornillos.",
+      "piezas": [
+        "zocalo_oculto_1_1",
+        "zocalo_oculto_1_2",
+        "zocalo_oculto_1_3",
+        "zocalo_oculto_2_1",
+        "zocalo_oculto_2_2",
+        "zocalo_oculto_2_3"
+      ],
+      "medidas": [
+        {
+          "id": "doce labios sobre tuerca",
+          "antes": "0,4 mm",
+          "despues": "1,0 mm"
+        }
+      ]
+    }
+  ],
+  "piezas_cambiadas": [
+    {
+      "id": "caja_descarga_ventilador",
+      "correcciones": [
+        "tuercas_descarga"
+      ],
+      "material_anadido_mm3": 283.424,
+      "material_retirado_mm3": 88.679
+    },
+    {
+      "id": "conducto_descarga",
+      "correcciones": [
+        "tuercas_descarga"
+      ],
+      "material_anadido_mm3": 140.129,
+      "material_retirado_mm3": 44.34
+    },
+    {
+      "id": "puente_suelo_central_1",
+      "correcciones": [
+        "puente_central"
+      ],
+      "material_anadido_mm3": 651.378,
+      "material_retirado_mm3": 56.446
+    },
+    {
+      "id": "puente_suelo_lateral_1",
+      "correcciones": [
+        "puentes_laterales"
+      ],
+      "material_anadido_mm3": 360.0,
+      "material_retirado_mm3": 0.0
+    },
+    {
+      "id": "puente_suelo_lateral_2",
+      "correcciones": [
+        "puentes_laterales"
+      ],
+      "material_anadido_mm3": 524.301,
+      "material_retirado_mm3": 167.06
+    },
+    {
+      "id": "suelo_camara_1_1",
+      "correcciones": [
+        "huecos_d1"
+      ],
+      "material_anadido_mm3": 159.517,
+      "material_retirado_mm3": 0.002
+    },
+    {
+      "id": "suelo_camara_1_2",
+      "correcciones": [
+        "huecos_d1"
+      ],
+      "material_anadido_mm3": 155.695,
+      "material_retirado_mm3": 0.0
+    },
+    {
+      "id": "suelo_camara_2_1",
+      "correcciones": [
+        "huecos_d1",
+        "registro_suelo"
+      ],
+      "material_anadido_mm3": 2871.092,
+      "material_retirado_mm3": 6.136
+    },
+    {
+      "id": "suelo_camara_2_2",
+      "correcciones": [
+        "huecos_d1"
+      ],
+      "material_anadido_mm3": 38.204,
+      "material_retirado_mm3": 0.0
+    },
+    {
+      "id": "zocalo_oculto_1_1",
+      "correcciones": [
+        "labios_zocalos"
+      ],
+      "material_anadido_mm3": 238.182,
+      "material_retirado_mm3": 34.395
+    },
+    {
+      "id": "zocalo_oculto_1_2",
+      "correcciones": [
+        "labios_zocalos"
+      ],
+      "material_anadido_mm3": 238.182,
+      "material_retirado_mm3": 34.395
+    },
+    {
+      "id": "zocalo_oculto_1_3",
+      "correcciones": [
+        "labios_zocalos"
+      ],
+      "material_anadido_mm3": 238.182,
+      "material_retirado_mm3": 34.396
+    },
+    {
+      "id": "zocalo_oculto_2_1",
+      "correcciones": [
+        "labios_zocalos"
+      ],
+      "material_anadido_mm3": 238.182,
+      "material_retirado_mm3": 34.395
+    },
+    {
+      "id": "zocalo_oculto_2_2",
+      "correcciones": [
+        "labios_zocalos"
+      ],
+      "material_anadido_mm3": 238.182,
+      "material_retirado_mm3": 34.395
+    },
+    {
+      "id": "zocalo_oculto_2_3",
+      "correcciones": [
+        "labios_zocalos"
+      ],
+      "material_anadido_mm3": 238.182,
+      "material_retirado_mm3": 34.396
+    }
+  ],
+  "incidencias_m12_restantes": [],
+  "fuera_de_alcance": [
+    "registro_caja de tapa_control: el mismo defecto que el registro del suelo, en una pieza que sigue siendo malla M12; se corrige al migrar la caja seca.",
+    "Rigidez, resistencia, impresión, acceso de herramienta y ensayos físicos."
+  ]
+}

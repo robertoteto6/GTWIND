@@ -1,0 +1,1540 @@
+{
+  "revision": "C3-P13",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "base": "C3-P10",
+  "unidades": "mm",
+  "salida": "outputs/correcciones-estructurales-p13-20261014",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "alcance": "Corrige sobre las piezas paramétricas de P8, P9 y P10 los defectos que esos candidatos declararon en M12. Las configuraciones de P8, P9 y P10 no se editan: cada corrección es una lista de parches que se aplica a una copia.",
+  "fuera_de_alcance": [
+    "registro_caja de tapa_control: el mismo defecto que el registro del suelo, en una pieza que sigue siendo malla M12; se corrige al migrar la caja seca.",
+    "Rigidez, resistencia, impresión, acceso de herramienta y ensayos físicos."
+  ],
+  "correcciones": [
+    {
+      "id": "tuercas_descarga",
+      "titulo": "Tuercas de la descarga del ventilador",
+      "origen": "C3-P8",
+      "defecto": "Las cuatro tuercas M3 de la caja de descarga y las dos del conducto de descarga no pueden colocarse: su alojamiento es un hexágono abierto hacia arriba con el centro a 1 mm de la cara interior de la pared, que sigue hasta el borde superior y tapa entre 1,75 y 2,2 mm de la tuerca. Viene de C3-M1.",
+      "correccion": "Cada tuerca entra de lado, por una ranura que atraviesa la pared exterior a su altura, como los receptores de los puentes y zócalos. El tornillo y la tuerca no se mueven: no cambian la base ni el catálogo. La orejeta conserva 3,4 mm de material sobre la tuerca, que es lo que carga al apretar.",
+      "piezas": [
+        "caja_descarga_ventilador",
+        "conducto_descarga"
+      ],
+      "zonas": {
+        "caja_descarga_ventilador": [
+          [
+            [
+              10,
+              10,
+              14
+            ],
+            [
+              256,
+              56,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              10,
+              14
+            ],
+            [
+              256,
+              174,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              10,
+              14
+            ],
+            [
+              374,
+              56,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              10,
+              14
+            ],
+            [
+              374,
+              174,
+              2
+            ]
+          ]
+        ],
+        "conducto_descarga": [
+          [
+            [
+              14,
+              10,
+              14
+            ],
+            [
+              383,
+              56,
+              2
+            ]
+          ],
+          [
+            [
+              14,
+              10,
+              14
+            ],
+            [
+              383,
+              174,
+              2
+            ]
+          ]
+        ]
+      },
+      "parches": [
+        {
+          "config": "p8",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "caja_fan_a_base"
+            }
+          ],
+          "valor": {
+            "grupo": "caja_fan_a_base",
+            "tipo": "receptor",
+            "eje_ranura": 1,
+            "fijaciones": [
+              {
+                "id": "caja_fan_261_61",
+                "pieza": "caja_descarga_ventilador",
+                "borde_mm": 57
+              },
+              {
+                "id": "caja_fan_261_179",
+                "pieza": "caja_descarga_ventilador",
+                "borde_mm": 183
+              },
+              {
+                "id": "caja_fan_379_61",
+                "pieza": "caja_descarga_ventilador",
+                "borde_mm": 57
+              },
+              {
+                "id": "caja_fan_379_179",
+                "pieza": "caja_descarga_ventilador",
+                "borde_mm": 183
+              }
+            ]
+          }
+        },
+        {
+          "config": "p8",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "descarga_a_base"
+            }
+          ],
+          "valor": {
+            "grupo": "descarga_a_base",
+            "tipo": "receptor",
+            "eje_ranura": 1,
+            "fijaciones": [
+              {
+                "id": "descarga_61",
+                "pieza": "conducto_descarga",
+                "borde_mm": 57
+              },
+              {
+                "id": "descarga_179",
+                "pieza": "conducto_descarga",
+                "borde_mm": 183
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "registro_suelo",
+      "titulo": "Resaltes del registro del suelo",
+      "origen": "C3-P9",
+      "defecto": "Los cuatro resaltes de 8,4 mm que llevan las tuercas de la tapa del registro quedan bajo la abertura y sólo comparten con la losa un labio en L de 0,2 mm (5,5 % de su sección). La ranura de carga de cada tuerca termina 0,1 mm antes de la cara del resalte. Viene de C3-M11.",
+      "correccion": "Cada resalte crece bajo la losa hacia fuera de la abertura y su ranura llega a la nueva cara. Hacia X llega hasta 233,2 mm o hasta la junta del módulo, en X = 133,53 mm; hacia Y, 8,2 mm por delante y sólo 1,2 mm por detrás, para dejar 0,8 mm libres hasta el puente central. La abertura del registro, la tapa y los tornillos no cambian.",
+      "piezas": [
+        "suelo_camara_2_1"
+      ],
+      "zonas": {
+        "suelo_camara_2_1": [
+          [
+            [
+              100.5,
+              47,
+              10
+            ],
+            [
+              133.5,
+              60,
+              77
+            ]
+          ]
+        ]
+      },
+      "parches": [
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "locales",
+            0,
+            "etapas",
+            1,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                13.67,
+                12.4,
+                8
+              ],
+              [
+                133.53,
+                60.8,
+                78
+              ]
+            ],
+            [
+              [
+                16.4,
+                12.4,
+                8
+              ],
+              [
+                216.8,
+                60.8,
+                78
+              ]
+            ],
+            [
+              [
+                13.67,
+                9.4,
+                8
+              ],
+              [
+                133.53,
+                96.8,
+                78
+              ]
+            ],
+            [
+              [
+                16.4,
+                9.4,
+                8
+              ],
+              [
+                216.8,
+                96.8,
+                78
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "registro_suelo",
+              "cuerpo": "suelo_camara_2_1"
+            },
+            "fijaciones"
+          ],
+          "valor": [
+            {
+              "id": "m11_registro_suelo_1",
+              "pieza": "suelo_camara_2_1",
+              "borde_mm": 60.8
+            },
+            {
+              "id": "m11_registro_suelo_2",
+              "pieza": "suelo_camara_2_1",
+              "borde_mm": 60.8
+            },
+            {
+              "id": "m11_registro_suelo_3",
+              "pieza": "suelo_camara_2_1",
+              "borde_mm": 106.2
+            },
+            {
+              "id": "m11_registro_suelo_4",
+              "pieza": "suelo_camara_2_1",
+              "borde_mm": 106.2
+            }
+          ]
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "registro_suelo",
+              "cuerpo": "suelo_camara_2_1"
+            },
+            "incidencia_m12"
+          ],
+          "borrar": true
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "resaltes",
+            {
+              "id": "resalte_registro_1"
+            }
+          ],
+          "valor": {
+            "id": "resalte_registro_1",
+            "pieza": "suelo_camara_2_1",
+            "plano": {
+              "eje": 2,
+              "cota_mm": 86
+            },
+            "caja": [
+              [
+                13.67,
+                12.4,
+                8
+              ],
+              [
+                133.53,
+                60.8,
+                78
+              ]
+            ]
+          }
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "resaltes",
+            {
+              "id": "resalte_registro_2"
+            }
+          ],
+          "valor": {
+            "id": "resalte_registro_2",
+            "pieza": "suelo_camara_2_1",
+            "plano": {
+              "eje": 2,
+              "cota_mm": 86
+            },
+            "caja": [
+              [
+                16.4,
+                12.4,
+                8
+              ],
+              [
+                216.8,
+                60.8,
+                78
+              ]
+            ]
+          }
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "resaltes",
+            {
+              "id": "resalte_registro_3"
+            }
+          ],
+          "valor": {
+            "id": "resalte_registro_3",
+            "pieza": "suelo_camara_2_1",
+            "plano": {
+              "eje": 2,
+              "cota_mm": 86
+            },
+            "caja": [
+              [
+                13.67,
+                9.4,
+                8
+              ],
+              [
+                133.53,
+                96.8,
+                78
+              ]
+            ]
+          }
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "resaltes",
+            {
+              "id": "resalte_registro_4"
+            }
+          ],
+          "valor": {
+            "id": "resalte_registro_4",
+            "pieza": "suelo_camara_2_1",
+            "plano": {
+              "eje": 2,
+              "cota_mm": 86
+            },
+            "caja": [
+              [
+                16.4,
+                9.4,
+                8
+              ],
+              [
+                216.8,
+                96.8,
+                78
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "huecos_d1",
+      "titulo": "Huecos heredados en la losa del suelo",
+      "origen": "C3-P9",
+      "defecto": "La losa del suelo conserva seis huecos que ya no sirven: tres pasos de tubo de D1 en X = 32 mm, dos pasos de LED de D1 en X = 200 mm y la corona del avellanado del peine de tubos que M9 retiró. Los dos de X = 200 mm comunican la cámara con el volumen bajo el suelo y quitan el apoyo a los dos tornillos centrales del suelo a la base, que conservan el 54 % frente al 95 % de los otros cuatro.",
+      "correccion": "Se dejan de cortar: los cinco taladros de D1 y el avellanado de M8 desaparecen de la historia de la losa. Los pasos de tubo de M10 en X = 38 mm, los de cable de M5 y los asientos de los tornillos no cambian.",
+      "piezas": [
+        "suelo_camara_1_1",
+        "suelo_camara_1_2",
+        "suelo_camara_2_1",
+        "suelo_camara_2_2"
+      ],
+      "zonas": {
+        "suelo_camara_1_1": [
+          [
+            [
+              8.3,
+              8.3,
+              6
+            ],
+            [
+              27.85,
+              45.85,
+              85
+            ]
+          ],
+          [
+            [
+              8.3,
+              8.3,
+              6
+            ],
+            [
+              27.85,
+              115.85,
+              85
+            ]
+          ],
+          [
+            [
+              8.5,
+              8.5,
+              6
+            ],
+            [
+              31.75,
+              109.75,
+              85
+            ]
+          ]
+        ],
+        "suelo_camara_1_2": [
+          [
+            [
+              8.3,
+              8.3,
+              6
+            ],
+            [
+              27.85,
+              115.85,
+              85
+            ]
+          ],
+          [
+            [
+              8.3,
+              8.3,
+              6
+            ],
+            [
+              27.85,
+              185.85,
+              85
+            ]
+          ]
+        ],
+        "suelo_camara_2_1": [
+          [
+            [
+              7.3,
+              7.3,
+              6
+            ],
+            [
+              196.35,
+              8.35,
+              85
+            ]
+          ]
+        ],
+        "suelo_camara_2_2": [
+          [
+            [
+              7.3,
+              7.3,
+              6
+            ],
+            [
+              196.35,
+              224.35,
+              85
+            ]
+          ]
+        ]
+      },
+      "parches": [
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "cuerpos",
+            {
+              "id": "suelo_camara"
+            },
+            "etapas",
+            0,
+            "resta_cilindros"
+          ],
+          "valor": []
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "cuerpos",
+            {
+              "id": "suelo_camara"
+            },
+            "etapas",
+            6,
+            "avellanados_heredados"
+          ],
+          "valor": []
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "suelo_a_base",
+              "cuerpo": "suelo_camara"
+            },
+            "incidencias_apoyo_m12"
+          ],
+          "borrar": true
+        },
+        {
+          "config": "p9",
+          "ruta": [
+            "geometria",
+            "huecos_heredados"
+          ],
+          "valor": []
+        }
+      ]
+    },
+    {
+      "id": "puente_central",
+      "titulo": "Pasos de tubo del puente central",
+      "origen": "C3-P10",
+      "defecto": "Los tres pasos de tubo de M10, de Ø6,8 mm en X = 38 mm, casi cortan el puente central 1, de 26 mm de ancho: el de Y = 110 mm sobresale 0,4 mm del canto y abre una muesca de 3,2 mm, el de Y = 129,5 mm deja una piel de 0,1 mm y en X = 38 mm quedan 60 mm² de sección.",
+      "correccion": "El puente crece 2 mm por el canto delantero sólo donde están los pasos, de X = 25 a 58 mm: el paso de Y = 110 mm queda cerrado con 1,4 mm de pared. Por detrás no puede crecer porque la campana del depósito empieza justo en el canto, en Y = 133 mm; allí la piel de 0,1 mm, que no se puede imprimir, se sustituye por una muesca abierta del ancho del paso, declarada y comprobada. La sección en X = 38 mm pasa de 60 a 75 mm².",
+      "piezas": [
+        "puente_suelo_central_1"
+      ],
+      "zonas": {
+        "puente_suelo_central_1": [
+          [
+            [
+              33.2,
+              2.2,
+              10.2
+            ],
+            [
+              24.9,
+              104.9,
+              75.9
+            ]
+          ],
+          [
+            [
+              7.0,
+              4.1,
+              10.2
+            ],
+            [
+              34.5,
+              129,
+              75.9
+            ]
+          ]
+        ]
+      },
+      "parches": [
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "puente_suelo_central_1"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                124.8,
+                26,
+                10
+              ],
+              [
+                25,
+                107,
+                76
+              ]
+            ],
+            [
+              [
+                33,
+                2,
+                10
+              ],
+              [
+                25,
+                105,
+                76
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "puente_suelo_central_1"
+            },
+            "etapas",
+            2,
+            "resta"
+          ],
+          "nuevo": true,
+          "valor": [
+            [
+              [
+                6.8,
+                4.5,
+                12
+              ],
+              [
+                34.6,
+                129.5,
+                75
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "pasos_puentes",
+            "incidencias_m12",
+            "ref_paso_tubo_2_25"
+          ],
+          "borrar": true
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "pasos_puentes",
+            "incidencias_m12",
+            "ref_paso_tubo_2_80"
+          ],
+          "borrar": true
+        }
+      ]
+    },
+    {
+      "id": "puentes_laterales",
+      "titulo": "Pasos de cable de los puentes laterales",
+      "origen": "C3-P10",
+      "defecto": "Los pasos de cable de Ø4,5 mm de los dos puentes laterales quedan a 0,5 mm de su canto exterior. En el del lado 2, además, M1 abrió las ranuras de tuerca hacia +Y sin espejo y el paso corta la de la tuerca puente_lateral_2_275 en un hueco de 0,5 × 2,9 × 2,6 mm.",
+      "correccion": "Cada puente lateral crece 1 mm por su canto exterior, lo que deja 1,5 mm de pared alrededor del paso, y las dos ranuras de tuerca del lado 2 se abren hacia −Y, en espejo de las del lado 1. Tornillos, tuercas y pasos no se mueven.",
+      "piezas": [
+        "puente_suelo_lateral_1",
+        "puente_suelo_lateral_2"
+      ],
+      "zonas": {
+        "puente_suelo_lateral_1": [
+          [
+            [
+              36.3,
+              1.2,
+              10.2
+            ],
+            [
+              248.5,
+              15.9,
+              75.9
+            ]
+          ]
+        ],
+        "puente_suelo_lateral_2": [
+          [
+            [
+              36.3,
+              17.2,
+              10.2
+            ],
+            [
+              248.5,
+              206.9,
+              75.9
+            ]
+          ]
+        ]
+      },
+      "parches": [
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "puente_suelo_lateral_1"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                36,
+                17,
+                10
+              ],
+              [
+                248.6667,
+                16,
+                76
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "puente_suelo_lateral_2"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                36,
+                17,
+                10
+              ],
+              [
+                248.6667,
+                207,
+                76
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "puentes_suelo"
+            },
+            "fijaciones",
+            {
+              "id": "puente_lateral_2_257"
+            },
+            "borde_mm"
+          ],
+          "valor": 207
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "puentes_suelo"
+            },
+            "fijaciones",
+            {
+              "id": "puente_lateral_2_275"
+            },
+            "borde_mm"
+          ],
+          "valor": 207
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "pasos_puentes",
+            "incidencias_m12",
+            "ref_paso_cable_1_2"
+          ],
+          "borrar": true
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "pasos_puentes",
+            "incidencias_m12",
+            "ref_paso_cable_2_2"
+          ],
+          "borrar": true
+        }
+      ]
+    },
+    {
+      "id": "labios_zocalos",
+      "titulo": "Labios sobre las tuercas de los zócalos",
+      "origen": "C3-P10",
+      "defecto": "En las doce pestañas de los zócalos ocultos que sujetan la cubierta de vidrio, entre la tuerca y el suelo queda un labio de 0,4 mm, menos que dos líneas de extrusión, y debajo un fondo de 0,5 mm. Viene de C3-M3.",
+      "correccion": "Cada pestaña crece 0,6 mm hacia abajo y su tuerca baja lo mismo: el labio pasa a 1 mm y el fondo sigue en 0,5 mm. El tornillo de 8 mm sigue atravesando la tuerca, 0,5 mm más allá de su cara inferior. Debajo de las pestañas no hay nada en el primer milímetro, salvo sus propios tornillos.",
+      "piezas": [
+        "zocalo_oculto_1_1",
+        "zocalo_oculto_1_2",
+        "zocalo_oculto_1_3",
+        "zocalo_oculto_2_1",
+        "zocalo_oculto_2_2",
+        "zocalo_oculto_2_3"
+      ],
+      "zonas": {
+        "zocalo_oculto_1_1": [
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              38.9,
+              7.9,
+              81.8
+            ]
+          ],
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              98.9,
+              7.9,
+              81.8
+            ]
+          ]
+        ],
+        "zocalo_oculto_1_2": [
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              164.9,
+              7.9,
+              81.8
+            ]
+          ],
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              228.9,
+              7.9,
+              81.8
+            ]
+          ]
+        ],
+        "zocalo_oculto_1_3": [
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              291.9,
+              7.9,
+              81.8
+            ]
+          ],
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              348.9,
+              7.9,
+              81.8
+            ]
+          ]
+        ],
+        "zocalo_oculto_2_1": [
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              38.9,
+              216.9,
+              81.8
+            ]
+          ],
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              98.9,
+              216.9,
+              81.8
+            ]
+          ]
+        ],
+        "zocalo_oculto_2_2": [
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              164.9,
+              216.9,
+              81.8
+            ]
+          ],
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              228.9,
+              216.9,
+              81.8
+            ]
+          ]
+        ],
+        "zocalo_oculto_2_3": [
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              291.9,
+              216.9,
+              81.8
+            ]
+          ],
+          [
+            [
+              12.2,
+              15.2,
+              4.3
+            ],
+            [
+              348.9,
+              216.9,
+              81.8
+            ]
+          ]
+        ]
+      },
+      "parches": [
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "zocalo_oculto_1_1"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                104.8333,
+                7,
+                4
+              ],
+              [
+                25.5,
+                3,
+                86
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                39,
+                8,
+                81.9
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                99,
+                8,
+                81.9
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "zocalo_oculto_1_2"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                127.3334,
+                7,
+                4
+              ],
+              [
+                136.3333,
+                3,
+                86
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                165,
+                8,
+                81.9
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                229,
+                8,
+                81.9
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "zocalo_oculto_1_3"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                104.8333,
+                7,
+                4
+              ],
+              [
+                269.6667,
+                3,
+                86
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                292,
+                8,
+                81.9
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                349,
+                8,
+                81.9
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "zocalo_oculto_2_1"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                104.8333,
+                7,
+                4
+              ],
+              [
+                25.5,
+                230,
+                86
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                39,
+                217,
+                81.9
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                99,
+                217,
+                81.9
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "zocalo_oculto_2_2"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                127.3334,
+                7,
+                4
+              ],
+              [
+                136.3333,
+                230,
+                86
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                165,
+                217,
+                81.9
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                229,
+                217,
+                81.9
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "piezas",
+            {
+              "id": "zocalo_oculto_2_3"
+            },
+            "etapas",
+            0,
+            "suma"
+          ],
+          "valor": [
+            [
+              [
+                104.8333,
+                7,
+                4
+              ],
+              [
+                269.6667,
+                230,
+                86
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                292,
+                217,
+                81.9
+              ]
+            ],
+            [
+              [
+                12,
+                15,
+                4.1
+              ],
+              [
+                349,
+                217,
+                81.9
+              ]
+            ]
+          ]
+        },
+        {
+          "config": "p10",
+          "ruta": [
+            "geometria",
+            "uniones",
+            {
+              "grupo": "zocalos_a_suelo"
+            },
+            "incidencia_pared_m12"
+          ],
+          "borrar": true
+        }
+      ],
+      "tuercas": {
+        "grupo": "zocalos_a_suelo",
+        "desplaza_mm": [
+          0,
+          0,
+          -0.6
+        ]
+      }
+    }
+  ],
+  "muescas": [
+    {
+      "paso": "ref_paso_tubo_2_80",
+      "pieza": "puente_suelo_central_1",
+      "eje": 1,
+      "sentido": 1,
+      "canto_mm": 133,
+      "motivo": "La campana del depósito empieza en el canto trasero del puente, en Y = 133 mm, y no deja crecer el puente. Una piel de 0,1 mm no se imprime: queda una muesca abierta del ancho del paso, con pared medida a su alrededor."
+    }
+  ],
+  "testigos_de_cierre": {
+    "taladro_d1_32_120": {
+      "centro_mm": [
+        30,
+        118,
+        87.5
+      ],
+      "diametro_mm": 1,
+      "altura_mm": 1,
+      "nota": "El testigo de P9 cae en la junta de 0,4 mm entre los módulos del suelo, en Y = 120 mm, que es hueca a propósito: éste queda dentro del taladro y fuera de la junta."
+    }
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/base_suelo_parametricos_p9.py",
+      "sha256": "89abf5ec2788a7bd22b7a8f1a9fd7a53c2ddb8a44f63ba7e29bc079048948986"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "cad/estructura_parametrica_p10.py",
+      "sha256": "80a81d8d42068dd7e978b4c37591565c5a8d4e272388de69672f6155fd6f44c5"
+    },
+    {
+      "ruta": "cad/extremos_parametricos_p8.py",
+      "sha256": "a9a79aae250f216f7819d4e3dc737cf690195c2211b035c3f4ba46e4d34629d3"
+    },
+    {
+      "ruta": "cad/generar_compacta.py",
+      "sha256": "be3540948ad8ec290f332fbf60c153c4d1597a89f9306a8f75c1826a87db3b74"
+    },
+    {
+      "ruta": "cad/generar_conexiones_c3.py",
+      "sha256": "2fe22c7b10ef6d33b7ef14000fd3ccd49a8dd06833d4951fd3970de8bcc44c0b"
+    },
+    {
+      "ruta": "cad/generar_distribucion_c3.py",
+      "sha256": "04c34cbf9d518c4dbeff4e40b7944937c9c93548d448723bde06d90b43329a94"
+    },
+    {
+      "ruta": "cad/generar_electromontaje_c3.py",
+      "sha256": "f517fc2033f0e0ed7936811cfe5f63e785d00a1d5d3cac9d313a91d9bb2c6400"
+    },
+    {
+      "ruta": "cad/generar_extremos_c3.py",
+      "sha256": "9f22f307d6f97f2e17ecc6543fb8cbd84c1b40d1f13698f829e13b5e306a5522"
+    },
+    {
+      "ruta": "cad/generar_integracion_c3.py",
+      "sha256": "1be6785f4973710fa6de674d4944e8fd44903eb70058c84920b6f47a785d1320"
+    },
+    {
+      "ruta": "cad/generar_minimal_c3.py",
+      "sha256": "1d3f03378c11d0712afc02b8908c26bf10d54b9f2b0d70b4ebf7b85eb8303416"
+    },
+    {
+      "ruta": "cad/generar_modulos_c3.py",
+      "sha256": "ed2a4f4d90bee946b1e60a59a0e059ec5b926a8589e0164cf971a7f35613be5a"
+    },
+    {
+      "ruta": "cad/generar_montaje_c3.py",
+      "sha256": "90afd8abda98546be209b7d878a6b44fc70577e6b5746d1ae1be2a5c4b08b0cc"
+    },
+    {
+      "ruta": "cad/generar_niebla_m12.py",
+      "sha256": "c78aac1d0ae5900dbdda58f0f2338792f3180612568fc1a99874f62d071fce88"
+    },
+    {
+      "ruta": "cad/generar_organizacion_c3.py",
+      "sha256": "d268c6bf49f44d61e28f35a9ce26f2d5d478a5679bb11a6bce9f0378830d2c22"
+    },
+    {
+      "ruta": "cad/generar_retencion_c3.py",
+      "sha256": "94c15982a6210ae87b8bb5bdf9ca224a6fec6d374dc9f7394824a891adcd0bb2"
+    },
+    {
+      "ruta": "cad/generar_servicios_c3.py",
+      "sha256": "411a01c4e1374cf7b478f4391c54a6039f86f3244b2ccd636da9d8152f444549"
+    },
+    {
+      "ruta": "cad/mastiles_parametricos_p7.py",
+      "sha256": "2fa633973e48724398443f8c26638f949c7c07e8abf4660bafa2c8f4359f83a6"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/soportes_parametricos_p6.py",
+      "sha256": "25ad8fb8e213400a85d36ac57549c49be6ce276b083cea8fc2bb4602a7592bf4"
+    },
+    {
+      "ruta": "cad/visor_vitrina.html",
+      "sha256": "69e0d5837b1c65b1630697014ced9049e1304f4129a99d5135f58473bee7ac1d"
+    },
+    {
+      "ruta": "data/base-suelo-m12-referencia.json",
+      "sha256": "15dd7d6afcbd8f734f7444df33c5b47719eef5bbfb47027135eb3ada88723393"
+    },
+    {
+      "ruta": "data/base-suelo-parametricos-p9.json",
+      "sha256": "f225135d18fedde77919e04cce561942140fd8fab8d2e78dfdb41ea9ec122fc4"
+    },
+    {
+      "ruta": "data/c3-conexiones.json",
+      "sha256": "332eda9d1e4e243bcd1c8dac8f51070b0242a7f7ae29be9db753b3edca709158"
+    },
+    {
+      "ruta": "data/c3-integracion.json",
+      "sha256": "0feacf732f5a4540367737e51af22a5e9c89bf6d0acb6140db90cebc140ab836"
+    },
+    {
+      "ruta": "data/conjunto-parametrico-p4.json",
+      "sha256": "6f1cde14131555cacab026ead41e45d9e2ede1b5ad7ee2f1aaeca2aac4b3ca7b"
+    },
+    {
+      "ruta": "data/distribuidor-parametrico-p5.json",
+      "sha256": "45ae28667776c9a576980fc5914be7dc4cbd411d40f6e0ea55036663f7a66a25"
+    },
+    {
+      "ruta": "data/estructura-m12-referencia.json",
+      "sha256": "ccdb3ac1d22e3dfc870399419713a3b6eba23eed396a117ba2611fbabb426b18"
+    },
+    {
+      "ruta": "data/estructura-parametrica-p10.json",
+      "sha256": "9ce5841ba92ee39fc72d6b73611e57d94ff9e771a9d3dbab9a4119bdf7d16b13"
+    },
+    {
+      "ruta": "data/extremos-m12-referencia.json",
+      "sha256": "022323f7c07bb9fabee722e09c361c908ad85df2caff880f2a2bd9ffbbbde719"
+    },
+    {
+      "ruta": "data/extremos-parametricos-p8.json",
+      "sha256": "3149eea465006cf0c31b914eb6a723fb874e1fec7fc42d807a0c8d923dd646a3"
+    },
+    {
+      "ruta": "data/mastiles-m12-referencia.json",
+      "sha256": "c75c99f7590b1810abc6b66219daccdfdc9f59396368f4c9d8ac87ac1ddf9936"
+    },
+    {
+      "ruta": "data/mastiles-parametricos-p7.json",
+      "sha256": "f6c347584c1e82acb16fbaa0d04e0aa49fc4baaadc80e88b01480bc53169ac18"
+    },
+    {
+      "ruta": "data/soportes-m12-referencia.json",
+      "sha256": "b1a608cf6b817284b148174a4b7476fd7ddf468b82d36ea69c3636a17e0c0c96"
+    },
+    {
+      "ruta": "data/soportes-parametricos-p6.json",
+      "sha256": "154eb4a17f2ef36dc4a06378822b8f40b188cf92a9833fadd85ce37441658504"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 | --- | --- |
 | Común | `proyecto.py` (parámetros, huellas y `estado`; fijado por Q6), `recorridos_c3.py`, `requirements*.txt`. Punto de entrada: `../gtwind.py`. |
 | Alojamiento y arnés P11–P12 | `alojamiento_modular_p11.py` (caja de M12 vaciada, placa de la bandeja y huecos de Q8 por ocupación de mallas); `arnes_modular_p12.py` (recorridos y longitudes de cada cable de Q8 sobre la bandeja) |
+| Correcciones P13 | `correcciones_estructurales_p13.py` (parches sobre copias de P8–P10, reconstrucción antes y después, comprobaciones de P8–P10 sin incidencias M12, muesca declarada y secciones) |
 | Paramétrico P1–P10 (CadQuery) | `boquillas_parametricas.py`, `preparar_piloto.py`, `campana_parametrica.py`, `humedo_p3.py`, `conjunto_parametrico_p4.py`, `distribuidor_parametrico_p5.py`, `soportes_parametricos_p6.py`, `mastiles_parametricos_p7.py`, `extremos_parametricos_p8.py`, `base_suelo_parametricos_p9.py`, `estructura_parametrica_p10.py` |
 | Montaje C3 M11–M12 (mallas) | `generar_niebla_m12.py`, `preparar_niebla_m12.py`, `empaquetar_niebla_m12.py` (M12); `generar_electromontaje_c3.py` (M11) |
 | Niebla N3–N4 | `analizar_niebla_n3.py`, `preparar_niebla_n3.py`, `empaquetar_niebla_n3.py`, `niebla_n3.html`; `analizar_reparto_c3.py` (red N1 que reutilizan N3 y P1) |
@@ -21,6 +22,10 @@ La carpeta es plana a propósito: las rutas figuran en huellas SHA-256, manifies
 
 Las secciones siguientes describen cada revisión, de la más reciente a la más antigua.
 
+
+## Correcciones estructurales de M12 · C3-P13
+
+`python3 gtwind.py correcciones-estructurales --reproducir` aplica los parches de `data/correcciones-estructurales-p13.json` a copias de las configuraciones de P8, P9 y P10 y del catálogo de M12, y reconstruye con el código de esos candidatos, sin modificarlo, las 44 piezas antes y después. Exige que sólo cambien las 15 piezas declaradas y sólo dentro de sus zonas (diferencia simétrica con manifold3d), que no quede ninguna incidencia M12 declarada y que el montaje completo pase las comprobaciones de P4 a P10. Añade la comprobación de la muesca abierta del puente central y la del cierre de los huecos heredados. Exporta STEP y STL de las piezas corregidas y dibuja sus secciones antes y después. Usa `.venv-cad`. [Guía P13](../docs/58-correcciones-estructurales-c3-p13.md). Sin ensayos; fabricación sin liberar.
 
 ## Recorridos y longitudes del arnés modular · C3-P12
 
