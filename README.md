@@ -18,6 +18,8 @@ Una vitrina de sobremesa con un coche deportivo **a escala 1:18** dentro y traza
 
 Un **candidato** no sustituye a la referencia hasta tener piezas, encaje y comprobaciones propias. Todos los estudios y candidatos, con su entrega y la acción que los regenera, están en el [índice de guías](docs/README.md).
 
+La [caja modular paramétrica C3-P14](docs/59-caja-modular-c3-p14.md) desarrolla el alojamiento de Q8 y corrige el registro de la tapa como candidato; su entrega se regenera con `python3 gtwind.py caja-modular --reproducir`.
+
 ## Si vas a construirlo
 
 Lo que hoy se puede empezar es la electrónica, en la mesa y sin soldar:

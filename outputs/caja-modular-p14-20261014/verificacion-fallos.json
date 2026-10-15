@@ -1,0 +1,55 @@
+{
+  "revision": "C3-P14",
+  "resultado": "superado",
+  "casos": [
+    {
+      "caso": "control",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": false,
+      "error": null
+    },
+    {
+      "caso": "fuente_alterada",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Fuente cambiada o ausente: data/electronica-modular-q8.json"
+    },
+    {
+      "caso": "fabricacion_liberada",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "P14 referencias o permisos incompatibles: fabricacion_liberada"
+    },
+    {
+      "caso": "lectura_en_configuracion",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "P14: lecturas en configuración sin registro"
+    },
+    {
+      "caso": "ventana_cerrada",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Alojamiento P14 fallido: cables.ventana_de_servicio_abierta"
+    },
+    {
+      "caso": "resalte_sin_union",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Unión del resalte insuficiente: m11_registro_caja_1"
+    },
+    {
+      "caso": "ranura_corta",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Tuerca sin trayectoria: m11_registro_caja_1 50.13650195668164"
+    }
+  ]
+}

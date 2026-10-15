@@ -1,0 +1,1 @@
+{"revision": "C3-P14", "resultado": "superado", "piezas": 5, "tuercas": 12, "conductores": 41, "evidencia": "Exportaciones recargadas y cuentas independientes; cero ensayos físicos"}

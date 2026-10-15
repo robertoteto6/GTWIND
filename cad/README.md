@@ -202,3 +202,7 @@ Generación del dominio, casos nativos y controles del diagnóstico CFD A12. [Gu
 ## Revisión candidata A13-C3
 
 `revision_circuito_a13.py` construye las variantes de paso sobre el dominio de A12, prepara y calcula sus casos con caudal impuesto en la descarga y compara presión y reparto; `visor_revision_a13.html` es la plantilla del comparador local. [Guía A13](../docs/47-revision-circuito-aire-a13.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
+
+## Caja modular paramétrica C3-P14
+
+`caja_modular_p14.py` reconstruye carcasa, tapa y registro como sólidos analíticos y exporta también las placas P11. Comprueba recarga STEP/STL, paridad GLB, refuerzos, doce trayectorias de tuerca, encaje M12, mantenimiento local y recálculos completos de alojamiento y arnés. `python3 gtwind.py caja-modular --reproducir` ejecuta pruebas de fallos y reconstrucción en carpetas temporales. [Guía P14](../docs/59-caja-modular-c3-p14.md). Módulos y bornas supuestos; no sustituye M12/E1, fabricación sin liberar y niebla OFF.

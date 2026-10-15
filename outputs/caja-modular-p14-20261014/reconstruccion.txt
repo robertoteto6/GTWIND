@@ -1,0 +1,11 @@
+{
+  "revision": "C3-P14",
+  "resultado": "superado",
+  "piezas_parametricas": 5,
+  "conductores_secos": 41,
+  "ensayos_fisicos": 0,
+  "fuentes_y_registros_preservados": true,
+  "reconstruccion_desde_zip": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF"
+}

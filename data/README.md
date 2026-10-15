@@ -245,3 +245,7 @@ Circuito A12 y ficha de Maisto 31391 con dimensiones comerciales discrepantes. [
 ## Revisión candidata A13-C3
 
 [revision-circuito-a13.json](revision-circuito-a13.json) declara las cuatro variantes (envolventes de paso, recortes y elementos en mm), la condición de cribado y sus criterios; hereda física, malla y numérica de `circuito-aire-a12.json`, fijado por huella, y toma del proyecto las dos cifras nominales del ventilador. Medidas reales en `null`. [Guía A13](../docs/47-revision-circuito-aire-a13.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
+
+## Caja modular paramétrica C3-P14
+
+[caja-modular-p14.json](caja-modular-p14.json) define carcasa, tapa y refuerzos del registro en coordenadas locales de la caja M12. Fija por huella P11, P12, Q8, fichas, generadores y las mallas M12 que consume; al cambiar una entrada hay que revisar las huellas y repetir `caja-modular`. Conserva las medidas reales como `null`: las lecturas van a un registro nuevo. [Guía P14](../docs/59-caja-modular-c3-p14.md). Módulos y bornas supuestos; no sustituye M12/E1, fabricación sin liberar y niebla OFF.

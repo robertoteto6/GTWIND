@@ -336,5 +336,16 @@
     "coche_para_estudios_nuevos": "MALLA",
     "decision_usuario": "12-oct-2026: lanzar el estudio con el coche aportado sobre E1S1, compararlo con el modelo anterior y utilizar el mejor",
     "estado": "Cribado comparativo en una malla; carrocería de malla de terceros escalada al largo publicado, miniatura sin medir"
+  },
+  "caja_modular_parametrica_candidata": {
+    "revision": "C3-P14",
+    "configuracion": "data/caja-modular-p14.json",
+    "salida": "outputs/caja-modular-p14-20261014",
+    "sustituye_montaje": false,
+    "electronica_candidata": "C3-Q8",
+    "alojamiento": "C3-P11",
+    "arnes": "C3-P12",
+    "piezas_parametricas": 5,
+    "medidas_de_modulos": "supuestas"
   }
 }

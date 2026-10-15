@@ -142,6 +142,18 @@ def current_status():
             correcciones=[f['id'] for f in candidate['correcciones']], muescas_declaradas=[m['paso'] for m in candidate['muescas']],
             sustituye_montaje=False, niebla='OFF',
             estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
+    if 'caja_modular_parametrica_candidata' in active:
+        candidate = read(checked_path(active['caja_modular_parametrica_candidata']['configuracion']))
+        check_sources(candidate['fuentes'])
+        if (candidate['revision'] != 'C3-P14' or candidate['referencia'] != result['mecanica']
+                or candidate['electronica'] != result['electronica'] or candidate['electronica_candidata'] != 'C3-Q8'
+                or any(candidate[k] is not False for k in ('sustituye_montaje', 'fabricacion_liberada', 'niebla_habilitada'))):
+            raise ValueError('C3-P14 debe conservar M12/E1 y permisos OFF')
+        proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
+        result['caja_modular_parametrica_candidata'] = dict(revision='C3-P14', fuentes_verificadas=True,
+            electronica_candidata='C3-Q8', piezas_parametricas=5, medidas_de_modulos='supuestas',
+            sustituye_montaje=False, niebla='OFF',
+            estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
                             ('estudio_revision_circuito', 'verificacion-cribado.json'),
                             ('estudio_peine_trazas', 'verificacion-cribado.json'),
@@ -493,6 +505,7 @@ ACTIONS = {
     'alojamiento-modular': ('C3-P11', 'alojamiento_modular_p11', False, True),
     'arnes-modular': ('C3-P12', 'arnes_modular_p12', False, True),
     'correcciones-estructurales': ('C3-P13', 'correcciones_estructurales_p13', False, True),
+    'caja-modular': ('C3-P14', 'caja_modular_p14', False, True),
     'simulacion-m12': ('A9-C3', 'simulacion_m12_a9', True, False),
     'mejora-trazas': ('A10-C3', 'mejora_trazas_a10', True, False),
     'orientacion-trazas': ('A11-C3', 'orientacion_trazas_a11', True, False),

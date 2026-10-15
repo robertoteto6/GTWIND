@@ -1,0 +1,354 @@
+{
+  "revision": "C3-P14",
+  "resultado": "superado",
+  "criterios_de_encaje_no_cumplidos": [],
+  "criterios_de_malla_sustituidos": [
+    "caja.exterior_y_resaltes_de_tapa_intactos"
+  ],
+  "comprobacion_p11": {
+    "revision": "C3-P14",
+    "resultado": "superado",
+    "criterios_no_cumplidos": [],
+    "alcance": "Criterios de encaje de P11 recalculados sobre los sólidos P14 exportados; módulos y mandos supuestos",
+    "cavidad_mm": {
+      "x": [
+        9,
+        116
+      ],
+      "y": [
+        3,
+        119
+      ],
+      "z": [
+        4,
+        64
+      ],
+      "planta": [
+        107,
+        116
+      ],
+      "altura": 60,
+      "resaltes_bajo_la_tapa_hasta_z": 56.0,
+      "celdas_bajo_resaltes": 880
+    },
+    "caja": {
+      "volumen_retirado_cm3": 22.72,
+      "volumen_original_cm3": 146.56,
+      "exterior_identico": false,
+      "pasos_en_la_pared_frontal": {
+        "POT": 19,
+        "JDC": 16
+      },
+      "piezas_m12_que_no_se_montan": [
+        "bandeja_fusibles",
+        "soporte_nano_desmontable"
+      ],
+      "malla_derivada": false,
+      "solido_parametrico": true
+    },
+    "placas": {
+      "contorno_mm": [
+        100,
+        114,
+        2.4
+      ],
+      "holgura_a_paredes_mm": 1.0,
+      "inferior": {
+        "z_mm": [
+          4.0,
+          6.4
+        ],
+        "taladros_de_rejilla": 157,
+        "taladros_de_columna": 4,
+        "taladros_de_modulo": [],
+        "muescas": 4,
+        "volumen_cm3": 23.28
+      },
+      "superior": {
+        "z_mm": [
+          31.4,
+          33.8
+        ],
+        "taladros_de_rejilla": 142,
+        "taladros_de_columna": 4,
+        "taladros_de_modulo": [
+          [
+            49.45,
+            43.6
+          ],
+          [
+            90.55,
+            43.6
+          ],
+          [
+            49.45,
+            106.3
+          ],
+          [
+            90.55,
+            106.3
+          ]
+        ],
+        "muescas": 6,
+        "volumen_cm3": 22.3
+      }
+    },
+    "niveles_z_mm": {
+      "inferior": [
+        4.0,
+        6.4
+      ],
+      "superior": [
+        31.4,
+        33.8
+      ]
+    },
+    "huecos": {
+      "KREL": {
+        "nivel": "inferior",
+        "planta_mm": [
+          80,
+          57
+        ],
+        "base_z_mm": 9.4,
+        "altura_disponible_mm": 21.0,
+        "altura_maxima_q8_mm": 21,
+        "margen_de_altura_mm": 0.0
+      },
+      "F12": {
+        "nivel": "inferior",
+        "planta_mm": [
+          70,
+          16
+        ],
+        "base_z_mm": 6.4,
+        "altura_disponible_mm": 24.0,
+        "altura_maxima_q8_mm": 16,
+        "margen_de_altura_mm": 8.0
+      },
+      "U5": {
+        "nivel": "inferior",
+        "planta_mm": [
+          50,
+          29
+        ],
+        "base_z_mm": 6.4,
+        "altura_disponible_mm": 24.0,
+        "altura_maxima_q8_mm": 16,
+        "margen_de_altura_mm": 8.0
+      },
+      "ADP": {
+        "nivel": "superior",
+        "planta_mm": [
+          74,
+          54
+        ],
+        "base_z_mm": 36.8,
+        "altura_disponible_mm": 26.0,
+        "altura_maxima_q8_mm": 26,
+        "margen_de_altura_mm": 0.0,
+        "perfil": {
+          "banda_alta_x_mm": [
+            58,
+            82
+          ],
+          "altura_lateral_max_mm": 15
+        }
+      },
+      "VSEN": {
+        "nivel": "superior",
+        "planta_mm": [
+          32,
+          16
+        ],
+        "base_z_mm": 33.8,
+        "altura_disponible_mm": 29.0,
+        "altura_maxima_q8_mm": 16,
+        "margen_de_altura_mm": 13.0
+      }
+    },
+    "frente_de_mandos": {
+      "pared_base_mm": 3.0,
+      "juego_mm": 0.2,
+      "pared_caja_mm": 3.0,
+      "dos_paredes_mm": 6.2,
+      "mandos": {
+        "BUTTON": {
+          "eje_mm": [
+            51,
+            47
+          ],
+          "taladro_mm": 16.2,
+          "sujecion": "A través de las dos paredes, con su tuerca por dentro de la caja",
+          "panel_mm": 6.2,
+          "paso_en_caja_mm": null,
+          "cuerpo_diametro_max_mm": 22,
+          "fondo_max_mm": 38,
+          "reserva_y_mm": [
+            3.0,
+            34.8
+          ],
+          "reserva_z_mm": [
+            36.0,
+            58.0
+          ],
+          "holgura_comprobada_mm": 1.0,
+          "cruza_el_paso_de_la_placa_inferior": true
+        },
+        "POT": {
+          "eje_mm": [
+            99,
+            52
+          ],
+          "taladro_mm": 8.3,
+          "sujecion": "A la pared de la base, con la tuerca por fuera; el cuerpo entra por el paso de la caja",
+          "panel_mm": 3.0,
+          "paso_en_caja_mm": 19,
+          "cuerpo_diametro_max_mm": 16.5,
+          "fondo_max_mm": 30,
+          "reserva_y_mm": [
+            3.0,
+            26.8
+          ],
+          "reserva_z_mm": [
+            43.75,
+            60.25
+          ],
+          "holgura_comprobada_mm": 0.5,
+          "cruza_el_paso_de_la_placa_inferior": true
+        },
+        "JDC": {
+          "eje_mm": [
+            99,
+            32
+          ],
+          "taladro_mm": 8.3,
+          "sujecion": "A la pared de la base, con la tuerca dentro del paso de la caja",
+          "panel_mm": 3.0,
+          "paso_en_caja_mm": 16,
+          "cuerpo_diametro_max_mm": 13,
+          "fondo_max_mm": 30,
+          "reserva_y_mm": [
+            3.0,
+            26.8
+          ],
+          "reserva_z_mm": [
+            25.5,
+            38.5
+          ],
+          "holgura_comprobada_mm": 1.0,
+          "cruza_el_paso_de_la_placa_inferior": true
+        }
+      }
+    },
+    "montaje": {
+      "orden": [
+        "bandeja",
+        "mandos"
+      ],
+      "la_bandeja_pasa_con_los_mandos_montados": false
+    },
+    "hallazgo_caja_sin_vaciar": [
+      {
+        "placa": "inferior",
+        "choca_con_la_caja_sin_vaciar_mm3": 538.4
+      },
+      {
+        "placa": "superior",
+        "choca_con_la_caja_sin_vaciar_mm3": 2922.8
+      },
+      {
+        "hueco": "KREL",
+        "choca_con_la_caja_sin_vaciar_mm3": 310.2
+      },
+      {
+        "hueco": "F12",
+        "choca_con_la_caja_sin_vaciar_mm3": 122.4
+      }
+    ],
+    "sin_hueco": {
+      "JDC": "Pared frontal de la base, en el taladro de 8,3 mm que M12 ya tiene; su cuerpo queda reservado tras ella",
+      "DCTRL": "Va entre dos empalmes, en la zona superior",
+      "POT": "Pared frontal de la base, en el taladro de 8,3 mm que M12 ya tiene; su cuerpo queda reservado tras ella",
+      "BUTTON": "Pared frontal, en el taladro de 16,2 mm de M12; su cuerpo queda reservado tras ella",
+      "FAN": "Fuera de la caja",
+      "LED": "Fuera de la caja",
+      "MIST": "Driver en el módulo húmedo; no se instala",
+      "PS12": "Exterior",
+      "MCU": "Enchufado en ADP; su altura cuenta en el hueco de ADP",
+      "FMIST": "En línea en el conductor que sale del relé 3 hacia el atomizador, fuera de la bandeja; su sitio se fija con esa rama y no se instala"
+    },
+    "zonas": {
+      "empalmes_inferior": {
+        "nivel": "inferior",
+        "zona_mm": [
+          76,
+          88,
+          110,
+          109
+        ],
+        "altura_mm": 24.0,
+        "empalmes": [
+          "N12A",
+          "NENT",
+          "N5"
+        ],
+        "carriles": 1,
+        "capas": 2,
+        "pilas_usadas": 2,
+        "pilas_disponibles": 2,
+        "largo_ocupado_mm": 64.8,
+        "largo_disponible_mm": 68.0
+      },
+      "empalmes_superior": {
+        "nivel": "superior",
+        "zona_mm": [
+          11,
+          40,
+          31,
+          102
+        ],
+        "altura_mm": 29.0,
+        "empalmes": [
+          "NGA",
+          "NGB",
+          "NGL",
+          "NLED",
+          "N12B",
+          "NVIN"
+        ],
+        "carriles": 1,
+        "capas": 3,
+        "pilas_usadas": 3,
+        "pilas_disponibles": 3,
+        "largo_ocupado_mm": 157.5,
+        "largo_disponible_mm": 186.0
+      },
+      "usb": {
+        "nivel": "superior",
+        "zona_mm": [
+          64,
+          4.5,
+          78,
+          37
+        ],
+        "altura_mm": 29.0
+      }
+    },
+    "empalmes_fuera": {
+      "NMIST": "Con la rama del atomizador, fuera de la bandeja; no se instala"
+    },
+    "pendientes": [
+      "Medidas reales de cada módulo, sobre todo la altura del adaptador con el Nano, la de sus bornas y la del módulo de relés",
+      "Fondo real de pulsador, potenciómetro y jack con sus cables doblados",
+      "Posición de los taladros de relés, convertidor y divisor: la rejilla es genérica",
+      "Portafusibles y empalme de la rama del atomizador: sin sitio hasta definir esa rama",
+      "Recorridos de cables fuera de la caja y mantenimiento con el arnés puesto"
+    ],
+    "sustituye_montaje": false,
+    "fabricacion_liberada": false,
+    "niebla": "OFF",
+    "ensayos_fisicos": 0
+  },
+  "nota": "Los dos criterios de retirada desde malla se reemplazan por comparación explícita de sólidos; todas las comprobaciones de encaje se conservan."
+}

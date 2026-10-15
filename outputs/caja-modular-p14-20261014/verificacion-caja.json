@@ -1,0 +1,515 @@
+{
+  "revision": "C3-P14",
+  "resultado": "superado",
+  "exportaciones": [
+    {
+      "id": "caja_control_seca",
+      "volumen_step_mm3": 123843.0222,
+      "volumen_stl_mm3": 123843.3148,
+      "limites_locales_mm": [
+        [
+          -0.0,
+          -0.0007,
+          -0.0001
+        ],
+        [
+          130.0,
+          122.0,
+          64.0001
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "tapa_control",
+      "volumen_step_mm3": 41470.9519,
+      "volumen_stl_mm3": 41471.0297,
+      "limites_locales_mm": [
+        [
+          6.0,
+          -0.0,
+          55.9999
+        ],
+        [
+          119.0,
+          122.0,
+          67.0035
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "registro_caja",
+      "volumen_step_mm3": 6026.0061,
+      "volumen_stl_mm3": 6026.061,
+      "limites_locales_mm": [
+        [
+          37.2,
+          70.0,
+          63.9999
+        ],
+        [
+          102.8,
+          101.6,
+          67.0035
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "placa_inferior",
+      "volumen_step_mm3": 23275.7961,
+      "volumen_stl_mm3": 23276.1616,
+      "limites_locales_mm": [
+        [
+          10.0,
+          4.0,
+          -0.0001
+        ],
+        [
+          110.0,
+          118.0,
+          2.4001
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "placa_superior",
+      "volumen_step_mm3": 22301.687,
+      "volumen_stl_mm3": 22302.0275,
+      "limites_locales_mm": [
+        [
+          10.0,
+          4.0,
+          -0.0001
+        ],
+        [
+          110.0,
+          118.0,
+          2.4001
+        ]
+      ],
+      "solidos": 1
+    }
+  ],
+  "resaltes": [
+    {
+      "id": "m11_registro_caja_1",
+      "union_m12_porcentaje": 4.7,
+      "union_porcentaje": 68.93
+    },
+    {
+      "id": "m11_registro_caja_2",
+      "union_m12_porcentaje": 4.7,
+      "union_porcentaje": 74.99
+    },
+    {
+      "id": "m11_registro_caja_3",
+      "union_m12_porcentaje": 4.7,
+      "union_porcentaje": 68.93
+    },
+    {
+      "id": "m11_registro_caja_4",
+      "union_m12_porcentaje": 4.7,
+      "union_porcentaje": 74.99
+    }
+  ],
+  "inserciones_tuercas": [
+    {
+      "id": "caja_1_1",
+      "recorrido_mm": 11.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "caja_1_2",
+      "recorrido_mm": 11.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "caja_2_1",
+      "recorrido_mm": 11.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "caja_2_2",
+      "recorrido_mm": 11.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "tapa_caja_1_1",
+      "recorrido_mm": 9.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "tapa_caja_1_2",
+      "recorrido_mm": 9.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "tapa_caja_2_1",
+      "recorrido_mm": 9.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "tapa_caja_2_2",
+      "recorrido_mm": 9.0,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "m11_registro_caja_1",
+      "recorrido_mm": 17.2,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "m11_registro_caja_2",
+      "recorrido_mm": 17.2,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "m11_registro_caja_3",
+      "recorrido_mm": 17.2,
+      "interferencia_max_mm3": 0
+    },
+    {
+      "id": "m11_registro_caja_4",
+      "recorrido_mm": 17.2,
+      "interferencia_max_mm3": 0
+    }
+  ],
+  "encaje": {
+    "pares_comprobados": 282,
+    "interferencias": [],
+    "mantenimiento": [
+      {
+        "pieza": "registro_caja",
+        "direccion": [
+          0,
+          0,
+          1
+        ],
+        "recorrido_mm": 12,
+        "interferencia_max_mm3": 0.0,
+        "estado": "Suelo de cámara, cubierta y tornillos de la pieza retirados; mandos y bandeja permanecen"
+      },
+      {
+        "pieza": "tapa_control",
+        "direccion": [
+          0,
+          0,
+          1
+        ],
+        "recorrido_mm": 15,
+        "interferencia_max_mm3": 0.0,
+        "estado": "Suelo de cámara, cubierta y tornillos de la pieza retirados; mandos y bandeja permanecen"
+      }
+    ]
+  },
+  "diferencias_m12": [
+    {
+      "id": "caja_control_seca",
+      "material_anadido_mm3": 423.53,
+      "material_retirado_mm3": 23143.28,
+      "limites_antes_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          130.0,
+          122.0,
+          64.0
+        ]
+      ],
+      "limites_despues_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          130.0,
+          122.0,
+          64.0
+        ]
+      ]
+    },
+    {
+      "id": "tapa_control",
+      "material_anadido_mm3": 5018.24,
+      "material_retirado_mm3": 7.75,
+      "limites_antes_mm": [
+        [
+          6.0,
+          0.0,
+          56.0
+        ],
+        [
+          119.0,
+          122.0,
+          67.0
+        ]
+      ],
+      "limites_despues_mm": [
+        [
+          6.0,
+          0.0,
+          56.0
+        ],
+        [
+          119.0,
+          122.0,
+          67.0
+        ]
+      ]
+    },
+    {
+      "id": "registro_caja",
+      "material_anadido_mm3": 0.0,
+      "material_retirado_mm3": 0.74,
+      "limites_antes_mm": [
+        [
+          37.2,
+          70.0,
+          64.0
+        ],
+        [
+          102.8,
+          101.6,
+          67.0
+        ]
+      ],
+      "limites_despues_mm": [
+        [
+          37.2,
+          70.0,
+          64.0
+        ],
+        [
+          102.8,
+          101.6,
+          67.0
+        ]
+      ]
+    }
+  ],
+  "conductores_secos": 41,
+  "envolventes_cables": [
+    {
+      "id": "C01",
+      "tramos": 59,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C49",
+      "tramos": 106,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C02",
+      "tramos": 121,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C03",
+      "tramos": 14,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C04",
+      "tramos": 74,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C05",
+      "tramos": 93,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C06",
+      "tramos": 147,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C07",
+      "tramos": 4,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C10",
+      "tramos": 113,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C11",
+      "tramos": 196,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C12",
+      "tramos": 119,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C13",
+      "tramos": 69,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C14",
+      "tramos": 45,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C15",
+      "tramos": 17,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C16",
+      "tramos": 104,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C17",
+      "tramos": 133,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C18",
+      "tramos": 17,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C19",
+      "tramos": 180,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C20",
+      "tramos": 180,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C21",
+      "tramos": 177,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C22",
+      "tramos": 177,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C23",
+      "tramos": 133,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C24",
+      "tramos": 54,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C25",
+      "tramos": 48,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C26",
+      "tramos": 73,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C27",
+      "tramos": 144,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C28",
+      "tramos": 103,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C29",
+      "tramos": 32,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C30",
+      "tramos": 178,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C31",
+      "tramos": 149,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C32",
+      "tramos": 149,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C33",
+      "tramos": 146,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C34",
+      "tramos": 146,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C35",
+      "tramos": 106,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C36",
+      "tramos": 111,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C37",
+      "tramos": 149,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C38",
+      "tramos": 142,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C39",
+      "tramos": 45,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C40",
+      "tramos": 19,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C41",
+      "tramos": 12,
+      "interferencia_max_mm3": 0.0
+    },
+    {
+      "id": "C42",
+      "tramos": 180,
+      "interferencia_max_mm3": 0.0
+    }
+  ],
+  "medidas_modulos": "supuestas",
+  "ensayos_fisicos": 0,
+  "exterior_vitrina_mm": [
+    400,
+    240,
+    210
+  ],
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF"
+}
