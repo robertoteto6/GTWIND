@@ -142,7 +142,7 @@
     "parametrizacion_adicional_aplazada": false,
     "validacion_fisica": false
   },
-  "fecha_actualizacion": "2026-10-14",
+  "fecha_actualizacion": "2026-10-15",
   "estudio_orientacion_trazas": {
     "revision": "A11-C3",
     "configuracion": "data/orientacion-trazas-a11.json",
@@ -347,5 +347,17 @@
     "arnes": "C3-P12",
     "piezas_parametricas": 5,
     "medidas_de_modulos": "supuestas"
+  },
+  "entrada_celdas_candidata": {
+    "revision": "C3-P15",
+    "configuracion": "data/entrada-celdas-p15.json",
+    "salida": "outputs/entrada-celdas-p15-20261015",
+    "sustituye_montaje": false,
+    "circuito_aire": "A13-C3 E1S1",
+    "soporte_salidas": "A14-C3 CELDA",
+    "decision_usuario": "15-oct-2026: desarrollar CELDA de A14 en CAD; miniatura aún sin medir",
+    "piezas_impresas_candidatas": 9,
+    "agujas": 5,
+    "validacion_fisica": false
   }
 }

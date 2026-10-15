@@ -1,0 +1,589 @@
+{
+  "revision": "C3-P15",
+  "referencia": "C3-M12",
+  "electronica": "C3-E1",
+  "circuito_aire": "A13-C3 E1S1",
+  "soporte_salidas": "A14-C3 CELDA",
+  "unidades": "mm",
+  "salida": "outputs/entrada-celdas-p15-20261015",
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla_habilitada": false,
+  "piezas_impresas": 0,
+  "decision_usuario": {
+    "fecha": "2026-10-15",
+    "texto": "Desarrollar en CAD la variante CELDA de A14: cada salida de humo es una aguja dentro de una celda del panal frontal de E1S1, sin soportes en la cámara. Miniatura aún sin medir.",
+    "base": "E1S1 de A13, elegido el 11-oct-2026; prioridad del efecto visual del 12-oct-2026"
+  },
+  "medidas": {
+    "miniatura_mm": null,
+    "aguja_exterior_mm": null,
+    "aguja_interior_mm": null,
+    "tubo_silicona_exterior_mm": null,
+    "caudal_niebla_disponible_m3_s": null
+  },
+  "alcance": "Extremo de entrada de E1S1 con el panal a todo el fondo y cinco agujas en tres cartuchos extraíbles; suelo delantero ampliado para los tubos; tubos nuevos desde el distribuidor M12; reparto de caudal seco recalculado. El extremo de salida S1 queda fuera.",
+  "fuera_de_alcance": [
+    "Extremo de salida S1 (rejilla, plenum, descenso, colector y descarga a todo el ancho)",
+    "Las nueve salidas añadidas de A14: quedan como celdas libres, sin aguja ni caudal",
+    "Cálculo de aire con contraste de mallas sobre esta geometría",
+    "Correcciones P13 y caja P14: se reunirán en la revisión de montaje"
+  ],
+  "extremo": {
+    "x_mm": [
+      0,
+      25
+    ],
+    "z_mm": [
+      90,
+      200
+    ],
+    "ventana_y_mm": [
+      16,
+      224
+    ],
+    "panal_x_mm": [
+      1,
+      25
+    ],
+    "mitad_y_mm": 120,
+    "ranuras_vidrio": [
+      [
+        [
+          1,
+          3,
+          117
+        ],
+        [
+          24.5,
+          4.5,
+          90
+        ]
+      ],
+      [
+        [
+          1,
+          3,
+          117
+        ],
+        [
+          24.5,
+          232.5,
+          90
+        ]
+      ],
+      [
+        [
+          1,
+          231,
+          3
+        ],
+        [
+          24.5,
+          4.5,
+          207
+        ]
+      ]
+    ]
+  },
+  "panal": {
+    "centro_y_mm": 120,
+    "paso_y_mm": 9.8,
+    "columnas_por_lado": 10,
+    "ancho_celda_mm": 8.7,
+    "origen_z_mm": 93,
+    "paso_z_mm": 9.45,
+    "filas": 11,
+    "alto_celda_mm": 8.35,
+    "nota": "Celdas y paso de M12, ahora a todo el fondo del extremo (24 mm) y en 21 columnas simétricas respecto al plano medio, como pide E1 de A13."
+  },
+  "cartucho": {
+    "ranura_mm": 9.0,
+    "holgura_mm": 0.15,
+    "lamina_mm": 4.0,
+    "aleta_mm": 1.1,
+    "pie_alto_mm": 4.0,
+    "holgura_superior_mm": 0.2,
+    "espiga": {
+      "exterior_mm": 4.4,
+      "interior_mm": 2.4,
+      "longitud_mm": 8
+    },
+    "conducto_pie_mm": 2.0,
+    "conducto_lateral_mm": 1.6,
+    "casquillo": {
+      "exterior_mm": 4.2,
+      "longitud_mm": 4
+    },
+    "paso_tubo_placa_mm": 6.6,
+    "taladro_maximo_mm": 2.4,
+    "taladro_minimo_mm": 1.0,
+    "redondeo_taladro_mm": 0.05,
+    "nota": "Lámina de alimentación de 4 mm que hace de pared de la columna de agujas, con aletas en los planos de las paredes del panal. Cada salida tiene su espiga bajo el cartucho, un taladro vertical en la lámina y un casquillo donde se pega la aguja."
+  },
+  "cartuchos": [
+    {
+      "id": "cartucho_lateral_1",
+      "columna": -7,
+      "lado_lamina": -1,
+      "agujas": [
+        {
+          "ramal": "T1",
+          "fila": 4,
+          "x_mm": 6.5
+        }
+      ]
+    },
+    {
+      "id": "cartucho_central",
+      "columna": 0,
+      "lado_lamina": 1,
+      "agujas": [
+        {
+          "ramal": "T2",
+          "fila": 2,
+          "x_mm": 6.5
+        },
+        {
+          "ramal": "T3",
+          "fila": 5,
+          "x_mm": 13.25
+        },
+        {
+          "ramal": "T4",
+          "fila": 8,
+          "x_mm": 20
+        }
+      ]
+    },
+    {
+      "id": "cartucho_lateral_2",
+      "columna": 7,
+      "lado_lamina": 1,
+      "agujas": [
+        {
+          "ramal": "T5",
+          "fila": 4,
+          "x_mm": 6.5
+        }
+      ]
+    }
+  ],
+  "aguja": {
+    "exterior_mm": 2.5,
+    "interior_mm": 2.0,
+    "asiento_mm": 2.6,
+    "punta_x_mm": 27,
+    "clasificacion": "supuesta: tubo comercial de acero inoxidable de 2,5 × 0,25 mm cortado a medida y pegado en su casquillo; sin soldar",
+    "nota": "El interior de 2 mm conserva la boca de N4 y A14: mismo caudal, misma velocidad de salida."
+  },
+  "tapa": {
+    "x_tornillo_mm": 7.5,
+    "z_tuerca_mm": 196.5,
+    "longitud_tornillo_mm": 20,
+    "columnas_bloque": [
+      -9,
+      -2,
+      2,
+      9
+    ],
+    "pestana_mm": [
+      1,
+      8,
+      9
+    ],
+    "nota": "Los cuatro tornillos de las tapas ya no caben en el colector de M12, que desaparece. Cada uno entra en una celda de la fila superior que queda maciza; la tuerca entra por delante, como en M12, y la tapa la tapa con su pestaña."
+  },
+  "suelo": {
+    "piezas": [
+      "suelo_camara_1_1",
+      "suelo_camara_1_2"
+    ],
+    "parches": [
+      {
+        "id": "subida_ampliada",
+        "motivo": "Tres tubos de Ø6 tienen que subir juntos al cartucho central: la abertura de 18 mm de la subida pasa a 22 mm (X = 2–24).",
+        "ruta": [
+          "geometria",
+          "cuerpos",
+          {
+            "id": "suelo_camara"
+          },
+          "etapas",
+          0,
+          "resta",
+          0
+        ],
+        "valor": [
+          [
+            22,
+            208,
+            6
+          ],
+          [
+            2,
+            16,
+            85
+          ]
+        ]
+      },
+      {
+        "id": "taladros_d1_cerrados",
+        "motivo": "Los tres taladros de tubo de D1 en X = 32 quedan sin uso y comunicarían la cámara con la base, ahora abierta por la toma.",
+        "ruta": [
+          "geometria",
+          "cuerpos",
+          {
+            "id": "suelo_camara"
+          },
+          "etapas",
+          0,
+          "resta_cilindros"
+        ],
+        "valor": [
+          [
+            5.3,
+            6,
+            [
+              200,
+              12,
+              85
+            ]
+          ],
+          [
+            5.3,
+            6,
+            [
+              200,
+              228,
+              85
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "pasos_mastiles_cerrados",
+        "motivo": "Los cinco pasos de tubo de Ø6,8 de los mástiles retirados se cierran.",
+        "ruta": [
+          "geometria",
+          "cuerpos",
+          {
+            "id": "suelo_camara"
+          },
+          "etapas",
+          7,
+          "resta_cilindros"
+        ],
+        "valor": []
+      },
+      {
+        "id": "tornillos_mastiles_retirados",
+        "motivo": "Sin mástiles, sus seis tornillos al suelo desaparecen y sus taladros se cierran.",
+        "ruta": [
+          "geometria",
+          "cuerpos",
+          {
+            "id": "suelo_camara"
+          },
+          "etapas",
+          4,
+          "uniones"
+        ],
+        "valor": [
+          "luces_a_suelo"
+        ]
+      },
+      {
+        "id": "union_mastiles_retirada",
+        "borrar": true,
+        "ruta": [
+          "geometria",
+          "uniones",
+          {
+            "grupo": "mastiles_a_suelo"
+          }
+        ]
+      }
+    ]
+  },
+  "tubos": {
+    "interior_mm": 4.0,
+    "exterior_mm": 6.0,
+    "radio_curva_mm": 8,
+    "margen_mm": 0.25,
+    "clasificacion": "Silicona de 4 × 6 mm como en M12; recorridos nuevos desde las salidas registradas del distribuidor",
+    "rutas": {
+      "T1": [
+        [
+          52,
+          75,
+          64
+        ],
+        [
+          52,
+          51.4,
+          64
+        ],
+        [
+          6.5,
+          51.4,
+          64
+        ],
+        [
+          6.5,
+          51.4,
+          92.5
+        ]
+      ],
+      "T2": [
+        [
+          64,
+          75,
+          64
+        ],
+        [
+          64,
+          62,
+          64
+        ],
+        [
+          64,
+          62,
+          44
+        ],
+        [
+          6.5,
+          62,
+          44
+        ],
+        [
+          6.5,
+          120,
+          44
+        ],
+        [
+          6.5,
+          120,
+          92.5
+        ]
+      ],
+      "T3": [
+        [
+          76,
+          75,
+          64
+        ],
+        [
+          76,
+          62,
+          64
+        ],
+        [
+          76,
+          62,
+          32
+        ],
+        [
+          13.25,
+          62,
+          32
+        ],
+        [
+          13.25,
+          120,
+          32
+        ],
+        [
+          13.25,
+          120,
+          92.5
+        ]
+      ],
+      "T4": [
+        [
+          88,
+          75,
+          64
+        ],
+        [
+          88,
+          62,
+          64
+        ],
+        [
+          88,
+          62,
+          20
+        ],
+        [
+          20,
+          62,
+          20
+        ],
+        [
+          20,
+          120,
+          20
+        ],
+        [
+          20,
+          120,
+          92.5
+        ]
+      ],
+      "T5": [
+        [
+          100,
+          75,
+          64
+        ],
+        [
+          100,
+          62,
+          64
+        ],
+        [
+          100,
+          62,
+          8
+        ],
+        [
+          6.5,
+          62,
+          8
+        ],
+        [
+          6.5,
+          188.6,
+          8
+        ],
+        [
+          6.5,
+          188.6,
+          92.5
+        ]
+      ]
+    }
+  },
+  "toma_servicio": {
+    "abertura_mm": [
+      [
+        3,
+        202,
+        50
+      ],
+      [
+        0,
+        19,
+        25
+      ]
+    ],
+    "nota": "La toma frontal de la base que alimentaba la subida de M12 queda libre: por ella se sueltan los tubos de las espigas antes de sacar un cartucho. Acceso de mano supuesto; sólo se comprueba que no hay piezas en el pasillo."
+  },
+  "criterios": {
+    "pared_minima_mm": 0.8,
+    "desviacion_maxima_a14_mm": 2.0,
+    "interferencia_mm3": 0.02,
+    "paso_barrido_mm": 0.25
+  },
+  "retiradas": {
+    "piezas": [
+      "plenum_entrada_1",
+      "plenum_entrada_2",
+      "tapa_entrada_1",
+      "tapa_entrada_2",
+      "conducto_entrada_1",
+      "conducto_entrada_2",
+      "suelo_camara_1_1",
+      "suelo_camara_1_2",
+      "mastil_boquillas_1",
+      "mastil_boquillas_2",
+      "mastil_boquillas_3",
+      "guia_tubo_1_45",
+      "guia_tubo_2_25",
+      "guia_tubo_2_55",
+      "guia_tubo_2_80",
+      "guia_tubo_3_45",
+      "tapa_guia_1_45",
+      "tapa_guia_2_25",
+      "tapa_guia_2_55",
+      "tapa_guia_2_80",
+      "tapa_guia_3_45",
+      "boquilla_1_45",
+      "boquilla_2_25",
+      "boquilla_2_55",
+      "boquilla_2_80",
+      "boquilla_3_45"
+    ],
+    "prefijos_referencias": [
+      "ref_fijacion_tapa_entrada_",
+      "ref_fijacion_entrada_",
+      "ref_fijacion_mastil_",
+      "ref_fijacion_guia_",
+      "ref_recorrido_T1",
+      "ref_recorrido_T2",
+      "ref_recorrido_T3",
+      "ref_recorrido_T4",
+      "ref_recorrido_T5"
+    ],
+    "nota": "Las piezas que sustituye P15 y las que la variante CELDA de A14 retira, con sus herrajes y las reservas de recorrido de los tubos de M12."
+  },
+  "fuentes": [
+    {
+      "ruta": "cad/analizar_niebla_n3.py",
+      "sha256": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504"
+    },
+    {
+      "ruta": "cad/analizar_reparto_c3.py",
+      "sha256": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117"
+    },
+    {
+      "ruta": "cad/base_suelo_parametricos_p9.py",
+      "sha256": "89abf5ec2788a7bd22b7a8f1a9fd7a53c2ddb8a44f63ba7e29bc079048948986"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "cad/extremos_parametricos_p8.py",
+      "sha256": "a9a79aae250f216f7819d4e3dc737cf690195c2211b035c3f4ba46e4d34629d3"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "data/base-suelo-parametricos-p9.json",
+      "sha256": "f225135d18fedde77919e04cce561942140fd8fab8d2e78dfdb41ea9ec122fc4"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "data/peine-trazas-a14.json",
+      "sha256": "ba9c4bff586551c6a3cf139fc7a28abb0decd49940b479ddf43f5c26c67c4caa"
+    },
+    {
+      "ruta": "data/revision-circuito-a13.json",
+      "sha256": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    }
+  ]
+}

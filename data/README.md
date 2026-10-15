@@ -246,6 +246,10 @@ Circuito A12 y ficha de Maisto 31391 con dimensiones comerciales discrepantes. [
 
 [revision-circuito-a13.json](revision-circuito-a13.json) declara las cuatro variantes (envolventes de paso, recortes y elementos en mm), la condición de cribado y sus criterios; hereda física, malla y numérica de `circuito-aire-a12.json`, fijado por huella, y toma del proyecto las dos cifras nominales del ventilador. Medidas reales en `null`. [Guía A13](../docs/47-revision-circuito-aire-a13.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
 
+## Entrada con agujas CELDA C3-P15
+
+[entrada-celdas-p15.json](entrada-celdas-p15.json) define en mm del mundo el extremo de entrada (ventana de E1, que se comprueba contra A13), la retícula del panal, los cartuchos con la columna, el lado de la lámina, la fila y la X de cada aguja, la aguja comercial supuesta, las celdas macizas de los tornillos de las tapas, los parches a la copia de la configuración de P9 y los recorridos de los tubos. Fija por huella el catálogo y el GLB de M12, P9, A13, A14 y la red N4; al cambiar una entrada hay que revisar las huellas y repetir `entrada-celdas`. Medidas reales en `null`: las lecturas van a un registro nuevo. [Guía P15](../docs/60-entrada-celdas-c3-p15.md). No sustituye M12/E1, fabricación sin liberar y niebla OFF.
+
 ## Caja modular paramétrica C3-P14
 
 [caja-modular-p14.json](caja-modular-p14.json) define carcasa, tapa y refuerzos del registro en coordenadas locales de la caja M12. Fija por huella P11, P12, Q8, fichas, generadores y las mallas M12 que consume; al cambiar una entrada hay que revisar las huellas y repetir `caja-modular`. Conserva las medidas reales como `null`: las lecturas van a un registro nuevo. [Guía P14](../docs/59-caja-modular-c3-p14.md). Módulos y bornas supuestos; no sustituye M12/E1, fabricación sin liberar y niebla OFF.

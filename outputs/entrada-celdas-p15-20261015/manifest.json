@@ -1,0 +1,337 @@
+{
+  "revision": "C3-P15",
+  "archivos": [
+    {
+      "ruta": "cad/analizar_niebla_n3.py",
+      "sha256": "7bc6ea6064e1023a407a6640ea74ace0d83363eb0b1de898499da43b1c814504"
+    },
+    {
+      "ruta": "cad/analizar_reparto_c3.py",
+      "sha256": "f3f8375fc902f6cdd8a9c73ef61c27acaef23bb66c7894e5796b69a8bb78c117"
+    },
+    {
+      "ruta": "cad/base_suelo_parametricos_p9.py",
+      "sha256": "89abf5ec2788a7bd22b7a8f1a9fd7a53c2ddb8a44f63ba7e29bc079048948986"
+    },
+    {
+      "ruta": "cad/boquillas_parametricas.py",
+      "sha256": "655adec940d2ef3d02a56983d0475919194deb767959300a4d9a7bf77416b577"
+    },
+    {
+      "ruta": "cad/campana_parametrica.py",
+      "sha256": "f9d6f9c0c9b7add5c64b970d8223f8db09d3087447ad5d54caa06b61e0365599"
+    },
+    {
+      "ruta": "cad/conjunto_parametrico_p4.py",
+      "sha256": "ed00f60aa77de7393c248c068025b2ecee08f901e5a242899773e42737bcab62"
+    },
+    {
+      "ruta": "cad/distribuidor_parametrico_p5.py",
+      "sha256": "3a7553471acb5f43611b937b69e040e81c923bcb46d16b272748358def6752b2"
+    },
+    {
+      "ruta": "cad/entrada_celdas_p15.py",
+      "sha256": "b41b5791e6f01facbc662d7b4948d724eff7005f9179bb408e9659f890547e35"
+    },
+    {
+      "ruta": "cad/extremos_parametricos_p8.py",
+      "sha256": "a9a79aae250f216f7819d4e3dc737cf690195c2211b035c3f4ba46e4d34629d3"
+    },
+    {
+      "ruta": "cad/mastiles_parametricos_p7.py",
+      "sha256": "2fa633973e48724398443f8c26638f949c7c07e8abf4660bafa2c8f4359f83a6"
+    },
+    {
+      "ruta": "cad/proyecto.py",
+      "sha256": "357fd8ecc0780743c87ad37401569b326f82911f46fca0c9c9fba8338a66e069"
+    },
+    {
+      "ruta": "cad/recorridos_c3.py",
+      "sha256": "cebfadde2af3901d4f677b64f9aa261cc84fe489294c8c93fa18ed2715fb2339"
+    },
+    {
+      "ruta": "cad/requirements-piloto.lock.txt",
+      "sha256": "34fc8cc23456021c271023a5a152cc1cb618e468b05af4d4d1650478f105e36c"
+    },
+    {
+      "ruta": "cad/requirements-piloto.txt",
+      "sha256": "4ffa0bf986ed782fc2d246f2c1c3fb74ed5dc2b1249cb1b237a0e99681596372"
+    },
+    {
+      "ruta": "cad/soportes_parametricos_p6.py",
+      "sha256": "25ad8fb8e213400a85d36ac57549c49be6ce276b083cea8fc2bb4602a7592bf4"
+    },
+    {
+      "ruta": "data/base-suelo-parametricos-p9.json",
+      "sha256": "f225135d18fedde77919e04cce561942140fd8fab8d2e78dfdb41ea9ec122fc4"
+    },
+    {
+      "ruta": "data/c3-niebla-cad.json",
+      "sha256": "74e47e5e159395c6b3a8f269034454210387d6e9cb364e4dcc981573e20d5c25"
+    },
+    {
+      "ruta": "data/c3-niebla-n3.json",
+      "sha256": "cecdc0c7cc01a663d2b29a4e5502987c0d4937e64115e0e3898028f199284515"
+    },
+    {
+      "ruta": "data/entrada-celdas-p15.json",
+      "sha256": "62aff72f81930a2679bbe4a3a3448aced46671cd08eb8c6d4db9c61a2e17f77d"
+    },
+    {
+      "ruta": "data/peine-trazas-a14.json",
+      "sha256": "ba9c4bff586551c6a3cf139fc7a28abb0decd49940b479ddf43f5c26c67c4caa"
+    },
+    {
+      "ruta": "data/revision-circuito-a13.json",
+      "sha256": "ac7e49667ade9e677e224b105f796ce80f3100d3e0def3c28d03e090db37b122"
+    },
+    {
+      "ruta": "docs/60-entrada-celdas-c3-p15.md",
+      "sha256": "deb4db3559ab856607010c211f45b2eb27299c6db0b2ea4fdaa0c3f09c891ef9"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/3d/vitrina-ensamblada.glb",
+      "sha256": "d28f3d0d4860186dd0f6c2e083d9c7cad708df991944fca17e4a4527a2cf4e68"
+    },
+    {
+      "ruta": "outputs/c3-entrada-boquillas-20261007/catalogo.json",
+      "sha256": "5cab2de5f3848d03e65798e2d4fcc3e2adf2ab36d00ce4e7bb142d4f8eef7b76"
+    },
+    {
+      "ruta": "outputs/c3-niebla-20261007/analisis-niebla.json",
+      "sha256": "6c7a766f298272d1fafe117dd5993b7471bb60fbfd9fb5f47a813febf8d488a6"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/INFORME.md",
+      "sha256": "9b84b863e77d4903217ed8c229d7c0e81aa11f6f378da1ee1bb8ee026713b92d"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/LEEME.md",
+      "sha256": "deb4db3559ab856607010c211f45b2eb27299c6db0b2ea4fdaa0c3f09c891ef9"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T1.step",
+      "sha256": "d305223a707c5e291f7c0c736ba37b980e9c408493264ed37d1f2ad19164152e"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T1.stl",
+      "sha256": "f64c03ef42dca6df86f52b53ded38b8519278b3d05a56b43821fb1589778efb8"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T2.step",
+      "sha256": "5fe50bebfe9006ada9be9b9a4c70e23d70a435e288de7b77f49fa2c46e762964"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T2.stl",
+      "sha256": "e5012c5604a6dbb8d667b1f7406c5cb0d22ac5b3bc68e6d678d178b45b00ca92"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T3.step",
+      "sha256": "65dd47458d4777c29bf99014fdf250bcba1466ec524147ecb259ac5e34beabdd"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T3.stl",
+      "sha256": "e3a8dfb4af87e4874491ab69a4f6bd132852827e309aad0e0d98280a50c85f8e"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T4.step",
+      "sha256": "81ff9142a6798636680e1c40131f1a82abc4f665d42d85140d212317b2a5d8ee"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T4.stl",
+      "sha256": "87552df461637c0433356ec78ca228b4f76ec6a5464eba7faa890b48ed6436a0"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T5.step",
+      "sha256": "b366610633b3bf277852684437fcccce9e3d7738e2393ad6aa05214fc1bb3e82"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/aguja_T5.stl",
+      "sha256": "c664903cb7260c9ca5c64d37f4407fead6f01597119a36fb847d8c7978e33699"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho-central.svg",
+      "sha256": "8c04fe63b419b753193a28de858a7fb350464a0386ee0c1298ce0078eb7450d2"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho_central.step",
+      "sha256": "f58571aa15960969709075312d604e5d096d0af865dde589dab42e3b417f7c29"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho_central.stl",
+      "sha256": "4cd89474599edc59f3c83cbc3a31c0e84402c500828ce5a48c42754436c66507"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho_lateral_1.step",
+      "sha256": "d53eb22c310225f994c1be4f3472e6e77922f54cb74bd9966c4fe798d0bfd078"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho_lateral_1.stl",
+      "sha256": "ff405f7e89ba386d645847c4f8a3882a33c8d606ca14cac7d223caf35736b90f"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho_lateral_2.step",
+      "sha256": "04bffcab6c5c194486a84e25f2265133a88672061d37e979b04ceb1dd1d288ce"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/cartucho_lateral_2.stl",
+      "sha256": "4088d6a04d006ae25c43cd20f21d6aedcde33c167663c62e6db6f8cba46e9b4c"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/entrada-celdas.glb",
+      "sha256": "c2477b4a4c15023ff4e5cf54930e6efbbd6732817e06de26f1fa612a2293abec"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/entrada_frontal_1.step",
+      "sha256": "a0a76ebe1974b165a6d37490973836d6f80646e26b896a8b6a30df216722a4f0"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/entrada_frontal_1.stl",
+      "sha256": "7b3dafbe82bebc99629d4a5a2ca52e75800696a54bc08529b52c8b146f28a9e6"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/entrada_frontal_2.step",
+      "sha256": "aba81422ace3505aa8f8ccd68ee051e169fe38ae2e3477e9fec54bb4ace779cb"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/entrada_frontal_2.stl",
+      "sha256": "cc50969e2f2b3c896204ba8a6b1d26be19ad6bba2a29627eda8b8aacd88431e6"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/pruebas-fallos.txt",
+      "sha256": "d37dd720508c58a96126ed552ac06b4fe1c01faa9bca6815c26513ccca929432"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/pruebas.txt",
+      "sha256": "4b9d9e747168746f67a2c69465da9f947e7819d3d27a4c4a6d7a21947dfe84c6"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/reconstruccion.txt",
+      "sha256": "32c09adf2f5f7dc55a7271cc7dbc70c799e6b104b476005c34cb8167002876cf"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/reparto-caudal.json",
+      "sha256": "10f3d647daa9e9fa136e648d999f9f361faf7a568c90edda341199075387a52c"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/suelo_camara_1_1.step",
+      "sha256": "7e57b7f46b20b50e74ca2c7526759b555f4954986e8f1e86831293a989cb961f"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/suelo_camara_1_1.stl",
+      "sha256": "2bd9babe2913a0f4ff11259e0357241c9020ae88fb9b6a15e593a18265b2a84e"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/suelo_camara_1_2.step",
+      "sha256": "13299c8eac21314173ebb6daeab6457a81b945488ca1ce826ff7e255d1d14248"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/suelo_camara_1_2.stl",
+      "sha256": "c11e874f2ba3d1d3a196f30b5f7c0273c63725a3726bb81dd7ac9aec55f38473"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tapa_frontal_1.step",
+      "sha256": "d4286252fb8f1c90fdfc55b55e3e9bc1dfa5636a0bb14e5a9729e4146aeb9570"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tapa_frontal_1.stl",
+      "sha256": "44034efed9403e9202e78cb0868ace5de23bb00dd03a7e8b3790a1ee8db91569"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tapa_frontal_2.step",
+      "sha256": "28617805e7bcd6710bcced4d240110b43225b2b4609878b358f4267b12bc6bd3"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tapa_frontal_2.stl",
+      "sha256": "f479ffbeb6343d15d47732fa5452c8e6f135b9d12c312ee2daa3ced4fb96f976"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_1_1.step",
+      "sha256": "e2dee7270d06c0850660eee0600cd6611cf3290fb9ce418b65da74d157915bb5"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_1_1.stl",
+      "sha256": "51f928b77dc2ed5562acbc112322f30fbae66844d1f04e07653ae12c7a52d9a9"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_1_2.step",
+      "sha256": "25b19c34a6b5ed5e96118cdc0b3e450bc56efe7abb6e0edc8cbdb6118240cdf1"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_1_2.stl",
+      "sha256": "c3ef2d91b0949714e11dad48b5a1f994857ad9c973b533a3a424ca476c03eaad"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_2_1.step",
+      "sha256": "972b996f61425141c765bacab6667088ce2b5d68f39c8208c5d4ad0b9e88d3c5"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_2_1.stl",
+      "sha256": "18e69209fdba63bc9e799649b9ce883eda74738c0482d1bd9430c2bb7e258889"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_2_2.step",
+      "sha256": "7486df25055512e4c3c999230676745dafcb7e431f0f07430502d6cd0c43d30e"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tornillo_tapa_frontal_2_2.stl",
+      "sha256": "b2ca8c39718c6c4d36f8b9c8631d0a098f0d973dd9fa737519e09169c33dd88f"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tubos-planta.svg",
+      "sha256": "c2a0f6c2ab4297eacdb1fbf104b2dc792002251bfa911e966545d17164342008"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_1_1.step",
+      "sha256": "d2a76938122b943edaa4a912f5e87d44da97bb922c601a114c651ef41bb4bfaf"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_1_1.stl",
+      "sha256": "98feae136c2420525b9748ca54ca2b21415da806c7707a4780524c9e6973d721"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_1_2.step",
+      "sha256": "689be3f003eceaa010a7737e08992fd4bbf3492a8e94e7a232c93be22edce165"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_1_2.stl",
+      "sha256": "104793dd4a59709a01afe9b8d4d4afa455c8d3bc54c037a1920e2d6db1eeb55a"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_2_1.step",
+      "sha256": "51d9fb9454667a271cae581012dd5cfa681a797440b09478c698db3f70721c1c"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_2_1.stl",
+      "sha256": "99ce19300e7e680437335cedef3fa1191c668b7a6c223813ef2bb7aef44f81ce"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_2_2.step",
+      "sha256": "c88e83c5b74f3555e26ffa5c3027f0975c967b44a7ea2824963737e3d1ff675d"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/tuerca_tapa_frontal_2_2.stl",
+      "sha256": "ebce1ede4747c26bb43e552333fd3f13cfc19481a49dee4e9731fbf136a304dd"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/verificacion-entrada.json",
+      "sha256": "684dc58dee51e594f644ebfca6b567d63a11a4be3540123366c6392983e1c375"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/verificacion-fallos.json",
+      "sha256": "ba1acf6a7a0ff8e29da2641447befa3e5e8fb15e691be4710f4644b281f713dc"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/verificacion-flujo.json",
+      "sha256": "094b505c64b0e82de99221027b0e98fd38f2734aba5960a1d173a6470bb16983"
+    },
+    {
+      "ruta": "outputs/entrada-celdas-p15-20261015/vista-frontal.svg",
+      "sha256": "de7a92d5914ae9943b305f454cab3631049b59e0eafa9c9a8a3e7e630b4399e7"
+    },
+    {
+      "ruta": "tests/entrada_p15_test.py",
+      "sha256": "a265014a02d61e23e130f797a05b82f652258dcc2b20f54726c4c86f4ce768a3"
+    }
+  ]
+}

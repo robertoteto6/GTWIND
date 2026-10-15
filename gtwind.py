@@ -154,6 +154,20 @@ def current_status():
             electronica_candidata='C3-Q8', piezas_parametricas=5, medidas_de_modulos='supuestas',
             sustituye_montaje=False, niebla='OFF',
             estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
+    if 'entrada_celdas_candidata' in active:
+        # E1S1 inlet end with the A14 CELDA needles in removable cartridges.
+        candidate = read(checked_path(active['entrada_celdas_candidata']['configuracion']))
+        check_sources(candidate['fuentes'])
+        if (candidate['revision'] != 'C3-P15' or candidate['referencia'] != result['mecanica']
+                or candidate['electronica'] != result['electronica'] or candidate['soporte_salidas'] != 'A14-C3 CELDA'
+                or any(candidate[k] is not False for k in ('sustituye_montaje', 'fabricacion_liberada', 'niebla_habilitada'))):
+            raise ValueError('C3-P15 debe conservar M12/E1 y permisos OFF')
+        proof = ROOT / candidate['salida'] / 'verificacion-flujo.json'
+        result['entrada_celdas_candidata'] = dict(revision='C3-P15', fuentes_verificadas=True,
+            circuito_aire=candidate['circuito_aire'], soporte_salidas=candidate['soporte_salidas'],
+            agujas=sum(len(c['agujas']) for c in candidate['cartuchos']), miniatura='sin medir',
+            sustituye_montaje=False, niebla='OFF',
+            estado_verificacion=read(proof)['resultado'] if proof.exists() else 'pendiente')
     for key, proof_name in (('estudio_circuito_aire', 'verificacion-cfd.json'),
                             ('estudio_revision_circuito', 'verificacion-cribado.json'),
                             ('estudio_peine_trazas', 'verificacion-cribado.json'),
@@ -506,6 +520,7 @@ ACTIONS = {
     'arnes-modular': ('C3-P12', 'arnes_modular_p12', False, True),
     'correcciones-estructurales': ('C3-P13', 'correcciones_estructurales_p13', False, True),
     'caja-modular': ('C3-P14', 'caja_modular_p14', False, True),
+    'entrada-celdas': ('C3-P15', 'entrada_celdas_p15', False, True),
     'simulacion-m12': ('A9-C3', 'simulacion_m12_a9', True, False),
     'mejora-trazas': ('A10-C3', 'mejora_trazas_a10', True, False),
     'orientacion-trazas': ('A11-C3', 'orientacion_trazas_a11', True, False),

@@ -203,6 +203,10 @@ Generación del dominio, casos nativos y controles del diagnóstico CFD A12. [Gu
 
 `revision_circuito_a13.py` construye las variantes de paso sobre el dominio de A12, prepara y calcula sus casos con caudal impuesto en la descarga y compara presión y reparto; `visor_revision_a13.html` es la plantilla del comparador local. [Guía A13](../docs/47-revision-circuito-aire-a13.md). Vale lo que diga el registro de comprobaciones actual; M12/N4 y E1 siguen vigentes, sin diseño seleccionado, fabricación sin liberar y niebla OFF.
 
+## Entrada con agujas CELDA C3-P15
+
+`entrada_celdas_p15.py` construye como sólidos analíticos las dos mitades del extremo de entrada de E1S1, sus tapas y los tres cartuchos de agujas, y reconstruye con `base_suelo_parametricos_p9.py` las dos losas delanteras del suelo a partir de una copia parcheada de la configuración de P9. Calcula con las funciones de N3 los taladros que equilibran las cinco salidas y comprueba exportación, encaje contra el GLB de M12 y sus cables, celdas, paredes, conductos, tuercas, tubos y extracción de tapas y cartuchos. `python3 gtwind.py entrada-celdas --reproducir` ejecuta pruebas de fallos y reconstrucción en carpetas temporales. [Guía P15](../docs/60-entrada-celdas-c3-p15.md). Agujas y tubos supuestos, miniatura sin medir; no sustituye M12/E1, fabricación sin liberar y niebla OFF.
+
 ## Caja modular paramétrica C3-P14
 
 `caja_modular_p14.py` reconstruye carcasa, tapa y registro como sólidos analíticos y exporta también las placas P11. Comprueba recarga STEP/STL, paridad GLB, refuerzos, doce trayectorias de tuerca, encaje M12, mantenimiento local y recálculos completos de alojamiento y arnés. `python3 gtwind.py caja-modular --reproducir` ejecuta pruebas de fallos y reconstrucción en carpetas temporales. [Guía P14](../docs/59-caja-modular-c3-p14.md). Módulos y bornas supuestos; no sustituye M12/E1, fabricación sin liberar y niebla OFF.

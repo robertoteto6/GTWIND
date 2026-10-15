@@ -1,0 +1,1 @@
+{"revision": "C3-P15", "resultado": "superado", "piezas": 9, "agujas": 5, "evidencia": "Exportaciones recargadas y sondas independientes; cero ensayos físicos"}

@@ -1,0 +1,76 @@
+{
+  "revision": "C3-P15",
+  "resultado": "superado",
+  "casos": [
+    {
+      "caso": "control",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": false,
+      "error": null
+    },
+    {
+      "caso": "fuente_alterada",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Fuente cambiada o ausente: data/peine-trazas-a14.json"
+    },
+    {
+      "caso": "fabricacion_liberada",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "P15 referencias o permisos incompatibles: fabricacion_liberada"
+    },
+    {
+      "caso": "lectura_en_configuracion",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "P15: lecturas en configuración sin registro"
+    },
+    {
+      "caso": "ranura_ancha",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Pared por debajo de 0,8 mm: {\"ranura_a_celda\": 0.65}"
+    },
+    {
+      "caso": "taladro_grueso",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Pared por debajo de 0,8 mm: {\"taladro_mayor\": 0.6}"
+    },
+    {
+      "caso": "aguja_lejos_de_a14",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Salida alejada de A14: T3"
+    },
+    {
+      "caso": "tubo_contra_placa",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Tubo P15 bloqueado: [{\"tubo\": \"T4\", \"obstaculo\": \"ref_fijacion_base_5_1_tuerca\", \"volumen_mm3\": 43.843}, {\"tubo\": \"T4\", \"obstaculo\": \"ref_fijacion_base_5_1_tornillo\", \"volumen_mm3\": 41.7276}, {\"tubo\": \"T4\", \"obstaculo\": \"placa_union_base_5\", \"volumen_mm3\": 332.157}, {\"tubo\": \"T2\", \"obstaculo\": \"tubo_T4\", \"volumen_mm3\": 1230.0486}]"
+    },
+    {
+      "caso": "suelo_sin_ampliar",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Encaje P15 bloqueado: [{\"pieza\": \"cartucho_central\", \"obstaculo\": \"suelo_camara_1_1\", \"volumen_mm3\": 0.3355}, {\"pieza\": \"cartucho_central\", \"obstaculo\": \"suelo_camara_1_2\", \"volumen_mm3\": 0.3355}]"
+    },
+    {
+      "caso": "tuerca_en_celda",
+      "resultado": "superado",
+      "registro_preservado": true,
+      "fallo_rechazado": true,
+      "error": "Alojamiento de tuerca sin material: tapa_frontal_1_1 0.061"
+    }
+  ]
+}

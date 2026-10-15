@@ -1,0 +1,922 @@
+{
+  "revision": "C3-P15",
+  "resultado": "superado",
+  "piezas_impresas_candidatas": [
+    "cartucho_central",
+    "cartucho_lateral_1",
+    "cartucho_lateral_2",
+    "entrada_frontal_1",
+    "entrada_frontal_2",
+    "suelo_camara_1_1",
+    "suelo_camara_1_2",
+    "tapa_frontal_1",
+    "tapa_frontal_2"
+  ],
+  "referencias_compradas": [
+    "aguja_T1",
+    "aguja_T2",
+    "aguja_T3",
+    "aguja_T4",
+    "aguja_T5",
+    "tornillo_tapa_frontal_1_1",
+    "tornillo_tapa_frontal_1_2",
+    "tornillo_tapa_frontal_2_1",
+    "tornillo_tapa_frontal_2_2",
+    "tuerca_tapa_frontal_1_1",
+    "tuerca_tapa_frontal_1_2",
+    "tuerca_tapa_frontal_2_1",
+    "tuerca_tapa_frontal_2_2"
+  ],
+  "exportaciones": [
+    {
+      "id": "entrada_frontal_1",
+      "volumen_step_mm3": 113305.262,
+      "volumen_stl_mm3": 113305.287,
+      "limites_mm": [
+        [
+          0.0,
+          0.0,
+          90.0
+        ],
+        [
+          25.0,
+          120.0,
+          200.0
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "tapa_frontal_1",
+      "volumen_step_mm3": 29721.31,
+      "volumen_stl_mm3": 29721.353,
+      "limites_mm": [
+        [
+          0.0,
+          0.0,
+          191.0
+        ],
+        [
+          25.0,
+          120.0,
+          210.0
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "entrada_frontal_2",
+      "volumen_step_mm3": 113305.262,
+      "volumen_stl_mm3": 113305.295,
+      "limites_mm": [
+        [
+          0.0,
+          120.0,
+          90.0
+        ],
+        [
+          25.0,
+          240.0,
+          200.0
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "tapa_frontal_2",
+      "volumen_step_mm3": 29721.31,
+      "volumen_stl_mm3": 29721.353,
+      "limites_mm": [
+        [
+          0.0,
+          120.0,
+          191.0
+        ],
+        [
+          25.0,
+          240.0,
+          210.0
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "cartucho_lateral_1",
+      "volumen_step_mm3": 12370.501,
+      "volumen_stl_mm3": 12370.5,
+      "limites_mm": [
+        [
+          1.0,
+          47.05,
+          85.0
+        ],
+        [
+          25.0,
+          55.75,
+          199.8
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "cartucho_central",
+      "volumen_step_mm3": 12157.895,
+      "volumen_stl_mm3": 12157.899,
+      "limites_mm": [
+        [
+          1.0,
+          115.65,
+          85.0
+        ],
+        [
+          25.0,
+          124.35,
+          199.8
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "cartucho_lateral_2",
+      "volumen_step_mm3": 12325.378,
+      "volumen_stl_mm3": 12325.377,
+      "limites_mm": [
+        [
+          1.0,
+          184.25,
+          85.0
+        ],
+        [
+          25.0,
+          192.95,
+          199.8
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "suelo_camara_1_1",
+      "volumen_step_mm3": 50145.279,
+      "volumen_stl_mm3": 50145.419,
+      "limites_mm": [
+        [
+          0.0,
+          0.0,
+          86.0
+        ],
+        [
+          133.133,
+          119.8,
+          90.0
+        ]
+      ],
+      "solidos": 1
+    },
+    {
+      "id": "suelo_camara_1_2",
+      "volumen_step_mm3": 50150.635,
+      "volumen_stl_mm3": 50150.773,
+      "limites_mm": [
+        [
+          0.0,
+          120.2,
+          86.0
+        ],
+        [
+          133.133,
+          240.0,
+          90.0
+        ]
+      ],
+      "solidos": 1
+    }
+  ],
+  "agujas": [
+    {
+      "ramal": "T1",
+      "cartucho": "cartucho_lateral_1",
+      "fila": 4,
+      "x_mm": 6.5,
+      "y_mm": 52.3,
+      "z_mm": 132.05,
+      "y_lamina_mm": 49.05,
+      "y_columna_mm": 51.4,
+      "lado": -1,
+      "taladro_mm": 37.05,
+      "conducto_pie_mm": 2.35,
+      "conducto_lateral_mm": 3.25,
+      "inicio_aguja_x_mm": 7.5,
+      "camara_mm": 1.8,
+      "aguja_mm": 19.5
+    },
+    {
+      "ramal": "T2",
+      "cartucho": "cartucho_central",
+      "fila": 2,
+      "x_mm": 6.5,
+      "y_mm": 119.1,
+      "z_mm": 113.15,
+      "y_lamina_mm": 122.35,
+      "y_columna_mm": 120.0,
+      "lado": 1,
+      "taladro_mm": 18.15,
+      "conducto_pie_mm": 2.35,
+      "conducto_lateral_mm": 3.25,
+      "inicio_aguja_x_mm": 7.5,
+      "camara_mm": 1.8,
+      "aguja_mm": 19.5
+    },
+    {
+      "ramal": "T3",
+      "cartucho": "cartucho_central",
+      "fila": 5,
+      "x_mm": 13.25,
+      "y_mm": 119.1,
+      "z_mm": 141.5,
+      "y_lamina_mm": 122.35,
+      "y_columna_mm": 120.0,
+      "lado": 1,
+      "taladro_mm": 46.5,
+      "conducto_pie_mm": 2.35,
+      "conducto_lateral_mm": 3.25,
+      "inicio_aguja_x_mm": 14.25,
+      "camara_mm": 1.8,
+      "aguja_mm": 12.75
+    },
+    {
+      "ramal": "T4",
+      "cartucho": "cartucho_central",
+      "fila": 8,
+      "x_mm": 20,
+      "y_mm": 119.1,
+      "z_mm": 169.85,
+      "y_lamina_mm": 122.35,
+      "y_columna_mm": 120.0,
+      "lado": 1,
+      "taladro_mm": 74.85,
+      "conducto_pie_mm": 2.35,
+      "conducto_lateral_mm": 3.25,
+      "inicio_aguja_x_mm": 21.0,
+      "camara_mm": 1.8,
+      "aguja_mm": 6.0
+    },
+    {
+      "ramal": "T5",
+      "cartucho": "cartucho_lateral_2",
+      "fila": 4,
+      "x_mm": 6.5,
+      "y_mm": 187.7,
+      "z_mm": 132.05,
+      "y_lamina_mm": 190.95,
+      "y_columna_mm": 188.6,
+      "lado": 1,
+      "taladro_mm": 37.05,
+      "conducto_pie_mm": 2.35,
+      "conducto_lateral_mm": 3.25,
+      "inicio_aguja_x_mm": 7.5,
+      "camara_mm": 1.8,
+      "aguja_mm": 19.5
+    }
+  ],
+  "comparacion_a14": [
+    {
+      "ramal": "T1",
+      "punta_mm": [
+        27,
+        52.3,
+        132.05
+      ],
+      "a14_mm": [
+        27,
+        52.75,
+        131.4
+      ],
+      "desviacion_mm": 0.791
+    },
+    {
+      "ramal": "T2",
+      "punta_mm": [
+        27,
+        119.1,
+        113.15
+      ],
+      "a14_mm": [
+        27,
+        119.45,
+        112.5
+      ],
+      "desviacion_mm": 0.738
+    },
+    {
+      "ramal": "T3",
+      "punta_mm": [
+        27,
+        119.1,
+        141.5
+      ],
+      "a14_mm": [
+        27,
+        119.45,
+        140.9
+      ],
+      "desviacion_mm": 0.695
+    },
+    {
+      "ramal": "T4",
+      "punta_mm": [
+        27,
+        119.1,
+        169.85
+      ],
+      "a14_mm": [
+        27,
+        119.45,
+        169.2
+      ],
+      "desviacion_mm": 0.738
+    },
+    {
+      "ramal": "T5",
+      "punta_mm": [
+        27,
+        187.7,
+        132.05
+      ],
+      "a14_mm": [
+        27,
+        186.15,
+        131.4
+      ],
+      "desviacion_mm": 1.681
+    }
+  ],
+  "conductos": [
+    {
+      "ramal": "T1",
+      "cartucho": "cartucho_lateral_1",
+      "tramos": 5,
+      "interferencia_mm3": 0.0
+    },
+    {
+      "ramal": "T2",
+      "cartucho": "cartucho_central",
+      "tramos": 5,
+      "interferencia_mm3": 0.0
+    },
+    {
+      "ramal": "T3",
+      "cartucho": "cartucho_central",
+      "tramos": 5,
+      "interferencia_mm3": 0.0
+    },
+    {
+      "ramal": "T4",
+      "cartucho": "cartucho_central",
+      "tramos": 5,
+      "interferencia_mm3": 0.0
+    },
+    {
+      "ramal": "T5",
+      "cartucho": "cartucho_lateral_2",
+      "tramos": 5,
+      "interferencia_mm3": 0.0
+    }
+  ],
+  "paredes": {
+    "paredes_analiticas_mm": {
+      "entre_celdas": 1.1000000000000014,
+      "ranura_a_celda": 0.95,
+      "entre_filas": 1.0999999999999996,
+      "espiga": 1.0000000000000002,
+      "casquillo": 0.8,
+      "fondo_casquillo": 0.8,
+      "pie": 1.0,
+      "taladro_mayor": 0.8
+    },
+    "ranuras": [
+      {
+        "cartucho": "cartucho_lateral_1",
+        "testigos": 22
+      },
+      {
+        "cartucho": "cartucho_central",
+        "testigos": 22
+      },
+      {
+        "cartucho": "cartucho_lateral_2",
+        "testigos": 22
+      }
+    ],
+    "taladros": [
+      {
+        "ramal": "T1",
+        "taladro_mm": 2.05,
+        "pared_mm": 0.975,
+        "material_fuera_mm3": 0.0
+      },
+      {
+        "ramal": "T2",
+        "taladro_mm": 1.8,
+        "pared_mm": 1.1,
+        "material_fuera_mm3": 0.0
+      },
+      {
+        "ramal": "T3",
+        "taladro_mm": 2.15,
+        "pared_mm": 0.925,
+        "material_fuera_mm3": 0.0
+      },
+      {
+        "ramal": "T4",
+        "taladro_mm": 2.35,
+        "pared_mm": 0.825,
+        "material_fuera_mm3": 0.0
+      },
+      {
+        "ramal": "T5",
+        "taladro_mm": 2.4,
+        "pared_mm": 0.8,
+        "material_fuera_mm3": 0.0
+      }
+    ]
+  },
+  "celdas_regulares_comprobadas": 194,
+  "seccion_abierta": {
+    "ventana_mm2": 22880,
+    "cortes": [
+      {
+        "x_mm": 1.5,
+        "abierta_mm2": 15504.2,
+        "fraccion_abierta": 0.6776
+      },
+      {
+        "x_mm": 8,
+        "abierta_mm2": 15639.4,
+        "fraccion_abierta": 0.6835
+      },
+      {
+        "x_mm": 12,
+        "abierta_mm2": 15427.0,
+        "fraccion_abierta": 0.6743
+      },
+      {
+        "x_mm": 16,
+        "abierta_mm2": 15441.4,
+        "fraccion_abierta": 0.6749
+      },
+      {
+        "x_mm": 20.5,
+        "abierta_mm2": 15603.2,
+        "fraccion_abierta": 0.682
+      },
+      {
+        "x_mm": 24.5,
+        "abierta_mm2": 15419.9,
+        "fraccion_abierta": 0.6739
+      }
+    ],
+    "abierta_minima_mm2": 15419.9,
+    "e1_a13_analitica_mm2": 15981.9,
+    "relacion_minima_e1": 0.9648,
+    "celdas_regulares": 194
+  },
+  "seccion_ocupada_en_camara_mm2": 24.544,
+  "piezas_en_camara": [
+    "aguja_T1",
+    "aguja_T2",
+    "aguja_T3",
+    "aguja_T4",
+    "aguja_T5"
+  ],
+  "tuercas": [
+    {
+      "id": "tapa_frontal_1_1",
+      "recorrido_mm": 12.5,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "tapa_frontal_1_2",
+      "recorrido_mm": 12.5,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "tapa_frontal_2_1",
+      "recorrido_mm": 12.5,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "tapa_frontal_2_2",
+      "recorrido_mm": 12.5,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "extremo_entrada_1_1",
+      "recorrido_mm": 13.0,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "extremo_entrada_1_2",
+      "recorrido_mm": 13.0,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "extremo_entrada_2_1",
+      "recorrido_mm": 13.0,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    },
+    {
+      "id": "extremo_entrada_2_2",
+      "recorrido_mm": 13.0,
+      "interferencia_max_mm3": 0.0,
+      "material_alrededor": 1.0
+    }
+  ],
+  "encaje": {
+    "pares_comprobados": 3862,
+    "interferencias": [],
+    "contactos_de_diseno": [
+      "aguja_T1/cartucho_lateral_1",
+      "aguja_T2/cartucho_central",
+      "aguja_T3/cartucho_central",
+      "aguja_T4/cartucho_central",
+      "aguja_T5/cartucho_lateral_2",
+      "tornillo_tapa_frontal_1_1/entrada_frontal_1",
+      "tornillo_tapa_frontal_1_1/tapa_frontal_1",
+      "tornillo_tapa_frontal_1_2/entrada_frontal_1",
+      "tornillo_tapa_frontal_1_2/tapa_frontal_1",
+      "tornillo_tapa_frontal_2_1/entrada_frontal_2",
+      "tornillo_tapa_frontal_2_1/tapa_frontal_2",
+      "tornillo_tapa_frontal_2_2/entrada_frontal_2",
+      "tornillo_tapa_frontal_2_2/tapa_frontal_2",
+      "tuerca_tapa_frontal_1_1/entrada_frontal_1",
+      "tuerca_tapa_frontal_1_1/tapa_frontal_1",
+      "tuerca_tapa_frontal_1_2/entrada_frontal_1",
+      "tuerca_tapa_frontal_1_2/tapa_frontal_1",
+      "tuerca_tapa_frontal_2_1/entrada_frontal_2",
+      "tuerca_tapa_frontal_2_1/tapa_frontal_2",
+      "tuerca_tapa_frontal_2_2/entrada_frontal_2",
+      "tuerca_tapa_frontal_2_2/tapa_frontal_2"
+    ]
+  },
+  "tubos": [
+    {
+      "ramal": "T1",
+      "longitud_mm": 90.733,
+      "curvas": 2,
+      "radio_curva_mm": 8,
+      "final_mm": [
+        6.5,
+        51.4,
+        92.5
+      ],
+      "espiga_cubierta_mm": 7.5
+    },
+    {
+      "ramal": "T2",
+      "longitud_mm": 183.265,
+      "curvas": 4,
+      "radio_curva_mm": 8,
+      "final_mm": [
+        6.5,
+        120,
+        92.5
+      ],
+      "espiga_cubierta_mm": 7.5
+    },
+    {
+      "ramal": "T3",
+      "longitud_mm": 212.515,
+      "curvas": 4,
+      "radio_curva_mm": 8,
+      "final_mm": [
+        13.25,
+        120,
+        92.5
+      ],
+      "espiga_cubierta_mm": 7.5
+    },
+    {
+      "ramal": "T4",
+      "longitud_mm": 241.765,
+      "curvas": 4,
+      "radio_curva_mm": 8,
+      "final_mm": [
+        20,
+        120,
+        92.5
+      ],
+      "espiga_cubierta_mm": 7.5
+    },
+    {
+      "ramal": "T5",
+      "longitud_mm": 359.865,
+      "curvas": 4,
+      "radio_curva_mm": 8,
+      "final_mm": [
+        6.5,
+        188.6,
+        92.5
+      ],
+      "espiga_cubierta_mm": 7.5
+    }
+  ],
+  "pasillos_toma": [
+    {
+      "ramal": "T1",
+      "pasillo_mm": [
+        [
+          3,
+          46.4,
+          25
+        ],
+        [
+          22,
+          56.4,
+          84.5
+        ]
+      ]
+    },
+    {
+      "ramal": "T2",
+      "pasillo_mm": [
+        [
+          3,
+          115.0,
+          25
+        ],
+        [
+          22,
+          125.0,
+          84.5
+        ]
+      ]
+    },
+    {
+      "ramal": "T3",
+      "pasillo_mm": [
+        [
+          3,
+          115.0,
+          25
+        ],
+        [
+          22,
+          125.0,
+          84.5
+        ]
+      ]
+    },
+    {
+      "ramal": "T4",
+      "pasillo_mm": [
+        [
+          3,
+          115.0,
+          25
+        ],
+        [
+          22,
+          125.0,
+          84.5
+        ]
+      ]
+    },
+    {
+      "ramal": "T5",
+      "pasillo_mm": [
+        [
+          3,
+          183.6,
+          25
+        ],
+        [
+          22,
+          193.6,
+          84.5
+        ]
+      ]
+    }
+  ],
+  "mantenimiento": [
+    {
+      "id": "retirada_tapa_frontal_1",
+      "tramos_mm": [
+        [
+          0.0,
+          0.0,
+          130.0
+        ]
+      ],
+      "posiciones": 521,
+      "paso_mm": 0.25,
+      "obstaculos": 8,
+      "interferencia_max_mm3": 0.0,
+      "estado": "Montaje nominal con vidrio, cubierta y coche presentes; los dos tornillos de la tapa retirados y la junta del extremo despegada, como en P8.",
+      "barrido_continuo": false
+    },
+    {
+      "id": "retirada_tapa_frontal_2",
+      "tramos_mm": [
+        [
+          0.0,
+          0.0,
+          130.0
+        ]
+      ],
+      "posiciones": 521,
+      "paso_mm": 0.25,
+      "obstaculos": 8,
+      "interferencia_max_mm3": 0.0,
+      "estado": "Montaje nominal con vidrio, cubierta y coche presentes; los dos tornillos de la tapa retirados y la junta del extremo despegada, como en P8.",
+      "barrido_continuo": false
+    },
+    {
+      "id": "extraccion_cartucho_lateral_1",
+      "tramos_mm": [
+        [
+          0.0,
+          0.0,
+          9.0
+        ],
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          116.0
+        ]
+      ],
+      "posiciones": 511,
+      "paso_mm": 0.25,
+      "obstaculos": 4,
+      "interferencia_max_mm3": 0.0,
+      "estado": "Tapas, sus tornillos y la junta del extremo retirados; tubos soltados de las espigas desde la toma frontal; vidrio y cubierta presentes.",
+      "barrido_continuo": false
+    },
+    {
+      "id": "extraccion_cartucho_central",
+      "tramos_mm": [
+        [
+          0.0,
+          0.0,
+          9.0
+        ],
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          116.0
+        ]
+      ],
+      "posiciones": 511,
+      "paso_mm": 0.25,
+      "obstaculos": 8,
+      "interferencia_max_mm3": 0.0,
+      "estado": "Tapas, sus tornillos y la junta del extremo retirados; tubos soltados de las espigas desde la toma frontal; vidrio y cubierta presentes.",
+      "barrido_continuo": false
+    },
+    {
+      "id": "extraccion_cartucho_lateral_2",
+      "tramos_mm": [
+        [
+          0.0,
+          0.0,
+          9.0
+        ],
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          116.0
+        ]
+      ],
+      "posiciones": 511,
+      "paso_mm": 0.25,
+      "obstaculos": 4,
+      "interferencia_max_mm3": 0.0,
+      "estado": "Tapas, sus tornillos y la junta del extremo retirados; tubos soltados de las espigas desde la toma frontal; vidrio y cubierta presentes.",
+      "barrido_continuo": false
+    }
+  ],
+  "suelo": [
+    {
+      "id": "suelo_camara_1_1",
+      "volumen_antes_mm3": 51136.67,
+      "volumen_despues_mm3": 50145.28,
+      "material_anadido_mm3": 669.41,
+      "material_retirado_mm3": 1660.8
+    },
+    {
+      "id": "suelo_camara_1_2",
+      "volumen_antes_mm3": 51140.49,
+      "volumen_despues_mm3": 50150.63,
+      "material_anadido_mm3": 670.95,
+      "material_retirado_mm3": 1660.8
+    }
+  ],
+  "retiradas_m12": [
+    "boquilla_1_45",
+    "boquilla_2_25",
+    "boquilla_2_55",
+    "boquilla_2_80",
+    "boquilla_3_45",
+    "conducto_entrada_1",
+    "conducto_entrada_2",
+    "guia_tubo_1_45",
+    "guia_tubo_2_25",
+    "guia_tubo_2_55",
+    "guia_tubo_2_80",
+    "guia_tubo_3_45",
+    "mastil_boquillas_1",
+    "mastil_boquillas_2",
+    "mastil_boquillas_3",
+    "plenum_entrada_1",
+    "plenum_entrada_2",
+    "ref_fijacion_entrada_1_111_tornillo",
+    "ref_fijacion_entrada_1_111_tuerca",
+    "ref_fijacion_entrada_1_25_tornillo",
+    "ref_fijacion_entrada_1_25_tuerca",
+    "ref_fijacion_entrada_2_129_tornillo",
+    "ref_fijacion_entrada_2_129_tuerca",
+    "ref_fijacion_entrada_2_215_tornillo",
+    "ref_fijacion_entrada_2_215_tuerca",
+    "ref_fijacion_guia_1_45_tornillo",
+    "ref_fijacion_guia_1_45_tuerca",
+    "ref_fijacion_guia_2_25_tornillo",
+    "ref_fijacion_guia_2_25_tuerca",
+    "ref_fijacion_guia_2_55_tornillo",
+    "ref_fijacion_guia_2_55_tuerca",
+    "ref_fijacion_guia_2_80_tornillo",
+    "ref_fijacion_guia_2_80_tuerca",
+    "ref_fijacion_guia_3_45_tornillo",
+    "ref_fijacion_guia_3_45_tuerca",
+    "ref_fijacion_mastil_1_1_tornillo",
+    "ref_fijacion_mastil_1_1_tuerca",
+    "ref_fijacion_mastil_1_2_tornillo",
+    "ref_fijacion_mastil_1_2_tuerca",
+    "ref_fijacion_mastil_2_1_tornillo",
+    "ref_fijacion_mastil_2_1_tuerca",
+    "ref_fijacion_mastil_2_2_tornillo",
+    "ref_fijacion_mastil_2_2_tuerca",
+    "ref_fijacion_mastil_3_1_tornillo",
+    "ref_fijacion_mastil_3_1_tuerca",
+    "ref_fijacion_mastil_3_2_tornillo",
+    "ref_fijacion_mastil_3_2_tuerca",
+    "ref_fijacion_tapa_entrada_1_1_tornillo",
+    "ref_fijacion_tapa_entrada_1_1_tuerca",
+    "ref_fijacion_tapa_entrada_1_2_tornillo",
+    "ref_fijacion_tapa_entrada_1_2_tuerca",
+    "ref_fijacion_tapa_entrada_2_1_tornillo",
+    "ref_fijacion_tapa_entrada_2_1_tuerca",
+    "ref_fijacion_tapa_entrada_2_2_tornillo",
+    "ref_fijacion_tapa_entrada_2_2_tuerca",
+    "ref_recorrido_T1",
+    "ref_recorrido_T2",
+    "ref_recorrido_T3",
+    "ref_recorrido_T4",
+    "ref_recorrido_T5",
+    "suelo_camara_1_1",
+    "suelo_camara_1_2",
+    "tapa_entrada_1",
+    "tapa_entrada_2",
+    "tapa_guia_1_45",
+    "tapa_guia_2_25",
+    "tapa_guia_2_55",
+    "tapa_guia_2_80",
+    "tapa_guia_3_45"
+  ],
+  "taladros_mm": {
+    "T1": 2.05,
+    "T2": 1.8,
+    "T3": 2.15,
+    "T4": 2.35,
+    "T5": 2.4
+  },
+  "exterior_vitrina_mm": [
+    400,
+    240,
+    210
+  ],
+  "ensayos_fisicos": 0,
+  "sustituye_montaje": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF"
+}

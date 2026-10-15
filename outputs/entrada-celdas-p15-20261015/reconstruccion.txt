@@ -1,0 +1,11 @@
+{
+  "revision": "C3-P15",
+  "resultado": "superado",
+  "piezas_impresas_candidatas": 9,
+  "agujas": 5,
+  "ensayos_fisicos": 0,
+  "fuentes_y_registros_preservados": true,
+  "reconstruccion_desde_zip": false,
+  "fabricacion_liberada": false,
+  "niebla": "OFF"
+}

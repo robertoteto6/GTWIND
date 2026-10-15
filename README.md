@@ -2,7 +2,7 @@
 
 Una vitrina de sobremesa con un coche deportivo **a escala 1:18** dentro y trazas de niebla que dejan ver cómo pasa el aire real alrededor de su carrocería. Se pulsa un botón en la base, el aire recorre la cámara durante medio minuto y las trazas dibujan su camino sobre el coche. Es primero un prototipo personal, con la posibilidad de convertirlo después en producto. GTWIND es el nombre provisional.
 
-> **Estado, 14 de octubre de 2026.** El proyecto es todavía un diseño digital: no se ha comprado, impreso, montado ni programado nada. La fabricación no está liberada y la niebla está deshabilitada en todos los programas.
+> **Estado, 15 de octubre de 2026.** El proyecto es todavía un diseño digital: no se ha comprado, impreso, montado ni programado nada. La fabricación no está liberada y la niebla está deshabilitada en todos los programas.
 
 ## Estado de un vistazo
 
@@ -12,7 +12,7 @@ Una vitrina de sobremesa con un coche deportivo **a escala 1:18** dentro y traza
 | Electrónica de referencia | **C3-E1**: Arduino Nano ESP32 y placa propia | [28](docs/28-electronica-compacta-c3.md) |
 | Electrónica que se va a construir | **C3-Q8**, candidato elegido por el usuario: módulos comerciales, sin placa propia y sin soldar | [55](docs/55-electronica-modular-c3-q8.md) |
 | Dónde va esa electrónica | **C3-P11**, candidato: bandeja de dos niveles en la caja seca y mandos en el frente de la base; fija la medida máxima de cada módulo y de cada mando. **C3-P12** traza en ella cada cable y fija cuánto deben medir | [56](docs/56-alojamiento-modular-c3-p11.md) · [57](docs/57-arnes-modular-c3-p12.md) |
-| Circuito de aire | **E1S1** de A13, elegido para desarrollar: entrada frontal directa y salida a todo el ancho. A14 sitúa las salidas de humo como agujas en el panal; A15 usa la carrocería real. Aún sin piezas diseñadas | [47](docs/47-revision-circuito-aire-a13.md) · [52](docs/52-peine-de-trazas-a14.md) · [53](docs/53-coche-real-a15.md) |
+| Circuito de aire | **E1S1** de A13, elegido para desarrollar: entrada frontal directa y salida a todo el ancho. A14 sitúa las salidas de humo como agujas en el panal; A15 usa la carrocería real. **C3-P15**, candidato: piezas de la entrada con las agujas; la salida sigue sin piezas | [47](docs/47-revision-circuito-aire-a13.md) · [52](docs/52-peine-de-trazas-a14.md) · [53](docs/53-coche-real-a15.md) · [60](docs/60-entrada-celdas-c3-p15.md) |
 | CAD paramétrico | P1–P10: 75 de las 97 piezas de M12 reconstruidas como sólidos, con los defectos de M12 que han aparecido declarados | [51](docs/51-estructura-parametrica-c3-p10.md) |
 | Miniatura | Lamborghini Huracán Performante 1:18, referencia Maisto 31391; sin medir | [03](docs/03-base-coches-1-18.md) |
 

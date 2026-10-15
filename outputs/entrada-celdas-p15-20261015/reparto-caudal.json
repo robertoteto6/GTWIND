@@ -1,0 +1,174 @@
+{
+  "revision": "C3-P15",
+  "modelo": "Red de aire seco de N3/N4: Δp = R·Q + B·Q·|Q|; K supuestos, nodo ideal",
+  "longitudes_tubo_mm": {
+    "T1": 90.733,
+    "T2": 183.265,
+    "T3": 212.515,
+    "T4": 241.765,
+    "T5": 359.865
+  },
+  "curvas_tubo": {
+    "T1": 2,
+    "T2": 4,
+    "T3": 4,
+    "T4": 4,
+    "T5": 4
+  },
+  "longitudes_tubo_m12_mm": {
+    "T1": 62.57,
+    "T2": 179.832,
+    "T3": 241.832,
+    "T4": 298.332,
+    "T5": 351.248
+  },
+  "taladros_exactos_mm": {
+    "T1": 2.0321,
+    "T2": 1.7804,
+    "T3": 2.1656,
+    "T4": 2.3578,
+    "T5": 2.4
+  },
+  "taladros_mm": {
+    "T1": 2.05,
+    "T2": 1.8,
+    "T3": 2.15,
+    "T4": 2.35,
+    "T5": 2.4
+  },
+  "tramos_internos_mm": {
+    "T1": {
+      "conducto_pie_mm": 2.35,
+      "taladro_mm": 37.05,
+      "conducto_lateral_mm": 3.25,
+      "aguja_mm": 19.5
+    },
+    "T2": {
+      "conducto_pie_mm": 2.35,
+      "taladro_mm": 18.15,
+      "conducto_lateral_mm": 3.25,
+      "aguja_mm": 19.5
+    },
+    "T3": {
+      "conducto_pie_mm": 2.35,
+      "taladro_mm": 46.5,
+      "conducto_lateral_mm": 3.25,
+      "aguja_mm": 12.75
+    },
+    "T4": {
+      "conducto_pie_mm": 2.35,
+      "taladro_mm": 74.85,
+      "conducto_lateral_mm": 3.25,
+      "aguja_mm": 6.0
+    },
+    "T5": {
+      "conducto_pie_mm": 2.35,
+      "taladro_mm": 37.05,
+      "conducto_lateral_mm": 3.25,
+      "aguja_mm": 19.5
+    }
+  },
+  "caudal_objetivo_por_salida_l_min": 0.05654866776461627,
+  "escenarios": [
+    {
+      "perdidas": "sin_locales",
+      "presion_fuente_pa": 7.048848694138101,
+      "presion_fuente_m12_pa": 6.160005547563594,
+      "ratio_max_min": 1.0288028011123582,
+      "ratio_max_min_m12": 1.0086282262200459,
+      "caudales_l_min": {
+        "T1": 0.058088518211201375,
+        "T2": 0.058177427795409346,
+        "T3": 0.05654866776461628,
+        "T4": 0.05688585393919112,
+        "T5": 0.05726082264706115
+      },
+      "velocidades_salida_m_s": {
+        "T1": 0.30816916033987607,
+        "T2": 0.3086408403337075,
+        "T3": 0.3,
+        "T4": 0.30178882821419445,
+        "T5": 0.3037780989929377
+      }
+    },
+    {
+      "perdidas": "K2",
+      "presion_fuente_pa": 7.6126457638987866,
+      "presion_fuente_m12_pa": 6.613758523332628,
+      "ratio_max_min": 1.0254013105293815,
+      "ratio_max_min_m12": 1.0091411730895612,
+      "caudales_l_min": {
+        "T1": 0.05795936131710172,
+        "T2": 0.05798507803452811,
+        "T3": 0.05654866776461627,
+        "T4": 0.05684715868952727,
+        "T5": 0.05717840738564436
+      },
+      "velocidades_salida_m_s": {
+        "T1": 0.30748396173553083,
+        "T2": 0.30762039315881445,
+        "T3": 0.3,
+        "T4": 0.30158354353892186,
+        "T5": 0.3033408724515812
+      }
+    },
+    {
+      "perdidas": "K8",
+      "presion_fuente_pa": 9.301436927982682,
+      "presion_fuente_m12_pa": 7.974851861289571,
+      "ratio_max_min": 1.0204737423042383,
+      "ratio_max_min_m12": 1.0103823908220608,
+      "caudales_l_min": {
+        "T1": 0.05770643061607699,
+        "T2": 0.057610518131297694,
+        "T3": 0.05654866776461625,
+        "T4": 0.05677076440699604,
+        "T5": 0.05701634707797676
+      },
+      "velocidades_salida_m_s": {
+        "T1": 0.3061421226912714,
+        "T2": 0.305633291156043,
+        "T3": 0.2999999999999999,
+        "T4": 0.3011782592826284,
+        "T5": 0.3024811158167715
+      }
+    }
+  ],
+  "sensibilidad_taladros": {
+    "casos": 243,
+    "error_mm": [
+      -0.1,
+      0.1
+    ],
+    "peor_reparto": {
+      "errores_mm": [
+        0.1,
+        0.1,
+        -0.1,
+        0.1,
+        0.1
+      ],
+      "ratio": 1.1870235831665357
+    },
+    "menor_velocidad": {
+      "errores_mm": [
+        0.1,
+        0.1,
+        -0.1,
+        0.1,
+        0.1
+      ],
+      "velocidad_minima_m_s": 0.27264461674078155
+    }
+  },
+  "k_calibrados": false,
+  "aerosol_simulado": false,
+  "presion_disponible_medida_pa": null,
+  "ensayos_fisicos": 0,
+  "excluye": [
+    "Perfil en desarrollo y pérdidas reales de los conductos impresos",
+    "Rugosidad y redondeo del taladro impreso",
+    "Gotas, condensación, llegada y visibilidad",
+    "Punto de funcionamiento del ventilador"
+  ]
+}

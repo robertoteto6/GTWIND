@@ -42,6 +42,7 @@ Todas las guías del proyecto, agrupadas por lo que resuelven. Dentro de cada gr
 
 | Guía | Código | Qué resuelve | Entrega | Acción |
 | --- | --- | --- | --- | --- |
+| [60](60-entrada-celdas-c3-p15.md) | C3-P15 | Entrada de E1S1 con las agujas CELDA de A14: panal a todo el fondo, tres cartuchos extraíbles con cinco agujas, tubos nuevos, suelo delantero ampliado y reparto de caudal recalculado. | [carpeta](../outputs/entrada-celdas-p15-20261015/) | `entrada-celdas` |
 | [59](59-caja-modular-c3-p14.md) | C3-P14 | Caja seca, tapa y registro como sólidos paramétricos para Q8; refuerzos del registro, encaje y arnés recalculados. | [carpeta](../outputs/caja-modular-p14-20261014/) | `caja-modular` |
 | [58](58-correcciones-estructurales-c3-p13.md) | C3-P13 | Corrige los defectos de M12 que P8, P9 y P10 dejaron declarados: tuercas que no entran, resaltes sin unión, huecos sobrantes, pasos que casi cortan los puentes y labios de 0,4 mm. Cambian 15 piezas. | [carpeta](../outputs/correcciones-estructurales-p13-20261014/) | `correcciones-estructurales` |
 | [51](51-estructura-parametrica-c3-p10.md) | C3-P10 | Estructura bajo el suelo: 75 de las 97 piezas de M12 ya son sólidos paramétricos. | [carpeta](../outputs/estructura-parametrica-p10-20261011/) | `estructura-parametrica` |
